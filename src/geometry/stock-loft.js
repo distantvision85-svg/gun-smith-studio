@@ -650,13 +650,15 @@ function catmullRom2D(pts, u) {
         thMax = side > 0 ? Math.PI * 0.76 : Math.PI * 1.66;
         uSteps = 44; rSteps = 20;
       } else {
-        // Pistol grip checkering follows actual grip sweep regardless of gripAngle/gripDepth
-        const sStart = solveCurveAtX(curves.botPts, curves.gripCapRearX + 0.15);
-        const sEnd = solveCurveAtX(curves.botPts, -6.55);
+        // Pistol grip checkering anchored strictly between grip cap rear and behind trigger guard arch
+        const gripFrontX = Math.min(curves.botPts[7][0] - 0.35, curves.gripCapFrontX + 0.65);
+        const gripRearX = Math.min(curves.gripCapRearX + 0.18, gripFrontX - 0.85);
+        const sStart = solveCurveAtX(curves.botPts, gripRearX);
+        const sEnd = solveCurveAtX(curves.botPts, gripFrontX);
         uMin = Math.min(sStart.u, sEnd.u);
         uMax = Math.max(sStart.u, sEnd.u);
-        thMin = side > 0 ? Math.PI * 0.38 : Math.PI * 1.28;
-        thMax = side > 0 ? Math.PI * 0.72 : Math.PI * 1.62;
+        thMin = side > 0 ? Math.PI * 0.44 : Math.PI * 1.24;
+        thMax = side > 0 ? Math.PI * 0.76 : Math.PI * 1.56;
         uSteps = 36; rSteps = 20;
       }
 
@@ -678,8 +680,9 @@ function catmullRom2D(pts, u) {
         for (let ir = 0; ir <= rSteps; ir++) {
           const rFrac = ir / rSteps;
           const theta = lerp(thMid - thHalf, thMid + thHalf, rFrac);
-          const cosT = Math.cos(theta);
-          const sinT = Math.sin(theta);
+          const se = superellipseUnit(theta, rib.boxiness || 2.2);
+          const cosT = se.cosS;
+          const sinT = se.sinS;
           const tVert = (1 - cosT) * 0.5;
           const halfW = lerp(rib.zTop, rib.zBot, Math.pow(tVert, 0.72));
           let ribParam = cosT;
