@@ -86,7 +86,7 @@ function buildClassicSporterCurves(d) {
   const coveY = Math.max(d.toeY + 1.15, Math.min(d.trigArchY - 0.55, gripCapRearY + 0.56));
   const combNoseY = -(d.p.dropComb || 0.45);
   const tangY = -0.26;
-  const saddleY = Math.min(-0.82, combNoseY - 0.36);
+  const saddleY = Math.min(-0.96, combNoseY - 0.46);
   const combRearX = Math.min(coveX - 2.2, d.xButt + 2.30);
   const combRearY = lerp(combNoseY, d.heelY, 0.72);
   const schnabel = d.p.forendTip === 'schnabel' ? -0.32 : 0;

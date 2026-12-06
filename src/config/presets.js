@@ -703,7 +703,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'matte',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.050, cheekBoxiness: 3.8, sidewallTarget: 0.26, palmSwell: 0.16, toeDrop: -0.25,
+      freeFloat: 0.050, cheekBoxiness: 2.1, sidewallTarget: 0.22, wristWidth: 1.12, palmSwell: 0.04, toeDrop: -0.20,
       lop: 13.85, dropComb: 0.24, dropHeel: 0.36, castOff: 0.08,
       forendLength: 13.0, forendWidth: 1.95, gripDepth: 1.78, gripAngle: 84,
       pitch: 1.0, cheekRelief: 0.10, padThick: 0.90,

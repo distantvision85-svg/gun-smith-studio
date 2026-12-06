@@ -120,7 +120,7 @@ export function buildM95MAssembly(ctx) {
             tangScrew.position.set(tangPinX, -0.24, 0);
             upperGrp.add(tangScrew);
             const tangScrewSlot = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.025, 0.03), recessSlotMat);
-            tangScrewSlot.position.set(rearScrewX, -0.205, 0);
+            tangScrewSlot.position.set(-7.22, -0.205, 0);
             upperGrp.add(tangScrewSlot);
 
             tagPartGroup(upperGrp, 'Steyr M95M Upper Receiver', '32.05mm ring, stepped lug, hollow raceway & beveled tang');
@@ -564,12 +564,16 @@ export function buildM95MAssembly(ctx) {
 
             // 5g. Flush Wrist-Conforming Rounded-Tip Rear Mounting Tang + Slotted Rear Action Screw
             const rTailX = -7.22;
+            const stStrapFront = evaluateStation(-6.30);
+            const stStrapRear = evaluateStation(rTailX);
+            const strapY1 = Math.max(tgTopY, stStrapFront.yBot + 0.04);
+            const strapY2 = stStrapRear.yBot + 0.04;
             const rtDx = rTailX - (-6.30);
-            const rtDy = (lowerTangY2 + 0.14) - tgTopY;
+            const rtDy = strapY2 - strapY1;
             const rtLen = Math.hypot(rtDx, rtDy);
             const rtAngle = Math.atan2(rtDy, rtDx) + Math.PI;
             const rTangGrp = new THREE.Group();
-            rTangGrp.position.set(-6.30, tgTopY + 0.04, 0);
+            rTangGrp.position.set(-6.30, strapY1, 0);
             rTangGrp.rotation.z = rtAngle;
             const rTangShape = new THREE.Shape();
             rTangShape.moveTo(0, -0.24);
