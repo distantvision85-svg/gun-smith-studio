@@ -1,0 +1,15 @@
+steps:
+  - name: '[invalid URL]'
+    args: ['build', '-t', '[invalid URL]', '.']
+  - name: '[invalid URL]'
+    args: ['push', '[invalid URL]']
+  - name: '[invalid URL]'
+    entrypoint: gcloud
+    args:
+      - 'run'
+      - 'deploy'
+      - 'gun-smith-studio'
+      - '--image=[invalid URL]'
+      - '--region=us-west1'
+images:
+  - '[invalid URL]/gun-smith-studio:$COMMIT_SHA'
