@@ -188,7 +188,7 @@
   "actionScrews": {
     "centerToCenter_in": 6.5,
     "frontX_in": 0.85,
-    "rearX_in": -6.75,
+    "rearX_in": -5.65,
     "pillarOD_in": 0.375,
     "threadSpec": "M6x1.0 (Sako)",
     "source": "Verified Factory Schematic"
