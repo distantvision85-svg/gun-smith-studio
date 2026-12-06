@@ -1,0 +1,75 @@
+{
+  "id": "win_m70",
+  "category": "Modern Centerfire Bolt",
+  "make": "Winchester (USA)",
+  "model": "Model 70 Pre-64 / Featherweight",
+  "caliber": ".30-06 / .270 Win / .308",
+  "actionFamily": "turn_bolt",
+  "actionType": "Controlled-Round Feed Mauser Bolt",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "'The Rifleman's Rifle' \u2014 controlled-round feed claw extractor, 3-position wing safety, flat-bottomed integral lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_70",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.25,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.1,
+  "actionScrews": {
+    "centerToCenter_in": 7.635,
+    "frontX_in": 1.05,
+    "rearX_in": -6.585,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-32 UNEF",
+    "source": "Boyds CNC Inlet Spec (7 5/8\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.18,
+    "thickness_in": 0.31,
+    "depthBelowReceiver_in": 0.62,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.3,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.98,
+    "magWellDepth_in": 2.05,
+    "triggerGuardLen_in": 8.2,
+    "bottomMetalType": "One-Piece Hinged Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.035,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.28
+  },
+  "oemStock": {
+    "name": "Winchester Model 70 Pre-64 / Featherweight OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Winchester Model 70 Long Action (7.635\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 8 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "WIN70_LA",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:WIN70_LA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "generated_at": "2026-12-05T13:31:24Z",
+  "architectures": 13,
+  "total_drawings": 45,
+  "byArchitecture": {
+    "vl63_lever": {
+      "label": "Sako VL63 Finnwolf Rack-and-Pinion Lever",
+      "count": 2,
+      "drawings": [
+        {
+          "filename": "US3079716A_fig02.png",
+          "rel_path": "patents/vl63_lever/US3079716A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US3079716A",
+          "title": "US3079716A Fig.2 \u2014 Sako VL63 Finnwolf Rack-and-Pinion Lever Action",
+          "sourceUrl": "https://patents.google.com/patent/US3079716A/en",
+          "bytes": 65693
+        },
+        {
+          "filename": "vl63_lever_commons_02.jpg",
+          "rel_path": "patents/vl63_lever/vl63_lever_commons_02.jpg",
+          "type": "public_domain_diagram",
+          "title": "File:Physiology and biochemistry in modern medicine (1918) (14594494720).jpg",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Physiology_and_biochemistry_in_modern_medicine_%281918%29_%2814594494720%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "bytes": 208524
+        }
+      ]
+    },
+    "lever_tubular": {
+      "label": "Winchester 94 / Marlin 336 Tubular Lever-Action",
+      "count": 4,
+      "drawings": [
+        {
+          "filename": "US524702A_fig01.png",
+          "rel_path": "patents/lever_tubular/US524702A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US524702A",
+          "title": "US524702A Fig.1 \u2014 John M. Browning Model 1894 Lever-Action Rifle",
+          "sourceUrl": "https://patents.google.com/patent/US524702A/en",
+          "bytes": 3629
+        },
+        {
+          "filename": "US524702A_fig02.png",
+          "rel_path": "patents/lever_tubular/US524702A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US524702A",
+          "title": "US524702A Fig.2 \u2014 John M. Browning Model 1894 Lever-Action Rifle",
+          "sourceUrl": "https://patents.google.com/patent/US524702A/en",
+          "bytes": 107222
+        },
+        {
+          "filename": "US549722A_fig01.png",
+          "rel_path": "patents/lever_tubular/US549722A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US549722A",
+          "title": "US549722A Fig.1 \u2014 Marlin Solid-Top Side-Eject Lever Action",
+          "sourceUrl": "https://patents.google.com/patent/US549722A/en",
+          "bytes": 4576
+        },
+        {
+          "filename": "US549722A_fig02.png",
+          "rel_path": "patents/lever_tubular/US549722A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US549722A",
+          "title": "US549722A Fig.2 \u2014 Marlin Solid-Top Side-Eject Lever Action",
+          "sourceUrl": "https://patents.google.com/patent/US549722A/en",
+          "bytes": 119818
+        }
+      ]
+    },
+    "break_ou": {
+      "label": "Over/Under Shotgun Boxlock (Browning / Beretta)",
+      "count": 2,
+      "drawings": [
+        {
+          "filename": "US1578638A_fig02.png",
+          "rel_path": "patents/break_ou/US1578638A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US1578638A",
+          "title": "US1578638A Fig.2 \u2014 John M. Browning Superposed Over/Under Shotgun",
+          "sourceUrl": "https://patents.google.com/patent/US1578638A/en",
+          "bytes": 105428
+        },
+        {
+          "filename": "US1578638A_fig03.png",
+          "rel_path": "patents/break_ou/US1578638A_fig03.png",
+          "type": "uspto_patent",
+          "patentId": "US1578638A",
+          "title": "US1578638A Fig.3 \u2014 John M. Browning Superposed Over/Under Shotgun",
+          "sourceUrl": "https://patents.google.com/patent/US1578638A/en",
+          "bytes": 4569
+        }
+      ]
+    },
+    "turn_bolt_rem700": {
+      "label": "Remington 700 / Tikka / Savage Push-Feed Turn-Bolt",
+      "count": 4,
+      "drawings": [
+        {
+          "filename": "US2585195A_fig01.png",
+          "rel_path": "patents/turn_bolt_rem700/US2585195A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US2585195A",
+          "title": "US2585195A Fig.1 \u2014 Mike Walker Remington Bolt & Trigger Mechanism",
+          "sourceUrl": "https://patents.google.com/patent/US2585195A/en",
+          "bytes": 4050
+        },
+        {
+          "filename": "US2585195A_fig02.png",
+          "rel_path": "patents/turn_bolt_rem700/US2585195A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US2585195A",
+          "title": "US2585195A Fig.2 \u2014 Mike Walker Remington Bolt & Trigger Mechanism",
+          "sourceUrl": "https://patents.google.com/patent/US2585195A/en",
+          "bytes": 133184
+        },
+        {
+          "filename": "US3125824A_fig02.png",
+          "rel_path": "patents/turn_bolt_rem700/US3125824A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US3125824A",
+          "title": "US3125824A Fig.2 \u2014 Remington 700 Receiver & Bolt Head",
+          "sourceUrl": "https://patents.google.com/patent/US3125824A/en",
+          "bytes": 61170
+        },
+        {
+          "filename": "turn_bolt_rem700_commons_04.png",
+          "rel_path": "patents/turn_bolt_rem700/turn_bolt_rem700_commons_04.png",
+          "type": "public_domain_diagram",
+          "title": "File:Bolt action rifle feed.PNG",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bolt_action_rifle_feed.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "bytes": 236180
+        }
+      ]
+    },
+    "turn_bolt_mauser_crf": {
+      "label": "Mauser 98 / Win 70 / M77 Controlled-Feed Turn-Bolt",
+      "count": 4,
+      "drawings": [
+        {
+          "filename": "US604540A_fig02.png",
+          "rel_path": "patents/turn_bolt_mauser_crf/US604540A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US604540A",
+          "title": "US604540A Fig.2 \u2014 Paul Mauser 1898 Bolt-Action Receiver & Extractor",
+          "sourceUrl": "https://patents.google.com/patent/US604540A/en",
+          "bytes": 40890
+        },
+        {
+          "filename": "US2079430A_fig01.png",
+          "rel_path": "patents/turn_bolt_mauser_crf/US2079430A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US2079430A",
+          "title": "US2079430A Fig.1 \u2014 Winchester Model 70 Bolt & Safety",
+          "sourceUrl": "https://patents.google.com/patent/US2079430A/en",
+          "bytes": 4083
+        },
+        {
+          "filename": "US2079430A_fig02.png",
+          "rel_path": "patents/turn_bolt_mauser_crf/US2079430A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US2079430A",
+          "title": "US2079430A Fig.2 \u2014 Winchester Model 70 Bolt & Safety",
+          "sourceUrl": "https://patents.google.com/patent/US2079430A/en",
+          "bytes": 82450
+        },
+        {
+          "filename": "turn_bolt_mauser_crf_commons_04.jpg",
+          "rel_path": "patents/turn_bolt_mauser_crf/turn_bolt_mauser_crf_commons_04.jpg",
+          "type": "public_domain_diagram",
+          "title": "File:Carbine, bolt action (AM 775445-2).jpg",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Carbine%2C_bolt_action_%28AM_775445-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "bytes": 222870
+        }
+      ]
+    },
+    "break_sxs": {
+      "label": "Side-by-Side Boxlock & Sidelock Shotgun",
+      "count": 3,
+      "drawings": [
+        {
+          "filename": "US207038A_fig02.png",
+          "rel_path": "patents/break_sxs/US207038A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US207038A",
+          "title": "US207038A Fig.2 \u2014 Anson & Deeley Boxlock Shotgun Action",
+          "sourceUrl": "https://patents.google.com/patent/US207038A/en",
+          "bytes": 46882
+        },
+        {
+          "filename": "US1923453A_fig01.png",
+          "rel_path": "patents/break_sxs/US1923453A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US1923453A",
+          "title": "US1923453A Fig.1 \u2014 Winchester Model 21 Double-Barrel Shotgun",
+          "sourceUrl": "https://patents.google.com/patent/US1923453A/en",
+          "bytes": 4794
+        },
+        {
+          "filename": "US1923453A_fig02.png",
+          "rel_path": "patents/break_sxs/US1923453A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US1923453A",
+          "title": "US1923453A Fig.2 \u2014 Winchester Model 21 Double-Barrel Shotgun",
+          "sourceUrl": "https://patents.google.com/patent/US1923453A/en",
+          "bytes": 114703
+        }
+      ]
+    },
+    "pump_semi_shotgun": {
+      "label": "Pump (Rem 870) & Inertia/Gas Semi-Auto Shotgun (Benelli)",
+      "count": 3,
+      "drawings": [
+        {
+          "filename": "US2675638A_fig01.png",
+          "rel_path": "patents/pump_semi_shotgun/US2675638A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US2675638A",
+          "title": "US2675638A Fig.1 \u2014 Remington Model 870 Twin-Action-Bar Pump Shotgun",
+          "sourceUrl": "https://patents.google.com/patent/US2675638A/en",
+          "bytes": 3807
+        },
+        {
+          "filename": "US2675638A_fig02.png",
+          "rel_path": "patents/pump_semi_shotgun/US2675638A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US2675638A",
+          "title": "US2675638A Fig.2 \u2014 Remington Model 870 Twin-Action-Bar Pump Shotgun",
+          "sourceUrl": "https://patents.google.com/patent/US2675638A/en",
+          "bytes": 89559
+        },
+        {
+          "filename": "US3618456A_fig02.png",
+          "rel_path": "patents/pump_semi_shotgun/US3618456A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US3618456A",
+          "title": "US3618456A Fig.2 \u2014 Bruno Civolani Benelli Inertia-Driven Rotating Bolt",
+          "sourceUrl": "https://patents.google.com/patent/US3618456A/en",
+          "bytes": 58807
+        }
+      ]
+    },
+    "m95m_straight_pull": {
+      "label": "Steyr-Mannlicher M1895 Straight-Pull",
+      "count": 5,
+      "drawings": [
+        {
+          "filename": "US518821A_fig01.png",
+          "rel_path": "patents/m95m_straight_pull/US518821A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US518821A",
+          "title": "US518821A Fig.1 \u2014 Mannlicher 1894 Straight-Pull Bolt & Action",
+          "sourceUrl": "https://patents.google.com/patent/US518821A/en",
+          "bytes": 4544
+        },
+        {
+          "filename": "US518821A_fig02.png",
+          "rel_path": "patents/m95m_straight_pull/US518821A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US518821A",
+          "title": "US518821A Fig.2 \u2014 Mannlicher 1894 Straight-Pull Bolt & Action",
+          "sourceUrl": "https://patents.google.com/patent/US518821A/en",
+          "bytes": 127385
+        },
+        {
+          "filename": "US581295A_fig01.png",
+          "rel_path": "patents/m95m_straight_pull/US581295A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US581295A",
+          "title": "US581295A Fig.1 \u2014 Mannlicher Magazine & Clip Mechanism",
+          "sourceUrl": "https://patents.google.com/patent/US581295A/en",
+          "bytes": 4064
+        },
+        {
+          "filename": "US581295A_fig02.png",
+          "rel_path": "patents/m95m_straight_pull/US581295A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US581295A",
+          "title": "US581295A Fig.2 \u2014 Mannlicher Magazine & Clip Mechanism",
+          "sourceUrl": "https://patents.google.com/patent/US581295A/en",
+          "bytes": 132024
+        },
+        {
+          "filename": "m95m_straight_pull_commons_05.png",
+          "rel_path": "patents/m95m_straight_pull/m95m_straight_pull_commons_05.png",
+          "type": "public_domain_diagram",
+          "title": "File:Dutch Mannlicher M1895 rifle noBG.png",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Dutch_Mannlicher_M1895_rifle_noBG.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "bytes": 279850
+        }
+      ]
+    },
+    "falling_block_muzzle": {
+      "label": "Falling-Block Single-Shot (Ruger No.1 / Sharps) & Sidelock",
+      "count": 2,
+      "drawings": [
+        {
+          "filename": "US3358398A_fig02.png",
+          "rel_path": "patents/falling_block_muzzle/US3358398A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US3358398A",
+          "title": "US3358398A Fig.2 \u2014 William B. Ruger No.1 Falling-Block Rifle",
+          "sourceUrl": "https://patents.google.com/patent/US3358398A/en",
+          "bytes": 50729
+        },
+        {
+          "filename": "US204038A_fig02.png",
+          "rel_path": "patents/falling_block_muzzle/US204038A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US204038A",
+          "title": "US204038A Fig.2 \u2014 Sharps Borchardt Falling-Block Breech Mechanism",
+          "sourceUrl": "https://patents.google.com/patent/US204038A/en",
+          "bytes": 88453
+        }
+      ]
+    },
+    "straight_pull_modern": {
+      "label": "Modern Radial-Collet & Helical Straight-Pull (Blaser / K31)",
+      "count": 5,
+      "drawings": [
+        {
+          "filename": "US5621996A_fig02.png",
+          "rel_path": "patents/straight_pull_modern/US5621996A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US5621996A",
+          "title": "US5621996A Fig.2 \u2014 Blaser R93/R8 Radial-Collet Straight-Pull Action",
+          "sourceUrl": "https://patents.google.com/patent/US5621996A/en",
+          "bytes": 42603
+        },
+        {
+          "filename": "US1055794A_fig01.png",
+          "rel_path": "patents/straight_pull_modern/US1055794A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US1055794A",
+          "title": "US1055794A Fig.1 \u2014 Schmidt-Rubin Straight-Pull Bolt Action",
+          "sourceUrl": "https://patents.google.com/patent/US1055794A/en",
+          "bytes": 3944
+        },
+        {
+          "filename": "US1055794A_fig02.png",
+          "rel_path": "patents/straight_pull_modern/US1055794A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US1055794A",
+          "title": "US1055794A Fig.2 \u2014 Schmidt-Rubin Straight-Pull Bolt Action",
+          "sourceUrl": "https://patents.google.com/patent/US1055794A/en",
+          "bytes": 96861
+        },
+        {
+          "filename": "US1055794A_fig03.png",
+          "rel_path": "patents/straight_pull_modern/US1055794A_fig03.png",
+          "type": "uspto_patent",
+          "patentId": "US1055794A",
+          "title": "US1055794A Fig.3 \u2014 Schmidt-Rubin Straight-Pull Bolt Action",
+          "sourceUrl": "https://patents.google.com/patent/US1055794A/en",
+          "bytes": 3758
+        },
+        {
+          "filename": "straight_pull_modern_commons_05.jpg",
+          "rel_path": "patents/straight_pull_modern/straight_pull_modern_commons_05.jpg",
+          "type": "public_domain_diagram",
+          "title": "File:Culasse 1889 vs Mq11.JPG",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Culasse_1889_vs_Mq11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "bytes": 217114
+        }
+      ]
+    },
+    "ag42b": {
+      "label": "Swedish AG-42B Ljungman Direct-Impingement",
+      "count": 2,
+      "drawings": [
+        {
+          "filename": "US2398912A_fig01.png",
+          "rel_path": "patents/ag42b/US2398912A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US2398912A",
+          "title": "US2398912A Fig.1 \u2014 Erik Eklund AG-42 Ljungman Gas-Operated Rifle",
+          "sourceUrl": "https://patents.google.com/patent/US2398912A/en",
+          "bytes": 4356
+        },
+        {
+          "filename": "US2398912A_fig02.png",
+          "rel_path": "patents/ag42b/US2398912A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US2398912A",
+          "title": "US2398912A Fig.2 \u2014 Erik Eklund AG-42 Ljungman Gas-Operated Rifle",
+          "sourceUrl": "https://patents.google.com/patent/US2398912A/en",
+          "bytes": 102616
+        }
+      ]
+    },
+    "rimfire_semi": {
+      "label": "Ruger 10/22 Blowback & Rotary Magazine",
+      "count": 3,
+      "drawings": [
+        {
+          "filename": "US3296728A_fig01.png",
+          "rel_path": "patents/rimfire_semi/US3296728A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US3296728A",
+          "title": "US3296728A Fig.1 \u2014 William B. Ruger 10/22 Rotary Magazine & Receiver",
+          "sourceUrl": "https://patents.google.com/patent/US3296728A/en",
+          "bytes": 4683
+        },
+        {
+          "filename": "US3296728A_fig02.png",
+          "rel_path": "patents/rimfire_semi/US3296728A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US3296728A",
+          "title": "US3296728A Fig.2 \u2014 William B. Ruger 10/22 Rotary Magazine & Receiver",
+          "sourceUrl": "https://patents.google.com/patent/US3296728A/en",
+          "bytes": 138796
+        },
+        {
+          "filename": "US3296728A_fig03.png",
+          "rel_path": "patents/rimfire_semi/US3296728A_fig03.png",
+          "type": "uspto_patent",
+          "patentId": "US3296728A",
+          "title": "US3296728A Fig.3 \u2014 William B. Ruger 10/22 Rotary Magazine & Receiver",
+          "sourceUrl": "https://patents.google.com/patent/US3296728A/en",
+          "bytes": 4664
+        }
+      ]
+    },
+    "msr_semi": {
+      "label": "AR-15 / AR-10 Direct Impingement & Semi-Auto Battle Rifle",
+      "count": 6,
+      "drawings": [
+        {
+          "filename": "US2951424A_fig01.png",
+          "rel_path": "patents/msr_semi/US2951424A_fig01.png",
+          "type": "uspto_patent",
+          "patentId": "US2951424A",
+          "title": "US2951424A Fig.1 \u2014 Eugene Stoner AR-15 Gas-Operated Bolt & Carrier",
+          "sourceUrl": "https://patents.google.com/patent/US2951424A/en",
+          "bytes": 3697
+        },
+        {
+          "filename": "US2951424A_fig02.png",
+          "rel_path": "patents/msr_semi/US2951424A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US2951424A",
+          "title": "US2951424A Fig.2 \u2014 Eugene Stoner AR-15 Gas-Operated Bolt & Carrier",
+          "sourceUrl": "https://patents.google.com/patent/US2951424A/en",
+          "bytes": 101404
+        },
+        {
+          "filename": "US2951424A_fig03.png",
+          "rel_path": "patents/msr_semi/US2951424A_fig03.png",
+          "type": "uspto_patent",
+          "patentId": "US2951424A",
+          "title": "US2951424A Fig.3 \u2014 Eugene Stoner AR-15 Gas-Operated Bolt & Carrier",
+          "sourceUrl": "https://patents.google.com/patent/US2951424A/en",
+          "bytes": 3747
+        },
+        {
+          "filename": "US1892141A_fig02.png",
+          "rel_path": "patents/msr_semi/US1892141A_fig02.png",
+          "type": "uspto_patent",
+          "patentId": "US1892141A",
+          "title": "US1892141A Fig.2 \u2014 John Garand M1 Semi-Automatic Rifle Action",
+          "sourceUrl": "https://patents.google.com/patent/US1892141A/en",
+          "bytes": 64209
+        },
+        {
+          "filename": "US1892141A_fig03.png",
+          "rel_path": "patents/msr_semi/US1892141A_fig03.png",
+          "type": "uspto_patent",
+          "patentId": "US1892141A",
+          "title": "US1892141A Fig.3 \u2014 John Garand M1 Semi-Automatic Rifle Action",
+          "sourceUrl": "https://patents.google.com/patent/US1892141A/en",
+          "bytes": 3845
+        },
+        {
+          "filename": "msr_semi_commons_06.jpg",
+          "rel_path": "patents/msr_semi/msr_semi_commons_06.jpg",
+          "type": "public_domain_diagram",
+          "title": "File:AR-15 Bolt Carrier Group (BCG).jpg",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/AR-15_Bolt_Carrier_Group_%28BCG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "bytes": 222951
+        }
+      ]
+    }
+  }
+}

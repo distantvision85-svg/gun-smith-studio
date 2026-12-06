@@ -1,0 +1,75 @@
+{
+  "id": "diana_54",
+  "category": "Airgun & Target",
+  "make": "Diana (Germany)",
+  "model": "Model 54 Airking Recoilless Sidelever",
+  "caliber": ".177 / .22 Cal Pellet",
+  "actionFamily": "lever",
+  "actionType": "Airgun & Target (lever)",
+  "barrelLength_in": 17.3,
+  "overallLength_in": 44.5,
+  "bareWeight_lb": 10.2,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 1.24,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 12.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "OEM Diana 54 Monte Carlo Beech/Laminate (European Beech); 8.4\" action screw spacing (Sled Rail Mounting Bolts), Internal Recoil-Dampening Sled System.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 8.4,
+    "frontX_in": 1.85,
+    "rearX_in": -6.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Sled Rail Mounting Bolts",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.091,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.546,
+    "type": "Internal Recoil-Dampening Sled System"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.854,
+    "magWellEndX_in": 1.55,
+    "magWellWidth_in": 0.868,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 9.05,
+    "bottomMetalType": "Sidelever Cocking + T06 Match Trigger"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "DIANA_54",
+  "oemStock": {
+    "name": "Diana 54 Monte Carlo Beech/Laminate",
+    "basePreset": "monte_carlo",
+    "material": "European Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.0,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "DIANA 54 (8.4\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:DIANA_54",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

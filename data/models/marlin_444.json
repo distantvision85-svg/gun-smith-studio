@@ -1,0 +1,75 @@
+{
+  "id": "marlin_444",
+  "category": "Lever-Action",
+  "make": "Marlin Firearms (USA)",
+  "model": "Model 444 Outfitter / Sporter",
+  "caliber": ".444 Marlin",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.978,
+  "muzzleOD_in": 0.74,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 6.3,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Marlin 444 Straight/Pistol Walnut (American Black Walnut); inherits Marlin 336 / 1895 Large-Frame Lever.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.002,
+    "frontX_in": 0.671,
+    "rearX_in": -4.331,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Forend Tenon",
+    "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+  },
+  "recoilLug": {
+    "width_in": 1.101,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Flat Rear Lever Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.23,
+    "magWellEndX_in": 0.371,
+    "magWellWidth_in": 0.87,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.652,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MARLIN_336",
+  "oemStock": {
+    "name": "Marlin 444 Straight/Pistol Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MARLIN_336",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

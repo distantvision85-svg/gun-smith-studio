@@ -1,0 +1,75 @@
+{
+  "id": "mauser_1893",
+  "category": "Military Bolt & Rimfire",
+  "make": "Oviedo / Loewe (Spain)",
+  "model": "Spanish Mauser M1893 / M1916",
+  "caliber": "7x57mm Mauser",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 29.1,
+  "overallLength_in": 48.6,
+  "bareWeight_lb": 8.8,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.7,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.3,
+  "receiverLength_in": 8.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Spanish M1893 Full-Length Walnut (European Walnut); 7.62\" action screw spacing (1/4-22 (Mauser)), Integral Small-Ring Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.62,
+    "frontX_in": 1.02,
+    "rearX_in": -6.6,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-22 (Mauser)",
+    "source": "Mauser M96 Spec (1.300\" Ring OD, 7.620\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.16,
+    "thickness_in": 0.32,
+    "depthBelowReceiver_in": 0.6,
+    "type": "Integral Small-Ring Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.35,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.98,
+    "magWellDepth_in": 2.05,
+    "triggerGuardLen_in": 8.25,
+    "bottomMetalType": "Flush Staggered Mauser Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MAUSER_96_SR",
+  "oemStock": {
+    "name": "Spanish M1893 Full-Length Walnut",
+    "basePreset": "military_m95",
+    "material": "European Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.46
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Small-Ring Swedish Mauser m/96 (7.620\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MAUSER_96_SR",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

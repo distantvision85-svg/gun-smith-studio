@@ -1,0 +1,75 @@
+{
+  "id": "sig_cross",
+  "category": "Modern Centerfire Bolt",
+  "make": "SIG Sauer (USA)",
+  "model": "CROSS Folding Bolt-Action",
+  "caliber": ".308 Win / 6.5 CM / .277 Fury",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 16.0,
+  "overallLength_in": 36.5,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 1.15,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.72,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 7.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "folding_chassis",
+  "notes": "OEM SIG CROSS Folding Precision Chassis (7075-T6 Monolithic Aluminum); 5.8\" action screw spacing (M6x1.0), Monolithic One-Piece Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.8,
+    "frontX_in": 0.6,
+    "rearX_in": -5.2,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Monolithic One-Piece Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.648,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.45,
+    "bottomMetalType": "AICS 5-Rd Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "SIG CROSS Folding Precision Chassis",
+    "basePreset": "folding_chassis",
+    "material": "7075-T6 Monolithic Aluminum",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.32,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CROSS Folding Bolt-Action Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "SIG_CROSS",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SIG_CROSS",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

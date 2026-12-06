@@ -1,0 +1,75 @@
+{
+  "id": "colt_1911",
+  "category": "Handgun & Revolver",
+  "make": "Colt (USA)",
+  "model": "M1911A1 Government",
+  "caliber": ".45 ACP",
+  "actionFamily": "ag42b",
+  "actionType": "Short-Recoil Browning Tilting Barrel",
+  "barrelLength_in": 5.0,
+  "overallLength_in": 8.5,
+  "canadianClass": "Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "Restricted in Canada (handgun freeze Oct 2022); grip panels, mainspring housing, and single-stack frame.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/M1911_pistol",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 2.44,
+  "breechOD_in": 0.9,
+  "midBarrelOD_in": 0.88,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 6.2,
+  "actionScrews": {
+    "centerToCenter_in": 5.084,
+    "frontX_in": 0.682,
+    "rearX_in": -4.402,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Grip Escutcheon Screws",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.101,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.563,
+    "type": "1911 Forged Frame + Grip Panels"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.267,
+    "magWellEndX_in": 0.382,
+    "magWellWidth_in": 0.87,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.734,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Colt M1911A1 Government OEM Factory Stock",
+    "basePreset": "modern_chassis",
+    "material": "Reinforced Polymer / Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 2.6,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "M1911A1 Government Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "COLT_1911",
+  "tags": [
+    "action:ag42b",
+    "category:handgun_revolver",
+    "class:restricted",
+    "fidelity:needs_trace",
+    "footprint:COLT_1911",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

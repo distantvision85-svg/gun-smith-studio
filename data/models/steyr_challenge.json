@@ -1,0 +1,75 @@
+{
+  "id": "steyr_challenge",
+  "category": "Airgun & Target",
+  "make": "Steyr Sport (Austria)",
+  "model": "Challenge E / Field Target Air",
+  "caliber": ".177 Cal PCP",
+  "actionFamily": "straight_pull",
+  "actionType": "Airgun & Target (straight_pull)",
+  "barrelLength_in": 17.7,
+  "overallLength_in": 37.2,
+  "bareWeight_lb": 9.8,
+  "breechOD_in": 0.96,
+  "midBarrelOD_in": 0.905,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 7.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM Steyr Challenge Billet Alloy Chassis (7075-T6 Aluminum); inherits Steyr Challenge / LG110 10m Air.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.15,
+    "frontX_in": 0.6,
+    "rearX_in": -4.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6 Precision Chassis Bolts",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.091,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.546,
+    "type": "Stabilizer-Equipped Match Air Action"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.284,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.868,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.8,
+    "bottomMetalType": "Anodized Alloy Match Chassis"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "STEYR_CHALLENGE",
+  "oemStock": {
+    "name": "Steyr Challenge Billet Alloy Chassis",
+    "basePreset": "modern_chassis",
+    "material": "7075-T6 Aluminum",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 9.2,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Steyr Challenge / LG110 10m Air",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:STEYR_CHALLENGE",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "bergara_b14r",
+  "category": "Military Bolt & Rimfire",
+  "make": "Bergara (Spain)",
+  "model": "B-14R Rimfire Trainer (Rem 700 SA)",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 18.0,
+  "overallLength_in": 38.0,
+  "bareWeight_lb": 9.2,
+  "breechOD_in": 1.2,
+  "midBarrelOD_in": 0.88,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "prs_crossover",
+  "notes": "OEM Bergara HMR Mini-Chassis Stock (Aluminum Mini-Chassis Polymer); 6.5\" action screw spacing (1/4-28 UNF), Rem 700 SA Footprint Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.5,
+    "frontX_in": 0.75,
+    "rearX_in": -5.75,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet & WOOX Spec (6.500\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.32,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Sandwiched Plate Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.85,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 0.96,
+    "magWellDepth_in": 1.8,
+    "triggerGuardLen_in": 7.15,
+    "bottomMetalType": "BDL Hinged Floorplate / AICS DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM700_SA",
+  "oemStock": {
+    "name": "Bergara HMR Mini-Chassis Stock",
+    "basePreset": "prs_crossover",
+    "material": "Aluminum Mini-Chassis Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.36,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 700 Short Action (6.500\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 42 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM700_SA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

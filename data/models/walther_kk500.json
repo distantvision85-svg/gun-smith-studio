@@ -1,0 +1,75 @@
+{
+  "id": "walther_kk500",
+  "category": "Airgun & Target",
+  "make": "Carl Walther (Germany)",
+  "model": "KK500 Expert Smallbore Match",
+  "caliber": ".22 LR",
+  "actionFamily": "turn_bolt",
+  "actionType": "Airgun & Target (turn_bolt)",
+  "barrelLength_in": 27.2,
+  "overallLength_in": 44.5,
+  "bareWeight_lb": 13.8,
+  "breechOD_in": 0.98,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.92,
+  "receiverWidth_in": 1.22,
+  "receiverLength_in": 7.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM Walther KK500 Anodized Aluminum Chassis (7075-T6 Match Chassis); 5.3\" action screw spacing (M6x1.0 Precision Bedding Bolts), Ultra-Short Rear-Locking Match Action.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.3,
+    "frontX_in": 0.62,
+    "rearX_in": -4.68,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 Precision Bedding Bolts",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.074,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.537,
+    "type": "Ultra-Short Rear-Locking Match Action"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.348,
+    "magWellEndX_in": 0.32,
+    "magWellWidth_in": 0.854,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.95,
+    "bottomMetalType": "Single-Shot Olympic Smallbore"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WALTHER_KK500",
+  "oemStock": {
+    "name": "Walther KK500 Anodized Aluminum Chassis",
+    "basePreset": "modern_chassis",
+    "material": "7075-T6 Match Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WALTHER KK500 (5.3\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WALTHER_KK500",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

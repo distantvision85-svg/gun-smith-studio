@@ -1,0 +1,75 @@
+{
+  "id": "henry_aw_4570",
+  "category": "Lever-Action",
+  "make": "Henry Repeating Arms (USA)",
+  "model": "All-Weather .45-70 Side Gate",
+  "caliber": ".45-70 Government",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 18.4,
+  "overallLength_in": 37.9,
+  "bareWeight_lb": 7.08,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.988,
+  "muzzleOD_in": 0.76,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 6.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Henry Weatherproof Stained Hardwood (Treated Hardwood); inherits Big Boy / Big Boy X Proprietary Footprint.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.75,
+    "frontX_in": 0.42,
+    "rearX_in": -4.33,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 Tang Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.126,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Flat Rear Brass/Steel Receiver Face"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.24,
+    "magWellEndX_in": 0.12,
+    "magWellWidth_in": 0.896,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.4,
+    "bottomMetalType": "Two-Piece Tang & Tubular Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "HENRY_BIGBOY",
+  "oemStock": {
+    "name": "Henry Weatherproof Stained Hardwood",
+    "basePreset": "two_piece_lever",
+    "material": "Treated Hardwood",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.57,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Big Boy / Big Boy X Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:HENRY_BIGBOY",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

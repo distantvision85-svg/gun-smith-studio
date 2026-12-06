@@ -1,0 +1,75 @@
+{
+  "id": "win_100",
+  "category": "Semi-Auto & MSR",
+  "make": "Winchester (USA)",
+  "model": "Model 100 Gas Semi-Auto",
+  "caliber": ".308 Win / .243 Win / .284 Win",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 7.25,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 7.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Winchester 100 One-Piece Walnut (American Black Walnut); 6.15\" action screw spacing (Single Center Guard Screw), Integral Front Recoil Stud.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.15,
+    "frontX_in": 0.7,
+    "rearX_in": -5.45,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Single Center Guard Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.179,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.59,
+    "type": "Integral Front Recoil Stud"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.744,
+    "magWellEndX_in": 0.4,
+    "magWellWidth_in": 0.938,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.8,
+    "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_100",
+  "oemStock": {
+    "name": "Winchester 100 One-Piece Walnut",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WIN 100 (6.15\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_100",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

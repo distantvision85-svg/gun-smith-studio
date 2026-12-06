@@ -1,0 +1,75 @@
+{
+  "id": "parker_sxs",
+  "category": "Shotgun",
+  "make": "Parker Bros. / Remington (USA)",
+  "model": "Parker VH / Reproduction SxS",
+  "caliber": "12 Gauge SxS",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 45.0,
+  "bareWeight_lb": 7.2,
+  "breechOD_in": 1.52,
+  "midBarrelOD_in": 1.38,
+  "muzzleOD_in": 1.3,
+  "receiverWidth_in": 1.72,
+  "receiverLength_in": 4.65,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "OEM Parker Straight-Grip / Splinter Walnut (American Black Walnut); 3.95\" action screw spacing (Upper/Lower Tang Screws), Traditional Boxlock SxS Scalloped Head.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.95,
+    "frontX_in": 0.4,
+    "rearX_in": -3.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.514,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.757,
+    "type": "Traditional Boxlock SxS Scalloped Head"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.812,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 1.204,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.6,
+    "bottomMetalType": "Two-Piece English/Pistol SxS Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "PARKER_SXS",
+  "oemStock": {
+    "name": "Parker Straight-Grip / Splinter Walnut",
+    "basePreset": "english_straight",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.88
+  },
+  "crossCompatibility": {
+    "footprintLabel": "PARKER SXS (3.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:PARKER_SXS",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

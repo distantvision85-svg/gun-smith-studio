@@ -1,0 +1,75 @@
+{
+  "id": "ruger_7744",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Model 77/44 & 77/357 Rotary",
+  "caliber": ".44 Magnum / .357 Magnum",
+  "actionFamily": "rimfire",
+  "actionType": "Modern Centerfire Bolt (rimfire)",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 38.0,
+  "bareWeight_lb": 5.25,
+  "breechOD_in": 1.04,
+  "midBarrelOD_in": 0.863,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.2,
+  "receiverLength_in": 6.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Ruger 77/44 Synthetic / Walnut (Polymer / Walnut); inherits RUGER 7722 (5.65\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.5,
+    "frontX_in": 0.65,
+    "rearX_in": -6.85,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (7 1/2\" C2C, Pt A 0.938\", Pt B 0.750\")"
+  },
+  "recoilLug": {
+    "width_in": 1.038,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Barrel V-Block + Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.514,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.826,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.3,
+    "bottomMetalType": "10-Rd Flush Rotary Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_7722",
+  "oemStock": {
+    "name": "Ruger 77/44 Synthetic / Walnut",
+    "basePreset": "classic_sporter",
+    "material": "Polymer / Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "RUGER 7722 (5.65\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_7722",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

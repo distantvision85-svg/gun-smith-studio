@@ -1,0 +1,75 @@
+{
+  "id": "kimber_82g",
+  "category": "Military Bolt & Rimfire",
+  "make": "Kimber (USA)",
+  "model": "Model 82 Government Target",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 25.0,
+  "overallLength_in": 43.0,
+  "bareWeight_lb": 10.75,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.88,
+  "muzzleOD_in": 0.88,
+  "receiverWidth_in": 1.16,
+  "receiverLength_in": 7.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "benchrest",
+  "notes": "OEM Kimber 82G Heavy Target Walnut (American Black Walnut); 5.45\" action screw spacing (1/4-28 UNF), Flat-Bottom Target Action.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.047,
+    "frontX_in": 0.65,
+    "rearX_in": -5.397,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (6 3/64\" C2C, Bull 0.953\" -> 0.953\")"
+  },
+  "recoilLug": {
+    "width_in": 1.021,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.51,
+    "type": "Flat-Bottom Target Action"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.402,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.812,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.1,
+    "bottomMetalType": "Single-Shot Target Loading Ramp"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "KIMBER_82G",
+  "oemStock": {
+    "name": "Kimber 82G Heavy Target Walnut",
+    "basePreset": "benchrest",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.0,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "KIMBER 82G (5.45\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:KIMBER_82G",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

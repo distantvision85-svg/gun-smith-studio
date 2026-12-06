@@ -1,0 +1,109 @@
+{
+  "id": "marlin336",
+  "category": "Lever-Action",
+  "make": "Marlin Firearms (USA)",
+  "model": "Model 336",
+  "caliber": ".30-30 Winchester",
+  "actionFamily": "lever",
+  "actionType": "Solid-Top Side-Eject Lever",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 38.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Flat-top steel receiver drilled and tapped for optics with pistol-grip walnut stock.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Marlin_Model_336",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 6.1,
+  "actionScrews": {
+    "centerToCenter_in": 5.002,
+    "frontX_in": 0.671,
+    "rearX_in": -4.331,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Forend Tenon",
+    "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+  },
+  "recoilLug": {
+    "width_in": 1.101,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Flat Rear Lever Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.23,
+    "magWellEndX_in": 0.371,
+    "magWellWidth_in": 0.87,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.652,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Marlin Firearms Model 336 OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+    "minorModNotes": [
+      "marlin_1894 (shorter pistol-caliber receiver; different tang length)"
+    ],
+    "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "MARLIN_336",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Solid-Top Side-Eject Forged Receiver",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "20\" Micro-Groove Barrel & Magazine Tube",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#3",
+      "name": "Cylindrical Bolt, Extractor & Locking Bolt",
+      "material": "in_the_white",
+      "qty": 2
+    },
+    {
+      "key": "#4",
+      "name": "Finger Lever & Carrier Lifter Assembly",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#5",
+      "name": "Lower Tang, Hammer & Trigger Plate",
+      "material": "blued_steel",
+      "qty": 1
+    }
+  ],
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:MARLIN_336",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

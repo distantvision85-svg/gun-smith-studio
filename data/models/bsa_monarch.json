@@ -1,0 +1,75 @@
+{
+  "id": "bsa_monarch",
+  "category": "Modern Centerfire Bolt",
+  "make": "BSA (UK)",
+  "model": "Monarch / CF2 Sporter",
+  "caliber": ".30-06 / .270 Win / .243 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "OEM BSA Rollover Cheek European Walnut (European Walnut); 7.18\" action screw spacing (1/4-26 BSF), Integral Flat-Bottom Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.18,
+    "frontX_in": 0.92,
+    "rearX_in": -6.26,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-26 BSF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.101,
+    "magWellEndX_in": 0.62,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.83,
+    "bottomMetalType": "Hinged Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BSA_MONARCH",
+  "oemStock": {
+    "name": "BSA Rollover Cheek European Walnut",
+    "basePreset": "monte_carlo",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BSA MONARCH (7.18\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BSA_MONARCH",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

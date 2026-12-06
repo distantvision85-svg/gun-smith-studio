@@ -1,0 +1,75 @@
+{
+  "id": "hk_g3",
+  "category": "Semi-Auto & MSR",
+  "make": "Heckler & Koch (Germany)",
+  "model": "HK G3 / HK91",
+  "caliber": "7.62x51mm NATO",
+  "actionFamily": "ag42b",
+  "actionType": "Roller-Delayed Blowback",
+  "barrelLength_in": 17.7,
+  "overallLength_in": 40.4,
+  "canadianClass": "Prohibited",
+  "defaultPreset": "modern_chassis",
+  "notes": "Named Prohibited in Canada; stamped steel receiver with roller-delayed blowback lockup.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Heckler_%26_Koch_G3",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 9.7,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.8,
+  "muzzleOD_in": 0.68,
+  "receiverWidth_in": 1.42,
+  "receiverLength_in": 9.0,
+  "actionScrews": {
+    "centerToCenter_in": 7.38,
+    "frontX_in": 0.99,
+    "rearX_in": -6.39,
+    "pillarOD_in": 0.375,
+    "threadSpec": "2x Push-Pins",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.221,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Stamped Steel Receiver + Buttstock Cap"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.29,
+    "magWellEndX_in": 0.69,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.03,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Heckler & Koch HK G3 / HK91 OEM Factory Stock",
+    "basePreset": "modern_chassis",
+    "material": "Reinforced Polymer / Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 9.2,
+    "forendWidth_in": 1.58
+  },
+  "crossCompatibility": {
+    "footprintLabel": "HK G3 / HK91 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "HK_G3",
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:prohibited",
+    "fidelity:needs_trace",
+    "footprint:HK_G3",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

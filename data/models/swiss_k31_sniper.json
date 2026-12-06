@@ -1,0 +1,75 @@
+{
+  "id": "swiss_k31_sniper",
+  "category": "Straight-Pull",
+  "make": "W+F Bern (Switzerland)",
+  "model": "Zfk 55 / K31/42 Sniper",
+  "caliber": "7.5x55mm Swiss",
+  "actionFamily": "straight_pull",
+  "actionType": "Straight-Pull (straight_pull)",
+  "barrelLength_in": 25.6,
+  "overallLength_in": 45.1,
+  "bareWeight_lb": 12.1,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 1.009,
+  "muzzleOD_in": 0.72,
+  "receiverWidth_in": 1.44,
+  "receiverLength_in": 8.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Swiss Zfk 55 Half-Stock Beech/Walnut (European Beech); inherits Swiss K31 Straight-Pull (6.750\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.75,
+    "frontX_in": 0.85,
+    "rearX_in": -5.9,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Swiss)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.18,
+    "thickness_in": 0.32,
+    "depthBelowReceiver_in": 0.58,
+    "type": "Integral Receiver Lug + Front Barrel Band"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.1,
+    "magWellEndX_in": 0.5,
+    "magWellWidth_in": 1.02,
+    "magWellDepth_in": 2.05,
+    "triggerGuardLen_in": 7.35,
+    "bottomMetalType": "6-Rd Detachable Staggered Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SWISS_K31",
+  "oemStock": {
+    "name": "Swiss Zfk 55 Half-Stock Beech/Walnut",
+    "basePreset": "military_m95",
+    "material": "European Beech",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.31,
+    "forendWidth_in": 1.6
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Swiss K31 Straight-Pull (6.750\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:straight_pull",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SWISS_K31",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sav_axis2_prec",
+  "category": "Modern Centerfire Bolt",
+  "make": "Savage Arms (USA)",
+  "model": "Axis II Precision (MDT Chassis)",
+  "caliber": "6.5 CM / .308 Win / .223",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 9.8,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 1.061,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.35,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM MDT Olive Drab Aluminum-Core Chassis (Polymer-Over-Aluminum); inherits Savage Axis / Axis II (4.800\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.781,
+    "frontX_in": 0.45,
+    "rearX_in": -4.331,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (4 25/32\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.05,
+    "thickness_in": 0.22,
+    "depthBelowReceiver_in": 0.46,
+    "type": "Stock-Mounted Steel Recoil Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.9,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.8,
+    "triggerGuardLen_in": 6.2,
+    "bottomMetalType": "Axis Detachable Box Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.045,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.025,
+    "sidewallMin_in": 0.27
+  },
+  "footprintId": "SAVAGE_AXIS",
+  "oemStock": {
+    "name": "MDT Olive Drab Aluminum-Core Chassis",
+    "basePreset": "modern_chassis",
+    "material": "Polymer-Over-Aluminum",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Savage Axis / Axis II (4.800\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_AXIS",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

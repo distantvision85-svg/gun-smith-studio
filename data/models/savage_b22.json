@@ -1,0 +1,75 @@
+{
+  "id": "savage_b22",
+  "category": "Military Bolt & Rimfire",
+  "make": "Savage Arms (USA)",
+  "model": "B22 FV / Precision",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 21.0,
+  "overallLength_in": 39.0,
+  "bareWeight_lb": 6.0,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.81,
+  "receiverWidth_in": 1.14,
+  "receiverLength_in": 6.45,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Savage B22 Ergonomic Polymer / MDT (Polymer / Aluminum Chassis); 4.35\" action screw spacing (10-32 UNF), Integral Front Action Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.35,
+    "frontX_in": 0.45,
+    "rearX_in": -2.9,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 UNF",
+    "source": "Boyds CNC Inlet Spec (3.350\" C2C, Pt A 0.800\", Pt B 0.675\")"
+  },
+  "recoilLug": {
+    "width_in": 1.003,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.502,
+    "type": "Integral Front Action Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.986,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.798,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.0,
+    "bottomMetalType": "10-Rd Flush Rotary Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAVAGE_B22",
+  "oemStock": {
+    "name": "Savage B22 Ergonomic Polymer / MDT",
+    "basePreset": "adj_comb_sporter",
+    "material": "Polymer / Aluminum Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.92,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAVAGE B22 (4.35\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_B22",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

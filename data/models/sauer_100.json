@@ -1,0 +1,75 @@
+{
+  "id": "sauer_100",
+  "category": "Modern Centerfire Bolt",
+  "make": "J.P. Sauer & Sohn (Germany)",
+  "model": "Sauer 100 Classic XT",
+  "caliber": ".308 Win / 6.5 PRC / .30-06",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.0,
+  "bareWeight_lb": 6.7,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Sauer Ergo Max Beech/Polymer (Beechwood / Polymer); 6.89\" action screw spacing (M6x1.0), EVER REST Aluminum Bedding Block.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.5,
+    "frontX_in": 0.88,
+    "rearX_in": -6.62,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (M18 7 1/2\", Sauer 100 7 5/8\", Pt A 1.125\", Pt B 0.750\")"
+  },
+  "recoilLug": {
+    "width_in": 1.188,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.594,
+    "type": "Stock-Mounted Steel Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.978,
+    "magWellEndX_in": 0.58,
+    "magWellWidth_in": 0.945,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.54,
+    "bottomMetalType": "5-Rd Polymer Double-Stack DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Sauer Ergo Max Beech/Polymer",
+    "basePreset": "classic_sporter",
+    "material": "Beechwood / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Mauser M18 / Sauer 100 Shared Footprint (6.890\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "MAUSER_M18_SAUER100",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MAUSER_M18_SAUER100",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

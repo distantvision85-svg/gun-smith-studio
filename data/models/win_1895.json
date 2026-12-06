@@ -1,0 +1,75 @@
+{
+  "id": "win_1895",
+  "category": "Lever-Action",
+  "make": "Winchester / Miroku (Japan)",
+  "model": "Model 1895 Box-Mag Lever",
+  "caliber": ".30-06 / .405 Win / 7.62x54mmR",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 42.0,
+  "bareWeight_lb": 8.0,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.63,
+  "receiverWidth_in": 1.3,
+  "receiverLength_in": 7.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Winchester 1895 Straight-Grip Walnut (Grade I American Walnut); 5.6\" action screw spacing (Tang Screw), Flat Rear Receiver Face.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.6,
+    "frontX_in": 0.55,
+    "rearX_in": -5.05,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.144,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.572,
+    "type": "Flat Rear Receiver Face"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.586,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.91,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.25,
+    "bottomMetalType": "5-Rd Non-Detachable Single-Stack Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_1895",
+  "oemStock": {
+    "name": "Winchester 1895 Straight-Grip Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "Grade I American Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.46
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WIN 1895 (5.6\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_1895",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

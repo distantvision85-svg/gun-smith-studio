@@ -1,0 +1,75 @@
+{
+  "id": "cz527",
+  "category": "Modern Centerfire Bolt",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 527 Carbine / American",
+  "caliber": ".223 Rem / 7.62x39mm",
+  "actionFamily": "turn_bolt",
+  "actionType": "Micro-Mauser Controlled-Feed Bolt",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 37.4,
+  "bareWeight_lb": 5.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "True scaled-down micro-Mauser controlled-round-feed action with single-set trigger and 5-round single-stack steel magazine.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/CZ_527",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.5,
+    "frontX_in": 0.72,
+    "rearX_in": -4.78,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (CZ 527 American 5 1/2\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 0.98,
+    "thickness_in": 0.26,
+    "depthBelowReceiver_in": 0.48,
+    "type": "Integral Micro-Mauser Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.45,
+    "magWellEndX_in": 0.38,
+    "magWellWidth_in": 0.74,
+    "magWellDepth_in": 1.75,
+    "triggerGuardLen_in": 6.45,
+    "bottomMetalType": "Single-Stack Steel DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.035,
+    "beddingSkim_in": 0.025,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.26
+  },
+  "breechOD_in": 1.06,
+  "midBarrelOD_in": 0.66,
+  "muzzleOD_in": 0.56,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.9,
+  "oemStock": {
+    "name": "CZ CZ 527 Carbine / American OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 527 Micro-Mauser (5.860\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "CZ_527",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_527",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

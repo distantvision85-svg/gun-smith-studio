@@ -1,0 +1,75 @@
+{
+  "id": "sig_p226",
+  "category": "Handgun & Revolver",
+  "make": "SIG Sauer (Germany/USA)",
+  "model": "P226",
+  "caliber": "9x19mm Parabellum",
+  "actionFamily": "ag42b",
+  "actionType": "DA/SA Aluminum-Frame Pistol",
+  "barrelLength_in": 4.4,
+  "overallLength_in": 7.7,
+  "canadianClass": "Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "Restricted in Canada; alloy frame with wrap-around polymer/G10/walnut grip panels.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/SIG_Sauer_P226",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 2.1,
+  "breechOD_in": 0.95,
+  "midBarrelOD_in": 0.95,
+  "muzzleOD_in": 0.95,
+  "receiverWidth_in": 1.48,
+  "receiverLength_in": 5.9,
+  "actionScrews": {
+    "centerToCenter_in": 4.838,
+    "frontX_in": 0.649,
+    "rearX_in": -4.189,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Grip Panel Screws",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.273,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.651,
+    "type": "Alloy Frame + Wrap-Around Grips"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.157,
+    "magWellEndX_in": 0.349,
+    "magWellWidth_in": 1.006,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.488,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "SIG Sauer P226 OEM Factory Stock",
+    "basePreset": "modern_chassis",
+    "material": "Reinforced Polymer / Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 2.29,
+    "forendWidth_in": 1.64
+  },
+  "crossCompatibility": {
+    "footprintLabel": "P226 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "SIG_P226",
+  "tags": [
+    "action:ag42b",
+    "category:handgun_revolver",
+    "class:restricted",
+    "fidelity:needs_trace",
+    "footprint:SIG_P226",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

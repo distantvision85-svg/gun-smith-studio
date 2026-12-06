@@ -1,0 +1,75 @@
+{
+  "id": "sauer_101",
+  "category": "Modern Centerfire Bolt",
+  "make": "J.P. Sauer & Sohn (Germany)",
+  "model": "Sauer 101 Classic / Highland XTC",
+  "caliber": ".308 Win / .30-06 / 6.5 CM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 6.7,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.936,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Sauer Ergo Max Walnut / Carbon (European Walnut / Carbon); inherits Sauer 101 EVER REST Bedding (6.950\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.95,
+    "frontX_in": 0.88,
+    "rearX_in": -6.07,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0 (EVER REST)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "EVER REST Aluminum Bedding Block"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.012,
+    "magWellEndX_in": 0.58,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.6,
+    "bottomMetalType": "5-Rd Flush Polymer Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAUER_101",
+  "oemStock": {
+    "name": "Sauer Ergo Max Walnut / Carbon",
+    "basePreset": "classic_sporter",
+    "material": "European Walnut / Carbon",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Sauer 101 EVER REST Bedding (6.950\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAUER_101",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

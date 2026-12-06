@@ -1,0 +1,75 @@
+{
+  "id": "marlin_xt22",
+  "category": "Military Bolt & Rimfire",
+  "make": "Marlin Firearms (USA)",
+  "model": "XT-22 / Model 925",
+  "caliber": ".22 LR / .22 WMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.0,
+  "bareWeight_lb": 6.0,
+  "breechOD_in": 0.86,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.1,
+  "receiverLength_in": 6.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Marlin XT-22 Hardwood / Synthetic Sporter (American Hardwood); 4.65\" action screw spacing (10-32 UNF), Integral Receiver Tenon.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.65,
+    "frontX_in": 0.5,
+    "rearX_in": -4.15,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.968,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.484,
+    "type": "Integral Receiver Tenon"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.104,
+    "magWellEndX_in": 0.2,
+    "magWellWidth_in": 0.77,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.3,
+    "bottomMetalType": "7-Rd Detachable Steel Box Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Marlin XT-22 Hardwood / Synthetic Sporter",
+    "basePreset": "classic_sporter",
+    "material": "American Hardwood",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "XT-22 / Model 925 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "MARLIN_XT22",
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MARLIN_XT22",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

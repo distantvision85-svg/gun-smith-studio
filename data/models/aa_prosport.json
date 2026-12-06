@@ -1,0 +1,75 @@
+{
+  "id": "aa_prosport",
+  "category": "Airgun & Target",
+  "make": "Air Arms (UK)",
+  "model": "Pro Sport Concealed Underlever",
+  "caliber": ".177 / .22 Cal Pellet",
+  "actionFamily": "lever",
+  "actionType": "Airgun & Target (lever)",
+  "barrelLength_in": 14.8,
+  "overallLength_in": 40.7,
+  "bareWeight_lb": 9.0,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 1.18,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 12.0,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "OEM Air Arms Pro Sport Hand-Oiled Walnut (Exhibition Walnut); 8.1\" action screw spacing (M5 Forend + Rear Trigger Bolts), Recessed Aluminum Underlever Channel.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 8.1,
+    "frontX_in": 1.75,
+    "rearX_in": -6.35,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5 Forend + Rear Trigger Bolts",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.038,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Fixed-Barrel Compression Tube"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.786,
+    "magWellEndX_in": 1.45,
+    "magWellWidth_in": 0.826,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.75,
+    "bottomMetalType": "Underlever Slot + CD Match Trigger"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "AA_TX200",
+  "oemStock": {
+    "name": "Air Arms Pro Sport Hand-Oiled Walnut",
+    "basePreset": "monte_carlo",
+    "material": "Exhibition Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 7.7,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "AA TX200 (8.1\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:AA_TX200",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

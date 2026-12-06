@@ -1,0 +1,75 @@
+{
+  "id": "browning_sweet16",
+  "category": "Shotgun",
+  "make": "FN / Browning (Belgium)",
+  "model": "Auto-5 Sweet Sixteen (16ga)",
+  "caliber": "16 Gauge",
+  "actionFamily": "ag42b",
+  "actionType": "Shotgun (ag42b)",
+  "barrelLength_in": 26.0,
+  "overallLength_in": 45.5,
+  "bareWeight_lb": 6.9,
+  "breechOD_in": 1.08,
+  "midBarrelOD_in": 0.957,
+  "muzzleOD_in": 0.76,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 7.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Browning Sweet Sixteen Round-Knob Walnut (French Walnut); inherits Auto-5 (Humpback) Proprietary Footprint.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.888,
+    "frontX_in": 0.924,
+    "rearX_in": -5.964,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screws",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.221,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Humpback Long-Recoil Steel Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.071,
+    "magWellEndX_in": 0.624,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.538,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BROWNING_A5",
+  "oemStock": {
+    "name": "Browning Sweet Sixteen Round-Knob Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "French Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Auto-5 (Humpback) Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BROWNING_A5",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

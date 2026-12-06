@@ -1,0 +1,75 @@
+{
+  "id": "husqvarna_1640",
+  "category": "Modern Centerfire Bolt",
+  "make": "Husqvarna (Sweden)",
+  "model": "Model 1640 / 1600 Lightweight",
+  "caliber": ".30-06 / 6.5x55mm / .270 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 23.6,
+  "overallLength_in": 44.0,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.56,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 8.45,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Husqvarna Swedish Beech/Walnut Sporter (European Walnut / Beech); 7.62\" action screw spacing (M6x1.0 (Husqvarna)), Integral Small-Ring HVA Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.62,
+    "frontX_in": 1.02,
+    "rearX_in": -6.6,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Husqvarna)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.162,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.581,
+    "type": "Integral Small-Ring HVA Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.247,
+    "magWellEndX_in": 0.72,
+    "magWellWidth_in": 0.924,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.27,
+    "bottomMetalType": "Alloy Hinged Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "HUSQVARNA_1640",
+  "oemStock": {
+    "name": "Husqvarna Swedish Beech/Walnut Sporter",
+    "basePreset": "classic_sporter",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.27,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "HUSQVARNA 1640 (7.62\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:HUSQVARNA_1640",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

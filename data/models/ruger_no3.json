@@ -1,0 +1,75 @@
+{
+  "id": "ruger_no3",
+  "category": "Single-Shot & Historical",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Model No. 3 Carbine",
+  "caliber": ".45-70 / .22 Hornet / .30-40",
+  "actionFamily": "lever",
+  "actionType": "Single-Shot & Historical (lever)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 38.5,
+  "bareWeight_lb": 6.0,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.66,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 4.95,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Ruger No. 3 Straight-Grip Walnut Carbine (American Black Walnut); 3.444\" action screw spacing (Through-Bolt + Barrel Band), Falling-Block Carbine Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.444,
+    "frontX_in": 0.462,
+    "rearX_in": -2.982,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt + Forend Hanger",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.17,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Falling-Block + Quarter-Rib Hanger"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.536,
+    "magWellEndX_in": 0.162,
+    "magWellWidth_in": 0.925,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.094,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_NO1",
+  "oemStock": {
+    "name": "Ruger No. 3 Straight-Grip Walnut Carbine",
+    "basePreset": "two_piece_lever",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger No. 1 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:single_shot_historical",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_NO1",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

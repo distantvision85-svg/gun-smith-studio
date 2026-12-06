@@ -1,0 +1,75 @@
+{
+  "id": "ruger_mini14",
+  "category": "Semi-Auto & MSR",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Mini-14 Ranch / Tactical",
+  "caliber": "5.56x45mm / .223 Rem",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 38.0,
+  "bareWeight_lb": 6.7,
+  "breechOD_in": 1.02,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.44,
+  "receiverLength_in": 7.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Ruger Mini-14 Hardwood / Synthetic (American Hardwood / Polymer); 6.15\" action screw spacing (Trigger Guard Lockup (Garand Style)), Rear Receiver Liner + Front Gas Block.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.15,
+    "frontX_in": 0.65,
+    "rearX_in": -5.5,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Trigger Guard Lockup (Garand Style)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.267,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.634,
+    "type": "Rear Receiver Liner + Front Gas Block"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.794,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 1.008,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.8,
+    "bottomMetalType": "5/20-Rd Detachable Steel Box + Trigger Group"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_MINI14",
+  "oemStock": {
+    "name": "Ruger Mini-14 Hardwood / Synthetic",
+    "basePreset": "classic_sporter",
+    "material": "American Hardwood / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.6
+  },
+  "crossCompatibility": {
+    "footprintLabel": "RUGER MINI14 (6.15\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_MINI14",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

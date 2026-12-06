@@ -1,0 +1,75 @@
+{
+  "id": "cz_550_amer",
+  "category": "Modern Centerfire Bolt",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 550 American / FS Mannlicher",
+  "caliber": ".308 Win / 6.5x55 / .30-06",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 23.6,
+  "overallLength_in": 44.2,
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.55,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "mannlicher",
+  "notes": "OEM CZ 550 Turkish Walnut / Full-Stock FS (Turkish Walnut); 7.42\" action screw spacing (M6x1.0), Integral Controlled-Feed Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.828,
+    "frontX_in": 0.98,
+    "rearX_in": -6.848,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (7 53/64\" C2C, Pt A 1.109\", Pt B 0.734\")"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Integral Controlled-Feed Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.175,
+    "magWellEndX_in": 0.68,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.07,
+    "bottomMetalType": "4/5-Rd Detachable / Hinged Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "CZ_550_STD",
+  "oemStock": {
+    "name": "CZ 550 Turkish Walnut / Full-Stock FS",
+    "basePreset": "mannlicher",
+    "material": "Turkish Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.27,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 550 STD (7.42\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_550_STD",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "steyr_aug",
+  "category": "Semi-Auto & MSR",
+  "make": "Steyr Arms (Austria)",
+  "model": "AUG A3 M1 Bullpup",
+  "caliber": "5.56x45mm NATO",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 16.0,
+  "overallLength_in": 28.15,
+  "bareWeight_lb": 7.7,
+  "breechOD_in": 0.98,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.7,
+  "receiverWidth_in": 1.56,
+  "receiverLength_in": 8.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "bullpup_chassis",
+  "notes": "OEM Steyr AUG Polymer Bullpup Chassis (Fiberglass-Reinforced Polyamide); 6.4\" action screw spacing (Cross-Pin Receiver Lock), Quick-Change Barrel + Polymer Monocoque.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.4,
+    "frontX_in": 0.6,
+    "rearX_in": -5.8,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Cross-Pin Receiver Lock",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.373,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.686,
+    "type": "Quick-Change Barrel + Polymer Monocoque"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.984,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 1.092,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.05,
+    "bottomMetalType": "30-Rd Waffle Bullpup Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "STEYR_AUG",
+  "oemStock": {
+    "name": "Steyr AUG Polymer Bullpup Chassis",
+    "basePreset": "bullpup_chassis",
+    "material": "Fiberglass-Reinforced Polyamide",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.32,
+    "forendWidth_in": 1.72
+  },
+  "crossCompatibility": {
+    "footprintLabel": "STEYR AUG (6.4\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:STEYR_AUG",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

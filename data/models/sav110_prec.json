@@ -1,0 +1,75 @@
+{
+  "id": "sav110_prec",
+  "category": "Modern Centerfire Bolt",
+  "make": "Savage Arms (USA)",
+  "model": "110 Precision (MDT LSS XL)",
+  "caliber": "6.5 CM / .308 Win / .300 PRC",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.5,
+  "bareWeight_lb": 10.0,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 1.082,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM MDT LSS XL Gen 2 Aluminum Chassis (6061-T6 Billet Aluminum); inherits Savage 10/110 Short Action (4.400\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.4,
+    "frontX_in": 0.55,
+    "rearX_in": -3.85,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.188,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.594,
+    "type": "Sandwiched Barrel-Nut Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.914,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.945,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.05,
+    "bottomMetalType": "Centerfeed DBM / AICS"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAVAGE_110_SA",
+  "oemStock": {
+    "name": "MDT LSS XL Gen 2 Aluminum Chassis",
+    "basePreset": "modern_chassis",
+    "material": "6061-T6 Billet Aluminum",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Savage 10/110 Short Action (4.400\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_110_SA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

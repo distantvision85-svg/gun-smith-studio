@@ -1,0 +1,75 @@
+{
+  "id": "win1873",
+  "category": "Lever-Action",
+  "make": "Winchester (USA)",
+  "model": "Model 1873",
+  "caliber": ".44-40 WCF / .357 Mag",
+  "actionFamily": "lever",
+  "actionType": "Toggle-Link Lever Action",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 39.0,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "Classic 'Gun That Won the West' toggle-link lever action with tubular magazine and brass carrier.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_rifle",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.05,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.68,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.4,
+  "actionScrews": {
+    "centerToCenter_in": 5.248,
+    "frontX_in": 0.704,
+    "rearX_in": -4.544,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screw",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.015,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Flat Rear Toggle-Link Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.34,
+    "magWellEndX_in": 0.404,
+    "magWellWidth_in": 0.802,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.898,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Winchester Model 1873 OEM Factory Stock",
+    "basePreset": "english_straight",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Model 1873 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "WIN_1873",
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:WIN_1873",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

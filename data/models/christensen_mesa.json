@@ -1,0 +1,78 @@
+{
+  "id": "christensen_mesa",
+  "category": "Modern Centerfire Bolt",
+  "make": "Christensen Arms (USA)",
+  "model": "Mesa / Ridgeline SA",
+  "caliber": ".308 Win / 6.5 Creedmoor",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.0,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.65,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "carbon_mountain",
+  "notes": "OEM Christensen Carbon-Composite Sporter (Carbon Fiber Composite); 6.5\" action screw spacing (1/4-28 UNF), Sandwiched Plate Lug (Rem 700).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.5,
+    "frontX_in": 0.75,
+    "rearX_in": -5.75,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet & WOOX Spec (6.500\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.32,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Sandwiched Plate Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.85,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 0.96,
+    "magWellDepth_in": 1.8,
+    "triggerGuardLen_in": 7.15,
+    "bottomMetalType": "BDL Hinged Floorplate / AICS DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Christensen Carbon-Composite Sporter",
+    "basePreset": "carbon_mountain",
+    "material": "Carbon Fiber Composite",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 700 Short Action (6.500\" C2C)",
+    "minorModNotes": [
+      "rem700la (different action length)",
+      "howa1500sa (requires flat-bottom lug & screw re-drill)"
+    ],
+    "summary": "Drop-in stock footprint shared with 42 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "REM700_SA",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM700_SA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

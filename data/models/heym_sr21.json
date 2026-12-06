@@ -1,0 +1,75 @@
+{
+  "id": "heym_sr21",
+  "category": "Modern Centerfire Bolt",
+  "make": "Heym (Germany)",
+  "model": "SR 21 Classic / Precision",
+  "caliber": ".308 Win / .30-06 / 6.5x55",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.8,
+  "overallLength_in": 43.3,
+  "bareWeight_lb": 7.1,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "bavarian_hogback",
+  "notes": "OEM Heym SR21 Classic European Walnut (Grade III European Walnut); 6.85\" action screw spacing (M6x1.0), Integral Steel Recoil Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.85,
+    "frontX_in": 0.85,
+    "rearX_in": -6.0,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Integral Steel Recoil Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.986,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.5,
+    "bottomMetalType": "3-Rd Single-Stack Steel DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "HEYM_SR30",
+  "oemStock": {
+    "name": "Heym SR21 Classic European Walnut",
+    "basePreset": "bavarian_hogback",
+    "material": "Grade III European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.86,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "HEYM SR30 (6.85\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:HEYM_SR30",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

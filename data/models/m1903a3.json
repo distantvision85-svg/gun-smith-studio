@@ -1,0 +1,113 @@
+{
+  "id": "m1903a3",
+  "category": "Military Bolt & Rimfire",
+  "make": "Springfield Armory (USA)",
+  "model": "M1903A3 Springfield",
+  "caliber": ".30-06 Springfield",
+  "actionFamily": "turn_bolt",
+  "actionType": "Controlled-Feed Mauser-Derivative",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Iconic U.S. WWI/WWII bolt rifle with dual-lugs, receiver-mounted aperture sight, and straight/C-stock.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/M1903_Springfield",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 8.7,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.5,
+  "actionScrews": {
+    "centerToCenter_in": 7.813,
+    "frontX_in": 1.05,
+    "rearX_in": -6.763,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (7 13/16\" C2C, Pt A 1.250\", Pt B 0.813\")"
+  },
+  "recoilLug": {
+    "width_in": 1.16,
+    "thickness_in": 0.35,
+    "depthBelowReceiver_in": 0.64,
+    "type": "Integral Lug + Stock Crossbolt"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.35,
+    "magWellEndX_in": 0.68,
+    "magWellWidth_in": 1.0,
+    "magWellDepth_in": 2.1,
+    "triggerGuardLen_in": 8.25,
+    "bottomMetalType": "Stamped/Milled Fixed Box & Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "M1903A3 Receiver (1.300\" Ring OD)",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "2-Groove / 4-Groove .30-06 Barrel",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "Mauser-Derived Bolt & Dual-Lug Extractor",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Magazine Cutoff & Sear/Trigger Group",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Stamped Trigger Guard & Magazine Box (7.625\" C2C)",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#6",
+      "name": "Stock Recoil Crossbolt & Nut",
+      "material": "parkerized",
+      "qty": 1
+    }
+  ],
+  "oemStock": {
+    "name": "Springfield Armory M1903A3 Springfield OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 12.2,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Springfield M1903 / M1903A3 (7.625\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "SPRINGFIELD_1903",
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:SPRINGFIELD_1903",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

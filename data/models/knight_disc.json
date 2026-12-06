@@ -1,0 +1,75 @@
+{
+  "id": "knight_disc",
+  "category": "Muzzleloader",
+  "make": "Knight Rifles (USA)",
+  "model": "DISC Extreme / Mountaineer",
+  "caliber": ".50 / .45 Cal Bolt Inline",
+  "actionFamily": "turn_bolt",
+  "actionType": "Muzzleloader (turn_bolt)",
+  "barrelLength_in": 26.0,
+  "overallLength_in": 45.0,
+  "bareWeight_lb": 7.6,
+  "breechOD_in": 1.06,
+  "midBarrelOD_in": 0.84,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 7.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "OEM Knight Laminated Thumbhole / Composite (Birch Laminate / Composite); 6.1\" action screw spacing (1/4-28 Recoil Lug Screw), Integral Cylindrical Inline Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.1,
+    "frontX_in": 0.7,
+    "rearX_in": -5.4,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 Recoil Lug Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.126,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Integral Cylindrical Inline Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.716,
+    "magWellEndX_in": 0.4,
+    "magWellWidth_in": 0.896,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.75,
+    "bottomMetalType": "One-Piece Bolt-Action Inline Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "KNIGHT_DISC",
+  "oemStock": {
+    "name": "Knight Laminated Thumbhole / Composite",
+    "basePreset": "thumbhole",
+    "material": "Birch Laminate / Composite",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "KNIGHT DISC (6.1\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:muzzleloader",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:KNIGHT_DISC",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

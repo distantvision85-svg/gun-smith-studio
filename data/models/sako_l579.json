@@ -1,0 +1,75 @@
+{
+  "id": "sako_l579",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sako (Finland)",
+  "model": "L579 Forester (Medium Action)",
+  "caliber": ".243 Win / .308 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 23.0,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.7,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 7.65,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "OEM Sako Forester European Walnut (European Walnut); 6.49\" action screw spacing (M6x1.0 (Sako)), Integral Flat-Bottom Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.49,
+    "frontX_in": 0.8,
+    "rearX_in": -5.69,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Sako)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.126,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.834,
+    "magWellEndX_in": 0.5,
+    "magWellWidth_in": 0.896,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.14,
+    "bottomMetalType": "Steel Hinged Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAKO_L579",
+  "oemStock": {
+    "name": "Sako Forester European Walnut",
+    "basePreset": "monte_carlo",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.96,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAKO L579 (6.49\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAKO_L579",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

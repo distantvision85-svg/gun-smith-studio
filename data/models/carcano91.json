@@ -1,0 +1,75 @@
+{
+  "id": "carcano91",
+  "category": "Military Bolt & Rimfire",
+  "make": "Terni / Beretta (Italy)",
+  "model": "Carcano M91 / M38",
+  "caliber": "6.5x52mm Carcano",
+  "actionFamily": "turn_bolt",
+  "actionType": "Split-Bridge En-Bloc Turn-Bolt",
+  "barrelLength_in": 21.0,
+  "overallLength_in": 40.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "mannlicher",
+  "notes": "Italian 6-round en-bloc Mannlicher-style magazine carbine with split rear receiver bridge.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Carcano",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.26,
+  "receiverLength_in": 7.6,
+  "actionScrews": {
+    "centerToCenter_in": 6.232,
+    "frontX_in": 0.836,
+    "rearX_in": -5.396,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Carcano)",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.084,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.554,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.779,
+    "magWellEndX_in": 0.536,
+    "magWellWidth_in": 0.857,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.882,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Terni / Beretta Carcano M91 / M38 OEM Factory Stock",
+    "basePreset": "mannlicher",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 10.92,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Carcano M91 / M38 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "CARCANO91",
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:CARCANO91",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

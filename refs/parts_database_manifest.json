@@ -1,0 +1,2239 @@
+{
+  "generated_at": "2026-12-05T13:24:14Z",
+  "total_footprints": 274,
+  "footprints_with_part_photos": 3,
+  "footprints_missing_part_photos": 271,
+  "total_part_images": 4,
+  "missing_footprint_ids": [
+    "STEYR_M95",
+    "SAKO_VL63",
+    "REM700_SA",
+    "MAUSER_98_LR",
+    "SWISS_K31",
+    "MOSIN_9130",
+    "ENFIELD_NO4",
+    "WIN_94",
+    "MARLIN_336",
+    "TIKKA_T3X",
+    "SAVAGE_110_LA",
+    "WIN70_LA",
+    "CZ_457",
+    "AG42_HAKIM",
+    "BLASER_R8",
+    "ROSS_MK3",
+    "SWISS_1911",
+    "BERETTA_BRX1",
+    "WIN_1873",
+    "HENRY_H001",
+    "RUGER_M77",
+    "RUGER_AMER",
+    "WEATHERBY_MKV",
+    "CZ_557",
+    "SAKO_85",
+    "AI_AT",
+    "BARRETT_M82",
+    "SPRINGFIELD_1903",
+    "ENFIELD_P14_M1917",
+    "TYPE99",
+    "CARCANO91",
+    "SMLE_NO1",
+    "M1_GARAND",
+    "SKS",
+    "FN_FAL",
+    "HK_G3",
+    "BROWNING_BAR",
+    "RUGER_PCC",
+    "MARLIN60",
+    "WIN_M52",
+    "REM_870",
+    "MOSSBERG_500",
+    "BENELLI_M4",
+    "BROWNING_A5",
+    "BERETTA_686",
+    "SHARPS1874",
+    "MARTINI_HENRY",
+    "RUGER_NO1",
+    "COLT_1911",
+    "GLOCK17",
+    "SIG_P226",
+    "SW_M29",
+    "COLT_SAA",
+    "LUGER_P08",
+    "REM700_LA",
+    "HOWA_1500_SA",
+    "HOWA_1500_LA",
+    "BROWNING_XBOLT",
+    "SAVAGE_AXIS",
+    "SAKO_75",
+    "CZ_527",
+    "MAUSER_96_SR",
+    "WIN1886",
+    "RUGER_1022_TD",
+    "SAVAGE_110_SA",
+    "WIN70_SA",
+    "BROWNING_ABOLT2",
+    "BROWNING_AB3",
+    "MAUSER_M18_SAUER100",
+    "KIMBER_84M",
+    "MOSSBERG_PATRIOT",
+    "FRANCHI_MOMENTUM",
+    "SIG_CROSS",
+    "STEYR_SBS",
+    "MAUSER_M48_INT",
+    "ARISAKA_T38",
+    "MAS_36",
+    "SAVAGE_MK2",
+    "MARLIN_XT22",
+    "BROWNING_BLR",
+    "MARLIN_1894",
+    "HENRY_BIGBOY",
+    "BROWNING_CITORI",
+    "ITHACA_37",
+    "REM_MODEL7",
+    "REM_783_SA",
+    "HUSQVARNA_1640",
+    "HUSQVARNA_1900",
+    "SAVAGE_110_SF",
+    "SAKO_A7",
+    "WIN_XPR",
+    "TC_COMPASS",
+    "TC_VENTURE",
+    "STEYR_SCOUT",
+    "BLASER_R93",
+    "MERKEL_HELIX",
+    "HEYM_SR30",
+    "CZ_550_MAG",
+    "CZ_452",
+    "SAVAGE_B22",
+    "RUGER_RPR_RF",
+    "BROWNING_TBOLT",
+    "ANSCHUTZ_54",
+    "WIN_WILDCAT",
+    "MARLIN_39A",
+    "WIN_1895",
+    "WIN_1892",
+    "HENRY_LONGRANGER",
+    "CVA_SCOUT",
+    "TC_ENCORE",
+    "REM_1100",
+    "MOSSBERG_930_940",
+    "BENELLI_SBE3",
+    "BERETTA_A400",
+    "WIN_MODEL12",
+    "BROWNING_BPS",
+    "STOEGER_M3000",
+    "WIN_SXP",
+    "REM_7600",
+    "REM_7400",
+    "SAVAGE_99",
+    "WIN_88",
+    "BSA_MONARCH",
+    "SAKO_L461",
+    "SAKO_L579",
+    "SAKO_L61R",
+    "MANNLICHER_SCHON",
+    "STEYR_MODEL_M",
+    "SAUER_202",
+    "MAUSER_M03",
+    "TIKKA_M55_M65",
+    "M1_CARBINE",
+    "M14_M1A",
+    "SVT_40",
+    "FN_49",
+    "LEBEL_1886",
+    "BERTHIER_M16",
+    "VETTERLI_1870",
+    "GEWEHR_88",
+    "REM_513T",
+    "REM_541",
+    "KIMBER_82G",
+    "RUGER_7722",
+    "WIN_69A",
+    "MARLIN_795",
+    "SAKO_QUAD",
+    "BERETTA_DT11",
+    "PERAZZI_MX8",
+    "KRIEGHOFF_K80",
+    "BROWNING_SUPERPOSED",
+    "WIN_101",
+    "CZ_HUGLU_OU",
+    "PARKER_SXS",
+    "BENELLI_828U",
+    "FRANCHI_AFFINITY",
+    "TC_HAWKEN",
+    "LYMAN_GPR",
+    "TRAD_PENN",
+    "BROWN_BESS",
+    "TC_TRIUMPH",
+    "KNIGHT_DISC",
+    "REM_ROLLING_BLOCK",
+    "AR15_MILSPEC",
+    "AR10_DPMS",
+    "RUGER_MINI14",
+    "BENELLI_R1",
+    "MARLIN_CAMP",
+    "STEYR_AUG",
+    "CZ_SCORPION",
+    "BERETTA_CX4",
+    "BLASER_K95",
+    "MERKEL_K5",
+    "MERKEL_DRILLING",
+    "STEYR_ZEPHYR2",
+    "SCHULTZ_LARSEN",
+    "WIN_1885",
+    "SAVAGE_24",
+    "WIN_1876",
+    "BEAUMONT_M71",
+    "SWISS_VETTERLI",
+    "MANNLICHER_M88",
+    "BELGIAN_M1889",
+    "KELTEC_SU16",
+    "STEVENS_311",
+    "REM_870_20GA",
+    "MOSSBERG_500_20GA",
+    "WIN_MODEL37",
+    "HR_HANDI_TOPPER",
+    "BROWNING_A5_NEW",
+    "BENELLI_NOVA",
+    "SEEKINS_HAVAK",
+    "WEIHRAUCH_HW97",
+    "WEIHRAUCH_HW100",
+    "WEIHRAUCH_HW50",
+    "AA_TX200",
+    "AA_S510",
+    "DIANA_54",
+    "FX_IMPACT",
+    "FX_CROWN",
+    "DAYSTATE_HUNTSMAN",
+    "BENJAMIN_MARAUDER",
+    "ANSCHUTZ_64",
+    "WALTHER_KK500",
+    "FWB_2800",
+    "BLEIKER_CHALLENGER",
+    "SAKO_TRG22",
+    "SAKO_TRG42",
+    "STEYR_SSG08",
+    "DESERT_TECH_SRS",
+    "SAVAGE_IMPULSE",
+    "REM_770",
+    "COOPER_M52",
+    "NOSLER_M48",
+    "HOWA_MINI",
+    "CZ_550_STD",
+    "DUTCH_M1895",
+    "WIN_M21",
+    "FOX_STERLINGWORTH",
+    "LC_SMITH_SXS",
+    "BROWNING_MAXUS",
+    "BROWNING_SILVER",
+    "BERETTA_A300",
+    "BENELLI_M2",
+    "CG_SUMMIT",
+    "REM_VERSAMAX",
+    "REM_V3",
+    "KRIEGHOFF_DRILLING",
+    "BROWNING_SA22",
+    "WIN_M61",
+    "WIN_M62A",
+    "REM_552_572",
+    "CHIAPPA_BADGER",
+    "BERETTA_486",
+    "REM_788_SA",
+    "REM_788_LA",
+    "REM_783_LA",
+    "REM_MODEL8",
+    "REM_141",
+    "REM_597",
+    "REM_NYLON66",
+    "WIN_71",
+    "WIN_97",
+    "WIN_1200_1300",
+    "WIN_SX2_SX4",
+    "WIN_63",
+    "SAVAGE_93",
+    "SAVAGE_A17_A22",
+    "STEVENS_320",
+    "STEVENS_555",
+    "RUGER_RPR",
+    "RUGER_REDLABEL",
+    "BROWNING_CYNERGY",
+    "BROWNING_BL22",
+    "SAKO_S20",
+    "MAUSER_M12",
+    "SAUER_101",
+    "SAUER_404",
+    "HUNGARIAN_35M",
+    "TRAPDOOR_1873",
+    "MAS_49_56",
+    "BERETTA_A391",
+    "BENELLI_VINCI",
+    "MOSSBERG_835",
+    "FRANCHI_INSTINCT",
+    "STOEGER_CONDOR",
+    "WEATHERBY_ORION",
+    "SKB_505",
+    "RIZZINI_BR110",
+    "ANSCHUTZ_1710",
+    "WALTHER_LG500",
+    "STEYR_CHALLENGE"
+  ],
+  "footprints": {
+    "STEYR_M95": {
+      "footprintId": "STEYR_M95",
+      "label": "Steyr M95 Straight-Pull (7.450\" C2C)",
+      "queryBase": "Steyr M95",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_VL63": {
+      "footprintId": "SAKO_VL63",
+      "label": "Sako VL63 Finnwolf Lever (6.500\" C2C)",
+      "queryBase": "Sako VL63 Finnwolf Lever",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM700_SA": {
+      "footprintId": "REM700_SA",
+      "label": "Remington 700 Short Action (6.500\" C2C)",
+      "queryBase": "Remington 700",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAUSER_98_LR": {
+      "footprintId": "MAUSER_98_LR",
+      "label": "Large-Ring Mauser 98 (7.835\" C2C)",
+      "queryBase": "Large-Ring Mauser 98",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SWISS_K31": {
+      "footprintId": "SWISS_K31",
+      "label": "Swiss K31 Straight-Pull (6.750\" C2C)",
+      "queryBase": "Swiss K31",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MOSIN_9130": {
+      "footprintId": "MOSIN_9130",
+      "label": "Mosin-Nagant 91/30 & M44/M38 (7.375\" C2C)",
+      "queryBase": "Mosin-Nagant 91 30 & M44 M38",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ENFIELD_NO4": {
+      "footprintId": "ENFIELD_NO4",
+      "label": "Lee-Enfield No. 4 / No. 5 Socket",
+      "queryBase": "Lee-Enfield No. 4 No. 5 Socket",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_1022": {
+      "footprintId": "RUGER_1022",
+      "label": "Ruger 10/22 Standard Receiver (Single Takedown Screw, 6.188\" Rec Len)",
+      "queryBase": "Ruger 10 22",
+      "partImageCount": 1,
+      "partImages": [
+        {
+          "filename": "ruger_1022_component_ref_01.jpg",
+          "rel_path": "ruger_1022/parts/ruger_1022_component_ref_01.jpg",
+          "partCategory": "component_ref",
+          "mime": "image/jpeg",
+          "bytes": 148330,
+          "source_title": "Openverse:10 / 22",
+          "source_url": "https://www.flickr.com/photos/29689383@N02/5573304398"
+        }
+      ]
+    },
+    "WIN_94": {
+      "footprintId": "WIN_94",
+      "label": "Winchester Model 94 Two-Piece (1.375\" Rec W, 3.875\" Top Tang)",
+      "queryBase": "Winchester Model 94 Two-Piece",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARLIN_336": {
+      "footprintId": "MARLIN_336",
+      "label": "Marlin 336 / 1895 Large-Frame Lever (1.000\" Point A, 8.188\" Band)",
+      "queryBase": "Marlin 336 1895 Large-Frame Lever",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TIKKA_T3X": {
+      "footprintId": "TIKKA_T3X",
+      "label": "Tikka T3 / T3x / T1x Footprint (7.000\" C2C Lite / 7.031\" CTR)",
+      "queryBase": "Tikka T3 T3x T1x",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_110_LA": {
+      "footprintId": "SAVAGE_110_LA",
+      "label": "Savage 110 Long Action (5.062\" C2C)",
+      "queryBase": "Savage 110",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN70_LA": {
+      "footprintId": "WIN70_LA",
+      "label": "Winchester Model 70 Long Action (7.635\" C2C)",
+      "queryBase": "Winchester Model 70",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_457": {
+      "footprintId": "CZ_457",
+      "label": "CZ 457 Rimfire Footprint (5.500\" C2C; CZ 455 = 6.125\")",
+      "queryBase": "CZ 457 Rimfire",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "AG42_HAKIM": {
+      "footprintId": "AG42_HAKIM",
+      "label": "Ljungman AG m/42B Proprietary Footprint",
+      "queryBase": "Ljungman AG m 42B Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BLASER_R8": {
+      "footprintId": "BLASER_R8",
+      "label": "R8 Professional Proprietary Footprint",
+      "queryBase": "R8 Professional Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ROSS_MK3": {
+      "footprintId": "ROSS_MK3",
+      "label": "Ross Mk III (Model 1910) Proprietary Footprint",
+      "queryBase": "Ross Mk III Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SWISS_1911": {
+      "footprintId": "SWISS_1911",
+      "label": "Swiss 1911 / K11 / G11 Straight-Pull",
+      "queryBase": "Swiss 1911 K11 G11",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_BRX1": {
+      "footprintId": "BERETTA_BRX1",
+      "label": "Beretta BRX1 Proprietary Footprint",
+      "queryBase": "Beretta BRX1 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_1873": {
+      "footprintId": "WIN_1873",
+      "label": "Model 1873 Proprietary Footprint",
+      "queryBase": "Model 1873 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HENRY_H001": {
+      "footprintId": "HENRY_H001",
+      "label": "Golden Boy (.22 LR) Proprietary Footprint",
+      "queryBase": "Golden Boy Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_M77": {
+      "footprintId": "RUGER_M77",
+      "label": "Ruger M77 / Hawkeye Angled-Screw (7.063\" SA / 7.688\" LA C2C)",
+      "queryBase": "Ruger M77 Hawkeye Angled-Screw",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_AMER": {
+      "footprintId": "RUGER_AMER",
+      "label": "Ruger American Centerfire (4.046\" SA / 4.578\" LA C2C)",
+      "queryBase": "Ruger American Centerfire",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WEATHERBY_MKV": {
+      "footprintId": "WEATHERBY_MKV",
+      "label": "Weatherby Mark V (8.105\" LA / 6.867\" SA C2C)",
+      "queryBase": "Weatherby Mark V",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_557": {
+      "footprintId": "CZ_557",
+      "label": "CZ 557 / 600 Flat-Bottom (7.500\" LA C2C)",
+      "queryBase": "CZ 557 600 Flat-Bottom",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_85": {
+      "footprintId": "SAKO_85",
+      "label": "Sako 85 Action S/M (7.172\" C2C)",
+      "queryBase": "Sako 85 S M",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "AI_AT": {
+      "footprintId": "AI_AT",
+      "label": "AT / AX Chassis Rifle Proprietary Footprint",
+      "queryBase": "AT AX Rifle Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BARRETT_M82": {
+      "footprintId": "BARRETT_M82",
+      "label": "M82A1 / M107 (.50 BMG) Proprietary Footprint",
+      "queryBase": "M82A1 M107 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SPRINGFIELD_1903": {
+      "footprintId": "SPRINGFIELD_1903",
+      "label": "Springfield M1903 / M1903A3 (7.813\" C2C)",
+      "queryBase": "Springfield M1903 M1903A3",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ENFIELD_P14_M1917": {
+      "footprintId": "ENFIELD_P14_M1917",
+      "label": "Enfield P14 / M1917 (7.965\" C2C)",
+      "queryBase": "Enfield P14 M1917",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TYPE99": {
+      "footprintId": "TYPE99",
+      "label": "Arisaka Type 99 Proprietary Footprint",
+      "queryBase": "Arisaka Type 99 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CARCANO91": {
+      "footprintId": "CARCANO91",
+      "label": "Carcano M91 / M38 Proprietary Footprint",
+      "queryBase": "Carcano M91 M38 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SMLE_NO1": {
+      "footprintId": "SMLE_NO1",
+      "label": "SMLE No. 1 Mk III* Two-Piece (5.000\" Stock Bolt, 16.375\" Forend)",
+      "queryBase": "SMLE No. 1 Mk III* Two-Piece",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "M1_GARAND": {
+      "footprintId": "M1_GARAND",
+      "label": "M1 Garand Proprietary Footprint",
+      "queryBase": "M1 Garand Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SKS": {
+      "footprintId": "SKS",
+      "label": "SKS-45 Carbine Proprietary Footprint",
+      "queryBase": "SKS-45 Carbine Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FN_FAL": {
+      "footprintId": "FN_FAL",
+      "label": "FN FAL / L1A1 Proprietary Footprint",
+      "queryBase": "FN FAL L1A1 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HK_G3": {
+      "footprintId": "HK_G3",
+      "label": "HK G3 / HK91 Proprietary Footprint",
+      "queryBase": "HK G3 HK91 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_BAR": {
+      "footprintId": "BROWNING_BAR",
+      "label": "Browning BAR Safari / Mk II (9.669\" Stock Bolt)",
+      "queryBase": "Browning BAR Safari Mk II",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_PCC": {
+      "footprintId": "RUGER_PCC",
+      "label": "Ruger PC Carbine Proprietary Footprint",
+      "queryBase": "Ruger PC Carbine Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARLIN60": {
+      "footprintId": "MARLIN60",
+      "label": "Model 60 Proprietary Footprint",
+      "queryBase": "Model 60 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_M52": {
+      "footprintId": "WIN_M52",
+      "label": "Model 52 Target Proprietary Footprint",
+      "queryBase": "Model 52 Target Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_870": {
+      "footprintId": "REM_870",
+      "label": "Remington 870 Pump Two-Piece (8.313\" Stock Bolt)",
+      "queryBase": "Remington 870 Pump Two-Piece",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MOSSBERG_500": {
+      "footprintId": "MOSSBERG_500",
+      "label": "Mossberg 500 / 590 / Maverick 88 Two-Piece (5.500\" Stock Bolt)",
+      "queryBase": "Mossberg 500 590 Maverick 88 Two-Piece",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENELLI_M4": {
+      "footprintId": "BENELLI_M4",
+      "label": "M4 Super 90 Proprietary Footprint",
+      "queryBase": "M4 Super 90 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_A5": {
+      "footprintId": "BROWNING_A5",
+      "label": "Auto-5 (Humpback) Proprietary Footprint",
+      "queryBase": "Auto-5 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_686": {
+      "footprintId": "BERETTA_686",
+      "label": "686 Silver Pigeon I Proprietary Footprint",
+      "queryBase": "686 Silver Pigeon I Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SHARPS1874": {
+      "footprintId": "SHARPS1874",
+      "label": "Model 1874 Buffalo Rifle Proprietary Footprint",
+      "queryBase": "Model 1874 Buffalo Rifle Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARTINI_HENRY": {
+      "footprintId": "MARTINI_HENRY",
+      "label": "Martini-Henry Mk II Proprietary Footprint",
+      "queryBase": "Martini-Henry Mk II Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_NO1": {
+      "footprintId": "RUGER_NO1",
+      "label": "Ruger No. 1 Proprietary Footprint",
+      "queryBase": "Ruger No. 1 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "COLT_1911": {
+      "footprintId": "COLT_1911",
+      "label": "M1911A1 Government Proprietary Footprint",
+      "queryBase": "M1911A1 Government Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "GLOCK17": {
+      "footprintId": "GLOCK17",
+      "label": "Glock 17 / 19 Proprietary Footprint",
+      "queryBase": "Glock 17 19 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SIG_P226": {
+      "footprintId": "SIG_P226",
+      "label": "P226 Proprietary Footprint",
+      "queryBase": "P226 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SW_M29": {
+      "footprintId": "SW_M29",
+      "label": "Model 29 (.44 Magnum) Proprietary Footprint",
+      "queryBase": "Model 29 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "COLT_SAA": {
+      "footprintId": "COLT_SAA",
+      "label": "Single Action Army (1873) Proprietary Footprint",
+      "queryBase": "Single Army Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "LUGER_P08": {
+      "footprintId": "LUGER_P08",
+      "label": "Luger P08 Parabellum Proprietary Footprint",
+      "queryBase": "Luger P08 Parabellum Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM700_LA": {
+      "footprintId": "REM700_LA",
+      "label": "Remington 700 Long Action (7.350\" C2C)",
+      "queryBase": "Remington 700",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HOWA_1500_SA": {
+      "footprintId": "HOWA_1500_SA",
+      "label": "Howa 1500 / Weatherby Vanguard Short Action (7.250\" C2C)",
+      "queryBase": "Howa 1500 Weatherby Vanguard",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HOWA_1500_LA": {
+      "footprintId": "HOWA_1500_LA",
+      "label": "Howa 1500 / Weatherby Vanguard Long Action (7.750\" C2C)",
+      "queryBase": "Howa 1500 Weatherby Vanguard",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_XBOLT": {
+      "footprintId": "BROWNING_XBOLT",
+      "label": "Browning X-Bolt (4.250\" SA / 5.000\" LA C2C)",
+      "queryBase": "Browning X-Bolt",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_AXIS": {
+      "footprintId": "SAVAGE_AXIS",
+      "label": "Savage Axis / Axis II (4.781\" C2C)",
+      "queryBase": "Savage Axis Axis II",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_75": {
+      "footprintId": "SAKO_75",
+      "label": "Sako 75 Action I / III (6.683\" C2C)",
+      "queryBase": "Sako 75 I III",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_527": {
+      "footprintId": "CZ_527",
+      "label": "CZ 527 Micro-Mauser (5.500\" C2C)",
+      "queryBase": "CZ 527 Micro-Mauser",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAUSER_96_SR": {
+      "footprintId": "MAUSER_96_SR",
+      "label": "Small-Ring Swedish Mauser m/96 (7.620\" C2C, 1.300\" Ring OD)",
+      "queryBase": "Small-Ring Swedish Mauser m 96",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN1886": {
+      "footprintId": "WIN1886",
+      "label": "Model 1886 Proprietary Footprint",
+      "queryBase": "Model 1886 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_1022_TD": {
+      "footprintId": "RUGER_1022_TD",
+      "label": "Ruger 10/22 Takedown Receiver (2.953\" C2C)",
+      "queryBase": "Ruger 10 22 Takedown",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_110_SA": {
+      "footprintId": "SAVAGE_110_SA",
+      "label": "Savage 10/110 Short Action (4.400\" C2C)",
+      "queryBase": "Savage 10 110",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN70_SA": {
+      "footprintId": "WIN70_SA",
+      "label": "Winchester Model 70 Short Action (7.125\" C2C)",
+      "queryBase": "Winchester Model 70",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_ABOLT2": {
+      "footprintId": "BROWNING_ABOLT2",
+      "label": "Browning A-Bolt / A-Bolt II (7.250\" SA / 8.000\" LA C2C)",
+      "queryBase": "Browning A-Bolt A-Bolt II",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_AB3": {
+      "footprintId": "BROWNING_AB3",
+      "label": "AB3 (A-Bolt III) Hunter Proprietary Footprint",
+      "queryBase": "AB3 Hunter Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAUSER_M18_SAUER100": {
+      "footprintId": "MAUSER_M18_SAUER100",
+      "label": "Mauser M18 / Sauer 100 (7.500\" / 7.625\" C2C)",
+      "queryBase": "Mauser M18 Sauer 100",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "KIMBER_84M": {
+      "footprintId": "KIMBER_84M",
+      "label": "Kimber 84M Short Action (6.563\" C2C)",
+      "queryBase": "Kimber 84M",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MOSSBERG_PATRIOT": {
+      "footprintId": "MOSSBERG_PATRIOT",
+      "label": "Mossberg Patriot SA DBM (4.715\" C2C)",
+      "queryBase": "Mossberg Patriot DBM",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FRANCHI_MOMENTUM": {
+      "footprintId": "FRANCHI_MOMENTUM",
+      "label": "Momentum Elite Proprietary Footprint",
+      "queryBase": "Momentum Elite Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SIG_CROSS": {
+      "footprintId": "SIG_CROSS",
+      "label": "CROSS Folding Bolt-Action Proprietary Footprint",
+      "queryBase": "CROSS Folding Bolt- Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEYR_SBS": {
+      "footprintId": "STEYR_SBS",
+      "label": "SBS Pro Hunter / CL II Proprietary Footprint",
+      "queryBase": "SBS Pro Hunter CL II Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAUSER_M48_INT": {
+      "footprintId": "MAUSER_M48_INT",
+      "label": "Yugoslav Intermediate Mauser M48 / M24/47 (7.620\" C2C)",
+      "queryBase": "Yugoslav Intermediate Mauser M48 M24 47",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ARISAKA_T38": {
+      "footprintId": "ARISAKA_T38",
+      "label": "Arisaka Type 38 (6.922\" C2C)",
+      "queryBase": "Arisaka Type 38",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAS_36": {
+      "footprintId": "MAS_36",
+      "label": "MAS-36 Proprietary Footprint",
+      "queryBase": "MAS-36 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_MK2": {
+      "footprintId": "SAVAGE_MK2",
+      "label": "Mark II FV / BTVS Proprietary Footprint",
+      "queryBase": "Mark II FV BTVS Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARLIN_XT22": {
+      "footprintId": "MARLIN_XT22",
+      "label": "XT-22 / Model 925 Proprietary Footprint",
+      "queryBase": "XT-22 Model 925 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_BLR": {
+      "footprintId": "BROWNING_BLR",
+      "label": "BLR Lightweight '81 Proprietary Footprint",
+      "queryBase": "BLR Lightweight '81 Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARLIN_1894": {
+      "footprintId": "MARLIN_1894",
+      "label": "Model 1894 Classic Proprietary Footprint",
+      "queryBase": "Model 1894 Classic Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HENRY_BIGBOY": {
+      "footprintId": "HENRY_BIGBOY",
+      "label": "Big Boy / Big Boy X Proprietary Footprint",
+      "queryBase": "Big Boy Big Boy X Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_CITORI": {
+      "footprintId": "BROWNING_CITORI",
+      "label": "Citori 725 Sporting Proprietary Footprint",
+      "queryBase": "Citori 725 Sporting Proprietary",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ITHACA_37": {
+      "footprintId": "ITHACA_37",
+      "label": "Ithaca Model 37 Featherlight (5.250\" Stock Bolt)",
+      "queryBase": "Ithaca Model 37 Featherlight",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_MODEL7": {
+      "footprintId": "REM_MODEL7",
+      "label": "Remington Model 7 / Mohawk 600 (5.609\" C2C)",
+      "queryBase": "Remington Model 7 Mohawk 600",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_783_SA": {
+      "footprintId": "REM_783_SA",
+      "label": "Remington 783 Short Action (7.406\" C2C)",
+      "queryBase": "Remington 783",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HUSQVARNA_1640": {
+      "footprintId": "HUSQVARNA_1640",
+      "label": "HUSQVARNA 1640 (7.62\" C2C)",
+      "queryBase": "HUSQVARNA 1640",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HUSQVARNA_1900": {
+      "footprintId": "HUSQVARNA_1900",
+      "label": "HUSQVARNA 1900 (7.36\" C2C)",
+      "queryBase": "HUSQVARNA 1900",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_110_SF": {
+      "footprintId": "SAVAGE_110_SF",
+      "label": "Savage 110 Staggerfeed Blind Mag (4.281\" C2C)",
+      "queryBase": "Savage 110 Staggerfeed Blind Mag",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_A7": {
+      "footprintId": "SAKO_A7",
+      "label": "Sako A7 Short Action (7.203\" C2C)",
+      "queryBase": "Sako A7",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_XPR": {
+      "footprintId": "WIN_XPR",
+      "label": "Winchester XPR Short Action (4.344\" C2C)",
+      "queryBase": "Winchester XPR",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TC_COMPASS": {
+      "footprintId": "TC_COMPASS",
+      "label": "Thompson/Center Compass (7.050\" SA / 7.600\" LA C2C)",
+      "queryBase": "Thompson Center Compass",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TC_VENTURE": {
+      "footprintId": "TC_VENTURE",
+      "label": "TC VENTURE (6.62\" C2C)",
+      "queryBase": "TC VENTURE",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEYR_SCOUT": {
+      "footprintId": "STEYR_SCOUT",
+      "label": "STEYR SCOUT (6.85\" C2C)",
+      "queryBase": "STEYR SCOUT",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BLASER_R93": {
+      "footprintId": "BLASER_R93",
+      "label": "BLASER R93 (5.85\" C2C)",
+      "queryBase": "BLASER R93",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MERKEL_HELIX": {
+      "footprintId": "MERKEL_HELIX",
+      "label": "MERKEL HELIX (6.1\" C2C)",
+      "queryBase": "MERKEL HELIX",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HEYM_SR30": {
+      "footprintId": "HEYM_SR30",
+      "label": "HEYM SR30 (6.85\" C2C)",
+      "queryBase": "HEYM SR30",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_550_MAG": {
+      "footprintId": "CZ_550_MAG",
+      "label": "CZ 550 Safari Magnum (8.000\" C2C)",
+      "queryBase": "CZ 550 Safari",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_452": {
+      "footprintId": "CZ_452",
+      "label": "CZ 452-2E American (3.235\" C2C)",
+      "queryBase": "CZ 452-2E American",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_B22": {
+      "footprintId": "SAVAGE_B22",
+      "label": "Savage B-Series B22 / B17 (3.350\" C2C)",
+      "queryBase": "Savage B-Series B22 B17",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_RPR_RF": {
+      "footprintId": "RUGER_RPR_RF",
+      "label": "RUGER RPR RF (5.2\" C2C)",
+      "queryBase": "RUGER RPR RF",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_TBOLT": {
+      "footprintId": "BROWNING_TBOLT",
+      "label": "BROWNING TBOLT (5.1\" C2C)",
+      "queryBase": "BROWNING TBOLT",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ANSCHUTZ_54": {
+      "footprintId": "ANSCHUTZ_54",
+      "label": "ANSCHUTZ 54 (5.15\" C2C)",
+      "queryBase": "ANSCHUTZ 54",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_WILDCAT": {
+      "footprintId": "WIN_WILDCAT",
+      "label": "WIN WILDCAT (4.8\" C2C)",
+      "queryBase": "WIN WILDCAT",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARLIN_39A": {
+      "footprintId": "MARLIN_39A",
+      "label": "MARLIN 39A (4.55\" C2C)",
+      "queryBase": "MARLIN 39A",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_1895": {
+      "footprintId": "WIN_1895",
+      "label": "WIN 1895 (5.6\" C2C)",
+      "queryBase": "WIN 1895",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_1892": {
+      "footprintId": "WIN_1892",
+      "label": "WIN 1892 (4.4\" C2C)",
+      "queryBase": "WIN 1892",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HENRY_LONGRANGER": {
+      "footprintId": "HENRY_LONGRANGER",
+      "label": "HENRY LONGRANGER (5.3\" C2C)",
+      "queryBase": "HENRY LONGRANGER",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CVA_SCOUT": {
+      "footprintId": "CVA_SCOUT",
+      "label": "CVA SCOUT (3.85\" C2C)",
+      "queryBase": "CVA SCOUT",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TC_ENCORE": {
+      "footprintId": "TC_ENCORE",
+      "label": "TC ENCORE (3.9\" C2C)",
+      "queryBase": "TC ENCORE",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_1100": {
+      "footprintId": "REM_1100",
+      "label": "Remington 1100 / 11-87 (10.500\" Stock Bolt)",
+      "queryBase": "Remington 1100 11-87",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MOSSBERG_930_940": {
+      "footprintId": "MOSSBERG_930_940",
+      "label": "MOSSBERG 930 940 (6.6\" C2C)",
+      "queryBase": "MOSSBERG 930 940",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENELLI_SBE3": {
+      "footprintId": "BENELLI_SBE3",
+      "label": "BENELLI SBE3 (6.95\" C2C)",
+      "queryBase": "BENELLI SBE3",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_A400": {
+      "footprintId": "BERETTA_A400",
+      "label": "BERETTA A400 (6.8\" C2C)",
+      "queryBase": "BERETTA A400",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_MODEL12": {
+      "footprintId": "WIN_MODEL12",
+      "label": "WIN MODEL12 (6.2\" C2C)",
+      "queryBase": "WIN MODEL12",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_BPS": {
+      "footprintId": "BROWNING_BPS",
+      "label": "BROWNING BPS (6.3\" C2C)",
+      "queryBase": "BROWNING BPS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STOEGER_M3000": {
+      "footprintId": "STOEGER_M3000",
+      "label": "STOEGER M3000 (6.75\" C2C)",
+      "queryBase": "STOEGER M3000",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_SXP": {
+      "footprintId": "WIN_SXP",
+      "label": "WIN SXP (6.35\" C2C)",
+      "queryBase": "WIN SXP",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_7600": {
+      "footprintId": "REM_7600",
+      "label": "REM 7600 (6.4\" C2C)",
+      "queryBase": "REM 7600",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_7400": {
+      "footprintId": "REM_7400",
+      "label": "REM 7400 (6.45\" C2C)",
+      "queryBase": "REM 7400",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_99": {
+      "footprintId": "SAVAGE_99",
+      "label": "SAVAGE 99 (5.8\" C2C)",
+      "queryBase": "SAVAGE 99",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_88": {
+      "footprintId": "WIN_88",
+      "label": "WIN 88 (6.15\" C2C)",
+      "queryBase": "WIN 88",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_100": {
+      "footprintId": "WIN_100",
+      "label": "WIN 100 (6.15\" C2C)",
+      "queryBase": "WIN 100",
+      "partImageCount": 2,
+      "partImages": [
+        {
+          "filename": "win_100_component_ref_01.jpg",
+          "rel_path": "win_100/parts/win_100_component_ref_01.jpg",
+          "partCategory": "component_ref",
+          "mime": "image/jpeg",
+          "bytes": 253052,
+          "source_title": "File:Bowlus BA-100 Baby Albatross - DPLA - 7726e481325cdabf9c55dd58690d04bd (page 1).jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Bowlus_BA-100_Baby_Albatross_-_DPLA_-_7726e481325cdabf9c55dd58690d04bd_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        },
+        {
+          "filename": "win_100_component_ref_02.jpg",
+          "rel_path": "win_100/parts/win_100_component_ref_02.jpg",
+          "partCategory": "component_ref",
+          "mime": "image/jpeg",
+          "bytes": 279175,
+          "source_title": "File:Bowlus BA-100 Baby Albatross - DPLA - 7726e481325cdabf9c55dd58690d04bd (page 2).jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Bowlus_BA-100_Baby_Albatross_-_DPLA_-_7726e481325cdabf9c55dd58690d04bd_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ]
+    },
+    "BSA_MONARCH": {
+      "footprintId": "BSA_MONARCH",
+      "label": "BSA MONARCH (7.18\" C2C)",
+      "queryBase": "BSA MONARCH",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_L461": {
+      "footprintId": "SAKO_L461",
+      "label": "SAKO L461 (5.82\" C2C)",
+      "queryBase": "SAKO L461",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_L579": {
+      "footprintId": "SAKO_L579",
+      "label": "SAKO L579 (6.49\" C2C)",
+      "queryBase": "SAKO L579",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_L61R": {
+      "footprintId": "SAKO_L61R",
+      "label": "Sako L61R Finnbear Magnum (7.797\" C2C)",
+      "queryBase": "Sako L61R Finnbear",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MANNLICHER_SCHON": {
+      "footprintId": "MANNLICHER_SCHON",
+      "label": "MANNLICHER SCHON (7.12\" C2C)",
+      "queryBase": "MANNLICHER SCHON",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEYR_MODEL_M": {
+      "footprintId": "STEYR_MODEL_M",
+      "label": "STEYR MODEL M (7.05\" C2C)",
+      "queryBase": "STEYR MODEL M",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAUER_202": {
+      "footprintId": "SAUER_202",
+      "label": "SAUER 202 (6.4\" C2C)",
+      "queryBase": "SAUER 202",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAUSER_M03": {
+      "footprintId": "MAUSER_M03",
+      "label": "MAUSER M03 (7.15\" C2C)",
+      "queryBase": "MAUSER M03",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TIKKA_M55_M65": {
+      "footprintId": "TIKKA_M55_M65",
+      "label": "TIKKA M55 M65 (6.65\" C2C)",
+      "queryBase": "TIKKA M55 M65",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "KRAG_1898": {
+      "footprintId": "KRAG_1898",
+      "label": "KRAG 1898 (7.25\" C2C)",
+      "queryBase": "KRAG 1898",
+      "partImageCount": 1,
+      "partImages": [
+        {
+          "filename": "krag_1898_component_ref_01.jpg",
+          "rel_path": "krag_1898/parts/krag_1898_component_ref_01.jpg",
+          "partCategory": "component_ref",
+          "mime": "image/jpeg",
+          "bytes": 135940,
+          "source_title": "Openverse:Guard's 1916-1917 border service showcased in Va. War Memorial exhibit",
+          "source_url": "https://www.flickr.com/photos/35101671@N06/22775319566"
+        }
+      ]
+    },
+    "M1_CARBINE": {
+      "footprintId": "M1_CARBINE",
+      "label": "M1 CARBINE (5.85\" C2C)",
+      "queryBase": "M1 CARBINE",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "M14_M1A": {
+      "footprintId": "M14_M1A",
+      "label": "M14 M1A (6.8\" C2C)",
+      "queryBase": "M14 M1A",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SVT_40": {
+      "footprintId": "SVT_40",
+      "label": "SVT 40 (7.65\" C2C)",
+      "queryBase": "SVT 40",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FN_49": {
+      "footprintId": "FN_49",
+      "label": "FN 49 (7.4\" C2C)",
+      "queryBase": "FN 49",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "LEBEL_1886": {
+      "footprintId": "LEBEL_1886",
+      "label": "LEBEL 1886 (5.8\" C2C)",
+      "queryBase": "LEBEL 1886",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERTHIER_M16": {
+      "footprintId": "BERTHIER_M16",
+      "label": "BERTHIER M16 (7.1\" C2C)",
+      "queryBase": "BERTHIER M16",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "VETTERLI_1870": {
+      "footprintId": "VETTERLI_1870",
+      "label": "VETTERLI 1870 (7.3\" C2C)",
+      "queryBase": "VETTERLI 1870",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "GEWEHR_88": {
+      "footprintId": "GEWEHR_88",
+      "label": "GEWEHR 88 (7.35\" C2C)",
+      "queryBase": "GEWEHR 88",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_513T": {
+      "footprintId": "REM_513T",
+      "label": "REM 513T (5.25\" C2C)",
+      "queryBase": "REM 513T",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_541": {
+      "footprintId": "REM_541",
+      "label": "Remington 541-T / 541-S (Single Takedown Screw)",
+      "queryBase": "Remington 541-T 541-S",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "KIMBER_82G": {
+      "footprintId": "KIMBER_82G",
+      "label": "Kimber 82 Government (6.047\" C2C)",
+      "queryBase": "Kimber 82 Government",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_7722": {
+      "footprintId": "RUGER_7722",
+      "label": "Ruger 77/22 / 77/17 (7.500\" C2C)",
+      "queryBase": "Ruger 77 22 77 17",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_69A": {
+      "footprintId": "WIN_69A",
+      "label": "WIN 69A (4.95\" C2C)",
+      "queryBase": "WIN 69A",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARLIN_795": {
+      "footprintId": "MARLIN_795",
+      "label": "MARLIN 795 (4.75\" C2C)",
+      "queryBase": "MARLIN 795",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_QUAD": {
+      "footprintId": "SAKO_QUAD",
+      "label": "Sako Quad Rimfire (3.619\" C2C)",
+      "queryBase": "Sako Quad Rimfire",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_DT11": {
+      "footprintId": "BERETTA_DT11",
+      "label": "BERETTA DT11 (4.25\" C2C)",
+      "queryBase": "BERETTA DT11",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "PERAZZI_MX8": {
+      "footprintId": "PERAZZI_MX8",
+      "label": "PERAZZI MX8 (4.2\" C2C)",
+      "queryBase": "PERAZZI MX8",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "KRIEGHOFF_K80": {
+      "footprintId": "KRIEGHOFF_K80",
+      "label": "KRIEGHOFF K80 (4.3\" C2C)",
+      "queryBase": "KRIEGHOFF K80",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_SUPERPOSED": {
+      "footprintId": "BROWNING_SUPERPOSED",
+      "label": "BROWNING SUPERPOSED (4.1\" C2C)",
+      "queryBase": "BROWNING SUPERPOSED",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_101": {
+      "footprintId": "WIN_101",
+      "label": "WIN 101 (4.1\" C2C)",
+      "queryBase": "WIN 101",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_HUGLU_OU": {
+      "footprintId": "CZ_HUGLU_OU",
+      "label": "CZ HUGLU OU (4.1\" C2C)",
+      "queryBase": "CZ HUGLU OU",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "PARKER_SXS": {
+      "footprintId": "PARKER_SXS",
+      "label": "PARKER SXS (3.95\" C2C)",
+      "queryBase": "PARKER SXS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENELLI_828U": {
+      "footprintId": "BENELLI_828U",
+      "label": "BENELLI 828U (4.15\" C2C)",
+      "queryBase": "BENELLI 828U",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FRANCHI_AFFINITY": {
+      "footprintId": "FRANCHI_AFFINITY",
+      "label": "FRANCHI AFFINITY (6.7\" C2C)",
+      "queryBase": "FRANCHI AFFINITY",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TC_HAWKEN": {
+      "footprintId": "TC_HAWKEN",
+      "label": "TC HAWKEN (5.2\" C2C)",
+      "queryBase": "TC HAWKEN",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "LYMAN_GPR": {
+      "footprintId": "LYMAN_GPR",
+      "label": "LYMAN GPR (5.4\" C2C)",
+      "queryBase": "LYMAN GPR",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TRAD_PENN": {
+      "footprintId": "TRAD_PENN",
+      "label": "TRAD PENN (5.1\" C2C)",
+      "queryBase": "TRAD PENN",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWN_BESS": {
+      "footprintId": "BROWN_BESS",
+      "label": "BROWN BESS (5.6\" C2C)",
+      "queryBase": "BROWN BESS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TC_TRIUMPH": {
+      "footprintId": "TC_TRIUMPH",
+      "label": "TC TRIUMPH (4.1\" C2C)",
+      "queryBase": "TC TRIUMPH",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "KNIGHT_DISC": {
+      "footprintId": "KNIGHT_DISC",
+      "label": "KNIGHT DISC (6.1\" C2C)",
+      "queryBase": "KNIGHT DISC",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_ROLLING_BLOCK": {
+      "footprintId": "REM_ROLLING_BLOCK",
+      "label": "REM ROLLING BLOCK (4.25\" C2C)",
+      "queryBase": "REM ROLLING BLOCK",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "AR15_MILSPEC": {
+      "footprintId": "AR15_MILSPEC",
+      "label": "AR15 MILSPEC (5.95\" C2C)",
+      "queryBase": "AR15 MILSPEC",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "AR10_DPMS": {
+      "footprintId": "AR10_DPMS",
+      "label": "AR10 DPMS (6.75\" C2C)",
+      "queryBase": "AR10 DPMS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_MINI14": {
+      "footprintId": "RUGER_MINI14",
+      "label": "RUGER MINI14 (6.15\" C2C)",
+      "queryBase": "RUGER MINI14",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENELLI_R1": {
+      "footprintId": "BENELLI_R1",
+      "label": "BENELLI R1 (6.6\" C2C)",
+      "queryBase": "BENELLI R1",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MARLIN_CAMP": {
+      "footprintId": "MARLIN_CAMP",
+      "label": "MARLIN CAMP (5.55\" C2C)",
+      "queryBase": "MARLIN CAMP",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEYR_AUG": {
+      "footprintId": "STEYR_AUG",
+      "label": "STEYR AUG (6.4\" C2C)",
+      "queryBase": "STEYR AUG",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_SCORPION": {
+      "footprintId": "CZ_SCORPION",
+      "label": "CZ SCORPION (5.6\" C2C)",
+      "queryBase": "CZ SCORPION",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_CX4": {
+      "footprintId": "BERETTA_CX4",
+      "label": "BERETTA CX4 (5.9\" C2C)",
+      "queryBase": "BERETTA CX4",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BLASER_K95": {
+      "footprintId": "BLASER_K95",
+      "label": "BLASER K95 (3.85\" C2C)",
+      "queryBase": "BLASER K95",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MERKEL_K5": {
+      "footprintId": "MERKEL_K5",
+      "label": "MERKEL K5 (3.8\" C2C)",
+      "queryBase": "MERKEL K5",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MERKEL_DRILLING": {
+      "footprintId": "MERKEL_DRILLING",
+      "label": "MERKEL DRILLING (4.05\" C2C)",
+      "queryBase": "MERKEL DRILLING",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEYR_ZEPHYR2": {
+      "footprintId": "STEYR_ZEPHYR2",
+      "label": "STEYR ZEPHYR2 (5.55\" C2C)",
+      "queryBase": "STEYR ZEPHYR2",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SCHULTZ_LARSEN": {
+      "footprintId": "SCHULTZ_LARSEN",
+      "label": "SCHULTZ LARSEN (7.05\" C2C)",
+      "queryBase": "SCHULTZ LARSEN",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_1885": {
+      "footprintId": "WIN_1885",
+      "label": "WIN 1885 (4.1\" C2C)",
+      "queryBase": "WIN 1885",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_24": {
+      "footprintId": "SAVAGE_24",
+      "label": "SAVAGE 24 (3.9\" C2C)",
+      "queryBase": "SAVAGE 24",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_1876": {
+      "footprintId": "WIN_1876",
+      "label": "WIN 1876 (5.1\" C2C)",
+      "queryBase": "WIN 1876",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BEAUMONT_M71": {
+      "footprintId": "BEAUMONT_M71",
+      "label": "BEAUMONT M71 (7.2\" C2C)",
+      "queryBase": "BEAUMONT M71",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SWISS_VETTERLI": {
+      "footprintId": "SWISS_VETTERLI",
+      "label": "SWISS VETTERLI (6.1\" C2C)",
+      "queryBase": "SWISS VETTERLI",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MANNLICHER_M88": {
+      "footprintId": "MANNLICHER_M88",
+      "label": "MANNLICHER M88 (7.45\" C2C)",
+      "queryBase": "MANNLICHER M88",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BELGIAN_M1889": {
+      "footprintId": "BELGIAN_M1889",
+      "label": "BELGIAN M1889 (7.55\" C2C)",
+      "queryBase": "BELGIAN M1889",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "KELTEC_SU16": {
+      "footprintId": "KELTEC_SU16",
+      "label": "KELTEC SU16 (5.8\" C2C)",
+      "queryBase": "KELTEC SU16",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEVENS_311": {
+      "footprintId": "STEVENS_311",
+      "label": "Stevens 311 SxS (Through-Bolt Tang Stock)",
+      "queryBase": "Stevens 311 SxS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_870_20GA": {
+      "footprintId": "REM_870_20GA",
+      "label": "REM 870 20GA (6.2\" C2C)",
+      "queryBase": "REM 870 20GA",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MOSSBERG_500_20GA": {
+      "footprintId": "MOSSBERG_500_20GA",
+      "label": "MOSSBERG 500 20GA (6.25\" C2C)",
+      "queryBase": "MOSSBERG 500 20GA",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_MODEL37": {
+      "footprintId": "WIN_MODEL37",
+      "label": "WIN MODEL37 (3.8\" C2C)",
+      "queryBase": "WIN MODEL37",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HR_HANDI_TOPPER": {
+      "footprintId": "HR_HANDI_TOPPER",
+      "label": "HR HANDI TOPPER (3.85\" C2C)",
+      "queryBase": "HR HANDI TOPPER",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_A5_NEW": {
+      "footprintId": "BROWNING_A5_NEW",
+      "label": "BROWNING A5 NEW (6.85\" C2C)",
+      "queryBase": "BROWNING A5 NEW",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENELLI_NOVA": {
+      "footprintId": "BENELLI_NOVA",
+      "label": "BENELLI NOVA (6.9\" C2C)",
+      "queryBase": "BENELLI NOVA",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SEEKINS_HAVAK": {
+      "footprintId": "SEEKINS_HAVAK",
+      "label": "SEEKINS HAVAK (6.5\" C2C)",
+      "queryBase": "SEEKINS HAVAK",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WEIHRAUCH_HW97": {
+      "footprintId": "WEIHRAUCH_HW97",
+      "label": "WEIHRAUCH HW97 (8.2\" C2C)",
+      "queryBase": "WEIHRAUCH HW97",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WEIHRAUCH_HW100": {
+      "footprintId": "WEIHRAUCH_HW100",
+      "label": "WEIHRAUCH HW100 (6.1\" C2C)",
+      "queryBase": "WEIHRAUCH HW100",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WEIHRAUCH_HW50": {
+      "footprintId": "WEIHRAUCH_HW50",
+      "label": "WEIHRAUCH HW50 (7.6\" C2C)",
+      "queryBase": "WEIHRAUCH HW50",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "AA_TX200": {
+      "footprintId": "AA_TX200",
+      "label": "AA TX200 (8.1\" C2C)",
+      "queryBase": "AA TX200",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "AA_S510": {
+      "footprintId": "AA_S510",
+      "label": "AA S510 (5.8\" C2C)",
+      "queryBase": "AA S510",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "DIANA_54": {
+      "footprintId": "DIANA_54",
+      "label": "DIANA 54 (8.4\" C2C)",
+      "queryBase": "DIANA 54",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FX_IMPACT": {
+      "footprintId": "FX_IMPACT",
+      "label": "FX IMPACT (6.2\" C2C)",
+      "queryBase": "FX IMPACT",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FX_CROWN": {
+      "footprintId": "FX_CROWN",
+      "label": "FX CROWN (5.9\" C2C)",
+      "queryBase": "FX CROWN",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "DAYSTATE_HUNTSMAN": {
+      "footprintId": "DAYSTATE_HUNTSMAN",
+      "label": "DAYSTATE HUNTSMAN (5.6\" C2C)",
+      "queryBase": "DAYSTATE HUNTSMAN",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENJAMIN_MARAUDER": {
+      "footprintId": "BENJAMIN_MARAUDER",
+      "label": "BENJAMIN MARAUDER (6.2\" C2C)",
+      "queryBase": "BENJAMIN MARAUDER",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ANSCHUTZ_64": {
+      "footprintId": "ANSCHUTZ_64",
+      "label": "ANSCHUTZ 64 (5.2\" C2C)",
+      "queryBase": "ANSCHUTZ 64",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WALTHER_KK500": {
+      "footprintId": "WALTHER_KK500",
+      "label": "WALTHER KK500 (5.3\" C2C)",
+      "queryBase": "WALTHER KK500",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FWB_2800": {
+      "footprintId": "FWB_2800",
+      "label": "FWB 2800 (5.25\" C2C)",
+      "queryBase": "FWB 2800",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BLEIKER_CHALLENGER": {
+      "footprintId": "BLEIKER_CHALLENGER",
+      "label": "BLEIKER CHALLENGER (5.2\" C2C)",
+      "queryBase": "BLEIKER CHALLENGER",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_TRG22": {
+      "footprintId": "SAKO_TRG22",
+      "label": "SAKO TRG22 (7.15\" C2C)",
+      "queryBase": "SAKO TRG22",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_TRG42": {
+      "footprintId": "SAKO_TRG42",
+      "label": "SAKO TRG42 (7.85\" C2C)",
+      "queryBase": "SAKO TRG42",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEYR_SSG08": {
+      "footprintId": "STEYR_SSG08",
+      "label": "STEYR SSG08 (7.2\" C2C)",
+      "queryBase": "STEYR SSG08",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "DESERT_TECH_SRS": {
+      "footprintId": "DESERT_TECH_SRS",
+      "label": "DESERT TECH SRS (6.8\" C2C)",
+      "queryBase": "DESERT TECH SRS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_IMPULSE": {
+      "footprintId": "SAVAGE_IMPULSE",
+      "label": "SAVAGE IMPULSE (4.4\" C2C)",
+      "queryBase": "SAVAGE IMPULSE",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_770": {
+      "footprintId": "REM_770",
+      "label": "REM 770 (6.95\" C2C)",
+      "queryBase": "REM 770",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "COOPER_M52": {
+      "footprintId": "COOPER_M52",
+      "label": "COOPER M52 (7.12\" C2C)",
+      "queryBase": "COOPER M52",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "NOSLER_M48": {
+      "footprintId": "NOSLER_M48",
+      "label": "NOSLER M48 (6.85\" C2C)",
+      "queryBase": "NOSLER M48",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HOWA_MINI": {
+      "footprintId": "HOWA_MINI",
+      "label": "Howa 1500 Mini Action (6.765\" C2C)",
+      "queryBase": "Howa 1500 Mini",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CZ_550_STD": {
+      "footprintId": "CZ_550_STD",
+      "label": "CZ 550 American LA (7.828\" C2C)",
+      "queryBase": "CZ 550 American",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "DUTCH_M1895": {
+      "footprintId": "DUTCH_M1895",
+      "label": "DUTCH M1895 (7.15\" C2C)",
+      "queryBase": "DUTCH M1895",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_M21": {
+      "footprintId": "WIN_M21",
+      "label": "WIN M21 (3.95\" C2C)",
+      "queryBase": "WIN M21",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FOX_STERLINGWORTH": {
+      "footprintId": "FOX_STERLINGWORTH",
+      "label": "FOX STERLINGWORTH (3.9\" C2C)",
+      "queryBase": "FOX STERLINGWORTH",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "LC_SMITH_SXS": {
+      "footprintId": "LC_SMITH_SXS",
+      "label": "LC SMITH SXS (3.95\" C2C)",
+      "queryBase": "LC SMITH SXS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_MAXUS": {
+      "footprintId": "BROWNING_MAXUS",
+      "label": "BROWNING MAXUS (6.8\" C2C)",
+      "queryBase": "BROWNING MAXUS",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_SILVER": {
+      "footprintId": "BROWNING_SILVER",
+      "label": "BROWNING SILVER (6.75\" C2C)",
+      "queryBase": "BROWNING SILVER",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_A300": {
+      "footprintId": "BERETTA_A300",
+      "label": "BERETTA A300 (6.7\" C2C)",
+      "queryBase": "BERETTA A300",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENELLI_M2": {
+      "footprintId": "BENELLI_M2",
+      "label": "BENELLI M2 (6.75\" C2C)",
+      "queryBase": "BENELLI M2",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CG_SUMMIT": {
+      "footprintId": "CG_SUMMIT",
+      "label": "CG SUMMIT (4.15\" C2C)",
+      "queryBase": "CG SUMMIT",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_VERSAMAX": {
+      "footprintId": "REM_VERSAMAX",
+      "label": "REM VERSAMAX (6.9\" C2C)",
+      "queryBase": "REM VERSAMAX",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_V3": {
+      "footprintId": "REM_V3",
+      "label": "REM V3 (6.7\" C2C)",
+      "queryBase": "REM V3",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "KRIEGHOFF_DRILLING": {
+      "footprintId": "KRIEGHOFF_DRILLING",
+      "label": "KRIEGHOFF DRILLING (4.05\" C2C)",
+      "queryBase": "KRIEGHOFF DRILLING",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_SA22": {
+      "footprintId": "BROWNING_SA22",
+      "label": "BROWNING SA22 (4.7\" C2C)",
+      "queryBase": "BROWNING SA22",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_M61": {
+      "footprintId": "WIN_M61",
+      "label": "WIN M61 (4.85\" C2C)",
+      "queryBase": "WIN M61",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_M62A": {
+      "footprintId": "WIN_M62A",
+      "label": "WIN M62A (4.65\" C2C)",
+      "queryBase": "WIN M62A",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_552_572": {
+      "footprintId": "REM_552_572",
+      "label": "REM 552 572 (5.3\" C2C)",
+      "queryBase": "REM 552 572",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "CHIAPPA_BADGER": {
+      "footprintId": "CHIAPPA_BADGER",
+      "label": "CHIAPPA BADGER (3.4\" C2C)",
+      "queryBase": "CHIAPPA BADGER",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_486": {
+      "footprintId": "BERETTA_486",
+      "label": "BERETTA 486 (3.95\" C2C)",
+      "queryBase": "BERETTA 486",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_788_SA": {
+      "footprintId": "REM_788_SA",
+      "label": "Remington 788 Short Action (6.750\" C2C)",
+      "queryBase": "Remington 788",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_788_LA": {
+      "footprintId": "REM_788_LA",
+      "label": "Remington 788 Long Action (7.000\" C2C)",
+      "queryBase": "Remington 788",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_783_LA": {
+      "footprintId": "REM_783_LA",
+      "label": "Remington 783 Long Action (7.380\" C2C)",
+      "queryBase": "Remington 783",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_MODEL8": {
+      "footprintId": "REM_MODEL8",
+      "label": "Remington Model 8 / 81 Long-Recoil",
+      "queryBase": "Remington Model 8 81 Long-Recoil",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_141": {
+      "footprintId": "REM_141",
+      "label": "Remington Model 14 / 141 Pump",
+      "queryBase": "Remington Model 14 141 Pump",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_597": {
+      "footprintId": "REM_597",
+      "label": "Remington 597 Rimfire Semi-Auto",
+      "queryBase": "Remington 597 Rimfire Semi-Auto",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "REM_NYLON66": {
+      "footprintId": "REM_NYLON66",
+      "label": "Remington Nylon 66 Zytel Monocoque",
+      "queryBase": "Remington Nylon 66 Zytel Monocoque",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_71": {
+      "footprintId": "WIN_71",
+      "label": "Winchester Model 71 Heavy Lever",
+      "queryBase": "Winchester Model 71 Heavy Lever",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_97": {
+      "footprintId": "WIN_97",
+      "label": "Winchester Model 1897 Exposed-Hammer Pump",
+      "queryBase": "Winchester Model 1897 Exposed-Hammer Pump",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_1200_1300": {
+      "footprintId": "WIN_1200_1300",
+      "label": "Winchester 1200 / 1300 Speed Pump (5.500\" Stock Bolt)",
+      "queryBase": "Winchester 1200 1300 Speed Pump",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_SX2_SX4": {
+      "footprintId": "WIN_SX2_SX4",
+      "label": "Winchester Super X2 / X3 / X4 Gas",
+      "queryBase": "Winchester Super X2 X3 X4 Gas",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WIN_63": {
+      "footprintId": "WIN_63",
+      "label": "Winchester Model 1903 / 63 Auto .22",
+      "queryBase": "Winchester Model 1903 63 Auto .22",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_93": {
+      "footprintId": "SAVAGE_93",
+      "label": "Savage 93 / 93R17 Rimfire (4.180\" C2C)",
+      "queryBase": "Savage 93 93R17 Rimfire",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAVAGE_A17_A22": {
+      "footprintId": "SAVAGE_A17_A22",
+      "label": "Savage A17 / A22 Delayed-Blowback",
+      "queryBase": "Savage A17 A22 Delayed-Blowback",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEVENS_320": {
+      "footprintId": "STEVENS_320",
+      "label": "Stevens 320 Pump Shotgun",
+      "queryBase": "Stevens 320 Pump Shotgun",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEVENS_555": {
+      "footprintId": "STEVENS_555",
+      "label": "Stevens 555 Lightweight O/U",
+      "queryBase": "Stevens 555 Lightweight O U",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_RPR": {
+      "footprintId": "RUGER_RPR",
+      "label": "Ruger Precision Rifle Chassis",
+      "queryBase": "Ruger Precision Rifle",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RUGER_REDLABEL": {
+      "footprintId": "RUGER_REDLABEL",
+      "label": "Ruger Red Label O/U Shotgun",
+      "queryBase": "Ruger Red Label O U Shotgun",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_CYNERGY": {
+      "footprintId": "BROWNING_CYNERGY",
+      "label": "Browning Cynergy Low-Profile O/U",
+      "queryBase": "Browning Cynergy Low-Profile O U",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BROWNING_BL22": {
+      "footprintId": "BROWNING_BL22",
+      "label": "Browning BL-22 Short-Throw Lever",
+      "queryBase": "Browning BL-22 Short-Throw Lever",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAKO_S20": {
+      "footprintId": "SAKO_S20",
+      "label": "Sako S20 Hybrid Aluminum Chassis",
+      "queryBase": "Sako S20 Hybrid Aluminum",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAUSER_M12": {
+      "footprintId": "MAUSER_M12",
+      "label": "Mauser M12 6-Lug Bolt (6.950\" C2C)",
+      "queryBase": "Mauser M12 6-Lug Bolt",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAUER_101": {
+      "footprintId": "SAUER_101",
+      "label": "Sauer 101 EVER REST Bedding (6.950\" C2C)",
+      "queryBase": "Sauer 101 EVER REST Bedding",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SAUER_404": {
+      "footprintId": "SAUER_404",
+      "label": "Sauer 404 / 505 Two-Piece Modular",
+      "queryBase": "Sauer 404 505 Two-Piece Modular",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "HUNGARIAN_35M": {
+      "footprintId": "HUNGARIAN_35M",
+      "label": "Hungarian 35M / 43M Two-Piece Bolt",
+      "queryBase": "Hungarian 35M 43M Two-Piece Bolt",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "TRAPDOOR_1873": {
+      "footprintId": "TRAPDOOR_1873",
+      "label": "Springfield M1873 / M1884 Trapdoor",
+      "queryBase": "Springfield M1873 M1884 Trapdoor",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MAS_49_56": {
+      "footprintId": "MAS_49_56",
+      "label": "French MAS-49 / 49-56 Direct-Impingement",
+      "queryBase": "French MAS-49 49-56 Direct-Impingement",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BERETTA_A391": {
+      "footprintId": "BERETTA_A391",
+      "label": "Beretta 390 / A391 Urika Gas",
+      "queryBase": "Beretta 390 A391 Urika Gas",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "BENELLI_VINCI": {
+      "footprintId": "BENELLI_VINCI",
+      "label": "Benelli Vinci Modular Inertia",
+      "queryBase": "Benelli Vinci Modular Inertia",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "MOSSBERG_835": {
+      "footprintId": "MOSSBERG_835",
+      "label": "Mossberg 835 Ulti-Mag (3.5\" Pump)",
+      "queryBase": "Mossberg 835 Ulti-Mag",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "FRANCHI_INSTINCT": {
+      "footprintId": "FRANCHI_INSTINCT",
+      "label": "Franchi Instinct O/U Shotgun",
+      "queryBase": "Franchi Instinct O U Shotgun",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STOEGER_CONDOR": {
+      "footprintId": "STOEGER_CONDOR",
+      "label": "Stoeger Condor O/U Shotgun",
+      "queryBase": "Stoeger Condor O U Shotgun",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WEATHERBY_ORION": {
+      "footprintId": "WEATHERBY_ORION",
+      "label": "Weatherby Orion O/U Shotgun",
+      "queryBase": "Weatherby Orion O U Shotgun",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "SKB_505": {
+      "footprintId": "SKB_505",
+      "label": "SKB 505 / 605 / 90TSS O/U",
+      "queryBase": "SKB 505 605 90TSS O U",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "RIZZINI_BR110": {
+      "footprintId": "RIZZINI_BR110",
+      "label": "Rizzini BR110 / Aurum O/U",
+      "queryBase": "Rizzini BR110 Aurum O U",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "ANSCHUTZ_1710": {
+      "footprintId": "ANSCHUTZ_1710",
+      "label": "Ansch\u00fctz 1710 / 1761 Match Sporter",
+      "queryBase": "Ansch\u00fctz 1710 1761 Match Sporter",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "WALTHER_LG500": {
+      "footprintId": "WALTHER_LG500",
+      "label": "Walther LG400 / LG500 10m Air",
+      "queryBase": "Walther LG400 LG500 10m Air",
+      "partImageCount": 0,
+      "partImages": []
+    },
+    "STEYR_CHALLENGE": {
+      "footprintId": "STEYR_CHALLENGE",
+      "label": "Steyr Challenge / LG110 10m Air",
+      "queryBase": "Steyr Challenge LG110 10m Air",
+      "partImageCount": 0,
+      "partImages": []
+    }
+  }
+}

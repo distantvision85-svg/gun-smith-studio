@@ -1,0 +1,75 @@
+{
+  "id": "rem_versamax",
+  "category": "Shotgun",
+  "make": "Remington (USA)",
+  "model": "Versa Max / V3 Gas Semi-Auto",
+  "caliber": "12 Gauge (3\" / 3.5\")",
+  "actionFamily": "ag42b",
+  "actionType": "Shotgun (ag42b)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 49.5,
+  "bareWeight_lb": 7.7,
+  "breechOD_in": 1.2,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.5,
+  "receiverLength_in": 8.55,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Remington Versa Max Soft-Touch Polymer (Synthetic Polymer); 6.9\" action screw spacing (Through-Bolt Stock Rod + Shims), Versaport Self-Regulating Gas Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.9,
+    "frontX_in": 0.7,
+    "rearX_in": -6.2,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod + Shims",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.32,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.66,
+    "type": "Versaport Self-Regulating Gas Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.164,
+    "magWellEndX_in": 0.4,
+    "magWellWidth_in": 1.05,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.55,
+    "bottomMetalType": "Two-Piece Overmolded Synthetic Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_VERSAMAX",
+  "oemStock": {
+    "name": "Remington Versa Max Soft-Touch Polymer",
+    "basePreset": "two_piece_lever",
+    "material": "Synthetic Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.66
+  },
+  "crossCompatibility": {
+    "footprintLabel": "REM VERSAMAX (6.9\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_VERSAMAX",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

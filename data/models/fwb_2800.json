@@ -1,0 +1,75 @@
+{
+  "id": "fwb_2800",
+  "category": "Airgun & Target",
+  "make": "Feinwerkbau (Germany)",
+  "model": "Model 2800 / 2700 Super Match",
+  "caliber": ".22 LR",
+  "actionFamily": "turn_bolt",
+  "actionType": "Airgun & Target (turn_bolt)",
+  "barrelLength_in": 26.8,
+  "overallLength_in": 44.0,
+  "bareWeight_lb": 12.6,
+  "breechOD_in": 0.98,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.92,
+  "receiverWidth_in": 1.2,
+  "receiverLength_in": 7.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM FWB Billet Aluminum Ergonomic Chassis (Anodized Aluminum); 5.25\" action screw spacing (M6x1.0), Rear-Locking Olympic Match Action.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.25,
+    "frontX_in": 0.6,
+    "rearX_in": -4.65,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.056,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.528,
+    "type": "Rear-Locking Olympic Match Action"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.34,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.84,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.9,
+    "bottomMetalType": "Single-Shot Match Ramp"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "FWB_2800",
+  "oemStock": {
+    "name": "FWB Billet Aluminum Ergonomic Chassis",
+    "basePreset": "modern_chassis",
+    "material": "Anodized Aluminum",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "FWB 2800 (5.25\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:FWB_2800",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

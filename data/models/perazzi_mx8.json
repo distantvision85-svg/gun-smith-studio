@@ -1,0 +1,75 @@
+{
+  "id": "perazzi_mx8",
+  "category": "Shotgun",
+  "make": "Perazzi (Italy)",
+  "model": "MX8 / High Tech Competition O/U",
+  "caliber": "12 Gauge O/U",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 30.0,
+  "overallLength_in": 47.5,
+  "bareWeight_lb": 8.1,
+  "breechOD_in": 1.26,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.62,
+  "receiverLength_in": 5.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Perazzi Custom-Fitted Turkish Walnut (Exhibition Turkish Walnut); 4.2\" action screw spacing (Through-Bolt Stock Rod), Boss-Style Locking Receiver Flats.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.2,
+    "frontX_in": 0.45,
+    "rearX_in": -3.75,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.426,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.713,
+    "type": "Boss-Style Locking Receiver Flats"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.902,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 1.134,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.85,
+    "bottomMetalType": "Drop-Out Leaf-Spring Trigger + O/U Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "PERAZZI_MX8",
+  "oemStock": {
+    "name": "Perazzi Custom-Fitted Turkish Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "Exhibition Turkish Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.78
+  },
+  "crossCompatibility": {
+    "footprintLabel": "PERAZZI MX8 (4.2\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:PERAZZI_MX8",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

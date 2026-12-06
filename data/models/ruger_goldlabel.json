@@ -1,0 +1,75 @@
+{
+  "id": "ruger_goldlabel",
+  "category": "Shotgun",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Gold Label Side-by-Side",
+  "caliber": "12 Gauge SxS",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 47.5,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 1.5,
+  "midBarrelOD_in": 1.446,
+  "muzzleOD_in": 1.28,
+  "receiverWidth_in": 1.66,
+  "receiverLength_in": 4.7,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "OEM Ruger Gold Label Straight-Grip AAA Walnut (AAA Circassian Walnut); inherits Ruger Red Label O/U Shotgun.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.15,
+    "frontX_in": 0.45,
+    "rearX_in": -3.7,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.373,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.686,
+    "type": "Investment-Cast Stainless O/U Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.874,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 1.092,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.8,
+    "bottomMetalType": "Two-Piece American Walnut O/U"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_REDLABEL",
+  "oemStock": {
+    "name": "Ruger Gold Label Straight-Grip AAA Walnut",
+    "basePreset": "english_straight",
+    "material": "AAA Circassian Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.82
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger Red Label O/U Shotgun",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_REDLABEL",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

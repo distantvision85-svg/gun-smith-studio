@@ -1,0 +1,76 @@
+{
+  "id": "cz457_mtr",
+  "category": "Military Bolt & Rimfire",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 457 American / MTR",
+  "caliber": ".22 LR / .17 HMR",
+  "actionFamily": "turn_bolt",
+  "actionType": "60\u00b0 Twin-Extractor Rimfire Bolt",
+  "barrelLength_in": 20.5,
+  "overallLength_in": 38.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Precision match rimfire with flat-bottomed action, 11mm dovetail, and interchangeable barrel system.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/CZ_457",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 6.1,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.72,
+  "receiverWidth_in": 1.12,
+  "receiverLength_in": 6.2,
+  "actionScrews": {
+    "centerToCenter_in": 5.5,
+    "frontX_in": 0.55,
+    "rearX_in": -4.95,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5x0.8",
+    "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+    "cz455_centerToCenter_in": 6.125
+  },
+  "recoilLug": {
+    "width_in": 0.85,
+    "thickness_in": 0.2,
+    "depthBelowReceiver_in": 0.38,
+    "type": "Integral Action Tenon"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.1,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.68,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.1,
+    "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.025,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.28
+  },
+  "oemStock": {
+    "name": "CZ CZ 457 American / MTR OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 10.66,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "CZ_457",
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:parametric_baseline",
+    "footprint:CZ_457",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

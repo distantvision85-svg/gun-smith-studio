@@ -1,0 +1,107 @@
+{
+  "id": "beretta_686",
+  "category": "Shotgun",
+  "make": "Beretta (Italy)",
+  "model": "686 Silver Pigeon I",
+  "caliber": "12 Gauge / 20 Gauge",
+  "actionFamily": "lever",
+  "actionType": "Over/Under Boxlock Break-Action",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 45.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "Twin-barrel over/under sporting shotgun with trapezoidal locking shoulders and schnabel forend.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Beretta_686",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 7.3,
+  "breechOD_in": 1.35,
+  "midBarrelOD_in": 1.1,
+  "muzzleOD_in": 1.05,
+  "receiverWidth_in": 1.54,
+  "receiverLength_in": 4.8,
+  "actionScrews": {
+    "centerToCenter_in": 3.936,
+    "frontX_in": 0.528,
+    "rearX_in": -3.408,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.324,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.678,
+    "type": "Low-Profile Boxlock O/U Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.755,
+    "magWellEndX_in": 0.228,
+    "magWellWidth_in": 1.047,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.586,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Beretta 686 Silver Pigeon I OEM Factory Stock",
+    "basePreset": "monte_carlo",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 12.2,
+    "forendWidth_in": 1.7
+  },
+  "crossCompatibility": {
+    "footprintLabel": "686 Silver Pigeon I Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 5 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "BERETTA_686",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Low-Profile Boxlock O/U Receiver",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Monoblock Over/Under Barrel Set",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "Conical Locking Pins & Top Lever",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#4",
+      "name": "Forend Iron & Latch Assembly",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Through-Bolt Stock Drawbolt",
+      "material": "blued_steel",
+      "qty": 1
+    }
+  ],
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:BERETTA_686",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

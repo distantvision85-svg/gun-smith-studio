@@ -1,0 +1,133 @@
+{
+  "id": "tikka_t3x",
+  "category": "Modern Centerfire Bolt",
+  "make": "Tikka / Sako (Finland)",
+  "model": "T3x Lite",
+  "caliber": ".308 Win / 6.5 Creedmoor",
+  "actionFamily": "turn_bolt",
+  "actionType": "70\u00b0 Two-Lug Turn-Bolt",
+  "barrelLength_in": 22.4,
+  "overallLength_in": 42.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_sporter",
+  "notes": "Uniform single-length receiver with modular polymer grip and interchangeable recoil lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tikka_T3",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 6.4,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.61,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 7.9,
+  "actionScrews": {
+    "centerToCenter_in": 7.0,
+    "frontX_in": 0.9,
+    "rearX_in": -6.1,
+    "pillarOD_in": 0.394,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet & Lumley Arms Bedding Spec",
+    "frontPillarLen_in": 0.854,
+    "rearPillarLen_in": 1.3
+  },
+  "recoilLug": {
+    "width_in": 0.98,
+    "thickness_in": 0.236,
+    "depthBelowReceiver_in": 0.45,
+    "type": "Mortised Stock Steel Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.15,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.92,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.4,
+    "bottomMetalType": "Tikka Polymer/Aluminum DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.045,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Flat-Bottom T3x Receiver (Closed Top Port)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Mortised Steel Recoil Lug (Stock-Mounted)",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "Cold-Hammer-Forged Barrel (M25.4x1.588)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "70-Degree Two-Lug Bolt & Metallic Shroud",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Single-Stage Adjustable Trigger Module",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#6",
+      "name": "Bottom Metal / Trigger Guard (6.890\" C2C)",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#7",
+      "name": "Single-Stack Detachable Box Magazine",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#8",
+      "name": "Front & Rear Action Screws (M6x1.0)",
+      "material": "blued_steel",
+      "qty": 2
+    }
+  ],
+  "oemStock": {
+    "name": "Tikka T3x Lite Modular Synthetic",
+    "basePreset": "adj_comb_sporter",
+    "material": "Fiberglass-Reinforced Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.38,
+    "dropHeel_in": 0.85,
+    "forendLength_in": 11.8,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Tikka T3 / T3x / T1x Footprint (6.890\" C2C)",
+    "minorModNotes": [
+      "sako85 (similar Finnish geometry; different lug & bottom metal)"
+    ],
+    "summary": "Drop-in stock footprint shared with 15 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "TIKKA_T3X",
+  "contoursRef": [
+    "tikka_t3x:#2"
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "contours:traced",
+    "fidelity:verified_bom_and_specs",
+    "footprint:TIKKA_T3X",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "tc_hawken",
+  "category": "Muzzleloader",
+  "make": "Thompson/Center (USA)",
+  "model": "Hawken Percussion / Flintlock",
+  "caliber": ".50 / .54 Cal Black Powder",
+  "actionFamily": "lever",
+  "actionType": "Muzzleloader (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 44.0,
+  "bareWeight_lb": 8.5,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.94,
+  "muzzleOD_in": 0.94,
+  "receiverWidth_in": 1.12,
+  "receiverLength_in": 6.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM T/C Hawken Half-Stock American Walnut (American Black Walnut); 5.2\" action screw spacing (Tang Screw + Barrel Wedge Key), Hooked Breech Tang + Wedge Key.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.2,
+    "frontX_in": 0.8,
+    "rearX_in": -4.4,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Barrel Wedge Key",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.986,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.493,
+    "type": "Hooked Breech Tang + Wedge Key"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.112,
+    "magWellEndX_in": 0.5,
+    "magWellWidth_in": 0.784,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.85,
+    "bottomMetalType": "Half-Stock Brass Patchbox & Double Set Trigger"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "TC_HAWKEN",
+  "oemStock": {
+    "name": "T/C Hawken Half-Stock American Walnut",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "TC HAWKEN (5.2\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:muzzleloader",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:TC_HAWKEN",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

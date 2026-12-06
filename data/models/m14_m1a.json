@@ -1,0 +1,75 @@
+{
+  "id": "m14_m1a",
+  "category": "Semi-Auto & MSR",
+  "make": "Springfield Armory (USA)",
+  "model": "M14 / M1A Standard",
+  "caliber": "7.62x51mm NATO / .308 Win",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 44.3,
+  "bareWeight_lb": 8.8,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.66,
+  "receiverWidth_in": 1.56,
+  "receiverLength_in": 8.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM M14 / M1A Walnut or Fiberglass Stock (American Walnut / Fiberglass); 6.8\" action screw spacing (Trigger-Guard Lockup (No Screws)), Receiver Heel + Front Ferrule Liner.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.8,
+    "frontX_in": 0.75,
+    "rearX_in": -6.05,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Trigger-Guard Lockup (No Screws)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.373,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.686,
+    "type": "Receiver Heel + Front Ferrule Liner"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.058,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 1.092,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.45,
+    "bottomMetalType": "20-Rd Detachable Box + Trigger Group"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "M14_M1A",
+  "oemStock": {
+    "name": "M14 / M1A Walnut or Fiberglass Stock",
+    "basePreset": "military_m95",
+    "material": "American Walnut / Fiberglass",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.72
+  },
+  "crossCompatibility": {
+    "footprintLabel": "M14 M1A (6.8\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:M14_M1A",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

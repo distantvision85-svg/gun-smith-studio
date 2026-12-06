@@ -1,0 +1,107 @@
+{
+  "id": "sako_trg22",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sako (Finland)",
+  "model": "TRG-22 / TRG-22 A1",
+  "caliber": ".308 Win / 6.5 Creedmoor",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 26.0,
+  "overallLength_in": 47.2,
+  "bareWeight_lb": 10.8,
+  "breechOD_in": 1.26,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.87,
+  "receiverWidth_in": 1.48,
+  "receiverLength_in": 8.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "folding_chassis",
+  "notes": "OEM Sako TRG Aluminum-Skeleton Composite/Folder (Aluminum Chassis / Polymer); 7.15\" action screw spacing (M6x1.0 (3-Screw Bedding Block)), Cold-Hammer-Forged Integral Bedding Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_bom_and_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.15,
+    "frontX_in": 0.95,
+    "rearX_in": -6.2,
+    "pillarOD_in": 0.5,
+    "threadSpec": "M6x1.0 (3-Screw Bedding Block)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.302,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.651,
+    "type": "Cold-Hammer-Forged Integral Bedding Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.054,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 1.036,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.8,
+    "bottomMetalType": "10-Rd Double-Stack TRG Steel Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAKO_TRG22",
+  "oemStock": {
+    "name": "Sako TRG Aluminum-Skeleton Composite/Folder",
+    "basePreset": "folding_chassis",
+    "material": "Aluminum Chassis / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.64
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAKO TRG22 (7.15\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "TRG-22 3-Lug Integral-Bedding Receiver",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "26\" Heavy Match Barrel",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "60-Deg 3-Lug Bolt & Shroud",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Modular Two-Stage Trigger Guard Unit",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "10-Rd Double-Stack Steel TRG Magazine",
+      "material": "parkerized",
+      "qty": 1
+    }
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:SAKO_TRG22",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

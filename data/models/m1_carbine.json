@@ -1,0 +1,75 @@
+{
+  "id": "m1_carbine",
+  "category": "Semi-Auto & MSR",
+  "make": "Inland / Winchester (USA)",
+  "model": "M1 Carbine",
+  "caliber": ".30 Carbine",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 18.0,
+  "overallLength_in": 35.6,
+  "bareWeight_lb": 5.2,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.64,
+  "muzzleOD_in": 0.56,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 7.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM M1 Carbine Low/High-Wood Walnut (American Walnut); 5.85\" action screw spacing (Recoil Plate Screw + Barrel Band), Rear Recoil Plate & Tang Screw.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.85,
+    "frontX_in": 0.6,
+    "rearX_in": -5.25,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Recoil Plate Screw + Barrel Band",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.091,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.546,
+    "type": "Rear Recoil Plate & Tang Screw"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.676,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.868,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.5,
+    "bottomMetalType": "15/30-Rd Detachable Box Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "M1_CARBINE",
+  "oemStock": {
+    "name": "M1 Carbine Low/High-Wood Walnut",
+    "basePreset": "military_m95",
+    "material": "American Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.36,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "M1 CARBINE (5.85\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:M1_CARBINE",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "mannlicher_m88",
+  "category": "Straight-Pull",
+  "make": "OEWG Steyr (Austria)",
+  "model": "Mannlicher M1888/90",
+  "caliber": "8x50mmR Mannlicher",
+  "actionFamily": "straight_pull",
+  "actionType": "Straight-Pull (straight_pull)",
+  "barrelLength_in": 30.1,
+  "overallLength_in": 50.4,
+  "bareWeight_lb": 9.7,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.4,
+  "receiverLength_in": 8.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Austrian M1888/90 Walnut Full Stock (European Walnut); 7.45\" action screw spacing (M6x1.0 (Steyr)), Wedge-Locking Straight-Pull Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.45,
+    "frontX_in": 0.95,
+    "rearX_in": -6.5,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Steyr)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.232,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.616,
+    "type": "Wedge-Locking Straight-Pull Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.222,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.98,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.1,
+    "bottomMetalType": "5-Rd Open-Bottom En-Bloc Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MANNLICHER_M88",
+  "oemStock": {
+    "name": "Austrian M1888/90 Walnut Full Stock",
+    "basePreset": "military_m95",
+    "material": "European Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.56
+  },
+  "crossCompatibility": {
+    "footprintLabel": "MANNLICHER M88 (7.45\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:straight_pull",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MANNLICHER_M88",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

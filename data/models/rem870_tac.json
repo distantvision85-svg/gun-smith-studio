@@ -1,0 +1,75 @@
+{
+  "id": "rem870_tac",
+  "category": "Shotgun",
+  "make": "Remington (USA)",
+  "model": "Model 870 Police / Tactical Magnum",
+  "caliber": "12 Gauge (3\")",
+  "actionFamily": "turn_bolt",
+  "actionType": "Shotgun (turn_bolt)",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 38.5,
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.2,
+  "midBarrelOD_in": 0.88,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.46,
+  "receiverLength_in": 7.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Remington 870 Police Walnut / Magpul SGA (Walnut / Polymer); 6.724\" action screw spacing (1/4-28 Through-Bolt), Milled Steel 870 Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 8.313,
+    "frontX_in": 0.902,
+    "rearX_in": -7.411,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 Through-Bolt",
+    "source": "Boyds CNC Inlet Spec (8 5/16\" Stock Bolt, 1.500\" Rec W)"
+  },
+  "recoilLug": {
+    "width_in": 1.238,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.634,
+    "type": "Milled Steel 870 Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.998,
+    "magWellEndX_in": 0.602,
+    "magWellWidth_in": 0.979,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.374,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_870",
+  "oemStock": {
+    "name": "Remington 870 Police Walnut / Magpul SGA",
+    "basePreset": "two_piece_lever",
+    "material": "Walnut / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.62
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 870 Pump Two-Piece",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 5 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_870",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

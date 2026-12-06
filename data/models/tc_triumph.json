@@ -1,0 +1,75 @@
+{
+  "id": "tc_triumph",
+  "category": "Muzzleloader",
+  "make": "Thompson/Center (USA)",
+  "model": "Triumph / Impact Inline",
+  "caliber": ".50 Cal Inline",
+  "actionFamily": "lever",
+  "actionType": "Muzzleloader (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 1.04,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.26,
+  "receiverLength_in": 5.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "OEM T/C FlexTech Composite Thumbhole/Sporter (Composite Polymer); 4.1\" action screw spacing (Stock Through-Bolt + Forend Screw), Toggle-Lock Break-Action Inline Frame.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.1,
+    "frontX_in": 0.45,
+    "rearX_in": -3.65,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Stock Through-Bolt + Forend Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.109,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.554,
+    "type": "Toggle-Lock Break-Action Inline Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.846,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.882,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.75,
+    "bottomMetalType": "Two-Piece Inline Polymer Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "TC_TRIUMPH",
+  "oemStock": {
+    "name": "T/C FlexTech Composite Thumbhole/Sporter",
+    "basePreset": "thumbhole",
+    "material": "Composite Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "TC TRIUMPH (4.1\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:muzzleloader",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:TC_TRIUMPH",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

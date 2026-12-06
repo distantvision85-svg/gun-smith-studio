@@ -1,0 +1,107 @@
+{
+  "id": "sav110",
+  "category": "Modern Centerfire Bolt",
+  "make": "Savage Arms (USA)",
+  "model": "Model 110",
+  "caliber": ".30-06 / .308 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Floating-Bolt-Head Turn-Bolt",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_sporter",
+  "notes": "Barrel-nut headspace system with AccuTrigger and AccuStock aluminum spine.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Savage_Model_110",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.3,
+  "breechOD_in": 1.2,
+  "midBarrelOD_in": 0.73,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.0,
+  "actionScrews": {
+    "centerToCenter_in": 5.062,
+    "frontX_in": 0.65,
+    "rearX_in": -4.412,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.34,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.6,
+    "type": "Sandwiched Barrel-Nut Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.95,
+    "magWellEndX_in": 0.4,
+    "magWellWidth_in": 0.95,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.4,
+    "bottomMetalType": "Centerfeed DBM / Blind Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.045,
+    "beddingSkim_in": 0.035,
+    "tangRelief_in": 0.03,
+    "sidewallMin_in": 0.28
+  },
+  "oemStock": {
+    "name": "Savage Arms Model 110 OEM Factory Stock",
+    "basePreset": "adj_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Savage 110 Long Action (5.062\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "SAVAGE_110_LA",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Savage 110 Cylindrical Receiver (1.350\" OD)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Barrel-Locking Nut & Sandwiched Recoil Lug",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#3",
+      "name": "Floating-Head Bolt & Cross-Pin Assembly",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "AccuTrigger Adjustable Assembly",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Centerfeed Magazine Box & Trigger Guard",
+      "material": "blued_steel",
+      "qty": 1
+    }
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:SAVAGE_110_LA",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

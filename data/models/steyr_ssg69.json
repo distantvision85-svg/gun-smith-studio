@@ -1,0 +1,75 @@
+{
+  "id": "steyr_ssg69",
+  "category": "Modern Centerfire Bolt",
+  "make": "Steyr-Mannlicher (Austria)",
+  "model": "SSG 69 PII / PI",
+  "caliber": ".308 Win / .243 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 25.6,
+  "overallLength_in": 44.9,
+  "bareWeight_lb": 8.8,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.76,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.35,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Steyr SSG 69 Cycolac Synthetic Stock (Cycolac ABS Polymer); 7.05\" action screw spacing (M6x1.0), Press-Fit Barrel + Rear-Locking Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.05,
+    "frontX_in": 0.88,
+    "rearX_in": -6.17,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Rear-Locking SBS/Model M Bedding"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.068,
+    "magWellEndX_in": 0.58,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.7,
+    "bottomMetalType": "5-Rd Rotary Makrolon Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "STEYR_MODEL_M",
+  "oemStock": {
+    "name": "Steyr SSG 69 Cycolac Synthetic Stock",
+    "basePreset": "adj_comb_sporter",
+    "material": "Cycolac ABS Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.31,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "STEYR MODEL M (7.05\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:STEYR_MODEL_M",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,20 @@
+# Gun-Smith Studio v70 Backend Dependencies
+# Core (always recommended)
+numpy>=1.26.0
+pillow>=10.0.0
+opencv-python>=4.9.0
+trimesh>=4.4.0
+
+# Precision B-Rep / NURBS CAD Kernel (enables STEP, IGES, DXF, exact boolean inletting)
+build123d>=0.8.0
+
+# Fast Watertight Mesh CSG (optional Python-side acceleration)
+manifold3d>=2.5.0
+
+# AI Foreground Segmentation (replaces GrabCut for wood & blued steel)
+rembg[cpu]>=2.0.59
+
+# Optional: SAM 2 & Depth Anything V2 (install with PyTorch if you have a GPU)
+# torch>=2.3.0
+# transformers>=4.44.0
+# git+https://github.com/facebookresearch/sam2.git

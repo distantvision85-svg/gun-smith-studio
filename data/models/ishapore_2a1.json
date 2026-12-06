@@ -1,0 +1,75 @@
+{
+  "id": "ishapore_2a1",
+  "category": "Military Bolt & Rimfire",
+  "make": "RFI Ishapore (India)",
+  "model": "Ishapore 2A1 (7.62 NATO SMLE)",
+  "caliber": "7.62x51mm NATO",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 25.2,
+  "overallLength_in": 44.7,
+  "bareWeight_lb": 9.1,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.936,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Ishapore Hardwood Two-Piece Stock (Indian Hardwood); inherits SMLE No. 1 Mk III* Proprietary Footprint.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.0,
+    "frontX_in": 0.825,
+    "rearX_in": -4.175,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-26 BSF (King Screw)",
+    "source": "Boyds CNC Inlet Spec (5\" Stock Bolt, 1.144\" Point A, 0.762\" Point B)"
+  },
+  "recoilLug": {
+    "width_in": 1.101,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Forend Draws + Butt Socket"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.742,
+    "magWellEndX_in": 0.525,
+    "magWellWidth_in": 0.87,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.8,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SMLE_NO1",
+  "oemStock": {
+    "name": "Ishapore Hardwood Two-Piece Stock",
+    "basePreset": "two_piece_lever",
+    "material": "Indian Hardwood",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.1,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SMLE No. 1 Mk III* Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SMLE_NO1",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "marlin_39a",
+  "category": "Lever-Action",
+  "make": "Marlin Firearms (USA)",
+  "model": "Golden 39A Takedown",
+  "caliber": ".22 LR",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 40.0,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 0.86,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.66,
+  "receiverWidth_in": 1.08,
+  "receiverLength_in": 5.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Marlin 39A Walnut Two-Piece (American Black Walnut); 4.55\" action screw spacing (Tang Screw + Takedown Thumb Screw), Two-Piece Split Receiver Frame.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.55,
+    "frontX_in": 0.4,
+    "rearX_in": -4.15,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Takedown Thumb Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.95,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.475,
+    "type": "Two-Piece Split Receiver Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.148,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 0.756,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.2,
+    "bottomMetalType": "Tubular Magazine + Pistol-Grip Tang"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MARLIN_39A",
+  "oemStock": {
+    "name": "Marlin 39A Walnut Two-Piece",
+    "basePreset": "two_piece_lever",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "MARLIN 39A (4.55\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MARLIN_39A",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

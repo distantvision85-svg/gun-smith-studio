@@ -1,0 +1,75 @@
+{
+  "id": "win1886",
+  "category": "Lever-Action",
+  "make": "Winchester (USA)",
+  "model": "Model 1886",
+  "caliber": ".45-70 Government",
+  "actionFamily": "lever",
+  "actionType": "Dual Vertical Locking-Block Lever",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.0,
+  "bareWeight_lb": 9.0,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "John Browning heavy-frame lever action with two-piece buttstock (upper/lower tang mortise) and barrel-mounted tubular magazine forend.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_1886",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.95,
+    "frontX_in": 0.45,
+    "rearX_in": -4.5,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 / Tang Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.24,
+    "thickness_in": 0.35,
+    "depthBelowReceiver_in": 0.6,
+    "type": "Flat Rear Receiver Face"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.4,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.88,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.8,
+    "bottomMetalType": "Two-Piece Tang & Heavy Lever Loop"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.025,
+    "beddingSkim_in": 0.02,
+    "tangRelief_in": 0.015,
+    "sidewallMin_in": 0.275
+  },
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.88,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 6.4,
+  "oemStock": {
+    "name": "Winchester Model 1886 OEM Factory Stock",
+    "basePreset": "two_piece_lever",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 12.2,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Model 1886 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "WIN1886",
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN1886",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

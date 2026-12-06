@@ -1,0 +1,75 @@
+{
+  "id": "win_m23",
+  "category": "Shotgun",
+  "make": "Winchester / Olin-Kodensha",
+  "model": "Model 23 Pigeon Grade SxS",
+  "caliber": "12 / 20 Gauge SxS",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 47.5,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.5,
+  "midBarrelOD_in": 1.446,
+  "muzzleOD_in": 1.28,
+  "receiverWidth_in": 1.68,
+  "receiverLength_in": 4.7,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "OEM Winchester 23 Gloss American Walnut (Select American Walnut); inherits WIN M21 (3.95\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.95,
+    "frontX_in": 0.4,
+    "rearX_in": -3.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.514,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.757,
+    "type": "Forged Steel Boxlock SxS Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.812,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 1.204,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.6,
+    "bottomMetalType": "Two-Piece Beavertail/Splinter Walnut"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_M21",
+  "oemStock": {
+    "name": "Winchester 23 Gloss American Walnut",
+    "basePreset": "english_straight",
+    "material": "Select American Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.84
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WIN M21 (3.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_M21",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

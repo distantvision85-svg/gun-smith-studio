@@ -1,0 +1,79 @@
+{
+  "id": "tikka_t1x",
+  "category": "Military Bolt & Rimfire",
+  "make": "Tikka / Sako (Finland)",
+  "model": "T1x MTR Rimfire",
+  "caliber": ".22 LR / .17 HMR",
+  "actionFamily": "rimfire",
+  "actionType": "45-Degree Rimfire Bolt (T3x Footprint)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 37.8,
+  "bareWeight_lb": 5.7,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "prs_crossover",
+  "notes": "Engineered to drop directly into full-size Tikka T3x centerfire stocks and chassis (6.890\" action-screw spacing) for precision rimfire trainers.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tikka_T3",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.0,
+    "frontX_in": 0.9,
+    "rearX_in": -6.1,
+    "pillarOD_in": 0.394,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet & Lumley Arms Bedding Spec",
+    "frontPillarLen_in": 0.854,
+    "rearPillarLen_in": 1.3
+  },
+  "recoilLug": {
+    "width_in": 0.98,
+    "thickness_in": 0.236,
+    "depthBelowReceiver_in": 0.45,
+    "type": "Mortised Stock Steel Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.15,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.92,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.4,
+    "bottomMetalType": "Tikka Polymer/Aluminum DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.73,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 8.05,
+  "oemStock": {
+    "name": "Tikka / Sako T1x MTR Rimfire OEM Factory Stock",
+    "basePreset": "prs_crossover",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Tikka T3 / T3x / T1x Footprint (6.890\" C2C)",
+    "minorModNotes": [
+      "sako85 (similar Finnish geometry; different lug & bottom metal)"
+    ],
+    "summary": "Drop-in stock footprint shared with 15 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "TIKKA_T3X",
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:TIKKA_T3X",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

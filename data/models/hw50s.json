@@ -1,0 +1,75 @@
+{
+  "id": "hw50s",
+  "category": "Airgun & Target",
+  "make": "Weihrauch (Germany)",
+  "model": "HW50S / HW35 Break-Barrel",
+  "caliber": ".177 / .22 Cal Pellet",
+  "actionFamily": "lever",
+  "actionType": "Airgun & Target (lever)",
+  "barrelLength_in": 15.5,
+  "overallLength_in": 40.5,
+  "bareWeight_lb": 6.8,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 1.12,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.12,
+  "receiverLength_in": 11.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Weihrauch HW50S Checkered Beech (European Beech); 7.6\" action screw spacing (M5 Forend + Rear Guard Screws), Break-Barrel Compression Cylinder.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.6,
+    "frontX_in": 1.5,
+    "rearX_in": -6.1,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5 Forend + Rear Guard Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.986,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.493,
+    "type": "Break-Barrel Compression Cylinder"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.756,
+    "magWellEndX_in": 1.2,
+    "magWellWidth_in": 0.784,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.25,
+    "bottomMetalType": "Cocking Linkage Slot + Rekord Trigger"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WEIHRAUCH_HW50",
+  "oemStock": {
+    "name": "Weihrauch HW50S Checkered Beech",
+    "basePreset": "classic_sporter",
+    "material": "European Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.06,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WEIHRAUCH HW50 (7.6\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WEIHRAUCH_HW50",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

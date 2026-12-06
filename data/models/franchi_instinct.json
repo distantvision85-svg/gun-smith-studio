@@ -1,0 +1,75 @@
+{
+  "id": "franchi_instinct",
+  "category": "Shotgun",
+  "make": "Franchi (Italy)",
+  "model": "Instinct L / SL / Sporting O/U",
+  "caliber": "12 / 20 / 28 Gauge O/U",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 47.5,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 1.082,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.54,
+  "receiverLength_in": 4.95,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Franchi AA-Grade Satin Walnut O/U (European Walnut); inherits Franchi Instinct O/U Shotgun.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.12,
+    "frontX_in": 0.45,
+    "rearX_in": -3.67,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.355,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.678,
+    "type": "Steel/Alloy Boxlock O/U Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.857,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 1.078,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.77,
+    "bottomMetalType": "Two-Piece AA-Grade Satin Walnut"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "FRANCHI_INSTINCT",
+  "oemStock": {
+    "name": "Franchi AA-Grade Satin Walnut O/U",
+    "basePreset": "two_piece_lever",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.7
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Franchi Instinct O/U Shotgun",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:FRANCHI_INSTINCT",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

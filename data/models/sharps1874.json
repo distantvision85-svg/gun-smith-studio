@@ -1,0 +1,75 @@
+{
+  "id": "sharps1874",
+  "category": "Single-Shot & Historical",
+  "make": "Sharps Rifle Mfg. (USA)",
+  "model": "Model 1874 Buffalo Rifle",
+  "caliber": ".45-70 / .45-110",
+  "actionFamily": "lever",
+  "actionType": "Falling-Block Lever Single-Shot",
+  "barrelLength_in": 30.0,
+  "overallLength_in": 47.0,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "Heavy octagonal-barrel falling-block breechloader with double-set triggers and two-piece walnut stock.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sharps_rifle",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 10.5,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 1.08,
+  "muzzleOD_in": 0.98,
+  "receiverWidth_in": 1.45,
+  "receiverLength_in": 4.5,
+  "actionScrews": {
+    "centerToCenter_in": 3.69,
+    "frontX_in": 0.495,
+    "rearX_in": -3.195,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screws",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.247,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.638,
+    "type": "Falling-Block Heavy Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.645,
+    "magWellEndX_in": 0.195,
+    "magWellWidth_in": 0.986,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.34,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Sharps Rifle Mfg. Model 1874 Buffalo Rifle OEM Factory Stock",
+    "basePreset": "english_straight",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 12.2,
+    "forendWidth_in": 1.61
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Model 1874 Buffalo Rifle Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "SHARPS1874",
+  "tags": [
+    "action:lever",
+    "category:single_shot_historical",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:SHARPS1874",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

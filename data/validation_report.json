@@ -1,0 +1,6583 @@
+{
+  "generated_at": "2026-12-02T17:23:23Z",
+  "total_models": 655,
+  "min_sidewall_in": 0.2,
+  "summary": {
+    "pass": 645,
+    "warn": 0,
+    "fail": 10
+  },
+  "results": [
+    {
+      "id": "aa_prosport",
+      "footprintId": "AA_TX200",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "aa_s510",
+      "footprintId": "AA_S510",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "aa_tx200",
+      "footprintId": "AA_TX200",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "abolt_hunter",
+      "footprintId": "BROWNING_ABOLT2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "abolt_micro",
+      "footprintId": "BROWNING_ABOLT2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "abolt_stalker",
+      "footprintId": "BROWNING_ABOLT2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ag42b",
+      "footprintId": "AG42_HAKIM",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ai_at",
+      "footprintId": "AI_AT",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "anschutz_1710",
+      "footprintId": "ANSCHUTZ_1710",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "anschutz_1761",
+      "footprintId": "ANSCHUTZ_1710",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "anschutz_1827f",
+      "footprintId": "ANSCHUTZ_54",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "anschutz_54",
+      "footprintId": "ANSCHUTZ_54",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "anschutz_64",
+      "footprintId": "ANSCHUTZ_64",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ar10_dpms",
+      "footprintId": "AR10_DPMS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ar15_milspec",
+      "footprintId": "AR15_MILSPEC",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "arc_archimedes",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "arc_cdg",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "arg_m1891",
+      "footprintId": "MAUSER_96_SR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "arg_m1909",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "arisaka_t30",
+      "footprintId": "ARISAKA_T38",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "arisaka_t38",
+      "footprintId": "ARISAKA_T38",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "arisaka_t44",
+      "footprintId": "ARISAKA_T38",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bar_shorttrac",
+      "footprintId": "BROWNING_BAR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bar_zenith",
+      "footprintId": "BROWNING_BAR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "barrett_m82",
+      "footprintId": "BARRETT_M82",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bat_bumblebee",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bat_igniter",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bat_m_action",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bat_vr",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beaumont_m71",
+      "footprintId": "BEAUMONT_M71",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "belgian_m1889",
+      "footprintId": "BELGIAN_M1889",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_828u",
+      "footprintId": "BENELLI_828U",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_cordoba",
+      "footprintId": "BENELLI_M2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_ethos",
+      "footprintId": "BENELLI_M2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_m2",
+      "footprintId": "BENELLI_M2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_m4",
+      "footprintId": "BENELLI_M4",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_monte",
+      "footprintId": "BENELLI_M2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_nova",
+      "footprintId": "BENELLI_NOVA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_r1",
+      "footprintId": "BENELLI_R1",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_sbe3",
+      "footprintId": "BENELLI_SBE3",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_supersport",
+      "footprintId": "BENELLI_M2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_ultralight",
+      "footprintId": "BENELLI_M2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benelli_vinci",
+      "footprintId": "BENELLI_VINCI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "benjamin_marauder",
+      "footprintId": "BENJAMIN_MARAUDER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_1301",
+      "footprintId": "BERETTA_A400",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_682",
+      "footprintId": "BERETTA_686",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_686",
+      "footprintId": "BERETTA_686",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_687",
+      "footprintId": "BERETTA_686",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_690",
+      "footprintId": "BERETTA_686",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_692",
+      "footprintId": "BERETTA_686",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_694",
+      "footprintId": "BERETTA_686",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_a300",
+      "footprintId": "BERETTA_A300",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_a390",
+      "footprintId": "BERETTA_A391",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_a391",
+      "footprintId": "BERETTA_A391",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_a400",
+      "footprintId": "BERETTA_A400",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_brx1",
+      "footprintId": "BERETTA_BRX1",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_cx4",
+      "footprintId": "BERETTA_CX4",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_dt11",
+      "footprintId": "BERETTA_DT11",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_hawk",
+      "footprintId": "BERETTA_486",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "beretta_so5",
+      "footprintId": "BERETTA_DT11",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_approach",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_b14",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_b14r",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_bmr",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_comp",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_hunter",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_ridge",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bergara_timber",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "berthier_0715",
+      "footprintId": "BERTHIER_M16",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "berthier_m16",
+      "footprintId": "BERTHIER_M16",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "blaser_k95",
+      "footprintId": "BLASER_K95",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "blaser_r8",
+      "footprintId": "BLASER_R8",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "blaser_r8_succ",
+      "footprintId": "BLASER_R8",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "blaser_r8_ult",
+      "footprintId": "BLASER_R8",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "blaser_r93",
+      "footprintId": "BLASER_R93",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bleiker_challenger",
+      "footprintId": "BLEIKER_CHALLENGER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "brazil_m1908",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "brno_zg47",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_1885_hw",
+      "footprintId": "WIN_1885",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_1885_lw",
+      "footprintId": "WIN_1885",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_a5",
+      "footprintId": "BROWNING_A5",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_a5_s16",
+      "footprintId": "BROWNING_A5_NEW",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_ab3",
+      "footprintId": "BROWNING_AB3",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_ab3_comp",
+      "footprintId": "BROWNING_AB3",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_abolt2",
+      "footprintId": "BROWNING_ABOLT2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_auto5_new",
+      "footprintId": "BROWNING_A5_NEW",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_b525",
+      "footprintId": "BROWNING_CITORI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_b725_trap",
+      "footprintId": "BROWNING_CITORI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_bar",
+      "footprintId": "BROWNING_BAR",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_bar2",
+      "footprintId": "BROWNING_BAR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_bl22",
+      "footprintId": "BROWNING_BL22",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_blr",
+      "footprintId": "BROWNING_BLR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_blr_td",
+      "footprintId": "BROWNING_BLR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_bps",
+      "footprintId": "BROWNING_BPS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_citori",
+      "footprintId": "BROWNING_CITORI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_cynergy",
+      "footprintId": "BROWNING_CYNERGY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_gold",
+      "footprintId": "BROWNING_SILVER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_maral",
+      "footprintId": "BROWNING_BAR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_maxus2",
+      "footprintId": "BROWNING_MAXUS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_maxus_ww",
+      "footprintId": "BROWNING_MAXUS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_sa22",
+      "footprintId": "BROWNING_SA22",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_silver",
+      "footprintId": "BROWNING_SILVER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_superposed",
+      "footprintId": "BROWNING_SUPERPOSED",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_sweet16",
+      "footprintId": "BROWNING_A5",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_tbolt",
+      "footprintId": "BROWNING_TBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_xbolt",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_xbolt_max",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "browning_xbolt_pro",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "bsa_monarch",
+      "footprintId": "BSA_MONARCH",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cadex_cdx30",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "carcano91",
+      "footprintId": "CARCANO91",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "carcano_m38",
+      "footprintId": "CARCANO91",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "carcano_m9141",
+      "footprintId": "CARCANO91",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "carcano_m91ts",
+      "footprintId": "CARCANO91",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cg_summit",
+      "footprintId": "CG_SUMMIT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "chiappa_1892",
+      "footprintId": "WIN_1892",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "chiappa_badger",
+      "footprintId": "CHIAPPA_BADGER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "chiappa_m19",
+      "footprintId": "M1_CARBINE",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "chile_m1895",
+      "footprintId": "MAUSER_96_SR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "chile_m1912",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "christensen_fft",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "christensen_mesa",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "christensen_mpr",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "citori_cx",
+      "footprintId": "BROWNING_CITORI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "citori_feather",
+      "footprintId": "BROWNING_CITORI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "citori_wl",
+      "footprintId": "BROWNING_CITORI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "col_m1950",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "colt_1911",
+      "footprintId": "COLT_1911",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "colt_1911:#frame_rail: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "colt_saa",
+      "footprintId": "COLT_SAA",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "colt_saa:#frame_rail: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "cooper_57m",
+      "footprintId": "ANSCHUTZ_1710",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cooper_m52",
+      "footprintId": "COOPER_M52",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "curtis_valor",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "curtis_vector",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cva_accura_mrx",
+      "footprintId": "CVA_SCOUT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cva_optima",
+      "footprintId": "CVA_SCOUT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cva_scout_v2",
+      "footprintId": "CVA_SCOUT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457_atone",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457_jaguar",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457_lrp",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457_mtr",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457_provarm",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457_royal",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz457_scout",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz527",
+      "footprintId": "CZ_527",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz527_fs",
+      "footprintId": "CZ_527",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz527_varmint",
+      "footprintId": "CZ_527",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz557",
+      "footprintId": "CZ_557",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz557_range",
+      "footprintId": "CZ_557",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz600_ergo",
+      "footprintId": "CZ_557",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz600_lux",
+      "footprintId": "CZ_557",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz600_range",
+      "footprintId": "CZ_557",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz600_trail",
+      "footprintId": "CZ_557",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz_452",
+      "footprintId": "CZ_452",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz_455",
+      "footprintId": "CZ_457",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz_550_amer",
+      "footprintId": "CZ_550_STD",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz_550_mag",
+      "footprintId": "CZ_550_MAG",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz_600_alpha",
+      "footprintId": "CZ_557",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz_drake",
+      "footprintId": "CZ_HUGLU_OU",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "cz_scorpion",
+      "footprintId": "CZ_SCORPION",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "czech_vz24",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "daystate_huntsman",
+      "footprintId": "DAYSTATE_HUNTSMAN",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "defiance_anti_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "defiance_antix",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "defiance_dev_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "defiance_dev_sa",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "defiance_tenacity",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "desert_tech_srs",
+      "footprintId": "DESERT_TECH_SRS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "diana_54",
+      "footprintId": "DIANA_54",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "dutch_m1895",
+      "footprintId": "DUTCH_M1895",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "enfield_no1_mk3",
+      "footprintId": "SMLE_NO1",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "enfield_no4",
+      "footprintId": "ENFIELD_NO4",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "enfield_no5",
+      "footprintId": "ENFIELD_NO4",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "enfield_p14",
+      "footprintId": "ENFIELD_P14_M1917",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fabarm_elos",
+      "footprintId": "CG_SUMMIT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "falkor_lw7",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "falkor_seven",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "finnish_m2830",
+      "footprintId": "MOSIN_9130",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "finnish_m39",
+      "footprintId": "MOSIN_9130",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fn49",
+      "footprintId": "FN_49",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fn_fal",
+      "footprintId": "FN_FAL",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fox_model_b",
+      "footprintId": "STEVENS_311",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fox_sterling",
+      "footprintId": "FOX_STERLINGWORTH",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "franchi_affinity",
+      "footprintId": "FRANCHI_AFFINITY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "franchi_instinct",
+      "footprintId": "FRANCHI_INSTINCT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "franchi_intensity",
+      "footprintId": "FRANCHI_AFFINITY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "franchi_momentum",
+      "footprintId": "FRANCHI_MOMENTUM",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fwb_2800",
+      "footprintId": "FWB_2800",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fwb_800x",
+      "footprintId": "FWB_2800",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fx_crown",
+      "footprintId": "FX_CROWN",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "fx_impact",
+      "footprintId": "FX_IMPACT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "gewehr_43",
+      "footprintId": "FN_49",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "gewehr_88",
+      "footprintId": "GEWEHR_88",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "gewehr_98",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "glock17",
+      "footprintId": "GLOCK17",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "glock17:#frame_rail: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "hakim",
+      "footprintId": "AG42_HAKIM",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_ar7",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_aw_4570",
+      "footprintId": "HENRY_BIGBOY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_bigboy",
+      "footprintId": "HENRY_BIGBOY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_frontier",
+      "footprintId": "HENRY_H001",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_gb",
+      "footprintId": "HENRY_H001",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_h001",
+      "footprintId": "HENRY_H001",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_longranger",
+      "footprintId": "HENRY_LONGRANGER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_model_x",
+      "footprintId": "HENRY_BIGBOY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "henry_sg_3030",
+      "footprintId": "HENRY_BIGBOY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "heym_sr21",
+      "footprintId": "HEYM_SR30",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "heym_sr30",
+      "footprintId": "HEYM_SR30",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hk_g3",
+      "footprintId": "HK_G3",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "howa1500la",
+      "footprintId": "HOWA_1500_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "howa1500sa",
+      "footprintId": "HOWA_1500_SA",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "howa_mini",
+      "footprintId": "HOWA_MINI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hr_handirifle",
+      "footprintId": "HR_HANDI_TOPPER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hr_topper",
+      "footprintId": "HR_HANDI_TOPPER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hung_35m",
+      "footprintId": "HUNGARIAN_35M",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hung_43m",
+      "footprintId": "HUNGARIAN_35M",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "husqvarna_1640",
+      "footprintId": "HUSQVARNA_1640",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "husqvarna_1900",
+      "footprintId": "HUSQVARNA_1900",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hw100",
+      "footprintId": "WEIHRAUCH_HW100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hw50s",
+      "footprintId": "WEIHRAUCH_HW50",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hw77",
+      "footprintId": "WEIHRAUCH_HW97",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "hw97k",
+      "footprintId": "WEIHRAUCH_HW97",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "impact_737r",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "impact_787r",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "interarms_mkx",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ishapore_2a1",
+      "footprintId": "SMLE_NO1",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "israeli_k98k",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ithaca_37",
+      "footprintId": "ITHACA_37",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "k11",
+      "footprintId": "SWISS_1911",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "k31",
+      "footprintId": "SWISS_K31",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "k98k",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 1,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "kar98a",
+      "footprintId": "MAUSER_96_SR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "kelbly_atlas",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "kelbly_nanook",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "kelbly_prom",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "keltec_su16",
+      "footprintId": "KELTEC_SU16",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "kimber_82g",
+      "footprintId": "KIMBER_82G",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "kimber_84m",
+      "footprintId": "KIMBER_84M",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "knight_disc",
+      "footprintId": "KNIGHT_DISC",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "krag_1898",
+      "footprintId": "KRAG_1898",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "krag_1899",
+      "footprintId": "KRAG_1898",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "krieghoff_k80",
+      "footprintId": "KRIEGHOFF_K80",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "krieghoff_trumpf",
+      "footprintId": "KRIEGHOFF_DRILLING",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "lc_smith",
+      "footprintId": "LC_SMITH_SXS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "lebel_1886",
+      "footprintId": "LEBEL_1886",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "lee_metford",
+      "footprintId": "SMLE_NO1",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "lonepeak_fuz_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "lonepeak_fuzion",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "luger_p08",
+      "footprintId": "LUGER_P08",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "luger_p08:#frame_rail: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "lyman_gpr",
+      "footprintId": "LYMAN_GPR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "m14_m1a",
+      "footprintId": "M14_M1A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "m1903a3",
+      "footprintId": "SPRINGFIELD_1903",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "m1917",
+      "footprintId": "ENFIELD_P14_M1917",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "m1_carbine",
+      "footprintId": "M1_CARBINE",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "m1_garand",
+      "footprintId": "M1_GARAND",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "m95m",
+      "footprintId": "STEYR_M95",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 3,
+      "min_sidewall_in": 0.94,
+      "status": "fail",
+      "issues": [
+        "m95m:#507420: only 0 vertices (< 6)",
+        "m95m:#tang: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "mannlicher_m88",
+      "footprintId": "MANNLICHER_M88",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mannlicher_schon",
+      "footprintId": "MANNLICHER_SCHON",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin1895",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin336",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin60",
+      "footprintId": "MARLIN60",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_1894",
+      "footprintId": "MARLIN_1894",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_1894_sbl",
+      "footprintId": "MARLIN_1894",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_1895_dark",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_1895_trap",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_30as",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_336_classic",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_336_dark",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_39a",
+      "footprintId": "MARLIN_39A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_444",
+      "footprintId": "MARLIN_336",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_795",
+      "footprintId": "MARLIN_795",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_camp9",
+      "footprintId": "MARLIN_CAMP",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "marlin_xt22",
+      "footprintId": "MARLIN_XT22",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "martini_enf",
+      "footprintId": "MARTINI_HENRY",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "martini_henry",
+      "footprintId": "MARTINI_HENRY",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mas36",
+      "footprintId": "MAS_36",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mas_4956",
+      "footprintId": "MAS_49_56",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mauser_1893",
+      "footprintId": "MAUSER_96_SR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mauser_m03",
+      "footprintId": "MAUSER_M03",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mauser_m12",
+      "footprintId": "MAUSER_M12",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mauser_m18",
+      "footprintId": "MAUSER_M18_SAUER100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mauser_m25",
+      "footprintId": "MAUSER_M12",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mauser_m48",
+      "footprintId": "MAUSER_M48_INT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mauser_m96",
+      "footprintId": "MAUSER_96_SR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "merkel_96k",
+      "footprintId": "MERKEL_DRILLING",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "merkel_helix",
+      "footprintId": "MERKEL_HELIX",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "merkel_k5",
+      "footprintId": "MERKEL_K5",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mex_m1910",
+      "footprintId": "MAUSER_M48_INT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mosin9130",
+      "footprintId": "MOSIN_9130",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mosin_dragoon",
+      "footprintId": "MOSIN_9130",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mosin_m38",
+      "footprintId": "MOSIN_9130",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mosin_m44",
+      "footprintId": "MOSIN_9130",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mosin_m91_inf",
+      "footprintId": "MOSIN_9130",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg500",
+      "footprintId": "MOSSBERG_500",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg500_20ga",
+      "footprintId": "MOSSBERG_500_20GA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg_500_field",
+      "footprintId": "MOSSBERG_500",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg_535",
+      "footprintId": "MOSSBERG_500",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg_590a1",
+      "footprintId": "MOSSBERG_500",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg_835",
+      "footprintId": "MOSSBERG_835",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg_940",
+      "footprintId": "MOSSBERG_930_940",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg_patriot",
+      "footprintId": "MOSSBERG_PATRIOT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "mossberg_sr",
+      "footprintId": "CZ_HUGLU_OU",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "nor_k98k",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "norwegian_krag",
+      "footprintId": "KRAG_1898",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "nosler_m48",
+      "footprintId": "NOSLER_M48",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "parker_hale_1200",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "parker_sxs",
+      "footprintId": "PARKER_SXS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "pedersoli_1859",
+      "footprintId": "SHARPS1874",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "pedersoli_1874",
+      "footprintId": "SHARPS1874",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "pedersoli_bess",
+      "footprintId": "BROWN_BESS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "pedersoli_rb",
+      "footprintId": "REM_ROLLING_BLOCK",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "perazzi_mx8",
+      "footprintId": "PERAZZI_MX8",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "persian_m9829",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "polish_wz29",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem1100_comp",
+      "footprintId": "REM_1100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_adl_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_adl_sa",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_bdl_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_cdl_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_classic",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_magpul",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_mtn",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_police",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_sendero",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_sps_tac",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_sps_varmint",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_ti",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700_xcr",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem700sa",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem870",
+      "footprintId": "REM_870",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem870_20ga",
+      "footprintId": "REM_870_20GA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem870_marine",
+      "footprintId": "REM_870",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem870_supermag",
+      "footprintId": "REM_870",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem870_tac",
+      "footprintId": "REM_870",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem870_trap",
+      "footprintId": "REM_870",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_1100",
+      "footprintId": "REM_1100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_1187",
+      "footprintId": "REM_1100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_141",
+      "footprintId": "REM_141",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_510",
+      "footprintId": "REM_513T",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_511",
+      "footprintId": "REM_513T",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_512",
+      "footprintId": "REM_513T",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_513t",
+      "footprintId": "REM_513T",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_521t",
+      "footprintId": "REM_513T",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_541",
+      "footprintId": "REM_541",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_552",
+      "footprintId": "REM_552_572",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_572",
+      "footprintId": "REM_552_572",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_581",
+      "footprintId": "REM_541",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_591",
+      "footprintId": "REM_541",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_597",
+      "footprintId": "REM_597",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_600",
+      "footprintId": "REM_MODEL7",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_700ml",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_721",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_722",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_725",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_740",
+      "footprintId": "REM_7400",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_7400",
+      "footprintId": "REM_7400",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_742_carb",
+      "footprintId": "REM_7400",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_7600",
+      "footprintId": "REM_7600",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_760_carb",
+      "footprintId": "REM_7600",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_770",
+      "footprintId": "REM_770",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_783_la",
+      "footprintId": "REM_783_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_783_sa",
+      "footprintId": "REM_783_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_788_la",
+      "footprintId": "REM_788_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_788_sa",
+      "footprintId": "REM_788_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_798",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_878",
+      "footprintId": "REM_870",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_m30",
+      "footprintId": "ENFIELD_P14_M1917",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_model7",
+      "footprintId": "REM_MODEL7",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_model8",
+      "footprintId": "REM_MODEL8",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_nylon66",
+      "footprintId": "REM_NYLON66",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_v3",
+      "footprintId": "REM_V3",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rem_versamax",
+      "footprintId": "REM_VERSAMAX",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rizzini_br110",
+      "footprintId": "RIZZINI_BR110",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "romanian_m1893",
+      "footprintId": "DUTCH_M1895",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ross_m1905",
+      "footprintId": "ROSS_MK3",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ross_mk3",
+      "footprintId": "ROSS_MK3",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rossi_r92",
+      "footprintId": "WIN_1892",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "rossi_riobravo",
+      "footprintId": "HENRY_H001",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger1022",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 1,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "ruger1022:#2: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ruger_1022_comp",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_1022_compact",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_1022_mann",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_1022_sporter",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_1022_target",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_1022_td",
+      "footprintId": "RUGER_1022_TD",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_7717",
+      "footprintId": "RUGER_7722",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_7722",
+      "footprintId": "RUGER_7722",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_7744",
+      "footprintId": "RUGER_7722",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_9644",
+      "footprintId": "RUGER_1022",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_amer",
+      "footprintId": "RUGER_AMER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_amer_g2",
+      "footprintId": "RUGER_AMER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_amer_gowild",
+      "footprintId": "RUGER_AMER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_amer_hunter",
+      "footprintId": "RUGER_AMER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_amer_pred",
+      "footprintId": "RUGER_AMER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_amer_ranch",
+      "footprintId": "RUGER_AMER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_amer_rf",
+      "footprintId": "RUGER_AMER",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_goldlabel",
+      "footprintId": "RUGER_REDLABEL",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_gsr",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_hawkeye_alask",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_hawkeye_guide",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_hawkeye_lrt",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_hawkeye_pred",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_m77",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_m77_aw",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_m77_compact",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_m77_mk2",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_m77_ts",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_m77_vt",
+      "footprintId": "RUGER_M77",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_mini14",
+      "footprintId": "RUGER_MINI14",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_mini30",
+      "footprintId": "RUGER_MINI14",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_no1",
+      "footprintId": "RUGER_NO1",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_no3",
+      "footprintId": "RUGER_NO1",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_pcc",
+      "footprintId": "RUGER_PCC",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_redlabel",
+      "footprintId": "RUGER_REDLABEL",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_rpr_gen3",
+      "footprintId": "RUGER_RPR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_rpr_rf",
+      "footprintId": "RUGER_RPR_RF",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "ruger_sfa_r",
+      "footprintId": "AR15_MILSPEC",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako75",
+      "footprintId": "SAKO_75",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85_bavarian",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85_carbon",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85_finnlight",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85_grizzly",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85_kodiak",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85_lr",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako85_varmint",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako90_bavarian",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako90_peak",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako90_quest",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_90",
+      "footprintId": "SAKO_85",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_a7",
+      "footprintId": "SAKO_A7",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_l46",
+      "footprintId": "SAKO_L461",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_l461",
+      "footprintId": "SAKO_L461",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_l579",
+      "footprintId": "SAKO_L579",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_l61r",
+      "footprintId": "SAKO_L61R",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_quad",
+      "footprintId": "SAKO_QUAD",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_s20_hunter",
+      "footprintId": "SAKO_S20",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_s20_prec",
+      "footprintId": "SAKO_S20",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_trg22",
+      "footprintId": "SAKO_TRG22",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sako_trg42",
+      "footprintId": "SAKO_TRG42",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sauer_100",
+      "footprintId": "MAUSER_M18_SAUER100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sauer_101",
+      "footprintId": "SAUER_101",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sauer_202",
+      "footprintId": "SAUER_202",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sauer_404",
+      "footprintId": "SAUER_404",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sauer_505",
+      "footprintId": "SAUER_404",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_apex",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_bear",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_brush",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_classic",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_elite",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_highctry",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_lrh",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_magpul",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_prec",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_ridge",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_sa",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_scout",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_sf",
+      "footprintId": "SAVAGE_110_SF",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_storm",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_tac",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_timber",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav110_ultralite",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav112_mag",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav12_bvss",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav12_ftr",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav12_palma",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav16_ww",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav25_varminter",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav93_22wmr",
+      "footprintId": "SAVAGE_93",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav93r17",
+      "footprintId": "SAVAGE_93",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav_a17",
+      "footprintId": "SAVAGE_A17_A22",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav_a22",
+      "footprintId": "SAVAGE_A17_A22",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav_axis2_prec",
+      "footprintId": "SAVAGE_AXIS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav_b17",
+      "footprintId": "SAVAGE_B22",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sav_rascal",
+      "footprintId": "SAVAGE_MK2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_10ml2",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_110_la_sf",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_24",
+      "footprintId": "SAVAGE_24",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_99",
+      "footprintId": "SAVAGE_99",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_axis",
+      "footprintId": "SAVAGE_AXIS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_b22",
+      "footprintId": "SAVAGE_B22",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_impulse",
+      "footprintId": "SAVAGE_IMPULSE",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "savage_mk2",
+      "footprintId": "SAVAGE_MK2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "schultz_larsen",
+      "footprintId": "SCHULTZ_LARSEN",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "seekins_hit",
+      "footprintId": "SEEKINS_HAVAK",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "seekins_ph2",
+      "footprintId": "SEEKINS_HAVAK",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sharps1874",
+      "footprintId": "SHARPS1874",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sig_cross",
+      "footprintId": "SIG_CROSS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sig_p226",
+      "footprintId": "SIG_P226",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "sig_p226:#frame_rail: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "skb_505",
+      "footprintId": "SKB_505",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sks",
+      "footprintId": "SKS",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "smle_no1",
+      "footprintId": "SMLE_NO1",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stevens_200_la",
+      "footprintId": "SAVAGE_110_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stevens_200_sa",
+      "footprintId": "SAVAGE_110_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stevens_311",
+      "footprintId": "STEVENS_311",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stevens_320",
+      "footprintId": "STEVENS_320",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stevens_555",
+      "footprintId": "STEVENS_555",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_aug",
+      "footprintId": "STEYR_AUG",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_carbon",
+      "footprintId": "STEYR_SBS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_challenge",
+      "footprintId": "STEYR_CHALLENGE",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_luxus",
+      "footprintId": "STEYR_MODEL_M",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_m90",
+      "footprintId": "MANNLICHER_M88",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_m95_carb",
+      "footprintId": "STEYR_M95",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_m95_orig",
+      "footprintId": "STEYR_M95",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_monobloc",
+      "footprintId": "STEYR_SBS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_sbs",
+      "footprintId": "STEYR_SBS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_scout",
+      "footprintId": "STEYR_SCOUT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_sm12",
+      "footprintId": "STEYR_SBS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_ssg08",
+      "footprintId": "STEYR_SSG08",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_ssg69",
+      "footprintId": "STEYR_MODEL_M",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "steyr_zephyr2",
+      "footprintId": "STEYR_ZEPHYR2",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stiller_predator",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stiller_tac30",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stoeger_coach",
+      "footprintId": "STEVENS_311",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stoeger_condor",
+      "footprintId": "STOEGER_CONDOR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "stoeger_m3000",
+      "footprintId": "STOEGER_M3000",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "surgeon_1086",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "surgeon_591",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "svt40",
+      "footprintId": "SVT_40",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "sw_m29",
+      "footprintId": "SW_M29",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "sw_m29:#frame_rail: only 5 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "swiss_g11",
+      "footprintId": "SWISS_1911",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "swiss_k31_sniper",
+      "footprintId": "SWISS_K31",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "swiss_m1889",
+      "footprintId": "SWISS_1911",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "swiss_vetterli",
+      "footprintId": "SWISS_VETTERLI",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tc_compass",
+      "footprintId": "TC_COMPASS",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tc_encore",
+      "footprintId": "TC_ENCORE",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tc_hawken",
+      "footprintId": "TC_HAWKEN",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tc_triumph",
+      "footprintId": "TC_TRIUMPH",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tc_venture",
+      "footprintId": "TC_VENTURE",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "terminus_apollo",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "terminus_kratos",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "terminus_zeus",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_arctic",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_battue",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_compact",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_ctr",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_forest",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_lite_ss",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_m55",
+      "footprintId": "TIKKA_M55_M65",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_m595",
+      "footprintId": "TIKKA_M55_M65",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_m695",
+      "footprintId": "TIKKA_M55_M65",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_roughtech",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_t1x",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_t3_gen1",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_t3x",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 1,
+      "min_sidewall_in": null,
+      "status": "fail",
+      "issues": [
+        "tikka_t3x:#2: only 4 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "tikka_t3x_ace",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_taca1",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_upr",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_varm_ss",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_varmint",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "tikka_veil",
+      "footprintId": "TIKKA_T3X",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "trad_penn",
+      "footprintId": "TRAD_PENN",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "trad_pursuit",
+      "footprintId": "CVA_SCOUT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "trapdoor_1873",
+      "footprintId": "TRAPDOOR_1873",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "trapdoor_1884",
+      "footprintId": "TRAPDOOR_1873",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "turkish_m38",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "type99",
+      "footprintId": "TYPE99",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "type_i_italy",
+      "footprintId": "CARCANO91",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "uberti_1860",
+      "footprintId": "WIN_1873",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "uberti_1873_carb",
+      "footprintId": "COLT_SAA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "us_m1903_mk1",
+      "footprintId": "SPRINGFIELD_1903",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "us_m1903a4",
+      "footprintId": "SPRINGFIELD_1903",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "vetterli_1870",
+      "footprintId": "VETTERLI_1870",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "vl63",
+      "footprintId": "SAKO_VL63",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 5,
+      "min_sidewall_in": 0.48,
+      "status": "fail",
+      "issues": [
+        "vl63:#171: only 0 vertices (< 6)"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "voere_2165",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "vudoo_v22",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "walther_kk500",
+      "footprintId": "WALTHER_KK500",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "walther_lg500",
+      "footprintId": "WALTHER_LG500",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "wby_accumark",
+      "footprintId": "WEATHERBY_MKV",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "wby_element",
+      "footprintId": "STOEGER_M3000",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "wby_mk22",
+      "footprintId": "ANSCHUTZ_64",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "wby_orion",
+      "footprintId": "WEATHERBY_ORION",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "wby_sa08",
+      "footprintId": "STOEGER_M3000",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "weatherby_mkv",
+      "footprintId": "WEATHERBY_MKV",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "weatherby_vg_la",
+      "footprintId": "HOWA_1500_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "weatherby_vg_sa",
+      "footprintId": "HOWA_1500_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win1873",
+      "footprintId": "WIN_1873",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win1886",
+      "footprintId": "WIN1886",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win1894",
+      "footprintId": "WIN_94",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_bom_and_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_alaskan",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_coyote",
+      "footprintId": "WIN70_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_ew",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_laredo",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_sa",
+      "footprintId": "WIN70_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_safari",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_shadow",
+      "footprintId": "WIN70_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_sporter",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win70_stealth",
+      "footprintId": "WIN70_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win94",
+      "footprintId": "WIN_94",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win94_bigbore",
+      "footprintId": "WIN_94",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win94_legacy",
+      "footprintId": "WIN_94",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win94_trapper",
+      "footprintId": "WIN_94",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_100",
+      "footprintId": "WIN_100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_101",
+      "footprintId": "WIN_101",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1200",
+      "footprintId": "WIN_1200_1300",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1300",
+      "footprintId": "WIN_1200_1300",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1400",
+      "footprintId": "WIN_1200_1300",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1866",
+      "footprintId": "WIN_1873",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1876",
+      "footprintId": "WIN_1876",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1890",
+      "footprintId": "WIN_M62A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1892",
+      "footprintId": "WIN_1892",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1895",
+      "footprintId": "WIN_1895",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1897_riot",
+      "footprintId": "WIN_97",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_1907",
+      "footprintId": "WIN_100",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_670",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_69a",
+      "footprintId": "WIN_69A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_88",
+      "footprintId": "WIN_88",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m06",
+      "footprintId": "WIN_M62A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m190",
+      "footprintId": "WIN_63",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m21",
+      "footprintId": "WIN_M21",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m23",
+      "footprintId": "WIN_M21",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m42",
+      "footprintId": "WIN_MODEL12",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m52",
+      "footprintId": "WIN_M52",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m53",
+      "footprintId": "WIN_1892",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m54",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m55",
+      "footprintId": "WIN_94",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m61",
+      "footprintId": "WIN_M61",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m62a",
+      "footprintId": "WIN_M62A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m63",
+      "footprintId": "WIN_63",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m64",
+      "footprintId": "WIN_94",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m65",
+      "footprintId": "WIN_1892",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m67",
+      "footprintId": "WIN_69A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m70",
+      "footprintId": "WIN70_LA",
+      "fidelity_status": "verified_traced",
+      "checked_parts": 2,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m71",
+      "footprintId": "WIN_71",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m72",
+      "footprintId": "WIN_69A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m74",
+      "footprintId": "WIN_63",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m75",
+      "footprintId": "WIN_69A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m77",
+      "footprintId": "WIN_69A",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_m97",
+      "footprintId": "WIN_97",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_model12",
+      "footprintId": "WIN_MODEL12",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_model37",
+      "footprintId": "WIN_MODEL37",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_sx2",
+      "footprintId": "WIN_SX2_SX4",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_sx3",
+      "footprintId": "WIN_SX2_SX4",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_sx4",
+      "footprintId": "WIN_SX2_SX4",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_sxp",
+      "footprintId": "WIN_SXP",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_wildcat",
+      "footprintId": "WIN_WILDCAT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_xpr",
+      "footprintId": "WIN_XPR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "win_xpr_hunter",
+      "footprintId": "WIN_XPR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "xbolt_hc_speed",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "xbolt_medallion",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "xbolt_micro",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "xbolt_stalker",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "xbolt_target",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "xbolt_western",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "xbolt_whitegold",
+      "footprintId": "BROWNING_XBOLT",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "yugo_m9848",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "zastava_m70_cf",
+      "footprintId": "MAUSER_98_LR",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "zermatt_orig_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "zermatt_origin",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "zermatt_rimx",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "zermatt_sr3",
+      "footprintId": "REM700_SA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "zermatt_sr3_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "zermatt_tl3_la",
+      "footprintId": "REM700_LA",
+      "fidelity_status": "verified_specs",
+      "checked_parts": 0,
+      "min_sidewall_in": null,
+      "status": "pass",
+      "issues": [],
+      "warnings": []
+    }
+  ]
+}

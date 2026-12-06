@@ -1,0 +1,75 @@
+{
+  "id": "sako_a7",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sako (Finland)",
+  "model": "Sako A7 Roughtech",
+  "caliber": ".308 Win / .30-06 / .270 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.4,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 6.6,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Sako A7 Roughtech Composite (Aluminum-Skeleton Composite); 6.77\" action screw spacing (M6x1.0), Stock-Mounted Steel Recoil Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.203,
+    "frontX_in": 0.86,
+    "rearX_in": -6.343,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (7 13/64\" C2C, Pt A 1.125\", Pt B 0.719\")"
+  },
+  "recoilLug": {
+    "width_in": 1.162,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.581,
+    "type": "Stock-Mounted Steel Recoil Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.931,
+    "magWellEndX_in": 0.56,
+    "magWellWidth_in": 0.924,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.42,
+    "bottomMetalType": "A7 Polymer/Steel Detachable Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAKO_A7",
+  "oemStock": {
+    "name": "Sako A7 Roughtech Composite",
+    "basePreset": "adj_comb_sporter",
+    "material": "Aluminum-Skeleton Composite",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.65,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAKO A7 (6.77\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAKO_A7",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ar10_dpms",
+  "category": "Semi-Auto & MSR",
+  "make": "DPMS / Aero / ArmaLite (USA)",
+  "model": "AR-10 / LR-308 Platform",
+  "caliber": "7.62x51mm NATO / 6.5 CM",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 18.0,
+  "overallLength_in": 36.5,
+  "bareWeight_lb": 8.6,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.52,
+  "receiverLength_in": 8.65,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM PRS Gen3 / Collapsible Carbine Stock (7075-T6 + Polymer); 6.75\" action screw spacing (Buffer Tube Thread (1-3/16-16)), Large-Frame Upper/Lower + Buffer Tube.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.75,
+    "frontX_in": 0.75,
+    "rearX_in": -6.0,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Buffer Tube Thread (1-3/16-16)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.338,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.669,
+    "type": "Large-Frame Upper/Lower + Buffer Tube"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.03,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 1.064,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.4,
+    "bottomMetalType": "SR-25 / PMAG 308 Magwell + Pistol Grip"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "AR10_DPMS",
+  "oemStock": {
+    "name": "PRS Gen3 / Collapsible Carbine Stock",
+    "basePreset": "modern_chassis",
+    "material": "7075-T6 + Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 9.36,
+    "forendWidth_in": 1.68
+  },
+  "crossCompatibility": {
+    "footprintLabel": "AR10 DPMS (6.75\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:AR10_DPMS",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

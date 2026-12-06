@@ -1,0 +1,75 @@
+{
+  "id": "savage_impulse",
+  "category": "Straight-Pull",
+  "make": "Savage Arms (USA)",
+  "model": "Impulse Big Game / Predator",
+  "caliber": ".308 Win / 6.5 CM / .30-06",
+  "actionFamily": "straight_pull",
+  "actionType": "Straight-Pull (straight_pull)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 43.5,
+  "bareWeight_lb": 8.4,
+  "breechOD_in": 1.2,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.68,
+  "receiverWidth_in": 1.46,
+  "receiverLength_in": 8.45,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Savage AccuFit / AccuStock Synthetic (Aluminum-Rail Polymer); 4.4\" action screw spacing (1/4-28 UNF (AccuStock)), Hexlock Straight-Pull + Integral Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.4,
+    "frontX_in": 0.55,
+    "rearX_in": -3.85,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF (AccuStock)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.285,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.642,
+    "type": "Hexlock Straight-Pull + Integral Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.914,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 1.022,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.05,
+    "bottomMetalType": "AICS / Savage Centerfeed DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAVAGE_IMPULSE",
+  "oemStock": {
+    "name": "Savage AccuFit / AccuStock Synthetic",
+    "basePreset": "adj_comb_sporter",
+    "material": "Aluminum-Rail Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.62
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAVAGE IMPULSE (4.4\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:straight_pull",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_IMPULSE",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

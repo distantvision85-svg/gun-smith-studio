@@ -1,0 +1,75 @@
+{
+  "id": "fox_model_b",
+  "category": "Shotgun",
+  "make": "Savage / A.H. Fox (USA)",
+  "model": "Fox Model B Side-by-Side",
+  "caliber": "12 / 20 Gauge SxS",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 44.25,
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.5,
+  "midBarrelOD_in": 1.36,
+  "muzzleOD_in": 1.28,
+  "receiverWidth_in": 1.7,
+  "receiverLength_in": 4.7,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Fox Model B Checkered Walnut Two-Piece (American Black Walnut); 3.95\" action screw spacing (Through-Bolt Stock Screw), Engraved Boxlock SxS Frame (311 Pattern).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.95,
+    "frontX_in": 0.4,
+    "rearX_in": -3.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Screw",
+    "source": "Boyds CNC Inlet Spec (1.875\"H x 1.625\"W, Top Tang 3.250\", Bot Tang 3.875\")"
+  },
+  "recoilLug": {
+    "width_in": 1.496,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.748,
+    "type": "Flat Boxlock SxS Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.812,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 1.19,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.6,
+    "bottomMetalType": "Two-Piece Hardwood SxS Stock & Splinter"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "STEVENS_311",
+  "oemStock": {
+    "name": "Fox Model B Checkered Walnut Two-Piece",
+    "basePreset": "two_piece_lever",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.86
+  },
+  "crossCompatibility": {
+    "footprintLabel": "STEVENS 311 (3.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:STEVENS_311",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

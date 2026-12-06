@@ -1,0 +1,107 @@
+{
+  "id": "enfield_no4",
+  "category": "Military Bolt & Rimfire",
+  "make": "RSAF / Long Branch (UK/Canada)",
+  "model": "Lee-Enfield No. 4 Mk I",
+  "caliber": ".303 British",
+  "actionFamily": "turn_bolt",
+  "actionType": "Rear-Locking 60\u00b0 Turn-Bolt",
+  "barrelLength_in": 25.2,
+  "overallLength_in": 44.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "Two-piece buttstock/forend with rear-locking bolt and 10-round detachable box magazine.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lee%E2%80%93Enfield",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 9.06,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.61,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.3,
+  "actionScrews": {
+    "centerToCenter_in": 6.42,
+    "frontX_in": 0.65,
+    "rearX_in": -5.77,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-26 BSF (King Screw + Drawbolt)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.1,
+    "thickness_in": 0.3,
+    "depthBelowReceiver_in": 0.58,
+    "type": "Forend Draws + Receiver Socket"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.15,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 1.04,
+    "magWellDepth_in": 2.3,
+    "triggerGuardLen_in": 7.65,
+    "bottomMetalType": "10-Rd Detachable Box + Two-Piece Socket"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "No. 4 Mk I Receiver with Rear Butt Socket",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "25.2\" Heavy-Contour .303 British Barrel",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "Rear-Locking Cock-on-Closing Bolt & Bolt Head",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "10-Round Detachable Box Magazine",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Trigger Guard, King Screw & Buttstock Drawbolt",
+      "material": "parkerized",
+      "qty": 3
+    }
+  ],
+  "oemStock": {
+    "name": "RSAF / Long Branch Lee-Enfield No. 4 Mk I OEM Factory Stock",
+    "basePreset": "military_m95",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.2,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 18.5,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Lee-Enfield No. 4 / No. 5 Socket",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "ENFIELD_NO4",
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:ENFIELD_NO4",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

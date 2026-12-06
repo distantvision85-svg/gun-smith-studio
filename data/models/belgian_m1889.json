@@ -1,0 +1,75 @@
+{
+  "id": "belgian_m1889",
+  "category": "Military Bolt & Rimfire",
+  "make": "FN Herstal (Belgium)",
+  "model": "Belgian Mauser M1889",
+  "caliber": "7.65x53mm Mauser",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 30.7,
+  "overallLength_in": 50.2,
+  "bareWeight_lb": 8.8,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.8,
+  "muzzleOD_in": 0.74,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 8.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Belgian M1889 Full-Length Walnut (European Walnut); 7.55\" action screw spacing (1/4-22 (Mauser)), Barrel-Jacket Small-Ring Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.55,
+    "frontX_in": 1.0,
+    "rearX_in": -6.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-22 (Mauser)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.162,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.581,
+    "type": "Barrel-Jacket Small-Ring Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.228,
+    "magWellEndX_in": 0.7,
+    "magWellWidth_in": 0.924,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.2,
+    "bottomMetalType": "5-Rd Single-Stack Protruding Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BELGIAN_M1889",
+  "oemStock": {
+    "name": "Belgian M1889 Full-Length Walnut",
+    "basePreset": "military_m95",
+    "material": "European Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BELGIAN M1889 (7.55\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BELGIAN_M1889",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

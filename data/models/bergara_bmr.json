@@ -1,0 +1,76 @@
+{
+  "id": "bergara_bmr",
+  "category": "Military Bolt & Rimfire",
+  "make": "Bergara (Spain)",
+  "model": "BMR Steel / Carbon Rimfire",
+  "caliber": ".22 LR / .17 HMR / .22 WMR",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 18.0,
+  "overallLength_in": 37.5,
+  "bareWeight_lb": 5.5,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.863,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.12,
+  "receiverLength_in": 6.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Bergara Micro-Rimfire Tactical Composite (Reinforced Polymer); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.5,
+    "frontX_in": 0.55,
+    "rearX_in": -4.95,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5x0.8",
+    "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+    "cz455_centerToCenter_in": 6.125
+  },
+  "recoilLug": {
+    "width_in": 0.85,
+    "thickness_in": 0.2,
+    "depthBelowReceiver_in": 0.38,
+    "type": "Integral Action Tenon"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.1,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.68,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.1,
+    "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.035,
+    "beddingSkim_in": 0.025,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.26
+  },
+  "footprintId": "CZ_457",
+  "oemStock": {
+    "name": "Bergara Micro-Rimfire Tactical Composite",
+    "basePreset": "classic_sporter",
+    "material": "Reinforced Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.36,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_457",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

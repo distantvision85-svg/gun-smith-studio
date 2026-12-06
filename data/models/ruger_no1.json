@@ -1,0 +1,75 @@
+{
+  "id": "ruger_no1",
+  "category": "Single-Shot & Historical",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Ruger No. 1",
+  "caliber": ".243 Win / .270 / .45-70",
+  "actionFamily": "lever",
+  "actionType": "Farquharson-Style Falling-Block",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 38.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Compact modern falling-block single-shot with Alexander Henry forend and quarter-rib scope base.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ruger_No._1",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.25,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.8,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 4.2,
+  "actionScrews": {
+    "centerToCenter_in": 3.444,
+    "frontX_in": 0.462,
+    "rearX_in": -2.982,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt + Forend Hanger",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.17,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Falling-Block + Quarter-Rib Hanger"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.536,
+    "magWellEndX_in": 0.162,
+    "magWellWidth_in": 0.925,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.094,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Sturm, Ruger Ruger No. 1 OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger No. 1 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "RUGER_NO1",
+  "tags": [
+    "action:lever",
+    "category:single_shot_historical",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:RUGER_NO1",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

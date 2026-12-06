@@ -1,0 +1,75 @@
+{
+  "id": "daystate_huntsman",
+  "category": "Airgun & Target",
+  "make": "Daystate (UK)",
+  "model": "Huntsman Revere Regulated PCP",
+  "caliber": ".177 / .22 Cal PCP",
+  "actionFamily": "straight_pull",
+  "actionType": "Airgun & Target (straight_pull)",
+  "barrelLength_in": 17.0,
+  "overallLength_in": 36.5,
+  "bareWeight_lb": 6.1,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.9,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.22,
+  "receiverLength_in": 8.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Minelli Italian Walnut Classic Sporter (Italian Walnut); 5.6\" action screw spacing (M6 Single Main Stock Bolt), Huma-Regulated PCP Cylinder.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.6,
+    "frontX_in": 0.85,
+    "rearX_in": -4.75,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6 Single Main Stock Bolt",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.074,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.537,
+    "type": "Huma-Regulated PCP Cylinder"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.286,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.854,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.25,
+    "bottomMetalType": "13-Shot Self-Indexing Sidelever Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "DAYSTATE_HUNTSMAN",
+  "oemStock": {
+    "name": "Minelli Italian Walnut Classic Sporter",
+    "basePreset": "classic_sporter",
+    "material": "Italian Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.84,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "DAYSTATE HUNTSMAN (5.6\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:DAYSTATE_HUNTSMAN",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

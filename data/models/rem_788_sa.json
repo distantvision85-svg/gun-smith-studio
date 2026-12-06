@@ -1,0 +1,75 @@
+{
+  "id": "rem_788_sa",
+  "category": "Modern Centerfire Bolt",
+  "make": "Remington (USA)",
+  "model": "Model 788 Short Action",
+  "caliber": ".308 Win / .243 Win / 7mm-08",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 7.25,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.936,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 7.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Remington 788 Plain Birch/Hardwood (American Hardwood); inherits Remington 788 Short Action (6.150\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.75,
+    "frontX_in": 0.75,
+    "rearX_in": -6.0,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (SA 6 3/4\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Rear-Locking 9-Lug Integral"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.694,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.8,
+    "bottomMetalType": "3-Rd Detachable Steel Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_788_SA",
+  "oemStock": {
+    "name": "Remington 788 Plain Birch/Hardwood",
+    "basePreset": "classic_sporter",
+    "material": "American Hardwood",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 788 Short Action (6.150\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_788_SA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

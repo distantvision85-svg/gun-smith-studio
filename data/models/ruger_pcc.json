@@ -1,0 +1,75 @@
+{
+  "id": "ruger_pcc",
+  "category": "Semi-Auto & MSR",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Ruger PC Carbine",
+  "caliber": "9x19mm Parabellum",
+  "actionFamily": "rimfire",
+  "actionType": "Dead-Blow Blowback Takedown",
+  "barrelLength_in": 18.6,
+  "overallLength_in": 36.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "Canadian 18.6-inch Non-Restricted takedown pistol-caliber carbine accepting Glock/Ruger magazines.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ruger_PC_Carbine",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.05,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.72,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 7.2,
+  "actionScrews": {
+    "centerToCenter_in": 5.904,
+    "frontX_in": 0.792,
+    "rearX_in": -5.112,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 Takedown/Action Screws",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.135,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.581,
+    "type": "7075-T6 Alloy Blowback Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.632,
+    "magWellEndX_in": 0.492,
+    "magWellWidth_in": 0.898,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.554,
+    "bottomMetalType": "Rimfire Magwell & Trigger Guard"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Sturm, Ruger Ruger PC Carbine OEM Factory Stock",
+    "basePreset": "modern_chassis",
+    "material": "Reinforced Polymer / Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 9.67,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger PC Carbine Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "RUGER_PCC",
+  "tags": [
+    "action:rimfire",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:RUGER_PCC",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "berthier_0715",
+  "category": "Military Bolt & Rimfire",
+  "make": "MAS / Chatellerault (France)",
+  "model": "Berthier Mle 1907/15 (3-Rd)",
+  "caliber": "8x50mmR Lebel",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 31.4,
+  "overallLength_in": 50.9,
+  "bareWeight_lb": 8.4,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.9,
+  "muzzleOD_in": 0.59,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Berthier 07/15 French Walnut (French Walnut); inherits BERTHIER M16 (7.1\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.1,
+    "frontX_in": 0.9,
+    "rearX_in": -6.2,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Berthier)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.179,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.59,
+    "type": "Integral Receiver Recoil Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.076,
+    "magWellEndX_in": 0.6,
+    "magWellWidth_in": 0.938,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.75,
+    "bottomMetalType": "3/5-Rd En-Bloc Clip Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BERTHIER_M16",
+  "oemStock": {
+    "name": "Berthier 07/15 French Walnut",
+    "basePreset": "military_m95",
+    "material": "French Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BERTHIER M16 (7.1\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BERTHIER_M16",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

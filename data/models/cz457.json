@@ -1,0 +1,108 @@
+{
+  "id": "cz457",
+  "category": "Military Bolt & Rimfire",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 457 Varmint / Lux",
+  "caliber": ".22 LR / .17 HMR",
+  "actionFamily": "turn_bolt",
+  "actionType": "60\u00b0 Rimfire Turn-Bolt",
+  "barrelLength_in": 20.5,
+  "overallLength_in": 38.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "Interchangeable barrel system with 11mm dovetail and adjustable trigger.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/CZ_457",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 0.98,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.16,
+  "receiverLength_in": 6.6,
+  "actionScrews": {
+    "centerToCenter_in": 5.5,
+    "frontX_in": 0.55,
+    "rearX_in": -4.95,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5x0.8",
+    "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+    "cz455_centerToCenter_in": 6.125
+  },
+  "recoilLug": {
+    "width_in": 0.85,
+    "thickness_in": 0.2,
+    "depthBelowReceiver_in": 0.38,
+    "type": "Integral Action Tenon"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.1,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.68,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.1,
+    "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.035,
+    "beddingSkim_in": 0.025,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.26
+  },
+  "oemStock": {
+    "name": "CZ CZ 457 Varmint / Lux OEM Factory Stock",
+    "basePreset": "thumbhole",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 10.66,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "CZ_457",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "CZ 457 Flat-Bottom 11mm Dovetail Receiver",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Quick-Change Set-Screw .22 LR Barrel",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "60-Degree Rimfire Bolt Assembly",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Adjustable Match Trigger Module",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Bottom Metal Escutcheon & 5-Rd Mag",
+      "material": "blued_steel",
+      "qty": 2
+    }
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:CZ_457",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

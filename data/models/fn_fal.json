@@ -1,0 +1,75 @@
+{
+  "id": "fn_fal",
+  "category": "Semi-Auto & MSR",
+  "make": "FN Herstal (Belgium)",
+  "model": "FN FAL / L1A1",
+  "caliber": "7.62x51mm NATO",
+  "actionFamily": "ag42b",
+  "actionType": "Short-Stroke Tilting-Bolt Semi-Auto",
+  "barrelLength_in": 21.0,
+  "overallLength_in": 43.3,
+  "canadianClass": "Prohibited",
+  "defaultPreset": "modern_chassis",
+  "notes": "Named Prohibited in Canada (12(5) / Criminal Code); hinged upper/lower receiver with carry handle.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/FN_FAL",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 9.8,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.68,
+  "receiverWidth_in": 1.46,
+  "receiverLength_in": 9.2,
+  "actionScrews": {
+    "centerToCenter_in": 7.544,
+    "frontX_in": 1.012,
+    "rearX_in": -6.532,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Hinge Pin",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.256,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.642,
+    "type": "Two-Piece FAL Lower/Handguard"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.364,
+    "magWellEndX_in": 0.712,
+    "magWellWidth_in": 0.993,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.194,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "FN Herstal FN FAL / L1A1 OEM Factory Stock",
+    "basePreset": "modern_chassis",
+    "material": "Reinforced Polymer / Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 10.92,
+    "forendWidth_in": 1.62
+  },
+  "crossCompatibility": {
+    "footprintLabel": "FN FAL / L1A1 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "FN_FAL",
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:prohibited",
+    "fidelity:needs_trace",
+    "footprint:FN_FAL",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

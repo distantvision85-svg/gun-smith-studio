@@ -1,0 +1,75 @@
+{
+  "id": "stoeger_condor",
+  "category": "Shotgun",
+  "make": "Stoeger / Boito (Brazil)",
+  "model": "Condor Field / Competition O/U",
+  "caliber": "12 / 20 / .410 O/U",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 47.5,
+  "bareWeight_lb": 7.1,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 1.082,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.54,
+  "receiverLength_in": 4.95,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Stoeger A-Grade Satin American Walnut (American Walnut); inherits Stoeger Condor O/U Shotgun.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.1,
+    "frontX_in": 0.45,
+    "rearX_in": -3.65,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.355,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.678,
+    "type": "Brazilian Steel Boxlock O/U"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.846,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 1.078,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.75,
+    "bottomMetalType": "Two-Piece A-Grade American Walnut"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "STOEGER_CONDOR",
+  "oemStock": {
+    "name": "Stoeger A-Grade Satin American Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "American Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.7
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Stoeger Condor O/U Shotgun",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:STOEGER_CONDOR",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

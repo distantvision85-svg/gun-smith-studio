@@ -1,0 +1,75 @@
+{
+  "id": "rem_770",
+  "category": "Modern Centerfire Bolt",
+  "make": "Remington (USA)",
+  "model": "Model 710 / 770 Economy Bolt",
+  "caliber": ".30-06 / .270 Win / .308 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 8.5,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Remington 770 Molded Synthetic Stock (Injection-Molded Polymer); 6.95\" action screw spacing (1/4-28 UNF), Pressed-Barrel Cylindrical Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.95,
+    "frontX_in": 0.85,
+    "rearX_in": -6.1,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Pressed-Barrel Cylindrical Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.042,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.6,
+    "bottomMetalType": "4-Rd Detachable Steel Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_770",
+  "oemStock": {
+    "name": "Remington 770 Molded Synthetic Stock",
+    "basePreset": "classic_sporter",
+    "material": "Injection-Molded Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "REM 770 (6.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_770",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

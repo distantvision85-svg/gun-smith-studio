@@ -1,0 +1,75 @@
+{
+  "id": "zermatt_sr3_la",
+  "category": "Modern Centerfire Bolt",
+  "make": "Zermatt Arms (USA)",
+  "model": "SR3 Long Action (Rem 700 LA)",
+  "caliber": "7mm PRC / .300 WM / .280 AI",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.5,
+  "bareWeight_lb": 7.9,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 1.05,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.75,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "carbon_mountain",
+  "notes": "OEM Manners EH1 Long-Action Carbon (Carbon Fiber); inherits Remington 700 Long Action (7.350\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.35,
+    "frontX_in": 0.85,
+    "rearX_in": -6.5,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet & WOOX Spec (7.350\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.32,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Sandwiched Plate Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.55,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.98,
+    "magWellDepth_in": 1.95,
+    "triggerGuardLen_in": 7.95,
+    "bottomMetalType": "BDL Long Action / AICS LA DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.045,
+    "beddingSkim_in": 0.035,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.28
+  },
+  "footprintId": "REM700_LA",
+  "oemStock": {
+    "name": "Manners EH1 Long-Action Carbon",
+    "basePreset": "carbon_mountain",
+    "material": "Carbon Fiber",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 700 Long Action (7.350\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 22 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM700_LA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

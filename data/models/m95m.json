@@ -1,0 +1,280 @@
+{
+  "id": "m95m",
+  "category": "Straight-Pull",
+  "make": "Steyr-Mannlicher (Austria/Yugoslavia)",
+  "model": "M95M (M95/24)",
+  "caliber": "7.92x57mm Mauser",
+  "actionFamily": "straight_pull",
+  "actionType": "Straight-Pull Helical-Spline",
+  "barrelLength_in": 23.6,
+  "overallLength_in": 43.3,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Yugoslav Kragujevac Arsenal conversion (~122,000 rifles) of Steyr M95 to 7.92x57mm Mauser with milled stripper-clip guide, permanently fixed feed-lip clip insert, and M24-pattern tangent rear sight.",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannlicher_M95_-_Kromar.jpg",
+  "fidelity_status": "verified_traced",
+  "verified_parts": [
+    {
+      "partNo": "Key 2",
+      "subsystem": "Bolt Assembly",
+      "part": "Bolt Body, 8x57 (Numrich #990030, p.1 \u2014 twin guide ribs, front vent hole, 90\u00b0 handle)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 3",
+      "subsystem": "Bolt Assembly",
+      "part": "Bolt Body, 8x50R & 8x56R Ref. (p.2 \u2014 stripped w/ straight handle)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 4",
+      "subsystem": "Bolt Assembly",
+      "part": "Bolt Head, 8x57 (Numrich #507410, p.4, $56.06 \u2014 dual front lugs + helical cam stem)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 5",
+      "subsystem": "Bolt Assembly",
+      "part": "Firing Pin (Numrich #507420, p.5, $26.81 \u2014 rear threads + flanged striker tip)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 6",
+      "subsystem": "Bolt Assembly",
+      "part": "Firing Pin Spring (Numrich #507430, p.6, $8.23 \u2014 ~29-coil helical mainspring)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 7",
+      "subsystem": "Bolt Assembly",
+      "part": "Firing Pin Retaining Nut (Numrich #507440, p.7, $10.06 \u2014 stepped disc w/ radial wedge notch)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 8",
+      "subsystem": "Bolt Assembly",
+      "part": "Cocking Piece, Late Type (Numrich #507450, p.8, $18.58 \u2014 diamond-checkered ear, long sear catch & side rails)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 9",
+      "subsystem": "Bolt Assembly",
+      "part": "Safety (Numrich #507460, p.9-10, $18.58 \u2014 5-rib serrated thumb paddle & curved cam foot)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 10",
+      "subsystem": "Bolt Assembly",
+      "part": "Safety Screw (Numrich #507480, p.9,11, $4.57 \u2014 slotted shouldered pivot screw)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 11",
+      "subsystem": "Bolt Assembly",
+      "part": "Extractor, 8x57 (Numrich #990640, p.12 \u2014 rimless 8x57 claw; ref 8x50R #507500)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 12",
+      "subsystem": "Fire Control",
+      "part": "Sear Retaining Pin (Numrich #532380, p.12,15, $3.35 \u2014 domed-head cylindrical pin)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 13",
+      "subsystem": "Magazine System",
+      "part": "Magazine Catch Spring Screw (Numrich #507370, p.12,16, $3.35 \u2014 short slotted machine screw)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 14",
+      "subsystem": "Magazine System",
+      "part": "Magazine Catch Spring (Numrich #507520, p.13, $7.61 \u2014 curved leaf spring)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 15",
+      "subsystem": "Magazine System",
+      "part": "Magazine Catch, 8x57 (Numrich #507590, p.14,18, $17.37 \u2014 elongated lever w/ integral leaf spring & serrated thumb pad)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 16",
+      "subsystem": "Magazine System",
+      "part": "Magazine Housing & Trigger Guard, 8x57 Solid Bottom (Numrich #507670 stripped $42.65 / #507710 complete $83.78, p.14,20-22)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 17",
+      "subsystem": "Stock & Hardware",
+      "part": "Trigger Guard Screw, Front (Numrich #507740, p.23, $3.35 \u2014 thick shank, wide slotted head)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 18",
+      "subsystem": "Magazine System",
+      "part": "Magazine Housing Cross Screw (Numrich #507780, p.24-25, $3.35 \u2014 transverse retaining screw)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 19",
+      "subsystem": "Stock & Hardware",
+      "part": "Trigger Guard Screw, Rear (Numrich #507790, p.24,26, $3.35 \u2014 long slender blued shank)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 20",
+      "subsystem": "Magazine System",
+      "part": "Cartridge Follower Assembly, 8x57 (Numrich #1181480, p.27,36, $23.46 \u2014 split-window leaf spring + articulated arm; Follower #507880)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 21",
+      "subsystem": "Magazine System",
+      "part": "Leaf Spring Follower Assembly (Numrich #507910, p.29,38, $11.89 \u2014 arched flat spring w/ threaded boss)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 22",
+      "subsystem": "Magazine System",
+      "part": "Follower Base & Magazine Housing Filler (Numrich #507940, p.30,39, $10.66 \u2014 machined U-channel filler block)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 23",
+      "subsystem": "Magazine System",
+      "part": "Follower Assembly Retaining Pin (Numrich #507960, p.30,40, $3.35 \u2014 flat-head cross pin)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 24",
+      "subsystem": "Magazine System",
+      "part": "Follower Assembly Leaf Spring Screw (Numrich #507980, p.31,41, $3.35 \u2014 domed slotted screw)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 25",
+      "subsystem": "Fire Control",
+      "part": "Trigger (Numrich #507990, p.31,42, $13.71 \u2014 Z-shaped bar w/ horizontal sear-trip arm & curved bow)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 26",
+      "subsystem": "Fire Control",
+      "part": "Sear (Numrich #508010, p.32,43, $10.06 \u2014 wedge sear block w/ pivot eye)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 27",
+      "subsystem": "Fire Control",
+      "part": "Sear & Ejector Housing (Numrich #532420, p.32,44, $9.14; Complete Assy #508090, p.34,47, $41.43)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 28",
+      "subsystem": "Fire Control",
+      "part": "Sear Spring (Numrich #508040, p.33,45, $3.35 \u2014 10-coil helical compression spring)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 29/30",
+      "subsystem": "Fire Control",
+      "part": "Ejector Pin (#508060, p.33,46, $3.35) & Ejector (#508070, p.34, $14.02)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 31",
+      "subsystem": "Barrel & Sights",
+      "part": "Front Sight Dovetailed Blade (Numrich #507510, p.34, $10.06)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "Key 44/45A",
+      "subsystem": "Stock & Hardware",
+      "part": "Buttplate Screw (#502290B, p.34,48, $3.35) & Original Walnut Stock 47\" OAL (#508580, p.35,49, $31.08)",
+      "status": "Verified"
+    }
+  ],
+  "scraped_sources": [
+    {
+      "label": "NAGuns M95/M95M Guide (2026)",
+      "url": "https://naguns.com/mil-surp-guides/steyr-mannlicher-m95-guide/"
+    },
+    {
+      "label": "Gunbuy M95/24 Specs",
+      "url": "https://gunbuy.com.au/guns/steyr-mannlicher/mannlicher-m95-24"
+    },
+    {
+      "label": "eBay M95 Trigger/Ejector Parts",
+      "url": "https://www.ebay.com/itm/318934448380"
+    }
+  ],
+  "parts_catalog_source": "M95M parts.pdf (Numrich Gun Parts Corp, 49 pages, Keys #2-#45A)",
+  "bareWeight_lb": 8.4,
+  "breechOD_in": 1.15,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.61,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.0,
+  "actionScrews": {
+    "centerToCenter_in": 7.45,
+    "frontX_in": 0.95,
+    "rearX_in": -6.5,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Steyr)",
+    "source": "Verified Physical/Catalog"
+  },
+  "recoilLug": {
+    "width_in": 1.12,
+    "thickness_in": 0.32,
+    "depthBelowReceiver_in": 0.68,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.45,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.96,
+    "magWellDepth_in": 2.35,
+    "triggerGuardLen_in": 7.9,
+    "bottomMetalType": "Fixed Box / Trigger Guard Assembly"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.025,
+    "sidewallMin_in": 0.28
+  },
+  "oemStock": {
+    "name": "Yugoslav M95/24 Full-Length Military Stock",
+    "basePreset": "military_m95",
+    "material": "European Beech",
+    "lop_in": 13.0,
+    "dropComb_in": 0.55,
+    "dropHeel_in": 1.45,
+    "forendLength_in": 18.5,
+    "forendWidth_in": 1.58
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Steyr M95 Straight-Pull (7.450\" C2C)",
+    "minorModNotes": [
+      "k98k (similar length; requires complete Steyr tang & magwell re-inlet)"
+    ],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "STEYR_M95",
+  "contoursRef": [
+    "m95m:#507420",
+    "m95m:#507990",
+    "m95m:#tang"
+  ],
+  "tags": [
+    "action:straight_pull",
+    "category:straight_pull",
+    "class:non_restricted",
+    "contours:traced",
+    "fidelity:verified_traced",
+    "footprint:STEYR_M95",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

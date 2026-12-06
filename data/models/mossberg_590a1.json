@@ -1,0 +1,75 @@
+{
+  "id": "mossberg_590a1",
+  "category": "Shotgun",
+  "make": "O.F. Mossberg & Sons (USA)",
+  "model": "590A1 Tactical Heavy-Wall",
+  "caliber": "12 Gauge (3\")",
+  "actionFamily": "turn_bolt",
+  "actionType": "Shotgun (turn_bolt)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 41.0,
+  "bareWeight_lb": 7.25,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.9,
+  "receiverWidth_in": 1.48,
+  "receiverLength_in": 7.75,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Mossberg 590A1 SpeedFeed / Magpul SGA (Heavy-Duty Polymer); 6.642\" action screw spacing (5/16-18 Stock Bolt), Flat Rear Aluminum Receiver Face.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.5,
+    "frontX_in": 0.891,
+    "rearX_in": -4.609,
+    "pillarOD_in": 0.375,
+    "threadSpec": "5/16-18 Stock Bolt",
+    "source": "Boyds CNC Inlet Spec (5 1/2\" Receiver Mounting Bolt, 1 1/2\" Rec W)"
+  },
+  "recoilLug": {
+    "width_in": 1.256,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.642,
+    "type": "Aluminum Alloy Receiver Face"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.961,
+    "magWellEndX_in": 0.591,
+    "magWellWidth_in": 0.993,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.292,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MOSSBERG_500",
+  "oemStock": {
+    "name": "Mossberg 590A1 SpeedFeed / Magpul SGA",
+    "basePreset": "two_piece_lever",
+    "material": "Heavy-Duty Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.64
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Mossberg 500 / 590 Two-Piece",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MOSSBERG_500",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

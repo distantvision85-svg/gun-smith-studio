@@ -1,0 +1,75 @@
+{
+  "id": "mauser_m25",
+  "category": "Straight-Pull",
+  "make": "Mauser (Germany)",
+  "model": "Mauser M25 Extreme / Max",
+  "caliber": ".308 Win / .30-06 / 6.5 CM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Straight-Pull (turn_bolt)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 39.5,
+  "bareWeight_lb": 7.9,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.957,
+  "muzzleOD_in": 0.66,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.15,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "OEM Mauser M25 Spread-Lock Polymer/Laminate (Polymer / Beech Laminate); inherits Mauser M12 6-Lug Bolt (6.950\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.95,
+    "frontX_in": 0.88,
+    "rearX_in": -6.07,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Integral Steel Recoil Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.012,
+    "magWellEndX_in": 0.58,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.6,
+    "bottomMetalType": "5-Rd Flush Zig-Zag Polymer Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MAUSER_M12",
+  "oemStock": {
+    "name": "Mauser M25 Spread-Lock Polymer/Laminate",
+    "basePreset": "thumbhole",
+    "material": "Polymer / Beech Laminate",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Mauser M12 6-Lug Bolt (6.950\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:straight_pull",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MAUSER_M12",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

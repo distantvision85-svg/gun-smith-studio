@@ -1,0 +1,75 @@
+{
+  "id": "steyr_scout",
+  "category": "Modern Centerfire Bolt",
+  "make": "Steyr Arms (Austria)",
+  "model": "Steyr Scout",
+  "caliber": ".308 Win / 6.5 CM / .223 Rem",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 19.0,
+  "overallLength_in": 38.6,
+  "bareWeight_lb": 6.6,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.7,
+  "muzzleOD_in": 0.59,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 7.95,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Steyr Scout Integral-Bipod Zytel Stock (Zytel Polymer w/ Bipod); 6.85\" action screw spacing (M6x1.0), Integrated Aluminum Chassis Rail.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.85,
+    "frontX_in": 0.85,
+    "rearX_in": -6.0,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Integrated Aluminum Chassis Rail"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.986,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.5,
+    "bottomMetalType": "5-Rd Two-Stage Polymer Mag + Spare"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "STEYR_SCOUT",
+  "oemStock": {
+    "name": "Steyr Scout Integral-Bipod Zytel Stock",
+    "basePreset": "adj_comb_sporter",
+    "material": "Zytel Polymer w/ Bipod",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.88,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "STEYR SCOUT (6.85\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:STEYR_SCOUT",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "beretta_1301",
+  "category": "Shotgun",
+  "make": "Beretta (Italy)",
+  "model": "1301 Tactical / Comp Pro",
+  "caliber": "12 Gauge (3\")",
+  "actionFamily": "ag42b",
+  "actionType": "Shotgun (ag42b)",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 37.8,
+  "bareWeight_lb": 6.4,
+  "breechOD_in": 1.2,
+  "midBarrelOD_in": 0.88,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.48,
+  "receiverLength_in": 8.3,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Beretta 1301 Polymer Tactical Stock (Reinforced Polymer); 6.7\" action screw spacing (Through-Bolt Stock Rod + Shims), Blink Gas System Alloy Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.8,
+    "frontX_in": 0.68,
+    "rearX_in": -6.12,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod + Shims",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.302,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.651,
+    "type": "Flat Rear Alloy Receiver + Kick-Off"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.128,
+    "magWellEndX_in": 0.38,
+    "magWellWidth_in": 1.036,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.45,
+    "bottomMetalType": "Two-Piece Blink Gas Stock & Forend"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BERETTA_A400",
+  "oemStock": {
+    "name": "Beretta 1301 Polymer Tactical Stock",
+    "basePreset": "two_piece_lever",
+    "material": "Reinforced Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.64
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BERETTA A400 (6.8\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BERETTA_A400",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

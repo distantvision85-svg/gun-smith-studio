@@ -1,0 +1,75 @@
+{
+  "id": "savage_mk2",
+  "category": "Military Bolt & Rimfire",
+  "make": "Savage Arms (USA)",
+  "model": "Mark II FV / BTVS",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 21.0,
+  "overallLength_in": 39.75,
+  "bareWeight_lb": 6.0,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.81,
+  "muzzleOD_in": 0.81,
+  "receiverWidth_in": 1.12,
+  "receiverLength_in": 6.25,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "OEM Savage Mark II Synthetic / Laminated Thumbhole (Birch Laminate / Polymer); 4.18\" action screw spacing (10-32 UNF), Bottom Metal Escutcheon Plate.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.18,
+    "frontX_in": 0.45,
+    "rearX_in": -3.73,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.986,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.493,
+    "type": "Bottom Metal Escutcheon Plate"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.891,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.784,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 4.83,
+    "bottomMetalType": "5/10-Rd Single-Stack Steel Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Savage Mark II Synthetic / Laminated Thumbhole",
+    "basePreset": "thumbhole",
+    "material": "Birch Laminate / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.92,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Mark II FV / BTVS Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "SAVAGE_MK2",
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_MK2",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

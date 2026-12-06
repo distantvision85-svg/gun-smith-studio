@@ -1,0 +1,145 @@
+{
+  "id": "rem700sa",
+  "category": "Modern Centerfire Bolt",
+  "make": "Remington (USA)",
+  "model": "Model 700 Short Action",
+  "caliber": ".308 Win / 6.5 Creedmoor",
+  "actionFamily": "turn_bolt",
+  "actionType": "Two-Lug Push-Feed Turn-Bolt",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Industry-standard cylindrical receiver (1.35 in OD) with 6.500 in guard screw spacing.",
+  "sourceUrl": "https://www.midwayusa.com/schematics/remington-700-bdl",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.65,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 7.85,
+  "actionScrews": {
+    "centerToCenter_in": 6.5,
+    "frontX_in": 0.75,
+    "rearX_in": -5.75,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet & WOOX Spec (6.500\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.32,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Sandwiched Plate Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.85,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 0.96,
+    "magWellDepth_in": 1.8,
+    "triggerGuardLen_in": 7.15,
+    "bottomMetalType": "BDL Hinged Floorplate / AICS DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.045,
+    "beddingSkim_in": 0.035,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.28
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Receiver (Cylindrical 1.350\" OD, Short Action)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Recoil Lug (0.250\" Sandwiched Plate)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "Barrel (1.0625\"-16 TPI Tenon)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Bolt Body (Twin Front Locking Lugs)",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Firing Pin & Shroud Assembly",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#6",
+      "name": "Trigger Housing Assembly (X-Mark / Timney)",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#7",
+      "name": "BDL Hinged Floorplate / Trigger Guard",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#8",
+      "name": "Internal Magazine Box & Follower Spring",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#9",
+      "name": "Front & Rear Guard Screws (1/4-28 UNF, 6.500\" C2C)",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#10",
+      "name": "Bedding Pillars (0.500\" OD Aluminum/Steel)",
+      "material": "anodized_6061",
+      "qty": 2
+    }
+  ],
+  "oemStock": {
+    "name": "Remington 700 BDL Classic Walnut",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.38,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 0.95,
+    "forendLength_in": 11.5,
+    "forendWidth_in": 1.55
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 700 Short Action (6.500\" C2C)",
+    "minorModNotes": [
+      "rem700la (different action length)",
+      "howa1500sa (requires flat-bottom lug & screw re-drill)"
+    ],
+    "summary": "Drop-in stock footprint shared with 42 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "REM700_SA",
+  "contoursRef": [
+    "rem700sa:#2",
+    "rem700sa:#7"
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "contours:traced",
+    "fidelity:verified_bom_and_specs",
+    "footprint:REM700_SA",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

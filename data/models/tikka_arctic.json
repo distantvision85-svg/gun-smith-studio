@@ -1,0 +1,77 @@
+{
+  "id": "tikka_arctic",
+  "category": "Modern Centerfire Bolt",
+  "make": "Tikka / Sako (Finland)",
+  "model": "T3x Arctic (Canadian Ranger C19)",
+  "caliber": ".308 Win / 7.62x51mm",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 39.5,
+  "bareWeight_lb": 9.0,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 1.04,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Tikka Orange-Brown Birch Laminate (Weatherproof Birch Laminate); inherits Tikka T3 / T3x / T1x Footprint (6.890\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.0,
+    "frontX_in": 0.9,
+    "rearX_in": -6.1,
+    "pillarOD_in": 0.394,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet & Lumley Arms Bedding Spec",
+    "frontPillarLen_in": 0.854,
+    "rearPillarLen_in": 1.3
+  },
+  "recoilLug": {
+    "width_in": 0.98,
+    "thickness_in": 0.236,
+    "depthBelowReceiver_in": 0.45,
+    "type": "Mortised Stock Steel Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.15,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.92,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.4,
+    "bottomMetalType": "Tikka Polymer/Aluminum DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.045,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "TIKKA_T3X",
+  "oemStock": {
+    "name": "Tikka Orange-Brown Birch Laminate",
+    "basePreset": "classic_sporter",
+    "material": "Weatherproof Birch Laminate",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Tikka T3 / T3x / T1x Footprint (6.890\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 15 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:TIKKA_T3X",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

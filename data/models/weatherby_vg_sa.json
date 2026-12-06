@@ -1,0 +1,75 @@
+{
+  "id": "weatherby_vg_sa",
+  "category": "Modern Centerfire Bolt",
+  "make": "Weatherby / Howa (Japan)",
+  "model": "Vanguard Series 2 Short Action",
+  "caliber": ".308 Win / 6.5 CM / .243 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 44.0,
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.63,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "OEM Weatherby Monte Carlo Griptonite (Composite / Walnut); 6.75\" action screw spacing (M6x1.0), Integral Flat-Bottom Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.25,
+    "frontX_in": 0.8,
+    "rearX_in": -6.45,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (7 1/4\")"
+  },
+  "recoilLug": {
+    "width_in": 1.28,
+    "thickness_in": 0.315,
+    "depthBelowReceiver_in": 0.59,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.95,
+    "magWellEndX_in": 0.45,
+    "magWellWidth_in": 0.96,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.35,
+    "bottomMetalType": "Hinged Floorplate / Legacy DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "HOWA_1500_SA",
+  "oemStock": {
+    "name": "Weatherby Monte Carlo Griptonite",
+    "basePreset": "monte_carlo",
+    "material": "Composite / Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Howa 1500 / Weatherby Vanguard SA (6.750\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:HOWA_1500_SA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

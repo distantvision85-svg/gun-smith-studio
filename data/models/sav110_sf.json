@@ -1,0 +1,75 @@
+{
+  "id": "sav110_sf",
+  "category": "Modern Centerfire Bolt",
+  "make": "Savage Arms (USA)",
+  "model": "Model 10/110 Staggerfeed (4.275\")",
+  "caliber": ".308 Win / .243 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.25,
+  "bareWeight_lb": 7.1,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Savage Classic Walnut / Synthetic (Walnut / Polymer); 4.275\" action screw spacing (1/4-28 UNF), Sandwiched Barrel-Nut Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.281,
+    "frontX_in": 0.52,
+    "rearX_in": -3.761,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (4 9/32\" C2C, Pt A 1.313\", Pt B 0.750\")"
+  },
+  "recoilLug": {
+    "width_in": 1.188,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.594,
+    "type": "Sandwiched Barrel-Nut Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.874,
+    "magWellEndX_in": 0.22,
+    "magWellWidth_in": 0.945,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.925,
+    "bottomMetalType": "Action-Mounted Staggerfeed Blind Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAVAGE_110_SF",
+  "oemStock": {
+    "name": "Savage Classic Walnut / Synthetic",
+    "basePreset": "classic_sporter",
+    "material": "Walnut / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAVAGE 110 SF (4.275\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_110_SF",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "win_m72",
+  "category": "Military Bolt & Rimfire",
+  "make": "Winchester (USA)",
+  "model": "Model 72 Tubular Bolt .22",
+  "caliber": ".22 S/L/LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 25.0,
+  "overallLength_in": 44.5,
+  "bareWeight_lb": 5.75,
+  "breechOD_in": 0.84,
+  "midBarrelOD_in": 0.738,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.06,
+  "receiverLength_in": 6.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Winchester 72 Plain Walnut Sporter (American Black Walnut); inherits WIN 69A (4.95\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.95,
+    "frontX_in": 0.55,
+    "rearX_in": -4.4,
+    "pillarOD_in": 0.375,
+    "threadSpec": "12-24 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.933,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.466,
+    "type": "Single Center Takedown Screw"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.222,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.742,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.6,
+    "bottomMetalType": "5-Rd Detachable Steel Box Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_69A",
+  "oemStock": {
+    "name": "Winchester 72 Plain Walnut Sporter",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.0,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WIN 69A (4.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_69A",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

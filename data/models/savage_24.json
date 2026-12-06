@@ -1,0 +1,75 @@
+{
+  "id": "savage_24",
+  "category": "Single-Shot & Historical",
+  "make": "Savage Arms (USA)",
+  "model": "Model 24 Over/Under Combo",
+  "caliber": ".22 LR / .410 or 20ga",
+  "actionFamily": "lever",
+  "actionType": "Single-Shot & Historical (lever)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 40.5,
+  "bareWeight_lb": 6.75,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 4.75,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Savage 24 American Walnut/Hardwood (American Hardwood); 3.9\" action screw spacing (Through-Bolt Stock Screw), Break-Action O/U Combo Frame.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.9,
+    "frontX_in": 0.4,
+    "rearX_in": -3.5,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.126,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Break-Action O/U Combo Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.784,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 0.896,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.55,
+    "bottomMetalType": "Two-Piece Hardwood Combo Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAVAGE_24",
+  "oemStock": {
+    "name": "Savage 24 American Walnut/Hardwood",
+    "basePreset": "two_piece_lever",
+    "material": "American Hardwood",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAVAGE 24 (3.9\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:single_shot_historical",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_24",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

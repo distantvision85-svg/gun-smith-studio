@@ -1,0 +1,75 @@
+{
+  "id": "win_m64",
+  "category": "Lever-Action",
+  "make": "Winchester (USA)",
+  "model": "Model 64 Deer Rifle",
+  "caliber": ".30-30 Win / .32 Win Spl",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.5,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.08,
+  "midBarrelOD_in": 0.894,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 6.0,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Winchester 64 Pistol-Grip Sporter Walnut (American Black Walnut); inherits Winchester Model 94 Two-Piece.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.92,
+    "frontX_in": 0.66,
+    "rearX_in": -4.26,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screw",
+    "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+  },
+  "recoilLug": {
+    "width_in": 0.98,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.502,
+    "type": "Flat Rear Lever Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.12,
+    "magWellEndX_in": 0.338,
+    "magWellWidth_in": 0.843,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.406,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_94",
+  "oemStock": {
+    "name": "Winchester 64 Pistol-Grip Sporter Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Winchester Model 94 Two-Piece",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_94",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

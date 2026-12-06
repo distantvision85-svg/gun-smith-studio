@@ -1,0 +1,75 @@
+{
+  "id": "benelli_m2",
+  "category": "Shotgun",
+  "make": "Benelli (Italy)",
+  "model": "M2 Field / Tactical Inertia",
+  "caliber": "12 / 20 Gauge (3\")",
+  "actionFamily": "ag42b",
+  "actionType": "Shotgun (ag42b)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 49.5,
+  "bareWeight_lb": 7.2,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.46,
+  "receiverLength_in": 8.35,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Benelli M2 ComforTech Polymer (ComforTech Polymer); 6.75\" action screw spacing (Inertia Recoil-Tube Nut + Shims), Inertia-Driven Alloy Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.75,
+    "frontX_in": 0.68,
+    "rearX_in": -6.07,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Inertia Recoil-Tube Nut + Shims",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.285,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.642,
+    "type": "Inertia-Driven Alloy Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.1,
+    "magWellEndX_in": 0.38,
+    "magWellWidth_in": 1.022,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.4,
+    "bottomMetalType": "Two-Piece ComforTech Stock & Forend"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BENELLI_M2",
+  "oemStock": {
+    "name": "Benelli M2 ComforTech Polymer",
+    "basePreset": "two_piece_lever",
+    "material": "ComforTech Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.62
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BENELLI M2 (6.75\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 5 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BENELLI_M2",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

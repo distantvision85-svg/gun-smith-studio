@@ -1,0 +1,75 @@
+{
+  "id": "arisaka_t44",
+  "category": "Military Bolt & Rimfire",
+  "make": "Koishikawa / Kokura (Japan)",
+  "model": "Arisaka Type 44 Cavalry Carbine",
+  "caliber": "6.5x50mmSR Arisaka",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 19.2,
+  "overallLength_in": 38.0,
+  "bareWeight_lb": 8.7,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 8.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Type 44 Short Carbine Japanese Oak (Japanese Keyaki / Oak); 7.38\" action screw spacing (M6.5x0.75), Integral Flat-Bottom Lug + Folding Bayonet.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.922,
+    "frontX_in": 0.95,
+    "rearX_in": -5.972,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6.5x0.75",
+    "source": "Boyds CNC Inlet Spec (6 59/64\" C2C, Pt A 1.250\", Pt B 0.719\")"
+  },
+  "recoilLug": {
+    "width_in": 1.179,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.59,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.183,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.938,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.03,
+    "bottomMetalType": "Hinged Floorplate Staggered Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "ARISAKA_T38",
+  "oemStock": {
+    "name": "Type 44 Short Carbine Japanese Oak",
+    "basePreset": "military_m95",
+    "material": "Japanese Keyaki / Oak",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.98,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Arisaka Type 38 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:ARISAKA_T38",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

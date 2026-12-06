@@ -1,0 +1,107 @@
+{
+  "id": "m1_garand",
+  "category": "Semi-Auto & MSR",
+  "make": "Springfield Armory (USA)",
+  "model": "M1 Garand",
+  "caliber": ".30-06 Springfield",
+  "actionFamily": "ag42b",
+  "actionType": "Long-Stroke Gas Piston (8-Rd En-Bloc)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "Non-Restricted in Canada (specifically exempted 8-rd en-bloc clip); iconic semi-auto service rifle.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/M1_Garand",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 9.5,
+  "breechOD_in": 1.22,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.52,
+  "receiverLength_in": 8.6,
+  "actionScrews": {
+    "centerToCenter_in": 7.052,
+    "frontX_in": 0.946,
+    "rearX_in": -6.106,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Trigger Guard Lockup",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.307,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.669,
+    "type": "Receiver Heel + Front Ferrule"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.144,
+    "magWellEndX_in": 0.646,
+    "magWellWidth_in": 1.034,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.702,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Springfield Armory M1 Garand OEM Factory Stock",
+    "basePreset": "military_m95",
+    "material": "American Black Walnut",
+    "lop_in": 13.2,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 18.24,
+    "forendWidth_in": 1.68
+  },
+  "crossCompatibility": {
+    "footprintLabel": "M1 Garand Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "M1_GARAND",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Forged M1 Receiver",
+      "material": "parkerized",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "24\" .30-06 Barrel & Gas Cylinder",
+      "material": "parkerized",
+      "qty": 2
+    },
+    {
+      "key": "#3",
+      "name": "Operating Rod & Rotating Twin-Lug Bolt",
+      "material": "parkerized",
+      "qty": 2
+    },
+    {
+      "key": "#4",
+      "name": "Follower, Bullet Guide & Clip Latch",
+      "material": "parkerized",
+      "qty": 3
+    },
+    {
+      "key": "#5",
+      "name": "Locking Trigger Guard & Housing Assembly",
+      "material": "parkerized",
+      "qty": 1
+    }
+  ],
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:M1_GARAND",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

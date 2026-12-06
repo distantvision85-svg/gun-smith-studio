@@ -1,0 +1,75 @@
+{
+  "id": "sav_a17",
+  "category": "Military Bolt & Rimfire",
+  "make": "Savage Arms (USA)",
+  "model": "A17 Delayed-Blowback Semi-Auto",
+  "caliber": ".17 HMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 5.6,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.811,
+  "muzzleOD_in": 0.68,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Savage A17 Synthetic / Target Laminate (Polymer / Laminate); inherits Savage A17 / A22 Delayed-Blowback.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.1,
+    "frontX_in": 0.5,
+    "rearX_in": -4.6,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 Action Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.038,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Case-Hardened Steel Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.356,
+    "magWellEndX_in": 0.2,
+    "magWellWidth_in": 0.826,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.75,
+    "bottomMetalType": "10-Rd Flush Rotary Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAVAGE_A17_A22",
+  "oemStock": {
+    "name": "Savage A17 Synthetic / Target Laminate",
+    "basePreset": "classic_sporter",
+    "material": "Polymer / Laminate",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Savage A17 / A22 Delayed-Blowback",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_A17_A22",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

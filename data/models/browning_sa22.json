@@ -1,0 +1,75 @@
+{
+  "id": "browning_sa22",
+  "category": "Military Bolt & Rimfire",
+  "make": "FN / Browning / Miroku (Japan)",
+  "model": "SA-22 (Auto-22) Takedown",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 19.25,
+  "overallLength_in": 37.0,
+  "bareWeight_lb": 5.1,
+  "breechOD_in": 0.82,
+  "midBarrelOD_in": 0.64,
+  "muzzleOD_in": 0.56,
+  "receiverWidth_in": 1.04,
+  "receiverLength_in": 6.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Browning SA-22 Grade I/VI Gloss Walnut (Grade I/VI Walnut); 4.7\" action screw spacing (Buttstock Tang Screw + Forend Screw), Bottom-Eject Takedown Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.7,
+    "frontX_in": 0.45,
+    "rearX_in": -4.25,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Buttstock Tang Screw + Forend Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.915,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.458,
+    "type": "Bottom-Eject Takedown Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.182,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.728,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.35,
+    "bottomMetalType": "In-Buttstock 11-Rd Tubular Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BROWNING_SA22",
+  "oemStock": {
+    "name": "Browning SA-22 Grade I/VI Gloss Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "Grade I/VI Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.01,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BROWNING SA22 (4.7\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BROWNING_SA22",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

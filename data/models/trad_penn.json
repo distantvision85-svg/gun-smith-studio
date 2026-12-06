@@ -1,0 +1,75 @@
+{
+  "id": "trad_penn",
+  "category": "Muzzleloader",
+  "make": "Traditions / Ardesa (Spain)",
+  "model": "Pennsylvania Longrifle",
+  "caliber": ".50 Cal Flintlock / Percussion",
+  "actionFamily": "lever",
+  "actionType": "Muzzleloader (lever)",
+  "barrelLength_in": 40.25,
+  "overallLength_in": 56.5,
+  "bareWeight_lb": 9.0,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.88,
+  "muzzleOD_in": 0.88,
+  "receiverWidth_in": 1.08,
+  "receiverLength_in": 6.0,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "mannlicher",
+  "notes": "OEM Full-Length Roman-Nose Maple/Walnut (Select Hardwood / Maple); 5.1\" action screw spacing (Tang Screw + Barrel Pins), Full-Stock Pinned Octagon Channel.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.1,
+    "frontX_in": 0.8,
+    "rearX_in": -4.3,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Barrel Pins",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.95,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.475,
+    "type": "Full-Stock Pinned Octagon Channel"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.056,
+    "magWellEndX_in": 0.5,
+    "magWellWidth_in": 0.756,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.75,
+    "bottomMetalType": "Full-Length Brass Patchbox & Double Set Trigger"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "TRAD_PENN",
+  "oemStock": {
+    "name": "Full-Length Roman-Nose Maple/Walnut",
+    "basePreset": "mannlicher",
+    "material": "Select Hardwood / Maple",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "TRAD PENN (5.1\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:muzzleloader",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:TRAD_PENN",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

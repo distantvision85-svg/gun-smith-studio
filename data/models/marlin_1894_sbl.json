@@ -1,0 +1,75 @@
+{
+  "id": "marlin_1894_sbl",
+  "category": "Lever-Action",
+  "make": "Marlin / Ruger (USA)",
+  "model": "Model 1894 SBL Stainless",
+  "caliber": ".44 Mag / .357 Mag",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 16.1,
+  "overallLength_in": 35.6,
+  "bareWeight_lb": 6.3,
+  "breechOD_in": 1.06,
+  "midBarrelOD_in": 0.905,
+  "muzzleOD_in": 0.68,
+  "receiverWidth_in": 1.22,
+  "receiverLength_in": 5.85,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Marlin SBL Gray Laminate Two-Piece (Hardwood Laminate); inherits Model 1894 Classic Proprietary Footprint.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.65,
+    "frontX_in": 0.4,
+    "rearX_in": -4.25,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 Tang Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.074,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.537,
+    "type": "Flat Rear Receiver Face"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.204,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 0.854,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.3,
+    "bottomMetalType": "Two-Piece Straight Tang & Lever Loop"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MARLIN_1894",
+  "oemStock": {
+    "name": "Marlin SBL Gray Laminate Two-Piece",
+    "basePreset": "two_piece_lever",
+    "material": "Hardwood Laminate",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.37,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Model 1894 Classic Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MARLIN_1894",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

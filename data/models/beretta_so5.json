@@ -1,0 +1,75 @@
+{
+  "id": "beretta_so5",
+  "category": "Shotgun",
+  "make": "Beretta (Italy)",
+  "model": "SO5 / SO6 Sidelock Competition O/U",
+  "caliber": "12 Gauge O/U",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 30.0,
+  "overallLength_in": 49.5,
+  "bareWeight_lb": 8.2,
+  "breechOD_in": 1.28,
+  "midBarrelOD_in": 1.123,
+  "muzzleOD_in": 0.88,
+  "receiverWidth_in": 1.66,
+  "receiverLength_in": 5.15,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Beretta Exhibition Sidelock Turkish Walnut (Exhibition Turkish Walnut); inherits BERETTA DT11 (4.25\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.25,
+    "frontX_in": 0.48,
+    "rearX_in": -3.77,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.478,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.739,
+    "type": "Wide-Body Cross-Bolt Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.9,
+    "magWellEndX_in": 0.18,
+    "magWellWidth_in": 1.176,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.9,
+    "bottomMetalType": "Detachable Trigger Group + O/U Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BERETTA_DT11",
+  "oemStock": {
+    "name": "Beretta Exhibition Sidelock Turkish Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "Exhibition Turkish Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.82
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BERETTA DT11 (4.25\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BERETTA_DT11",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

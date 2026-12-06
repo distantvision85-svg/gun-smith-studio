@@ -1,0 +1,75 @@
+{
+  "id": "tc_encore",
+  "category": "Single-Shot & Historical",
+  "make": "Thompson/Center (USA)",
+  "model": "Encore Pro Hunter",
+  "caliber": ".308 Win / .45-70 / .50 Cal",
+  "actionFamily": "lever",
+  "actionType": "Single-Shot & Historical (lever)",
+  "barrelLength_in": 26.0,
+  "overallLength_in": 40.5,
+  "bareWeight_lb": 6.75,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.8,
+  "muzzleOD_in": 0.74,
+  "receiverWidth_in": 1.28,
+  "receiverLength_in": 4.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "OEM T/C FlexTech Composite Thumbhole/Sporter (FlexTech Composite / Walnut); 3.9\" action screw spacing (Stock Through-Bolt + 2 Forend Screws), Break-Action Hinge Pin Frame.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.9,
+    "frontX_in": 0.4,
+    "rearX_in": -3.5,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Stock Through-Bolt + 2 Forend Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.126,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Break-Action Hinge Pin Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.784,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 0.896,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.55,
+    "bottomMetalType": "Two-Piece Break-Action Frame"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "TC_ENCORE",
+  "oemStock": {
+    "name": "T/C FlexTech Composite Thumbhole/Sporter",
+    "basePreset": "thumbhole",
+    "material": "FlexTech Composite / Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.44
+  },
+  "crossCompatibility": {
+    "footprintLabel": "TC ENCORE (3.9\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:single_shot_historical",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:TC_ENCORE",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

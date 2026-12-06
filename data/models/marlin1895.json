@@ -1,0 +1,77 @@
+{
+  "id": "marlin1895",
+  "category": "Lever-Action",
+  "make": "Marlin Firearms (USA)",
+  "model": "Model 1895 Guide / SBL",
+  "caliber": ".45-70 Government",
+  "actionFamily": "lever",
+  "actionType": "Solid-Top Side-Eject Lever",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 37.25,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Heavy-bore big-game lever rifle with solid receiver top for easy scope mounting.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Marlin_Model_1895",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.72,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 6.3,
+  "actionScrews": {
+    "centerToCenter_in": 5.002,
+    "frontX_in": 0.671,
+    "rearX_in": -4.331,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Forend Tenon",
+    "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+  },
+  "recoilLug": {
+    "width_in": 1.101,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.563,
+    "type": "Flat Rear Lever Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.23,
+    "magWellEndX_in": 0.371,
+    "magWellWidth_in": 0.87,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.652,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Marlin Firearms Model 1895 Guide / SBL OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+    "minorModNotes": [
+      "marlin_1894 (shorter pistol-caliber receiver; different tang length)"
+    ],
+    "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "MARLIN_336",
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:MARLIN_336",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

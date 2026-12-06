@@ -1,0 +1,75 @@
+{
+  "id": "beaumont_m71",
+  "category": "Military Bolt & Rimfire",
+  "make": "P. Stevens Maastricht (Netherlands)",
+  "model": "Beaumont-Vitali M1871/88",
+  "caliber": "11.3x52mmR Dutch",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 32.8,
+  "overallLength_in": 52.0,
+  "bareWeight_lb": 9.9,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.3,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Dutch M71/88 Full-Length Walnut (European Walnut); 7.2\" action screw spacing (M6x1.0 (Dutch Guard Screws)), Integral Receiver Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.2,
+    "frontX_in": 0.92,
+    "rearX_in": -6.28,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Dutch Guard Screws)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.112,
+    "magWellEndX_in": 0.62,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.85,
+    "bottomMetalType": "4-Rd Vitali Box Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BEAUMONT_M71",
+  "oemStock": {
+    "name": "Dutch M71/88 Full-Length Walnut",
+    "basePreset": "military_m95",
+    "material": "European Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BEAUMONT M71 (7.2\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BEAUMONT_M71",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "rem_v3",
+  "category": "Shotgun",
+  "make": "Remington (USA)",
+  "model": "V3 Field Sport / TAC-13",
+  "caliber": "12 Gauge (3\")",
+  "actionFamily": "ag42b",
+  "actionType": "Shotgun (ag42b)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 49.0,
+  "bareWeight_lb": 7.2,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.48,
+  "receiverLength_in": 8.3,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Remington V3 Satin Walnut / Synthetic (American Walnut / Polymer); 6.7\" action screw spacing (Through-Bolt Stock Screw + Shims), Versaport Compact Gas Alloy Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.7,
+    "frontX_in": 0.65,
+    "rearX_in": -6.05,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Screw + Shims",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.302,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.651,
+    "type": "Versaport Compact Gas Alloy Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.102,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 1.036,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.35,
+    "bottomMetalType": "Two-Piece Walnut/Synthetic Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_V3",
+  "oemStock": {
+    "name": "Remington V3 Satin Walnut / Synthetic",
+    "basePreset": "two_piece_lever",
+    "material": "American Walnut / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.64
+  },
+  "crossCompatibility": {
+    "footprintLabel": "REM V3 (6.7\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_V3",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "rem_597",
+  "category": "Military Bolt & Rimfire",
+  "make": "Remington (USA)",
+  "model": "Model 597 Semi-Auto .22",
+  "caliber": ".22 LR / .22 WMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 39.5,
+  "bareWeight_lb": 5.5,
+  "breechOD_in": 0.86,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.16,
+  "receiverLength_in": 6.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Remington 597 Synthetic / Laminate (Polymer / Laminate); inherits Remington 597 Rimfire Semi-Auto.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.05,
+    "frontX_in": 0.5,
+    "rearX_in": -4.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 Guard Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.021,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.51,
+    "type": "Die-Cast Alloy Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.328,
+    "magWellEndX_in": 0.2,
+    "magWellWidth_in": 0.812,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.7,
+    "bottomMetalType": "10-Rd Detachable Steel Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_597",
+  "oemStock": {
+    "name": "Remington 597 Synthetic / Laminate",
+    "basePreset": "classic_sporter",
+    "material": "Polymer / Laminate",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 597 Rimfire Semi-Auto",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_597",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

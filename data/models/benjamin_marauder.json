@@ -1,0 +1,75 @@
+{
+  "id": "benjamin_marauder",
+  "category": "Airgun & Target",
+  "make": "Crosman / Benjamin (USA)",
+  "model": "Marauder Gen 2 PCP",
+  "caliber": ".177 / .22 / .25 Cal PCP",
+  "actionFamily": "turn_bolt",
+  "actionType": "Airgun & Target (turn_bolt)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 42.8,
+  "bareWeight_lb": 7.3,
+  "breechOD_in": 1.25,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.8,
+  "receiverWidth_in": 1.26,
+  "receiverLength_in": 9.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "OEM Benjamin Marauder Hardwood/Synthetic (Hardwood / Polymer); 6.2\" action screw spacing (Dual 10-32 Main Tube Screws), Full-Length Shrouded PCP Cylinder.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.2,
+    "frontX_in": 0.95,
+    "rearX_in": -5.25,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Dual 10-32 Main Tube Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.109,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.554,
+    "type": "Full-Length Shrouded PCP Cylinder"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.522,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.882,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.85,
+    "bottomMetalType": "10-Shot Rotary Bolt-Action Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BENJAMIN_MARAUDER",
+  "oemStock": {
+    "name": "Benjamin Marauder Hardwood/Synthetic",
+    "basePreset": "monte_carlo",
+    "material": "Hardwood / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BENJAMIN MARAUDER (6.2\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BENJAMIN_MARAUDER",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

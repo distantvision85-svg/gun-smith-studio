@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gun-Smith Studio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.168.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module">
+    import * as THREE_MOD from 'three';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    const THREE_COMPAT = Object.assign({}, THREE_MOD, { GLTFLoader });
+    window.THREE = THREE_COMPAT;
+    window.__GSS_THREE_READY = true;
+    window.dispatchEvent(new Event('gss:three-ready'));
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/studio.css">
+</head>
+<body class="studio-body min-h-screen flex flex-col bg-[#0d1117] text-slate-200">
+  <!-- Hidden Texture Assets (Inlined as Base64 Data URIs) -->
+  <div class="hidden" aria-hidden="true">
+    <img id="tex-turkish-walnut" src="./assets/textures/turkish_walnut.jpg" alt="Exhibition Turkish Walnut Texture" />
+    <img id="tex-american-walnut" src="./assets/textures/american_walnut.jpg" alt="American Black Walnut Texture" />
+    <img id="tex-curly-maple" src="./assets/textures/curly_maple.jpg" alt="Curly Tiger Maple Texture" />
+  </div>
+
+
+  <!-- INITIAL DASHBOARD LAUNCHER (4-Quadrant Preset Modes + Top-Left Menu + Bottom-Right Settings) -->
+  <div id="dashboard-view" class="min-h-screen flex flex-col bg-[#0d1117] text-slate-200 relative">
+    <!-- Top Bar: 3-Line App Menu Button (Top-Left) + App Title -->
+    <div class="flex flex-wrap items-center justify-between gap-3 px-4 sm:px-6 py-3 border-b border-slate-800/80 bg-[#141a23]/80">
+      <div class="flex items-center gap-3 min-w-0">
+        <button type="button" id="btn-dash-menu" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 flex items-center justify-center transition shrink-0" title="Open App Feature Menu" aria-label="Open App Menu">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="min-w-0">
+          <h1 class="text-base sm:text-lg font-semibold tracking-tight text-white leading-tight truncate">Gun-Smith Studio</h1>
+          <p class="text-[11px] text-slate-400 font-mono truncate">655 Firearms • 274 Footprints • Parametric 3D CAD &amp; CAM</p>
+        </div>
+      </div>
+      <div class="flex flex-col gap-1 w-full sm:w-80 min-w-0 shrink-0">
+        <div class="flex items-center justify-between">
+          <label for="dash-rifle-select" class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Default Model</label>
+          <span id="dash-honed-badge" class="text-[10px] font-mono text-emerald-400 hidden">Locked ✓</span>
+        </div>
+        <div class="flex items-center gap-1.5 min-w-0">
+          <select id="dash-rifle-select" aria-label="Select Default Model" class="flex-1 min-w-0 bg-[#1b2330] border border-blue-500/45 rounded-lg px-2.5 py-1.5 text-xs text-white font-medium truncate focus:outline-none focus:border-blue-400"></select>
+          <button type="button" id="btn-dash-set-honed" class="px-2.5 py-1.5 rounded-lg bg-emerald-600/25 hover:bg-emerald-600/40 border border-emerald-500/50 text-emerald-200 text-xs font-semibold shrink-0 transition" title="Reset and lock all models to the default state">Set</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Center: 4 Square Preset Mode Buttons Centered in 4 Quadrants -->
+    <div class="flex-1 flex items-center justify-center p-5 sm:p-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 w-full max-w-[600px]">
+        <button type="button" data-preset-mode="stock_studio" class="dash-quad-btn group aspect-square rounded-2xl bg-[#141a23] hover:bg-[#192334] border border-slate-800 hover:border-blue-500/60 p-5 sm:p-6 flex flex-col items-center justify-center text-center gap-3 transition-all shadow-lg hover:shadow-blue-500/10">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/35 flex items-center justify-center text-blue-400 group-hover:scale-105 transition-transform">
+            <i data-lucide="box" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <div class="text-sm sm:text-base font-semibold text-white">Stock &amp; Fitment Studio</div>
+            <div class="text-xs text-slate-400 mt-1 leading-relaxed">3D Studio + Parametric Splines + CNC Envelope Check</div>
+          </div>
+        </button>
+
+        <button type="button" data-preset-mode="mechanical_asm" class="dash-quad-btn group aspect-square rounded-2xl bg-[#141a23] hover:bg-[#192334] border border-slate-800 hover:border-emerald-500/60 p-5 sm:p-6 flex flex-col items-center justify-center text-center gap-3 transition-all shadow-lg hover:shadow-emerald-500/10">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center text-emerald-400 group-hover:scale-105 transition-transform">
+            <i data-lucide="layers" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <div class="text-sm sm:text-base font-semibold text-white">Mechanical Assembly</div>
+            <div class="text-xs text-slate-400 mt-1 leading-relaxed">Exploded 3D Parts + Action Cycle + Sub-Assembly Inspector</div>
+          </div>
+        </button>
+
+        <button type="button" data-preset-mode="cad_blueprint" class="dash-quad-btn group aspect-square rounded-2xl bg-[#141a23] hover:bg-[#192334] border border-slate-800 hover:border-cyan-500/60 p-5 sm:p-6 flex flex-col items-center justify-center text-center gap-3 transition-all shadow-lg hover:shadow-cyan-500/10">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/15 border border-cyan-500/35 flex items-center justify-center text-cyan-400 group-hover:scale-105 transition-transform">
+            <i data-lucide="compass" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <div class="text-sm sm:text-base font-semibold text-white">CAD, Blueprints &amp; Tracer</div>
+            <div class="text-xs text-slate-400 mt-1 leading-relaxed">4-Pane Quad + 2D Orthographic + 2D→3D Tracer + CAM Export</div>
+          </div>
+        </button>
+
+        <button type="button" data-preset-mode="firearm_library" class="dash-quad-btn group aspect-square rounded-2xl bg-[#141a23] hover:bg-[#192334] border border-slate-800 hover:border-amber-500/60 p-5 sm:p-6 flex flex-col items-center justify-center text-center gap-3 transition-all shadow-lg hover:shadow-amber-500/10">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-500/35 flex items-center justify-center text-amber-400 group-hover:scale-105 transition-transform">
+            <i data-lucide="database" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <div class="text-sm sm:text-base font-semibold text-white">Firearm DB &amp; Stock Library</div>
+            <div class="text-xs text-slate-400 mt-1 leading-relaxed">655-Model Catalog + Footprints + Stock Styles &amp; Ergonomics</div>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom-Right Settings Button -->
+    <button type="button" id="btn-dash-settings" class="fixed bottom-5 right-5 z-30 px-3.5 py-2.5 rounded-xl bg-[#192230] hover:bg-[#222e40] border border-slate-700 text-slate-100 shadow-xl flex items-center gap-2 text-xs font-medium transition" title="Studio Settings &amp; UI Customization" aria-label="Studio Settings">
+      <i data-lucide="settings" class="w-4 h-4 text-blue-400"></i>
+      <span>Settings</span>
+    </button>
+  </div>
+
+  <!-- SLIDE-OUT LEFT APP MENU DRAWER (Solo Feature Navigation) -->
+  <div id="app-menu-backdrop" class="hidden fixed inset-0 z-50 bg-black/60 transition-opacity">
+    <aside id="app-menu-drawer" class="fixed top-0 left-0 h-full w-72 max-w-[85vw] bg-[#141a23] border-r border-slate-700 shadow-2xl flex flex-col transform -translate-x-full transition-transform duration-200 ease-out">
+      <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <span class="text-sm font-semibold text-white">App Menu</span>
+        </div>
+        <button type="button" id="btn-app-menu-close" class="p-1 rounded hover:bg-slate-700 text-slate-400 hover:text-white" aria-label="Close Menu">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <nav class="flex-1 overflow-y-auto p-3 space-y-4 text-xs">
+        <div>
+          <button type="button" id="btn-menu-dashboard" class="w-full px-3 py-2 rounded-lg bg-blue-500/15 hover:bg-blue-500/25 border border-blue-500/35 text-blue-200 font-medium flex items-center gap-2.5 transition">
+            <i data-lucide="layout-grid" class="w-4 h-4"></i>
+            <span>Dashboard Home (4 Modes)</span>
+          </button>
+        </div>
+        <div>
+          <div class="px-2 pb-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-400">Dedicated Solo Features</div>
+          <div class="space-y-1">
+            <button type="button" data-solo-pane="studio3d" class="solo-nav-btn w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-200 flex items-center gap-2.5 text-left transition"><i data-lucide="box" class="w-4 h-4 text-blue-400"></i><span>3D Stock Studio</span></button>
+            <button type="button" data-solo-pane="assembly" class="solo-nav-btn w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-200 flex items-center gap-2.5 text-left transition"><i data-lucide="layers" class="w-4 h-4 text-emerald-400"></i><span>Mechanical Parts Assembly</span></button>
+            <button type="button" data-solo-pane="quad" class="solo-nav-btn w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-200 flex items-center gap-2.5 text-left transition"><i data-lucide="grid-2x2" class="w-4 h-4 text-sky-400"></i><span>4-Pane Quad Viewport</span></button>
+            <button type="button" data-solo-pane="blueprints" class="solo-nav-btn w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-200 flex items-center gap-2.5 text-left transition"><i data-lucide="compass" class="w-4 h-4 text-cyan-400"></i><span>2D CAD &amp; CNC Blueprints</span></button>
+            <button type="button" data-solo-pane="tracer" class="solo-nav-btn w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-200 flex items-center gap-2.5 text-left transition"><i data-lucide="pen-tool" class="w-4 h-4 text-violet-400"></i><span>2D → 3D Blueprint Tracer</span></button>
+            <button type="button" data-solo-pane="styles" class="solo-nav-btn w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-200 flex items-center gap-2.5 text-left transition"><i data-lucide="sliders" class="w-4 h-4 text-amber-400"></i><span>Stock Styles &amp; Ergonomics</span></button>
+            <button type="button" data-solo-pane="specs" class="solo-nav-btn w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-200 flex items-center gap-2.5 text-left transition"><i data-lucide="database" class="w-4 h-4 text-emerald-300"></i><span>Rifle Specs &amp; Catalog DB</span></button>
+          </div>
+        </div>
+        <div>
+          <div class="px-2 pb-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-400">Quick Tools</div>
+          <div class="space-y-1">
+            <button type="button" id="btn-menu-export" class="w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-300 flex items-center gap-2.5 text-left transition"><i data-lucide="download" class="w-4 h-4 text-blue-400"></i><span>Export CAD (.STL / .DXF / .SCAD)</span></button>
+            <button type="button" id="btn-menu-custom-rifle" class="w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-300 flex items-center gap-2.5 text-left transition"><i data-lucide="plus-circle" class="w-4 h-4 text-emerald-400"></i><span>Add Custom Firearm / CSV</span></button>
+            <label class="w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-300 flex items-center gap-2.5 text-left transition cursor-pointer"><i data-lucide="upload" class="w-4 h-4 text-sky-400"></i><span>Import Reference DB (.json/.csv)</span><input type="file" id="inp-import-db" accept=".json,.csv" class="hidden" /></label>
+            <button type="button" id="btn-reset-rifle" class="w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-300 flex items-center gap-2.5 text-left transition"><i data-lucide="rotate-ccw" class="w-4 h-4 text-amber-400"></i><span>Reset Stock to Baseline</span></button>
+            <a href="https://docs.google.com/spreadsheets/d/1GYR0VWyxxDG9HqF-6_7sBu08ZPwZ8qAmXUzaC1Haef4/edit" target="_blank" rel="noopener noreferrer" class="w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-emerald-300 flex items-center gap-2.5 text-left transition"><i data-lucide="database" class="w-4 h-4"></i><span>Open Drive Spec Database</span></a>
+            <button type="button" id="btn-menu-settings" class="w-full px-3 py-2 rounded-lg hover:bg-slate-800 text-slate-300 flex items-center gap-2.5 text-left transition"><i data-lucide="settings" class="w-4 h-4 text-slate-400"></i><span>Studio Settings</span></button>
+          </div>
+        </div>
+      </nav>
+    </aside>
+  </div>
+
+  <!-- Top Header & View Pane Switcher -->
+  <header class="studio-header hidden bg-[#141a23] border-b border-slate-800 flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 sticky top-0 z-40">
+    <!-- Left: Sidebar Toggle + Brand + Active Model (xl+) -->
+    <div class="flex items-center gap-2.5 shrink-0 min-w-0">
+      <button type="button" id="btn-header-menu" class="p-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center transition shrink-0" title="Open App Menu" aria-label="Open App Menu">
+        <svg class="w-4 h-4 text-slate-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <button type="button" id="btn-toggle-sidebar" class="p-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center transition shrink-0" title="Toggle Controls Sidebar (Expand Display Area)" aria-label="Toggle Sidebar">
+        <i data-lucide="panel-left" class="w-4 h-4 text-blue-400"></i>
+      </button>
+      <h1 class="text-sm font-semibold tracking-tight text-white whitespace-nowrap">Gun-Smith Studio</h1>
+      <span id="hdr-active-rifle" class="hidden sm:inline-block text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 border border-blue-500/35 text-blue-200 truncate max-w-[200px]">Steyr-Mannlicher M95M</span>
+    </div>
+    <!-- Right: Compact Action Controls -->
+    <div class="flex items-center gap-1.5 shrink-0">
+      <button type="button" id="btn-export-json" class="px-2 py-1 text-xs font-medium rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center gap-1" title="Export CAD (.STL / .DXF / .JSON)">
+        <i data-lucide="download" class="w-3.5 h-3.5 text-blue-400"></i><span class="hidden xl:inline">CAD</span>
+      </button>
+      <button type="button" id="btn-undo" class="p-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 flex items-center justify-center" title="Undo (Ctrl+Z)" aria-label="Undo">
+        <i data-lucide="undo-2" class="w-3.5 h-3.5"></i>
+      </button>
+      <button type="button" id="btn-redo" class="p-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 flex items-center justify-center" title="Redo (Ctrl+Y)" aria-label="Redo">
+        <i data-lucide="redo-2" class="w-3.5 h-3.5"></i>
+      </button>
+      <button type="button" id="btn-settings" class="p-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center transition" title="Studio Settings &amp; UI Customization" aria-label="Studio Settings">
+        <i data-lucide="settings" class="w-4 h-4 text-blue-400"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <div id="workspace-shell" class="hidden flex-1 flex flex-col lg:flex-row lg:min-h-0">
+    <!-- Left Parametric Control Sidebar (Each Section Defaults to Rolled-Up Header State) -->
+    <aside id="control-sidebar" class="order-2 lg:order-1 w-full lg:w-[308px] bg-[#141a23] border-t lg:border-t-0 lg:border-r border-slate-800 flex-shrink-0 lg:overflow-y-auto p-3 space-y-2.5">
+      <!-- 1. Rifle Make & Model -->
+      <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+        <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400 shrink-0"></i>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-200 truncate">Rifle Make &amp; Model</span>
+          </div>
+          <span id="badge-caliber" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-blue-500/15 text-blue-300 border border-blue-500/30 shrink-0">7.92x57mm</span>
+        </summary>
+        <div class="px-3 pb-3 pt-1.5 border-t border-slate-800/80 space-y-2">
+          <div class="relative">
+            <input id="rifle-search-input" type="text" placeholder="Filter 655 models or footprint (e.g. Rem 700, M95, HW97)..." class="w-full bg-[#111722] border border-slate-700 rounded-md px-2.5 py-1.5 text-[11px] text-white placeholder-slate-500 focus:outline-none focus:border-blue-400">
+            <span id="rifle-search-count" class="absolute right-2 top-1.5 text-[10px] font-mono text-slate-400">655</span>
+          </div>
+          <div id="cat-filter-pills" class="flex flex-wrap gap-1">
+            <button type="button" data-cat-filter="all" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-blue-500/25 border border-blue-500/60 text-blue-200">All</button>
+            <button type="button" data-cat-filter="bolt" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#111722] border border-slate-700 text-slate-300 hover:border-slate-500">Bolt</button>
+            <button type="button" data-cat-filter="military" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#111722] border border-slate-700 text-slate-300 hover:border-slate-500">Milsurp</button>
+            <button type="button" data-cat-filter="shotgun" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#111722] border border-slate-700 text-slate-300 hover:border-slate-500">Shotgun</button>
+            <button type="button" data-cat-filter="lever" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#111722] border border-slate-700 text-slate-300 hover:border-slate-500">Lever/SS</button>
+            <button type="button" data-cat-filter="rimfire" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#111722] border border-slate-700 text-slate-300 hover:border-slate-500">Rimfire</button>
+            <button type="button" data-cat-filter="semiauto" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#111722] border border-slate-700 text-slate-300 hover:border-slate-500">Semi/MSR</button>
+            <button type="button" data-cat-filter="airgun" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#111722] border border-slate-700 text-slate-300 hover:border-slate-500">Air/BP</button>
+          </div>
+          <select id="rifle-select" class="w-full bg-[#1b2330] border border-blue-500/50 rounded-lg px-2.5 py-2 text-xs text-white font-medium focus:outline-none focus:border-blue-400"></select>
+          <div class="grid grid-cols-2 gap-1.5">
+            <button type="button" data-rifle="m95m" class="rifle-btn px-2 py-1 rounded-md border text-center text-[10px] font-medium transition bg-blue-500/20 border-blue-500/60 text-blue-200">Quick: Steyr M95M</button>
+            <button type="button" data-rifle="vl63" class="rifle-btn px-2 py-1 rounded-md border text-center text-[10px] font-medium transition bg-[#1b2330] border-slate-700/80 text-slate-300 hover:border-slate-500">Quick: Sako VL63</button>
+          </div>
+          <button type="button" id="btn-open-custom-rifle" class="w-full py-1.5 px-2.5 rounded-md bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-[11px] font-medium transition flex items-center justify-center gap-1.5">
+            <span>+ Add Custom Firearm / Batch CSV Import</span>
+          </button>
+        </div>
+      </details>
+
+      <!-- 2. Stock Style Preset -->
+      <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+        <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400 shrink-0"></i>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-200 truncate">Stock Style Preset</span>
+          </div>
+          <span id="sec-preset-badge" class="text-[10px] text-blue-300 truncate max-w-[110px]">Classic Sporter</span>
+        </summary>
+        <div class="px-3 pb-3 pt-1.5 border-t border-slate-800/80">
+          <select id="preset-select" class="w-full bg-[#1b2330] border border-slate-700 rounded-lg px-2.5 py-2 text-xs text-white focus:outline-none focus:border-blue-500">
+            <optgroup label="Factory OEM">
+              <option value="oem_factory">OEM Factory Stock (Active Firearm)</option>
+            </optgroup>
+            <optgroup label="Classic &amp; Sporting">
+              <option value="classic_sporter" selected>Classic American Sporter (Straight Comb)</option>
+              <option value="monte_carlo">Monte Carlo Rollover (VL63 / Weatherby)</option>
+              <option value="bavarian_hogback">European Bavarian Hogback &amp; Schnabel</option>
+              <option value="english_straight">English Straight Grip (Express / SxS / Lever)</option>
+              <option value="two_piece_lever">Two-Piece Lever / Sporting Shotgun</option>
+              <option value="safari_express">Heavy Magnum Safari Express</option>
+              <option value="featherweight_mountain">Ultralight Mountain Hunter</option>
+            </optgroup>
+            <optgroup label="Military &amp; Full-Length">
+              <option value="military_m95">Military Service Full Stock &amp; Handguard</option>
+              <option value="mannlicher">Mannlicher Full-Length Stutzen (to Muzzle)</option>
+            </optgroup>
+            <optgroup label="Precision, Thumbhole &amp; Chassis">
+              <option value="barracuda_thumbhole">Sculpted Thumbhole Varmint / Airgun</option>
+              <option value="prs_crossover">PRS / Adjustable-Comb Tactical Crossover</option>
+              <option value="fclass_open_benchrest">F-Class / Benchrest (3&quot; Flat Forend)</option>
+              <option value="aics_ax_billet">Modular Billet Tactical Chassis (AICS / MDT)</option>
+              <option value="desert_tech_bullpup">Tactical Bullpup Chassis (SRS)</option>
+            </optgroup>
+          </select>
+          <p id="preset-desc" class="text-[11px] text-slate-400 mt-1.5 leading-snug"></p>
+        </div>
+      </details>
+
+      <!-- 2B. OEM Factory Stock & Cross-Compatibility (Model Data View) -->
+      <details id="sec-oem-compat" open class="sidebar-sec rounded-lg bg-[#18202c] border border-emerald-500/35 overflow-hidden">
+        <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-200 truncate">OEM Stock &amp; Compatibility</span>
+          </div>
+          <span id="compat-count-badge" class="text-[10px] font-mono text-emerald-300 truncate max-w-[100px]">Footprint</span>
+        </summary>
+        <div class="px-3 pb-3 pt-2 border-t border-slate-800/80 space-y-2 text-[11px]">
+          <div class="bg-[#111722] rounded-md p-2 border border-slate-800">
+            <div class="flex items-center justify-between gap-1.5 mb-1">
+              <span class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">OEM Factory Stock</span>
+              <button type="button" id="btn-load-oem-stock" class="px-2 py-0.5 rounded bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 text-[10px] font-medium transition">Load OEM</button>
+            </div>
+            <div id="oem-stock-name" class="text-xs font-medium text-white leading-snug">—</div>
+            <div id="oem-stock-meta" class="text-[10px] text-slate-400 mt-0.5">—</div>
+          </div>
+          <div class="bg-[#111722] rounded-md p-2 border border-slate-800">
+            <div class="flex items-center justify-between gap-1.5 mb-1">
+              <span class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Inlet Footprint &amp; Machining</span>
+              <span id="compat-spec-badge" class="px-1.5 py-0.5 rounded text-[9px] font-mono bg-emerald-500/20 border border-emerald-500/40 text-emerald-300">Verified</span>
+            </div>
+            <div id="compat-footprint-label" class="text-xs font-medium text-sky-300 leading-snug">—</div>
+            <div id="compat-machining-line" class="text-[10px] font-mono text-slate-300 mt-0.5">—</div>
+          </div>
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold mb-1">Drop-In Compatible Models</div>
+            <div id="compat-dropin-chips" class="flex flex-wrap gap-1"></div>
+          </div>
+          <div id="compat-minor-wrap" class="hidden">
+            <div class="text-[10px] uppercase tracking-wider text-amber-400/90 font-semibold mb-0.5">Minor-Mod / Adaptable</div>
+            <div id="compat-minor-notes" class="text-[10px] text-slate-400 leading-snug"></div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 2C. Reference Photos & Component Assembly Datums (v104) -->
+      <details id="sec-ref-photos" class="sidebar-sec rounded-lg bg-[#18202c] border border-sky-500/30 overflow-hidden hidden">
+        <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-sky-400 shrink-0"></i>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-200 truncate">Reference Photos &amp; Datums</span>
+          </div>
+          <span id="ref-photo-badge" class="text-[10px] font-mono text-sky-300 truncate max-w-[110px]">0 Photos</span>
+        </summary>
+        <div class="px-3 pb-3 pt-2 border-t border-slate-800/80 space-y-2 text-[11px]">
+          <div id="ref-photo-grid" class="grid grid-cols-2 gap-1.5"></div>
+          <div id="ref-comp-meta" class="text-[10px] font-mono text-slate-400 leading-snug"></div>
+        </div>
+      </details>
+
+      <!-- 3. Photorealistic Stock Skin & Finish -->
+      <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+        <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400 shrink-0"></i>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-200 truncate">Stock Skin &amp; Finish</span>
+          </div>
+          <span id="skin-label" class="text-[10px] text-blue-300 font-medium truncate max-w-[115px]">Turkish Walnut</span>
+        </summary>
+        <div class="px-3 pb-3 pt-2 border-t border-slate-800/80">
+          <div class="grid grid-cols-5 gap-1.5 mb-2.5" id="skin-grid">
+            <button type="button" data-skin="turkish_walnut" class="skin-swatch active h-10 rounded-md" title="Exhibition Turkish Walnut"></button>
+            <button type="button" data-skin="american_walnut" class="skin-swatch h-10 rounded-md" title="American Black Walnut"></button>
+            <button type="button" data-skin="curly_maple" class="skin-swatch h-10 rounded-md" title="AAA Curly Tiger Maple"></button>
+            <button type="button" data-skin="birch_laminate" class="skin-swatch h-10 rounded-md" title="Pepper Birch Laminate"></button>
+            <button type="button" data-skin="carbon_twill" class="skin-swatch h-10 rounded-md" title="Matte Carbon Composite"></button>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label for="finish-select" class="block text-[10px] text-slate-400 mb-1">Wood Finish Sheen</label>
+              <select id="finish-select" class="w-full bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="oil">Hand-Rubbed Oil</option>
+                <option value="satin" selected>Satin Tru-Oil</option>
+                <option value="gloss">High-Gloss Lacquer</option>
+              </select>
+            </div>
+            <div>
+              <label for="metal-select" class="block text-[10px] text-slate-400 mb-1">Action Metal Finish</label>
+              <select id="metal-select" class="w-full bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="blued" selected>Deep Gloss Blued</option>
+                <option value="parkerized">Matte Parkerized</option>
+                <option value="stainless">Brushed Stainless</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 4. Architectural Features -->
+      <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+        <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400 shrink-0"></i>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-200 truncate">Architectural Features</span>
+          </div>
+          <span class="text-[10px] text-slate-400 shrink-0">Inlets / X-Ray</span>
+        </summary>
+        <div class="px-3 pb-3 pt-2 border-t border-slate-800/80 space-y-2">
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label for="cheek-select" class="block text-[10px] text-slate-400 mb-1">Cheekpiece</label>
+              <select id="cheek-select" class="w-full bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="none">None</option>
+                <option value="shadowline">Shadowline</option>
+                <option value="bavarian">Bavarian Double</option>
+                <option value="rollover">Monte Carlo Rollover</option>
+              </select>
+            </div>
+            <div>
+              <label for="forend-tip-select" class="block text-[10px] text-slate-400 mb-1">Forend Tip</label>
+              <select id="forend-tip-select" class="w-full bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="rounded">Rounded Sporter</option>
+                <option value="ebony">Ebony / Rosewood Cap</option>
+                <option value="schnabel">European Schnabel</option>
+                <option value="mannlicher_cap">Steel Nose Cap</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+              <input type="checkbox" id="chk-checkering" checked class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+              <span>20 LPI Checkering</span>
+            </label>
+            <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+              <input type="checkbox" id="chk-grip-cap" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+              <span>Pistol Grip Cap</span>
+            </label>
+            <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+              <input type="checkbox" id="chk-action" checked class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+              <span>Barreled Action</span>
+            </label>
+            <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+              <input type="checkbox" id="chk-scope" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+              <span>Mounted Optic</span>
+            </label>
+            <label class="flex items-center gap-2 text-xs text-blue-300 font-medium cursor-pointer select-none">
+              <input type="checkbox" id="chk-xray" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+              <span>X-Ray Inlet View</span>
+            </label>
+          <label class="flex items-center justify-between text-xs text-slate-300 cursor-pointer pt-1">
+            <span>Sidewall Thickness Heatmap</span>
+            <input type="checkbox" id="chk-heatmap" class="rounded border-slate-600 bg-slate-800 text-rose-500 focus:ring-0" />
+          </label>
+          </div>
+          <div class="pt-2 border-t border-slate-800/80 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-emerald-300">Hybrid .GLB Barreled Action</span>
+              <span id="glb-status-label" class="text-[10px] font-mono text-slate-400">Procedural</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <label class="flex-1 text-center px-2 py-1.5 text-[11px] font-medium rounded-md bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 cursor-pointer transition">
+                <span>Load .GLB / .GLTF Action</span>
+                <input type="file" id="inp-import-glb" accept=".glb,.gltf" class="hidden" />
+              </label>
+              <button type="button" id="btn-clear-glb" class="hidden px-2 py-1.5 text-[11px] rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 transition">Reset</button>
+            </div>
+            <label class="flex items-center justify-between text-[11px] text-slate-300 cursor-pointer pt-1">
+              <span>Auto-load Pre-Built .GLB (275 footprints)</span>
+              <input type="checkbox" id="chk-auto-glb" checked class="rounded border-slate-600 bg-slate-800 text-emerald-500 focus:ring-0" />
+            </label>
+          </div>
+          <div class="pt-2 border-t border-slate-800/80">
+            <span class="block text-[10px] font-semibold uppercase tracking-wider text-blue-300 mb-1.5">Modern Accessories &amp; Mounts</span>
+            <div class="grid grid-cols-2 gap-1.5">
+              <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input type="checkbox" id="chk-picrail" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+                <span>1913 Picatinny Rail</span>
+              </label>
+              <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input type="checkbox" id="chk-bipod" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+                <span>Folding Bipod</span>
+              </label>
+              <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input type="checkbox" id="chk-arca" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+                <span>M-LOK / Arca Rail</span>
+              </label>
+              <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input type="checkbox" id="chk-brake" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+                <span>Muzzle Brake</span>
+              </label>
+            </div>          </div>
+        </div>
+      </details>
+      <!-- Ergonomics & Fit Overlay -->
+      <details class="group border-b border-slate-800/80">
+        <summary class="px-3 py-2 flex items-center justify-between cursor-pointer select-none hover:bg-slate-800/40 transition">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-cyan-300">Ergonomics &amp; Fit Overlay</span>
+          <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-open:rotate-180 transition-transform"></i>
+        </summary>
+        <div class="px-3 pb-3 pt-1 space-y-2 text-xs">
+          <label class="flex items-center justify-between text-slate-300 cursor-pointer select-none">
+            <span>Show Eye-Relief &amp; Fit Cone</span>
+            <input type="checkbox" id="chk-ergo-overlay" class="rounded border-slate-600 bg-slate-800 text-cyan-500 focus:ring-0" />
+          </label>
+          <div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span>Scope Height (Bore-to-Optic)</span>
+              <span id="val-scope-height" class="font-mono text-cyan-300">1.50&quot;</span>
+            </div>
+            <input type="range" id="rng-scope-height" min="1.0" max="2.4" step="0.05" value="1.5" class="w-full accent-cyan-400" />
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] text-slate-400">
+              <span>Eye-Relief Distance</span>
+              <span id="val-eye-relief" class="font-mono text-cyan-300">3.50&quot;</span>
+            </div>
+            <input type="range" id="rng-eye-relief" min="2.5" max="5.0" step="0.1" value="3.5" class="w-full accent-cyan-400" />
+          </div>
+          <div class="grid grid-cols-3 gap-1 pt-1 text-center bg-[#0d1117] border border-slate-800 rounded p-1.5">
+            <div><div class="text-[9px] text-slate-500">LOP</div><div id="ergo-lop-readout" class="font-mono text-[10px] text-slate-200">13.50&quot;</div></div>
+            <div><div class="text-[9px] text-slate-500">Comb Drop</div><div id="ergo-drop-readout" class="font-mono text-[10px] text-slate-200">0.55&quot;</div></div>
+            <div><div class="text-[9px] text-slate-500">Free-Float</div><div id="ergo-float-readout" class="font-mono text-[10px] text-emerald-300">0.040&quot;</div></div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 5. Parametric Dimensions -->
+      <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+        <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400 shrink-0"></i>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-200 truncate">Parametric Dimensions</span>
+          </div>
+          <span id="sec-unit-badge" class="text-[10px] font-mono text-blue-300 shrink-0">IN</span>
+        </summary>
+        <div class="px-3 pb-3 pt-2 border-t border-slate-800/80 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] text-slate-400">11 Stock Spline Sliders</span>
+            <button type="button" id="btn-unit-toggle" class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">IN / MM</button>
+          </div>
+          <div id="sliders-container" class="space-y-2.5"></div>
+        </div>
+      </details>
+    </aside>
+
+    <!-- Right Main Content Panes -->
+    <main class="studio-main order-1 lg:order-2 flex-1 min-w-0 flex flex-col bg-[#0d1117] lg:min-h-0 lg:overflow-hidden">
+      <!-- PANE 1: 3D STUDIO -->
+      <section id="pane-studio3d" class="pane-view flex-1 flex flex-col min-h-[540px] lg:min-h-0">
+        <!-- 3D Canvas Host (Top-First Layout) -->
+        <div id="webgl-host-main" class="relative flex-1 min-h-[420px] bg-gradient-to-b from-[#151923] via-[#10131a] to-[#0b0d12]">
+          <!-- Floating HUD Overlay (Minimized by Default) -->
+          <div class="absolute top-2.5 left-2.5 z-10 flex flex-col gap-1.5 max-w-xs">
+            <details id="hud-info-details" class="pointer-events-auto group">
+              <summary class="list-none cursor-pointer select-none inline-flex items-center gap-1.5 bg-[#11141c]/85 hover:bg-[#1a202c]/95 backdrop-blur border border-slate-700/80 rounded-full px-2.5 py-1 text-[11px] text-slate-200 shadow">
+                <span class="text-blue-400 font-semibold">ℹ</span>
+                <span>Model Info</span>
+                <span class="text-slate-400 text-[10px] group-open:rotate-180 transition-transform">▾</span>
+              </summary>
+              <div class="mt-1.5 flex flex-col gap-1.5">
+                <div class="bg-[#11141c]/90 backdrop-blur border border-slate-700/80 rounded-lg px-3 py-2">
+                  <div id="hud-rifle-title" class="text-xs font-semibold text-white">Steyr-Mannlicher M95M (7.92x57mm)</div>
+                  <div id="hud-preset-title" class="text-[11px] text-blue-400">Classic American Sporter • Exhibition Turkish Walnut</div>
+                  <div id="hud-dims-line" class="text-[10px] font-mono text-slate-400 mt-0.5">LOP 13.75&quot; • Drop 0.50&quot;/1.15&quot; • Cast +0.125&quot;</div>
+                </div>
+                <div class="bg-[#11141c]/90 backdrop-blur border border-slate-700/80 rounded-lg px-2.5 py-1.5 flex flex-wrap items-center gap-2 text-[10px] font-mono">
+                  <span class="text-slate-400">CNC 46×35×8&quot;</span>
+                  <span id="cnc-status-badge" class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-semibold">PASS</span>
+                  <span class="text-slate-300">L <strong id="kpi-len" class="text-white">30.78&quot;</strong></span>
+                  <span class="text-slate-300">H <strong id="kpi-hgt" class="text-white">5.68&quot;</strong></span>
+                  <span class="text-slate-300">W <strong id="kpi-wid" class="text-white">1.96&quot;</strong></span>
+                </div>
+              </div>
+            </details>
+            <div id="hud-xray-legend" class="hidden pointer-events-none bg-[#11141c]/90 backdrop-blur border border-blue-500/40 rounded-lg px-3 py-2 text-[10px] space-y-1">
+              <div class="font-semibold text-blue-300 uppercase tracking-wider">X-Ray Internal Inlet Overlay</div>
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-cyan-400 inline-block"></span><span>Free-Floated Barrel Channel (+0.040&quot;)</span></div>
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-blue-400 inline-block"></span><span>3/8&quot; OD Bedding Pillars &amp; Action Screws</span></div>
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span><span id="hud-flag-text">M95M 32mm Flange &amp; Closed Mag Well Zone</span></div>
+            </div>
+          </div>
+          <div class="hidden sm:block absolute bottom-3 left-3 z-10 pointer-events-none text-[11px] text-slate-400 bg-[#11141c]/75 backdrop-blur px-2.5 py-1 rounded border border-slate-800">
+            Drag to Rotate • Scroll / Pinch to Zoom • Right-Drag / Shift-Drag to Pan • Double-Click to Center
+          </div>
+          <div class="absolute bottom-3 right-3 z-10 flex items-center gap-1 bg-[#11141c]/85 backdrop-blur p-1 rounded-lg border border-slate-700/80">
+            <button type="button" id="btn-zoom-in" class="w-7 h-7 rounded hover:bg-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono" title="Zoom In">+</button>
+            <button type="button" id="btn-zoom-out" class="w-7 h-7 rounded hover:bg-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono" title="Zoom Out">&minus;</button>
+            <button type="button" id="btn-cam-reset" class="px-2 h-7 rounded hover:bg-slate-700 text-blue-300 text-[11px] font-medium" title="Reset Camera">Center</button>
+          </div>
+        </div>
+        <!-- 3D Viewport Toolbar (Below Visualizer) -->
+        <div class="bg-[#141a23]/90 border-t border-slate-800 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1">
+            <span class="text-[11px] text-slate-400 mr-1">Camera:</span>
+            <button type="button" data-cam="iso" class="cam-btn px-2 py-1 text-[11px] rounded bg-blue-500/20 text-blue-300 border border-blue-500/40">3/4 Iso</button>
+            <button type="button" data-cam="left" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Left Cheek</button>
+            <button type="button" data-cam="right" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Right Action</button>
+            <button type="button" data-cam="top" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Top Plan</button>
+            <button type="button" data-cam="butt" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Butt Cast</button>
+            <button type="button" data-cam="inlet" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Inlet Zoom</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="lighting-select" class="bg-slate-800 border border-slate-700 rounded px-2 py-1 text-[11px] text-slate-200">
+              <option value="workshop">Workshop Warm</option>
+              <option value="daylight">Daylight Neutral</option>
+              <option value="dramatic">Dramatic Studio Rim</option>
+            </select>
+            <button type="button" id="btn-autorotate" class="px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 flex items-center gap-1">
+              <i data-lucide="refresh-cw" class="w-3 h-3"></i><span>Auto-Orbit</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANE 2: 4-PANE QUAD CAD VIEW -->
+      <section id="pane-quad" class="pane-view hidden flex-1 grid grid-cols-1 md:grid-cols-2 grid-rows-2 gap-2 p-2 min-h-0 overflow-y-auto lg:overflow-hidden">
+        <div class="bg-[#141a23] border border-slate-800 rounded-lg flex flex-col min-h-[260px] overflow-hidden">
+          <div class="px-2.5 py-1.5 border-b border-slate-800 flex items-center justify-between text-[11px]">
+            <span class="font-semibold text-blue-400">1. 3D Rotational Perspective</span>
+            <span class="text-slate-400 font-mono">Interactive WebGL</span>
+          </div>
+          <div id="webgl-host-quad" class="relative flex-1 min-h-0 bg-[#10131a]"></div>
+        </div>
+        <div class="bg-[#141a23] border border-slate-800 rounded-lg flex flex-col min-h-[260px] overflow-hidden">
+          <div class="px-2.5 py-1.5 border-b border-slate-800 flex items-center justify-between text-[11px]">
+            <span class="font-semibold text-sky-400">2. Side Elevation (X-Y Plane)</span>
+            <span class="text-slate-400 font-mono">Origin X=0 Receiver Face, Y=Bore CL</span>
+          </div>
+          <div class="relative flex-1 min-h-0 p-1"><canvas id="quad-side-canvas" class="w-full h-full block"></canvas></div>
+        </div>
+        <div class="bg-[#141a23] border border-slate-800 rounded-lg flex flex-col min-h-[260px] overflow-hidden">
+          <div class="px-2.5 py-1.5 border-b border-slate-800 flex items-center justify-between text-[11px]">
+            <span class="font-semibold text-emerald-400">3. Top Plan View (X-Z Plane)</span>
+            <span class="text-slate-400 font-mono">Cast-Off &amp; Sidewall Taper</span>
+          </div>
+          <div class="relative flex-1 min-h-0 p-1"><canvas id="quad-top-canvas" class="w-full h-full block"></canvas></div>
+        </div>
+        <div class="bg-[#141a23] border border-slate-800 rounded-lg flex flex-col min-h-[260px] overflow-hidden">
+          <div class="px-2.5 py-1.5 border-b border-slate-800 flex items-center justify-between gap-2 text-[11px]">
+            <span class="font-semibold text-purple-400">4. Cross-Section Slicer (Y-Z)</span>
+            <div class="flex items-center gap-2">
+              <span id="quad-station-readout" class="font-mono text-blue-300">X = 0.00&quot;</span>
+              <input type="range" id="quad-station-slider" min="-19.5" max="20" step="0.25" value="0" class="w-28" />
+            </div>
+          </div>
+          <div class="relative flex-1 min-h-0 p-1"><canvas id="quad-section-canvas" class="w-full h-full block"></canvas></div>
+        </div>
+      </section>
+
+      <!-- PANE 3: 2D ORTHOGRAPHIC BLUEPRINTS & CNC ENVELOPE -->
+      <section id="pane-blueprints" class="pane-view hidden flex-1 overflow-y-auto p-4 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-semibold text-white">Orthographic Engineering Blueprints &amp; 3-Axis CNC Check</h2>
+            <p class="text-xs text-slate-400">Live parametric spline stations referenced to Origin (0,0,0): X=0 Receiver Front Face, Y=0 Bore Centerline, Z=0 Plane of Symmetry.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <label for="bp-station-slider" class="text-xs text-slate-300">Inspect Station X:</label>
+            <input type="range" id="bp-station-slider" min="-19.5" max="20" step="0.25" value="0" class="w-40" />
+            <span id="bp-station-readout" class="font-mono text-xs text-blue-300 w-16 text-right">0.00&quot;</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-3 gap-4">
+          <div class="xl:col-span-2 space-y-4">
+            <div class="bg-[#141a23] border border-slate-800 rounded-xl p-3">
+              <div class="text-xs font-semibold text-sky-400 mb-2">Side Elevation Profile (X-Y)</div>
+              <div class="h-60"><canvas id="bp-side-canvas" class="w-full h-full block"></canvas></div>
+            </div>
+            <div class="bg-[#141a23] border border-slate-800 rounded-xl p-3">
+              <div class="text-xs font-semibold text-emerald-400 mb-2">Top Plan Profile (X-Z)</div>
+              <div class="h-44"><canvas id="bp-top-canvas" class="w-full h-full block"></canvas></div>
+            </div>
+          </div>
+          <div class="space-y-4">
+            <div class="bg-[#141a23] border border-slate-800 rounded-xl p-3">
+              <div class="text-xs font-semibold text-purple-400 mb-2">Cross-Section Teardrop (Y-Z)</div>
+              <div class="h-56"><canvas id="bp-section-canvas" class="w-full h-full block"></canvas></div>
+              <div id="bp-section-metrics" class="grid grid-cols-2 gap-2 mt-2 text-[11px] font-mono"></div>
+            </div>
+            <div class="bg-[#141a23] border border-slate-800 rounded-xl p-3 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-white">3-Axis CNC Clearance Table</span>
+                <span class="text-[10px] font-mono text-slate-400">46&quot; &times; 35&quot; &times; 8&quot; Bed</span>
+              </div>
+              <div id="cnc-table-body" class="space-y-1.5 text-xs"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANE 4: GUNSTOCK STYLES & CONFIGURATION ENCYCLOPEDIA -->
+      <!-- PANE 3B: INTERACTIVE BLUEPRINT TRACE & CALIBRATE -->
+      <section id="pane-tracer" class="pane-view hidden flex-1 overflow-y-auto p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-semibold text-white">Blueprint Trace &amp; Calibrate (2D → 3D Extrapolator)</h2>
+            <p class="text-xs text-slate-400">Load an orthographic blueprint or photo, calibrate a 2-point datum, set Bore/Breech Origin (0,0), trace component silhouettes, and inject live into 3D or export <code class="text-blue-300">part_contours.json</code>.</p>
+          </div>
+          <label class="px-3 py-1.5 text-xs font-medium rounded-md bg-blue-600 hover:bg-blue-500 text-white flex items-center gap-1.5 cursor-pointer">
+            <i data-lucide="image-plus" class="w-3.5 h-3.5"></i><span>Load Blueprint Image</span>
+            <input type="file" id="tracer-img-input" accept="image/*" class="hidden" />
+          </label>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 bg-[#141a23] border border-slate-700/80 rounded-lg p-2.5 text-xs">
+          <div class="flex items-center gap-1 bg-[#0d1117] p-1 rounded-md border border-slate-700">
+            <button type="button" id="btn-tracer-mode-datum" class="tracer-mode-btn px-2.5 py-1 rounded bg-blue-500/25 text-blue-200 border border-blue-500/50">1. Set Datum (2 pts)</button>
+            <button type="button" id="btn-tracer-mode-origin" class="tracer-mode-btn px-2.5 py-1 rounded text-slate-300 border border-transparent">2. Set Origin (0,0)</button>
+            <button type="button" id="btn-tracer-mode-trace" class="tracer-mode-btn px-2.5 py-1 rounded text-slate-300 border border-transparent">3. Trace Contour</button>
+          </div>
+          <label class="flex items-center gap-1 text-slate-300">Datum (in): <input type="number" id="tracer-datum-in" value="6.500" step="0.05" class="w-20 bg-[#1b2330] border border-slate-700 rounded px-2 py-1 font-mono text-white" /></label>
+          <label class="flex items-center gap-1 text-slate-300">Plane:
+            <select id="tracer-plane" class="bg-[#1b2330] border border-slate-700 rounded px-2 py-1 text-slate-200">
+              <option value="xy">Side (X-Y)</option>
+              <option value="xz">Top (X-Z)</option>
+            </select>
+          </label>
+          <label class="flex items-center gap-1 text-slate-300">Model ID: <input type="text" id="tracer-model-id" value="vl63" class="w-20 bg-[#1b2330] border border-slate-700 rounded px-2 py-1 font-mono text-white" /></label>
+          <label class="flex items-center gap-1 text-slate-300">Part #: <input type="text" id="tracer-part-id" value="#413" class="w-20 bg-[#1b2330] border border-slate-700 rounded px-2 py-1 font-mono text-white" /></label>
+          <label class="flex items-center gap-1 text-slate-300">Z-Thick (in): <input type="number" id="tracer-thick-z" value="0.30" step="0.02" class="w-16 bg-[#1b2330] border border-slate-700 rounded px-2 py-1 font-mono text-white" /></label>
+          <label class="flex items-center gap-1 text-slate-300" title="Edge threshold for Auto-Trace">Thresh: <input type="range" id="tracer-thresh" min="20" max="220" value="110" class="w-16 accent-emerald-400" /></label>
+          <button type="button" id="btn-tracer-autotrace" class="px-2.5 py-1 rounded bg-emerald-600/25 hover:bg-emerald-600/40 border border-emerald-500/50 text-emerald-200 font-medium">Auto-Trace Silhouette</button>
+          <button type="button" id="btn-tracer-undo" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200">Undo Pt</button>
+          <button type="button" id="btn-tracer-clear" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200">Clear</button>
+        </div>
+
+        <div class="relative bg-[#0d1117] border border-slate-700/80 rounded-lg overflow-hidden">
+          <canvas id="tracer-canvas" width="960" height="440" class="w-full h-[420px] cursor-crosshair block"></canvas>
+          <div id="tracer-status" class="px-3 py-1.5 bg-[#141a23] border-t border-slate-800 text-[11px] font-mono text-slate-300 flex flex-wrap items-center justify-between gap-2">
+            <span>Load a blueprint image or click directly to trace calibrated coordinates.</span>
+            <span id="tracer-sidewall-readout" class="text-emerald-300">Min Sidewall: --</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="btn-tracer-validate" class="px-3 py-1.5 text-xs font-medium rounded-md bg-emerald-600/25 hover:bg-emerald-600/40 border border-emerald-500/50 text-emerald-200">Validate Fitment &amp; Sidewall</button>
+          <button type="button" id="btn-tracer-apply" class="px-3 py-1.5 text-xs font-medium rounded-md bg-blue-600 hover:bg-blue-500 text-white">Apply Live to 3D Model</button>
+          <button type="button" id="btn-tracer-export" class="px-3 py-1.5 text-xs font-medium rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200">Export part_contours.json</button>
+        </div>
+      </section>
+
+      <section id="pane-styles" class="pane-view hidden flex-1 overflow-y-auto p-4 sm:p-5 space-y-6">
+        <div>
+          <h2 class="text-lg font-semibold text-white">Gunstock Configurations, Styles &amp; Ergonomics Guide</h2>
+          <p class="text-xs text-slate-400 mt-1">Reference guide to stock architectures, comb geometries, cheekpieces, forend tips, and wood/composite materials. Click <span class="text-blue-400 font-medium">Apply to 3D Model</span> on any architecture to load it immediately.</p>
+        </div>
+        <div id="styles-arch-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-[#141a23] border border-slate-800 rounded-xl p-4 space-y-3">
+            <h3 class="text-sm font-semibold text-blue-400 flex items-center gap-2"><i data-lucide="layers" class="w-4 h-4"></i>Cheekpiece &amp; Comb Profiles</h3>
+            <div id="styles-cheek-list" class="space-y-2.5 text-xs"></div>
+          </div>
+          <div class="bg-[#141a23] border border-slate-800 rounded-xl p-4 space-y-3">
+            <h3 class="text-sm font-semibold text-sky-400 flex items-center gap-2"><i data-lucide="compass" class="w-4 h-4"></i>Forend Tips &amp; Grip Geometries</h3>
+            <div id="styles-forend-list" class="space-y-2.5 text-xs"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANE 6: MECHANICAL PARTS ASSEMBLY VIEW (NO STOCK, EXPLODED + BOLT CYCLE + PARTS LEGEND) -->
+      <section id="pane-assembly" class="pane-view hidden flex-1 flex flex-col min-h-[540px] lg:min-h-0">
+        <div class="flex-1 flex flex-col lg:flex-row min-h-0">
+          <div class="flex-1 flex flex-col min-h-0">
+          <div id="webgl-host-assembly" class="relative flex-1 min-h-[380px] bg-gradient-to-b from-[#131722] via-[#0e1118] to-[#090b10]">
+            <details id="asm-info-details" class="absolute top-2.5 left-2.5 z-10 pointer-events-auto group max-w-sm">
+              <summary class="list-none cursor-pointer select-none inline-flex items-center gap-1.5 bg-[#11141c]/85 hover:bg-[#1a202c]/95 backdrop-blur border border-slate-700/80 rounded-full px-2.5 py-1 text-[11px] text-slate-200 shadow">
+                <span class="text-blue-400 font-semibold">ℹ</span>
+                <span>Assembly &amp; Diagnostics</span>
+                <span class="text-slate-400 text-[10px] group-open:rotate-180 transition-transform">▾</span>
+              </summary>
+              <div class="mt-1.5 bg-[#11141c]/92 backdrop-blur border border-slate-700/80 rounded-lg px-3 py-2">
+                <div id="asm-title" class="text-xs font-semibold text-white">Steyr-Mannlicher M95M — Mechanical Parts Assembly</div>
+                <div class="text-[11px] text-slate-400">Stock hidden • Drag to inspect internal trigger, sear, bolt, follower &amp; action screws</div>
+                <div id="asm-flag3-status" class="text-[10px] font-mono mt-1 px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 inline-block">FLAG 3 Rear Pillar (-7.35"): Clear of Grip Sweep</div>
+              </div>
+            </details>
+            <div id="asm-hover-tooltip" class="hidden absolute bottom-3 left-3 z-20 pointer-events-none bg-[#0d1117]/95 backdrop-blur border border-blue-500/50 rounded-lg px-3 py-2 shadow-xl max-w-xs">
+              <div id="asm-hover-title" class="text-xs font-semibold text-blue-300"></div>
+              <div id="asm-hover-sub" class="text-[11px] text-slate-300 mt-0.5"></div>
+            </div>
+            <div id="part-inspector-card" class="hidden absolute top-3 right-3 z-20 w-60 bg-[#0d1117]/95 backdrop-blur border border-blue-500/50 rounded-lg p-3 shadow-2xl text-xs space-y-2">
+              <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-1.5">
+                <span id="pi-title" class="font-semibold text-blue-300 truncate">Part Inspector</span>
+                <button type="button" id="btn-pi-close" class="text-slate-400 hover:text-white text-[11px] px-1">✕</button>
+              </div>
+              <div class="space-y-1.5 text-[11px]">
+                <label class="flex items-center justify-between text-slate-300"><span>Offset X (in)</span><span id="pi-vx" class="font-mono text-blue-200">0.00</span></label>
+                <input type="range" id="pi-dx" min="-1.5" max="1.5" step="0.02" value="0" />
+                <label class="flex items-center justify-between text-slate-300"><span>Offset Y (in)</span><span id="pi-vy" class="font-mono text-blue-200">0.00</span></label>
+                <input type="range" id="pi-dy" min="-1.5" max="1.5" step="0.02" value="0" />
+                <label class="flex items-center justify-between text-slate-300"><span>Scale</span><span id="pi-vs" class="font-mono text-blue-200">1.00×</span></label>
+                <input type="range" id="pi-sc" min="0.7" max="1.3" step="0.02" value="1" />
+              </div>
+              <div class="flex items-center gap-1.5 pt-1">
+                <button type="button" id="btn-pi-reset" class="flex-1 px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-[11px]">Reset</button>
+                <button type="button" id="btn-pi-save" class="flex-1 px-2 py-1 rounded bg-blue-600 hover:bg-blue-500 text-white text-[11px]">Save</button>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#141a23] border-t border-slate-800 px-3 py-2 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-3">
+              <div class="flex items-center gap-2">
+                <label for="sl-explode" class="text-[11px] font-semibold text-blue-300 whitespace-nowrap">Exploded View:</label>
+                <input type="range" id="sl-explode" min="0" max="100" step="1" value="0" class="w-28 sm:w-36" />
+                <span id="val-explode" class="font-mono text-[11px] text-white w-9">0%</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <label for="sl-cycle" class="text-[11px] font-semibold text-sky-300 whitespace-nowrap">Cycle Action:</label>
+                <input type="range" id="sl-cycle" min="0" max="100" step="1" value="0" class="w-24 sm:w-32" />
+                <span id="val-cycle" class="font-mono text-[11px] text-white w-9">0%</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button type="button" id="btn-asm-assembled" data-asm-mode="assembled" class="asm-mode-btn px-2 py-1 text-[11px] rounded bg-blue-500/25 border border-blue-500/60 text-blue-200 font-medium">Assembled</button>
+              <button type="button" id="btn-asm-exploded" data-asm-mode="exploded" class="asm-mode-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300">Explode 60%</button>
+              <button type="button" id="btn-asm-trigger-zoom" data-asm-mode="trigger" class="asm-mode-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300">Trigger Zoom</button>
+            </div>
+          </div>
+          </div>
+          <div class="w-full lg:w-72 bg-[#141a23] border-t lg:border-t-0 lg:border-l border-slate-800 p-3 overflow-y-auto space-y-2.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Component Sub-Assemblies</div>
+            <div id="asm-parts-list" class="space-y-1.5 text-xs"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANE 5: GUN & GUNSTOCK DATABASE EXPLORER + 3D PRINT CAD SOURCES -->
+      <section id="pane-specs" class="pane-view hidden flex-1 overflow-y-auto p-4 sm:p-5 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex-1 min-w-[260px]">
+            <h2 class="text-lg font-semibold text-white">Firearm Catalog &amp; Gunstock Encyclopedia</h2>
+            <p class="text-xs text-slate-400">Comprehensive multi-era catalog synced with <a href="https://docs.google.com/spreadsheets/d/1GYR0VWyxxDG9HqF-6_7sBu08ZPwZ8qAmXUzaC1Haef4/edit" target="_blank" rel="noopener noreferrer" class="text-emerald-400 underline">Gun &amp; Gunstock Specification Database</a>. Search by make, model, caliber, country, or action.</p>
+          </div>
+          <div class="w-full sm:w-72 relative">
+            <input type="text" id="db-search-input" placeholder="Search make, model, caliber, era..." class="w-full bg-[#18202c] border border-slate-700 focus:border-blue-500 rounded-lg px-3 py-1.5 text-xs text-slate-100 placeholder-slate-500 outline-none" />
+                      <label for="inp-import-db" class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-sky-600/20 hover:bg-sky-600/35 border border-sky-500/40 text-sky-200 flex items-center gap-1.5 cursor-pointer shrink-0" title="Import gun_gunstock_database.json (61 firearms)">
+              <i data-lucide="database" class="w-3.5 h-3.5 text-sky-400"></i><span>Load Reference DB (.json/.csv)</span>
+            </label>
+            <button type="button" id="btn-paste-import-open" class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-amber-600/20 hover:bg-amber-600/35 border border-amber-500/40 text-amber-200 flex items-center gap-1.5 shrink-0" title="Offline Paste Importer for Numrich/Brownells parts lists & specs">
+              <span>Paste Parts / Specs</span>
+            </button>
+            <button type="button" id="btn-backup-user-lib" class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-indigo-600/20 hover:bg-indigo-600/35 border border-indigo-500/40 text-indigo-200 flex items-center gap-1.5 shrink-0" title="Export custom bench firearms & traced contours (.json)">
+              <span>Backup User Lib</span>
+            </button>
+            <label class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 flex items-center gap-1.5 cursor-pointer shrink-0" title="Restore custom bench firearms & traced contours (.json)">
+              <span>Restore Lib</span>
+              <input id="inp-restore-user-lib" type="file" accept=".json" class="hidden" />
+            </label>
+            <button type="button" id="btn-export-updated-db" class="px-2.5 py-1.5 text-xs font-medium rounded-md bg-emerald-600/20 hover:bg-emerald-600/35 border border-emerald-500/40 text-emerald-200 flex items-center gap-1.5 shrink-0" title="Export full firearm database with all Smart Updates incorporated">
+              <i data-lucide="save" class="w-3.5 h-3.5 text-emerald-400"></i><span>Save Updated DB (.json)</span>
+            </button>
+</div>
+          <div class="w-full flex flex-wrap items-center gap-1.5" id="db-cat-filters">
+            <span id="db-dynamic-cats" class="flex flex-wrap items-center gap-1.5"></span>
+            <span class="text-slate-600 mx-1">|</span>
+            <button type="button" data-ca="All" class="db-ca-btn px-2 py-1 text-[11px] rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">All Classes</button>
+            <button type="button" data-ca="Non-Restricted" class="db-ca-btn px-2 py-1 text-[11px] rounded-md bg-slate-800 text-emerald-300 border border-slate-700">Non-Restricted</button>
+            <button type="button" data-ca="Restricted" class="db-ca-btn px-2 py-1 text-[11px] rounded-md bg-slate-800 text-blue-300 border border-slate-700">Restricted</button>
+            <button type="button" data-ca="Prohibited" class="db-ca-btn px-2 py-1 text-[11px] rounded-md bg-slate-800 text-rose-300 border border-slate-700">Prohibited</button>
+          </div>
+        </div>
+        <div id="specs-content" class="grid grid-cols-1 xl:grid-cols-2 gap-4"></div>
+
+        <div class="pt-4 border-t border-slate-800 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-semibold text-white">Verified Technical Diagrams, Blueprints &amp; Exploded Schematics</h3>
+              <p class="text-xs text-slate-400">Indexed in the <a href="https://docs.google.com/spreadsheets/d/1GYR0VWyxxDG9HqF-6_7sBu08ZPwZ8qAmXUzaC1Haef4/edit" target="_blank" rel="noopener noreferrer" class="text-emerald-400 underline">Diagrams &amp; Schematics</a> tab of your Drive Database.</p>
+            </div>
+            <a href="https://rcmp.ca/en/firearms/firearms-reference-table" target="_blank" rel="noopener noreferrer" class="text-[11px] px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-sky-300">Official RCMP FRT &rarr;</a>
+          </div>
+          <div id="schematics-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
+        </div>
+
+        <div class="pt-4 border-t border-slate-800 space-y-3">
+          <div>
+            <h3 class="text-base font-semibold text-white">3D Printing &amp; Public CAD Stock Repositories</h3>
+            <p class="text-xs text-slate-400">Verified GrabCAD, Thingiverse, and Printables stock models &amp; STEP/STL assemblies for reference geometry and print testing.</p>
+          </div>
+          <div id="cad-sources-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Comprehensive CAD Manufacturing Export Modal -->
+  <div id="export-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-[#141a23] border border-slate-700 rounded-xl shadow-2xl overflow-hidden">
+      <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-[#18202c]">
+        <div class="flex items-center gap-2">
+          <i data-lucide="download" class="w-4 h-4 text-blue-400"></i>
+          <h2 class="text-sm font-semibold text-white">Manufacturing CAD Export</h2>
+        </div>
+        <button type="button" id="btn-export-close" class="p-1 rounded hover:bg-slate-700 text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-4 space-y-2.5 text-xs">
+        <p class="text-[11px] text-slate-400">Export CNC-ready meshes, 2D orthographic profiles, or parametric station specs for the active rifle and stock configuration.</p>
+        <div class="flex items-center justify-between gap-2 bg-[#0d1117] border border-slate-700/80 rounded-lg px-2.5 py-1.5">
+          <span class="text-[11px] text-slate-300 font-medium">3D .STL Export Scale</span>
+          <select id="exp-stl-units" class="bg-[#1b2330] border border-slate-700 rounded px-2 py-0.5 text-[11px] font-mono text-blue-200">
+            <option value="mm" selected>Millimeters (mm × 25.4)</option>
+            <option value="in">Inches (in × 1.0)</option>
+          </select>
+        </div>
+        <button type="button" id="btn-exp-stock-stl" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-blue-500/40 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-blue-300">3D Stock Hull Mesh (.STL)</div>
+            <div class="text-[10px] text-slate-400">Binary 3D mesh with inner inlet &amp; cheekpiece for Fusion 360 / VCarve / 3D print</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-blue-500/20 text-blue-200 border border-blue-500/40">STL</span>
+        </button>
+        <button type="button" id="btn-exp-action-stl" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-slate-700 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-slate-200">3D Barreled Action &amp; Parts (.STL)</div>
+            <div class="text-[10px] text-slate-400">Exports visible receiver, barrel, bolt, trigger, mag &amp; hardware for fixture checks</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-600">STL</span>
+        </button>
+        <button type="button" id="btn-exp-watertight-stl" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-emerald-500/50 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-emerald-300">3D Watertight Inletted Stock (.STL)</div>
+            <div class="text-[10px] text-slate-400">Dual-surface carved stock hull with Upper Barrel/Receiver &amp; Lower Magwell channels subtracted</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 border border-emerald-500/50">CSG STL</span>
+        </button>
+        <button type="button" id="btn-exp-inlet-stl" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-amber-500/40 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-amber-300">3D Upper + Lower Inlet Cutters (.STL)</div>
+            <div class="text-[10px] text-slate-400">Boolean subtraction solid (barrel float, receiver, tang, bottom metal &amp; 3/8&quot; pillars)</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-200 border border-amber-500/40">STL</span>
+        </button>
+        <button type="button" id="btn-exp-full-stl" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-slate-700 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-cyan-300">3D Complete Rifle Assembly (.STL)</div>
+            <div class="text-[10px] text-slate-400">Stock + barreled action + accessories aligned at Origin (0,0,0)</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-cyan-500/15 text-cyan-200 border border-cyan-500/40">STL</span>
+        </button>
+        <button type="button" id="btn-exp-scad" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-violet-500/40 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-violet-300">Parametric CSG Boolean Solid (.SCAD)</div>
+            <div class="text-[10px] text-slate-400">Watertight OpenSCAD script subtracting Upper + Lower Inlets &amp; pillars for CNC/STEP</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-violet-500/15 text-violet-200 border border-violet-500/40">SCAD</span>
+        </button>
+        <button type="button" id="btn-exp-dxf" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-slate-700 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-emerald-300">2D Side, Top &amp; Cross-Section (.DXF)</div>
+            <div class="text-[10px] text-slate-400">Layered AutoCAD DXF (outer contours, inner inlets, pillars &amp; station X slice)</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/40">DXF</span>
+        </button>
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" id="btn-exp-dxf-top" class="p-2 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-cyan-500/40 text-left transition">
+            <div class="font-semibold text-cyan-300 text-[11px]">CNC Top-Op (.DXF)</div>
+            <div class="text-[10px] text-slate-400">Upper inlet + flip dowels</div>
+          </button>
+          <button type="button" id="btn-exp-dxf-bot" class="p-2 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-amber-500/40 text-left transition">
+            <div class="font-semibold text-amber-300 text-[11px]">CNC Bottom-Op (.DXF)</div>
+            <div class="text-[10px] text-slate-400">Lower metal + pillar bores</div>
+          </button>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" id="btn-exp-inlet-svg" class="p-2 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-teal-500/40 text-left transition">
+            <div class="font-semibold text-teal-300 text-[11px]">1:1 Inlet Blueprint (.SVG)</div>
+            <div class="text-[10px] text-slate-400">Scaled top/side + screw centers</div>
+          </button>
+          <button type="button" id="btn-exp-bedding-sheet" class="p-2 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-rose-500/40 text-left transition">
+            <div class="font-semibold text-rose-300 text-[11px]">Bedding &amp; Torque Sheet</div>
+            <div class="text-[10px] text-slate-400">Printable shop tolerances</div>
+          </button>
+        </div>
+        <button type="button" id="btn-exp-json" class="w-full p-2.5 rounded-lg bg-[#1b2330] hover:bg-[#232f42] border border-slate-700 text-left flex items-center justify-between transition">
+          <div>
+            <div class="font-semibold text-sky-300">Parametric Station &amp; Epistemic Specs (.JSON)</div>
+            <div class="text-[10px] text-slate-400">21 coupled spline stations, sidewall thicknesses &amp; caliper delta audit</div>
+          </div>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/40">JSON</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Out Settings & UI Customization Drawer -->
+  <div id="settings-drawer-backdrop" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs transition-opacity">
+    <aside id="settings-drawer" class="fixed top-0 right-0 h-full w-full max-w-sm bg-[#141a23] border-l border-slate-700 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-200 ease-out">
+      <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-[#18202c]">
+        <div class="flex items-center gap-2">
+          <i data-lucide="settings" class="w-4 h-4 text-blue-400"></i>
+          <h2 class="text-sm font-semibold text-white">Studio Settings &amp; UI</h2>
+        </div>
+        <button type="button" id="btn-settings-close" class="p-1 rounded hover:bg-slate-700 text-slate-400 hover:text-white" aria-label="Close Settings">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-3.5 space-y-2.5 text-xs">
+        <!-- 1. Appearance & Theme -->
+        <details open class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+          <summary class="px-3 py-2 flex items-center justify-between hover:bg-[#1f2938]">
+            <span class="font-semibold uppercase tracking-wider text-[11px] text-slate-200 flex items-center gap-1.5"><i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400"></i>Appearance &amp; Theme</span>
+            <span id="set-theme-badge" class="text-[10px] font-mono text-blue-300">Steel Blue</span>
+          </summary>
+          <div class="px-3 pb-3 pt-2 border-t border-slate-800 space-y-2.5">
+            <div>
+              <label for="set-accent-theme" class="block text-[11px] text-slate-400 mb-1">Accent Color Palette</label>
+              <select id="set-accent-theme" class="w-full bg-[#1b2330] border border-slate-700 rounded-md px-2.5 py-1.5 text-xs text-slate-200">
+                <option value="blue" selected>Steel Blue &amp; Slate Gray (Default)</option>
+                <option value="cyan">Tactical Cyan &amp; Graphite</option>
+                <option value="emerald">Gunmetal Emerald &amp; Slate</option>
+                <option value="amber">Classic Walnut Amber</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">UI Font Scale</span>
+              <select id="set-font-scale" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="90">Compact (90%)</option>
+                <option value="100" selected>Standard (100%)</option>
+                <option value="110">Large (110%)</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">Sidebar Position</span>
+              <select id="set-sidebar-pos" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="left" selected>Left (Default)</option>
+                <option value="right">Right</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">Sidebar Sections</span>
+              <div class="flex items-center gap-1.5">
+                <button type="button" id="btn-sec-collapse-all" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-[11px]">Roll Up All</button>
+                <button type="button" id="btn-sec-expand-all" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-[11px]">Expand All</button>
+              </div>
+            </div>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span class="text-[11px] text-slate-300">Compact Sidebar Density</span>
+              <input type="checkbox" id="set-compact-ui" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+            </label>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span class="text-[11px] text-slate-300">High-Contrast Panel Borders</span>
+              <input type="checkbox" id="set-high-contrast" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+            </label>
+          </div>
+        </details>
+
+        <!-- 2. Units & Workspace -->
+        <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+          <summary class="px-3 py-2 flex items-center justify-between hover:bg-[#1f2938]">
+            <span class="font-semibold uppercase tracking-wider text-[11px] text-slate-200 flex items-center gap-1.5"><i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400"></i>Units &amp; Workspace</span>
+            <span class="text-[10px] font-mono text-slate-400">IN / MM</span>
+          </summary>
+          <div class="px-3 pb-3 pt-2 border-t border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] text-slate-300">Measurement Units</span>
+              <div class="flex items-center gap-1 bg-[#0d1117] p-1 rounded-lg border border-slate-700">
+                <button type="button" id="set-unit-in" class="set-unit-btn px-2.5 py-0.5 rounded text-[11px] font-mono bg-blue-500/25 text-blue-200 border border-blue-500/50">IN</button>
+                <button type="button" id="set-unit-mm" class="set-unit-btn px-2.5 py-0.5 rounded text-[11px] font-mono text-slate-300 border border-transparent">MM</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">Default Startup View</span>
+              <select id="set-startup-pane" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="assembly">Parts Assembly</option>
+                <option value="studio3d">3D Studio</option>
+                <option value="quad">CAD Quad View</option>
+                <option value="blueprints">2D Blueprints</option>
+                <option value="tracer">Blueprint Tracer</option>
+                <option value="styles">Stock Styles</option>
+                <option value="specs">Database &amp; Specs</option>
+              </select>
+            </div>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span class="text-[11px] text-slate-300">Show Toast Notifications</span>
+              <input type="checkbox" id="set-show-toasts" checked class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+            </label>
+          </div>
+        </details>
+
+        <!-- 3. 3D Studio & Quad View -->
+        <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+          <summary class="px-3 py-2 flex items-center justify-between hover:bg-[#1f2938]">
+            <span class="font-semibold uppercase tracking-wider text-[11px] text-slate-200 flex items-center gap-1.5"><i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400"></i>3D Studio &amp; Quad View</span>
+            <span class="text-[10px] text-slate-400">Camera / Grid</span>
+          </summary>
+          <div class="px-3 pb-3 pt-2 border-t border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">Viewport Background</span>
+              <select id="set-viewport-bg" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="#11151d" selected>Deep Slate (Default)</option>
+                <option value="#181c24">Charcoal Bench</option>
+                <option value="#0a1628">Blueprint Navy</option>
+                <option value="#232832">Neutral Studio Gray</option>
+              </select>
+            </div>
+            <div>
+              <div class="flex items-center justify-between text-[11px] text-slate-300 mb-1">
+                <span>Camera Field of View (FOV)</span>
+                <span id="set-fov-val" class="font-mono text-blue-300">32°</span>
+              </div>
+              <input type="range" id="set-camera-fov" min="22" max="60" step="1" value="32" />
+            </div>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span class="text-[11px] text-slate-300">Show 3D Floor Grid</span>
+              <input type="checkbox" id="set-show-grid" checked class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+            </label>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span class="text-[11px] text-slate-300">Show 3D Origin Axes Triad</span>
+              <input type="checkbox" id="set-show-axes" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+            </label>
+          </div>
+        </details>
+
+        <!-- 4. 2D Blueprints & CAD Export -->
+        <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+          <summary class="px-3 py-2 flex items-center justify-between hover:bg-[#1f2938]">
+            <span class="font-semibold uppercase tracking-wider text-[11px] text-slate-200 flex items-center gap-1.5"><i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400"></i>2D Blueprints &amp; CAD</span>
+            <span class="text-[10px] text-slate-400">SVG / DXF / STL</span>
+          </summary>
+          <div class="px-3 pb-3 pt-2 border-t border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">Blueprint Sheet Theme</span>
+              <select id="set-bp-theme" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="dark" selected>CAD Dark (Default)</option>
+                <option value="blueprint">Classic Blueprint</option>
+                <option value="light">Clean Light Paper</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">CAD Export Units</span>
+              <select id="set-cad-units" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="auto" selected>Match UI Units</option>
+                <option value="mm">Force Millimeters (mm)</option>
+                <option value="in">Force Inches (in)</option>
+              </select>
+            </div>
+          </div>
+        </details>
+
+        <!-- 6. Parts Assembly & Encyclopedia -->
+        <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+          <summary class="px-3 py-2 flex items-center justify-between hover:bg-[#1f2938]">
+            <span class="font-semibold uppercase tracking-wider text-[11px] text-slate-200 flex items-center gap-1.5"><i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400"></i>Assembly &amp; Encyclopedia</span>
+            <span class="text-[10px] text-slate-400">Tooltips / Filter</span>
+          </summary>
+          <div class="px-3 pb-3 pt-2 border-t border-slate-800 space-y-2.5">
+            <label class="flex items-center justify-between cursor-pointer">
+              <span class="text-[11px] text-slate-300">Show 3D Hover Part Tooltips</span>
+              <input type="checkbox" id="set-part-tooltips" checked class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+            </label>
+            <div>
+              <div class="flex items-center justify-between text-[11px] text-slate-300 mb-1">
+                <span>Assembly Explode Offset</span>
+                <span id="set-explode-val" class="font-mono text-blue-300">0%</span>
+              </div>
+              <input type="range" id="set-explode-pct" min="0" max="100" step="5" value="0" />
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">Default Catalog Filter</span>
+              <select id="set-db-cat" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200 max-w-[165px]">
+                <option value="All" selected>All Categories</option>
+                <option value="Straight-Pull">Straight-Pull</option>
+                <option value="Lever-Action">Lever-Action</option>
+                <option value="Modern Centerfire Bolt">Modern Centerfire Bolt</option>
+                <option value="Military Bolt & Rimfire">Military Bolt &amp; Rimfire</option>
+                <option value="Semi-Auto & MSR">Semi-Auto &amp; MSR</option>
+                <option value="Shotgun">Shotgun</option>
+                <option value="Single-Shot & Historical">Single-Shot &amp; Historical</option>
+                <option value="Handgun & Revolver">Handgun &amp; Revolver</option>
+              </select>
+            </div>
+          </div>
+        </details>
+
+        <!-- 7. Data & Maintenance -->
+        <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
+          <summary class="px-3 py-2 flex items-center justify-between hover:bg-[#1f2938]">
+            <span class="font-semibold uppercase tracking-wider text-[11px] text-slate-200 flex items-center gap-1.5"><i data-lucide="chevron-right" class="sec-chevron w-3.5 h-3.5 text-blue-400"></i>Data &amp; Maintenance</span>
+            <span class="text-[10px] text-slate-400">Backup / Reset</span>
+          </summary>
+          <div class="px-3 pb-3 pt-2 border-t border-slate-800 space-y-2">
+            <div>
+              <label for="set-scraper-url" class="block text-[11px] text-slate-400 mb-1">Optional Parts Scraper Proxy URL</label>
+              <input type="url" id="set-scraper-url" placeholder="https://your-worker.workers.dev/parts" class="w-full bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-[11px] text-slate-200 placeholder-slate-500" />
+            </div>
+            <button type="button" id="btn-export-ui-prefs" class="w-full px-2.5 py-1.5 rounded bg-blue-500/15 hover:bg-blue-500/25 border border-blue-500/40 text-blue-200 text-[11px]">Export UI Settings Profile (.json)</button>
+            <button type="button" id="btn-clear-calipers" class="w-full px-2.5 py-1.5 rounded bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/40 text-rose-300 text-[11px]">Clear Saved Bench Caliper Deltas</button>
+            <button type="button" id="btn-reset-ui-prefs" class="w-full px-2.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-[11px]">Reset UI Preferences to Defaults</button>
+          </div>
+        </details>
+      </div>
+
+      <div class="px-4 py-3 border-t border-slate-800 bg-[#18202c] flex items-center justify-between">
+        <span class="text-[10px] text-slate-400 font-mono">Esc to close</span>
+        <button type="button" id="btn-settings-done" class="px-4 py-1.5 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-medium text-xs">Done</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- In-Page Toast Notification -->
+  <div id="toast" class="toast bg-[#1d222e] border border-blue-500/50 text-slate-100 px-4 py-2.5 rounded-lg shadow-2xl text-xs flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-blue-400"></i>
+    <span id="toast-msg">Updated</span>
+  </div>
+
+  <script type="module" src="./src/app.js?v=114"></script>
+
+  <!-- V57: Add Custom Firearm & Batch CSV Importer Modal -->
+  <div id="custom-firearm-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-[#141a23] border border-slate-700 rounded-xl w-full max-w-xl shadow-2xl overflow-hidden text-xs">
+      <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-sm font-semibold text-white">Add Custom Firearm or Batch CSV Import</h3>
+          <p class="text-[11px] text-slate-400">Map to any of 274 core action footprints or enter bench caliper specs</p>
+        </div>
+        <button type="button" id="btn-close-custom-modal" class="text-slate-400 hover:text-white px-2 py-1 rounded">✕</button>
+      </div>
+      <div class="px-4 pt-3 flex gap-2 border-b border-slate-800">
+        <button type="button" id="tab-cf-single" class="px-3 py-1.5 rounded-t-md bg-blue-500/20 text-blue-200 border border-b-0 border-blue-500/40 font-medium">Single Firearm (Calipers)</button>
+        <button type="button" id="tab-cf-csv" class="px-3 py-1.5 rounded-t-md text-slate-400 hover:text-white font-medium">Batch CSV Importer</button>
+      </div>
+      <div id="pane-cf-single" class="p-4 space-y-3">
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label class="block text-[10px] text-slate-400 mb-1">Make &amp; Model Name</label>
+            <input id="cf-name" type="text" placeholder="e.g., Mauser 1893 Spanish" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2.5 py-1.5 text-white">
+          </div>
+          <div>
+            <label class="block text-[10px] text-slate-400 mb-1">Caliber</label>
+            <input id="cf-caliber" type="text" placeholder="e.g., 7x57mm Mauser" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2.5 py-1.5 text-white">
+          </div>
+          <div>
+            <label class="block text-[10px] text-slate-400 mb-1">Category</label>
+            <select id="cf-category" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2.5 py-1.5 text-white">
+              <option>Modern Centerfire Bolt</option>
+              <option>Military Bolt &amp; Rimfire</option>
+              <option>Straight-Pull</option>
+              <option>Lever-Action</option>
+              <option>Shotgun</option>
+              <option>Single-Shot &amp; Historical</option>
+              <option>Semi-Auto &amp; MSR</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[10px] text-slate-400 mb-1">Inlet Footprint (Inherits Machining)</label>
+            <select id="cf-footprint" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2.5 py-1.5 text-white"></select>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <div><label class="block text-[10px] text-slate-400 mb-1">Barrel Len (in)</label><input id="cf-bbl" type="number" step="0.1" value="22.0" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2 py-1 text-white"></div>
+          <div><label class="block text-[10px] text-slate-400 mb-1">Breech OD (in)</label><input id="cf-breech" type="number" step="0.01" value="1.18" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2 py-1 text-white"></div>
+          <div><label class="block text-[10px] text-slate-400 mb-1">Muzzle OD (in)</label><input id="cf-muzzle" type="number" step="0.01" value="0.62" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2 py-1 text-white"></div>
+          <div><label class="block text-[10px] text-slate-400 mb-1">Receiver Len (in)</label><input id="cf-reclen" type="number" step="0.05" value="8.05" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2 py-1 text-white"></div>
+          <div><label class="block text-[10px] text-slate-400 mb-1">Receiver W (in)</label><input id="cf-recw" type="number" step="0.01" value="1.35" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2 py-1 text-white"></div>
+          <div><label class="block text-[10px] text-slate-400 mb-1">Screw C2C (in)</label><input id="cf-c2c" type="number" step="0.005" value="6.500" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2 py-1 text-white"></div>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 mb-1">OEM Factory Stock Name</label>
+          <input id="cf-oem" type="text" placeholder="e.g., Custom Sporter Walnut" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2.5 py-1.5 text-white">
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="btn-cf-save" class="px-4 py-1.5 rounded-md bg-emerald-600 hover:bg-emerald-500 text-white font-medium">Add &amp; Load 3D Model</button>
+        </div>
+      </div>
+      <div id="pane-cf-csv" class="hidden p-4 space-y-2.5">
+        <p class="text-[11px] text-slate-300">Paste CSV rows (header: <code class="text-sky-300">id,name,caliber,category,footprintId,barrelLength,breechOD,muzzleOD,receiverLength,receiverWidth,oemStockName</code>):</p>
+        <textarea id="cf-csv-text" rows="6" class="w-full bg-[#0d1118] border border-slate-700 rounded p-2 font-mono text-[11px] text-slate-200" placeholder="bergara_premier,Bergara Premier Highlander,.300 Win Mag,Modern Centerfire Bolt,REM700_LA,24,1.25,0.68,8.75,1.35,AG Composites Carbon"></textarea>
+        <div class="flex items-center justify-between pt-1">
+          <button type="button" id="btn-cf-sample-csv" class="text-[11px] text-sky-400 hover:text-sky-300 underline">Load Sample CSV</button>
+          <button type="button" id="btn-cf-import-csv" class="px-4 py-1.5 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-medium">Import CSV Models</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- V63: Offline Paste Parts & Specs Importer Modal -->
+  <div id="paste-import-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-[#141a23] border border-slate-700 rounded-xl w-full max-w-lg shadow-2xl overflow-hidden text-xs">
+      <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-sm font-semibold text-white">Offline Paste Parts &amp; Specs Importer</h3>
+          <p class="text-[11px] text-slate-400">Paste a Numrich/Brownells parts list or spec notes — parses 100% offline with zero CORS limits</p>
+        </div>
+        <button type="button" id="btn-close-paste-modal" class="text-slate-400 hover:text-white px-2 py-1 rounded">✕</button>
+      </div>
+      <div class="p-4 space-y-3">
+        <div>
+          <label class="block text-[10px] text-slate-400 mb-1">Target Firearm (defaults to active)</label>
+          <input id="paste-target-id" type="text" class="w-full bg-[#0d1118] border border-slate-700 rounded px-2.5 py-1.5 font-mono text-white">
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 mb-1">Paste Parts List (e.g. "#1 Receiver\n#2 Barrel 24\"\n#3 Bolt Assembly")</label>
+          <textarea id="paste-parts-text" rows="7" class="w-full bg-[#0d1118] border border-slate-700 rounded p-2 font-mono text-[11px] text-slate-200" placeholder="#1 Receiver&#10;#2 Recoil Lug (0.250&quot;)&#10;#3 Barrel&#10;#4 Bolt Body&#10;#5 Trigger Guard"></textarea>
+        </div>
+        <div class="flex justify-end gap-2">
+          <button type="button" id="btn-paste-apply" class="px-4 py-1.5 rounded-md bg-amber-600 hover:bg-amber-500 text-white font-medium">Parse &amp; Update Model</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="ref-lightbox" class="fixed inset-0 z-[90] hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="this.classList.add('hidden')">
+    <div class="max-w-4xl w-full bg-[#111722] border border-slate-700 rounded-xl p-3 space-y-2" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between gap-2">
+        <span id="ref-lightbox-title" class="text-xs font-medium text-slate-200 truncate">Reference Photo</span>
+        <button type="button" onclick="document.getElementById('ref-lightbox').classList.add('hidden')" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-xs text-slate-300">Close</button>
+      </div>
+      <img id="ref-lightbox-img" src="" alt="Reference Photo" class="w-full max-h-[75vh] object-contain rounded bg-black/40" />
+    </div>
+  </div>
+</body>
+</html>

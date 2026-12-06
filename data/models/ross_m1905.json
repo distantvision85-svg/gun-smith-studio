@@ -1,0 +1,75 @@
+{
+  "id": "ross_m1905",
+  "category": "Straight-Pull",
+  "make": "Ross Rifle Co. (Canada)",
+  "model": "Ross M1905 (Mk II) Straight-Pull",
+  "caliber": ".303 British",
+  "actionFamily": "straight_pull",
+  "actionType": "Straight-Pull (straight_pull)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 48.2,
+  "bareWeight_lb": 8.6,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Canadian Birch/Walnut Military Stock (Canadian Birch / Walnut); 6.724\" action screw spacing (1/4-26 BSF), Solid-Lug Straight-Pull Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.724,
+    "frontX_in": 0.902,
+    "rearX_in": -5.822,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-26 BSF (Ross)",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.118,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.572,
+    "type": "Solid-Lug Straight-Pull Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.998,
+    "magWellEndX_in": 0.602,
+    "magWellWidth_in": 0.884,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.374,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "ROSS_MK3",
+  "oemStock": {
+    "name": "Canadian Birch/Walnut Military Stock",
+    "basePreset": "military_m95",
+    "material": "Canadian Birch / Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ross Mk III (Model 1910) Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:straight_pull",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:ROSS_MK3",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ruger_amer_ranch",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sturm, Ruger (USA)",
+  "model": "American Ranch Carbine",
+  "caliber": "5.56 / 7.62x39 / .300 BLK / .350",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 16.1,
+  "overallLength_in": 35.6,
+  "bareWeight_lb": 5.9,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.957,
+  "muzzleOD_in": 0.68,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 7.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Ruger FDE Compact Synthetic (Reinforced Polymer); inherits Ruger American Power-Bedding.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.046,
+    "frontX_in": 0.4,
+    "rearX_in": -3.646,
+    "pillarOD_in": 0.5,
+    "threadSpec": "1/4-28 UNF (Power Bedding)",
+    "source": "Boyds CNC Inlet, Rifle Basix & Salmon River Armory (SA 4.046\", LA 4.578\")",
+    "centerToCenter_LA_in": 4.578
+  },
+  "recoilLug": {
+    "width_in": 1.1,
+    "thickness_in": 0.32,
+    "depthBelowReceiver_in": 0.52,
+    "type": "Dual V-Block Power Bedding Lugs"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.55,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.96,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.1,
+    "bottomMetalType": "Rotary / AICS Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_AMER",
+  "oemStock": {
+    "name": "Ruger FDE Compact Synthetic",
+    "basePreset": "classic_sporter",
+    "material": "Reinforced Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.37,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger American Power-Bedding",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_AMER",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

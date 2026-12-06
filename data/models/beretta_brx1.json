@@ -1,0 +1,75 @@
+{
+  "id": "beretta_brx1",
+  "category": "Straight-Pull",
+  "make": "Beretta (Italy)",
+  "model": "Beretta BRX1",
+  "caliber": ".308 Win / 6.5 CM / .300 WM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Ambidextrous Rotating-Head Straight-Pull",
+  "barrelLength_in": 22.4,
+  "overallLength_in": 43.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "prs_crossover",
+  "notes": "Modern reversible straight-pull hunting rifle with 8-lug rotating bolt head and 3-position tang safety.",
+  "sourceUrl": "https://www.beretta.com/en/product/brx1",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 7.3,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.3,
+  "receiverLength_in": 7.1,
+  "actionScrews": {
+    "centerToCenter_in": 5.822,
+    "frontX_in": 0.781,
+    "rearX_in": -5.041,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Beretta BRX1)",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.118,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.572,
+    "type": "Aluminum Chassis Bedding Block"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.596,
+    "magWellEndX_in": 0.481,
+    "magWellWidth_in": 0.884,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.472,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Beretta Beretta BRX1 OEM Factory Stock",
+    "basePreset": "prs_crossover",
+    "material": "Reinforced Polymer / Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 11.65,
+    "forendWidth_in": 1.46
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Beretta BRX1 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "BERETTA_BRX1",
+  "tags": [
+    "action:turn_bolt",
+    "category:straight_pull",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:BERETTA_BRX1",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

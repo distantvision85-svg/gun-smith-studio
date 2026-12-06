@@ -1,0 +1,101 @@
+{
+  "id": "hw97k",
+  "category": "Airgun & Target",
+  "make": "Weihrauch (Germany)",
+  "model": "HW97K Underlever Springer",
+  "caliber": ".177 / .22 Cal Pellet",
+  "actionFamily": "lever",
+  "actionType": "Airgun & Target (lever)",
+  "barrelLength_in": 11.8,
+  "overallLength_in": 40.2,
+  "bareWeight_lb": 8.8,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 1.18,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 12.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "OEM Weihrauch HW97KT Beech/Laminate Thumbhole (European Beech / Laminate); 8.2\" action screw spacing (M5/M6 Forend + Trigger Guard Bolts), Cylindrical Compression Tube + Forend Brackets.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_bom_and_specs",
+  "actionScrews": {
+    "centerToCenter_in": 8.2,
+    "frontX_in": 1.8,
+    "rearX_in": -6.4,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5/M6 Forend + Trigger Guard Bolts",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.038,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Cylindrical Compression Tube + Forend Brackets"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.792,
+    "magWellEndX_in": 1.5,
+    "magWellWidth_in": 0.826,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.85,
+    "bottomMetalType": "Underlever Cocking Slot + Rekord Trigger"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WEIHRAUCH_HW97",
+  "oemStock": {
+    "name": "Weihrauch HW97KT Beech/Laminate Thumbhole",
+    "basePreset": "thumbhole",
+    "material": "European Beech / Laminate",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 6.14,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WEIHRAUCH HW97 (8.2\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Cylindrical Compression Tube & Action Body",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Fixed Barrel & Underlever Cocking Arm",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#3",
+      "name": "Sliding Compression Piston & Mainspring",
+      "material": "in_the_white",
+      "qty": 2
+    },
+    {
+      "key": "#4",
+      "name": "Rekord Two-Stage Match Trigger & Guard",
+      "material": "blued_steel",
+      "qty": 2
+    }
+  ],
+  "tags": [
+    "action:lever",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:WEIHRAUCH_HW97",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

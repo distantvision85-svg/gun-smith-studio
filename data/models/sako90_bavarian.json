@@ -1,0 +1,75 @@
+{
+  "id": "sako90_bavarian",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sako (Finland)",
+  "model": "Sako 90 Bavarian",
+  "caliber": "6.5x55 / .308 Win / .30-06",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.4,
+  "overallLength_in": 41.9,
+  "bareWeight_lb": 7.1,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.926,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "bavarian_hogback",
+  "notes": "OEM Sako 90 Oil-Finished Bavarian Walnut (Grade III European Walnut); inherits Sako 85 Action M (6.575\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.172,
+    "frontX_in": 0.85,
+    "rearX_in": -6.322,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0 (Sako 85 M)",
+    "source": "Boyds CNC Inlet Spec (Sako 85 S 7 11/64\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.05,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.52,
+    "type": "Stock-Mounted Floating Steel Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.95,
+    "magWellEndX_in": 0.48,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.9,
+    "triggerGuardLen_in": 7.2,
+    "bottomMetalType": "Sako 85 Staggered Steel DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAKO_85",
+  "oemStock": {
+    "name": "Sako 90 Oil-Finished Bavarian Walnut",
+    "basePreset": "bavarian_hogback",
+    "material": "Grade III European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.65,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Sako 85 Action M (6.575\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 11 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAKO_85",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

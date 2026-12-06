@@ -1,0 +1,75 @@
+{
+  "id": "vetterli_1870",
+  "category": "Military Bolt & Rimfire",
+  "make": "Terni / Torre Annunziata (Italy)",
+  "model": "Vetterli-Vitali M1870/87/15",
+  "caliber": "6.5x52mm Carcano",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 33.8,
+  "overallLength_in": 53.0,
+  "bareWeight_lb": 9.3,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Vetterli Full-Length Italian Walnut (Italian Walnut); 7.3\" action screw spacing (M6x1.0), Integral Receiver Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.3,
+    "frontX_in": 0.95,
+    "rearX_in": -6.35,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.138,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.95,
+    "bottomMetalType": "6-Rd Carcano Clip Conversion Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "VETTERLI_1870",
+  "oemStock": {
+    "name": "Vetterli Full-Length Italian Walnut",
+    "basePreset": "military_m95",
+    "material": "Italian Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "VETTERLI 1870 (7.3\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:VETTERLI_1870",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

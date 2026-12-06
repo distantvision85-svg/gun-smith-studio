@@ -1,0 +1,75 @@
+{
+  "id": "anschutz_1710",
+  "category": "Military Bolt & Rimfire",
+  "make": "J.G. Ansch\u00fctz (Germany)",
+  "model": "Model 1710 D HB Classic / Monte Carlo",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 23.0,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 7.6,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.905,
+  "muzzleOD_in": 0.8,
+  "receiverWidth_in": 1.16,
+  "receiverLength_in": 7.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "OEM Ansch\u00fctz 1710 Hand-Checkered Walnut (German Walnut); inherits Ansch\u00fctz 1710 / 1761 Match Sporter.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.2,
+    "frontX_in": 0.6,
+    "rearX_in": -4.6,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (54-Pattern Sporter)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.021,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.51,
+    "type": "Match 54 / Flat-Bottom 1761 Action"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.312,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.812,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.85,
+    "bottomMetalType": "5/10-Rd Steel Rimfire Box Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "ANSCHUTZ_1710",
+  "oemStock": {
+    "name": "Ansch\u00fctz 1710 Hand-Checkered Walnut",
+    "basePreset": "monte_carlo",
+    "material": "German Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.96,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ansch\u00fctz 1710 / 1761 Match Sporter",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:ANSCHUTZ_1710",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

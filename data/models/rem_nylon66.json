@@ -1,0 +1,75 @@
+{
+  "id": "rem_nylon66",
+  "category": "Military Bolt & Rimfire",
+  "make": "Remington (USA)",
+  "model": "Nylon 66 Mohawk Brown / Apache",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 19.5,
+  "overallLength_in": 39.0,
+  "bareWeight_lb": 4.0,
+  "breechOD_in": 0.8,
+  "midBarrelOD_in": 0.718,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Remington Zytel 101 Structural Stock (DuPont Zytel 101 Nylon); inherits Remington Nylon 66 Zytel Monocoque.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.2,
+    "frontX_in": 0.55,
+    "rearX_in": -4.65,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Split-Shell Zytel Fasteners",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.038,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Steel Receiver Cover + Zytel Shell"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.362,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.826,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.85,
+    "bottomMetalType": "In-Buttstock 14-Rd Tube"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_NYLON66",
+  "oemStock": {
+    "name": "Remington Zytel 101 Structural Stock",
+    "basePreset": "classic_sporter",
+    "material": "DuPont Zytel 101 Nylon",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.14,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington Nylon 66 Zytel Monocoque",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_NYLON66",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

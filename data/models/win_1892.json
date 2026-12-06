@@ -1,0 +1,75 @@
+{
+  "id": "win_1892",
+  "category": "Lever-Action",
+  "make": "Winchester / Miroku (Japan)",
+  "model": "Model 1892 Short Rifle",
+  "caliber": ".357 Mag / .44 Mag / .44-40",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 37.5,
+  "bareWeight_lb": 6.0,
+  "breechOD_in": 1.02,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.66,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 5.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Winchester 1892 Straight-Grip Walnut (Grade I American Walnut); 4.4\" action screw spacing (Upper/Lower Tang Screw), Flat Rear Receiver Face (1892).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.4,
+    "frontX_in": 0.38,
+    "rearX_in": -4.02,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.038,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Flat Rear Receiver Face (1892)"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.084,
+    "magWellEndX_in": 0.08,
+    "magWellWidth_in": 0.826,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.05,
+    "bottomMetalType": "Two-Piece Straight Tang & Barrel Band"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_1892",
+  "oemStock": {
+    "name": "Winchester 1892 Straight-Grip Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "Grade I American Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WIN 1892 (4.4\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_1892",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

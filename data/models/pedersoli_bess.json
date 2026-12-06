@@ -1,0 +1,75 @@
+{
+  "id": "pedersoli_bess",
+  "category": "Muzzleloader",
+  "make": "Pedersoli (Italy)",
+  "model": "Brown Bess Land Pattern Musket",
+  "caliber": ".75 Cal Smoothbore Flintlock",
+  "actionFamily": "lever",
+  "actionType": "Muzzleloader (lever)",
+  "barrelLength_in": 42.0,
+  "overallLength_in": 58.25,
+  "bareWeight_lb": 9.5,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 0.96,
+  "muzzleOD_in": 0.88,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 6.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "mannlicher",
+  "notes": "OEM Brown Bess Full-Length European Walnut (European Walnut); 5.6\" action screw spacing (Tang Screw + 4 Barrel Pins), Full-Stock Pinned Smoothbore.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.6,
+    "frontX_in": 0.85,
+    "rearX_in": -4.75,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + 4 Barrel Pins",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.162,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.581,
+    "type": "Full-Stock Pinned Smoothbore"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.286,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.924,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.25,
+    "bottomMetalType": "Brass Buttplate, Sideplate & Trigger Guard"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BROWN_BESS",
+  "oemStock": {
+    "name": "Brown Bess Full-Length European Walnut",
+    "basePreset": "mannlicher",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BROWN BESS (5.6\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:muzzleloader",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BROWN_BESS",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

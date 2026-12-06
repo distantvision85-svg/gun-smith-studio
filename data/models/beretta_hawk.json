@@ -1,0 +1,75 @@
+{
+  "id": "beretta_hawk",
+  "category": "Shotgun",
+  "make": "Beretta (Italy)",
+  "model": "486 Parallelo / Silver Hawk SxS",
+  "caliber": "12 / 20 Gauge SxS",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 45.2,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.5,
+  "midBarrelOD_in": 1.36,
+  "muzzleOD_in": 1.28,
+  "receiverWidth_in": 1.68,
+  "receiverLength_in": 4.7,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "OEM Beretta 486 Grade 3 Oil-Finished Walnut (European Walnut); 3.95\" action screw spacing (Through-Bolt Stock Rod), Round-Body Boxlock SxS Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.95,
+    "frontX_in": 0.4,
+    "rearX_in": -3.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.478,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.739,
+    "type": "Round-Body Boxlock SxS Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.812,
+    "magWellEndX_in": 0.1,
+    "magWellWidth_in": 1.176,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.6,
+    "bottomMetalType": "Two-Piece English/Pistol Grade 3 Walnut"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BERETTA_486",
+  "oemStock": {
+    "name": "Beretta 486 Grade 3 Oil-Finished Walnut",
+    "basePreset": "english_straight",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.84
+  },
+  "crossCompatibility": {
+    "footprintLabel": "BERETTA 486 (3.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BERETTA_486",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

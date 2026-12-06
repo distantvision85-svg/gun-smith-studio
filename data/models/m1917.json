@@ -1,0 +1,75 @@
+{
+  "id": "m1917",
+  "category": "Military Bolt & Rimfire",
+  "make": "Eddystone / Remington / Win.",
+  "model": "M1917 Enfield (P14/P17)",
+  "caliber": ".30-06 / .303 British",
+  "actionFamily": "turn_bolt",
+  "actionType": "Cock-on-Closing Dog-Leg Bolt",
+  "barrelLength_in": 26.0,
+  "overallLength_in": 46.3,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Massive ultra-strong receiver favored by custom magnum sporter builders; characteristic pot-belly mag.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/M1917_Enfield",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 9.2,
+  "breechOD_in": 1.26,
+  "midBarrelOD_in": 0.84,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.42,
+  "receiverLength_in": 8.8,
+  "actionScrews": {
+    "centerToCenter_in": 7.965,
+    "frontX_in": 0.968,
+    "rearX_in": -6.997,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-26 BSF / 1/4-28",
+    "source": "Boyds CNC Inlet Spec (7.965\" C2C, Pt A 1.315\", Pt B 0.745\")"
+  },
+  "recoilLug": {
+    "width_in": 1.221,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Integral Heavy Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.217,
+    "magWellEndX_in": 0.668,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.866,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Eddystone / Remington / Win. M1917 Enfield (P14/P17) OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 12.2,
+    "forendWidth_in": 1.58
+  },
+  "crossCompatibility": {
+    "footprintLabel": "M1917 Enfield (P14/P17) Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "ENFIELD_P14_M1917",
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:ENFIELD_P14_M1917",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "mossberg_patriot",
+  "category": "Modern Centerfire Bolt",
+  "make": "O.F. Mossberg & Sons (USA)",
+  "model": "Patriot Sporter / Predator",
+  "caliber": ".308 Win / 6.5 Creedmoor",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.25,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Mossberg Patriot Walnut / Synthetic (American Walnut / Polymer); 6.55\" action screw spacing (1/4-28 UNF), Integral Receiver Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.715,
+    "frontX_in": 0.8,
+    "rearX_in": -3.915,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (4.715\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.188,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.594,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.868,
+    "magWellEndX_in": 0.5,
+    "magWellWidth_in": 0.945,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.2,
+    "bottomMetalType": "Flush Polymer Box Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Mossberg Patriot Walnut / Synthetic",
+    "basePreset": "classic_sporter",
+    "material": "American Walnut / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Patriot Sporter / Predator Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "MOSSBERG_PATRIOT",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MOSSBERG_PATRIOT",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

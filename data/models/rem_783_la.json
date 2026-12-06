@@ -1,0 +1,75 @@
+{
+  "id": "rem_783_la",
+  "category": "Modern Centerfire Bolt",
+  "make": "Remington (USA)",
+  "model": "Model 783 Long Action",
+  "caliber": ".30-06 / .270 Win / 7mm RM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 43.5,
+  "bareWeight_lb": 7.4,
+  "breechOD_in": 1.2,
+  "midBarrelOD_in": 0.946,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.85,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Remington 783 Pillar-Bedded Synthetic (Reinforced Polymer); inherits Remington 783 Long Action (7.380\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.38,
+    "frontX_in": 0.88,
+    "rearX_in": -6.5,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Barrel-Nut Sandwiched Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.253,
+    "magWellEndX_in": 0.58,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.03,
+    "bottomMetalType": "4-Rd Steel Detachable Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_783_LA",
+  "oemStock": {
+    "name": "Remington 783 Pillar-Bedded Synthetic",
+    "basePreset": "adj_comb_sporter",
+    "material": "Reinforced Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 783 Long Action (7.380\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_783_LA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "lyman_gpr",
+  "category": "Muzzleloader",
+  "make": "Lyman / Investarms (Italy)",
+  "model": "Great Plains Rifle",
+  "caliber": ".50 / .54 Cal Black Powder",
+  "actionFamily": "lever",
+  "actionType": "Muzzleloader (lever)",
+  "barrelLength_in": 32.0,
+  "overallLength_in": 49.0,
+  "bareWeight_lb": 9.0,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.94,
+  "muzzleOD_in": 0.94,
+  "receiverWidth_in": 1.14,
+  "receiverLength_in": 6.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Lyman Great Plains European Walnut (European Walnut); 5.4\" action screw spacing (Tang Screw + Dual Wedge Keys), Hooked Breech Tang + Dual Keys.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.4,
+    "frontX_in": 0.85,
+    "rearX_in": -4.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Dual Wedge Keys",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.003,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.502,
+    "type": "Hooked Breech Tang + Dual Keys"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.174,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.798,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.05,
+    "bottomMetalType": "Half-Stock Hawken Steel Hardware"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "LYMAN_GPR",
+  "oemStock": {
+    "name": "Lyman Great Plains European Walnut",
+    "basePreset": "classic_sporter",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "LYMAN GPR (5.4\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:muzzleloader",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:LYMAN_GPR",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

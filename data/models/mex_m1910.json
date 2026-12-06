@@ -1,0 +1,75 @@
+{
+  "id": "mex_m1910",
+  "category": "Military Bolt & Rimfire",
+  "make": "F\u00e1brica Nacional (Mexico)",
+  "model": "Mexican Mauser M1910 / M1936",
+  "caliber": "7x57mm Mauser",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 29.1,
+  "overallLength_in": 48.6,
+  "bareWeight_lb": 8.6,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.884,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.3,
+  "receiverLength_in": 8.35,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Mexican M1910 Walnut Military Stock (European Walnut); inherits Yugoslav Intermediate Mauser M48 / M24/47 (7.620\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.62,
+    "frontX_in": 1.05,
+    "rearX_in": -6.57,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-22 (Mauser)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.241,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.62,
+    "type": "Integral Intermediate-Action Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.217,
+    "magWellEndX_in": 0.75,
+    "magWellWidth_in": 0.987,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.27,
+    "bottomMetalType": "Staggered Internal Box + Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MAUSER_M48_INT",
+  "oemStock": {
+    "name": "Mexican M1910 Walnut Military Stock",
+    "basePreset": "military_m95",
+    "material": "European Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.46
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Yugoslav Intermediate Mauser M48 / M24/47 (7.620\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MAUSER_M48_INT",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

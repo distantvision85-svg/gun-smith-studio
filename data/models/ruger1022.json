@@ -1,0 +1,111 @@
+{
+  "id": "ruger1022",
+  "category": "Military Bolt & Rimfire",
+  "make": "Sturm, Ruger (USA)",
+  "model": "10/22 Carbine",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Blowback Semi-Auto",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 37.0,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Aluminum receiver with V-block barrel clamp and single takedown action screw.",
+  "sourceUrl": "https://www.midwayusa.com/schematics/ruger-10-22",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 5.0,
+  "breechOD_in": 0.92,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.56,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.4,
+  "actionScrews": {
+    "centerToCenter_in": null,
+    "frontX_in": 0.0,
+    "rearX_in": null,
+    "pillarOD_in": 0.375,
+    "threadSpec": "12-24 UNF (Single Takedown Screw)",
+    "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+  },
+  "recoilLug": {
+    "width_in": 0.92,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.35,
+    "type": "Front V-Block Barrel Clamp"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.85,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.48,
+    "triggerGuardLen_in": 5.65,
+    "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Cast Aluminum 10/22 Receiver",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Barrel V-Block Retainer & Two Cap Screws",
+      "material": "blued_steel",
+      "qty": 3
+    },
+    {
+      "key": "#3",
+      "name": "18.5\" .22 LR Tapered / Bull Barrel",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Blowback Bolt & Recoil Spring Guide Rod",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Pinned Trigger Housing & BX-1 Rotary Magazine",
+      "material": "anodized_6061",
+      "qty": 2
+    }
+  ],
+  "oemStock": {
+    "name": "Sturm, Ruger 10/22 Carbine OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "European Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger 10/22 Standard Receiver",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "RUGER_1022",
+  "contoursRef": [
+    "ruger1022:#2"
+  ],
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "contours:traced",
+    "fidelity:verified_bom_and_specs",
+    "footprint:RUGER_1022",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

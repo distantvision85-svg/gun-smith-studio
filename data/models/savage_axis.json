@@ -1,0 +1,75 @@
+{
+  "id": "savage_axis",
+  "category": "Modern Centerfire Bolt",
+  "make": "Savage Arms (USA)",
+  "model": "Axis / Axis II",
+  "caliber": ".308 Win / .243 Win / 6.5 CM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Turn-Bolt Floating-Head",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.5,
+  "bareWeight_lb": 6.3,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "Single-length receiver using a stock-mounted steel recoil lug slot (distinct from Savage 110 barrel-nut lug) and 4.800\" screw spacing.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Savage_Axis",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.781,
+    "frontX_in": 0.45,
+    "rearX_in": -4.331,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (4 25/32\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.05,
+    "thickness_in": 0.22,
+    "depthBelowReceiver_in": 0.46,
+    "type": "Stock-Mounted Steel Recoil Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.9,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.8,
+    "triggerGuardLen_in": 6.2,
+    "bottomMetalType": "Axis Detachable Box Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.045,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.025,
+    "sidewallMin_in": 0.27
+  },
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.71,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.35,
+  "receiverLength_in": 8.35,
+  "oemStock": {
+    "name": "Savage Arms Axis / Axis II OEM Factory Stock",
+    "basePreset": "adj_comb_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.51
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Savage Axis / Axis II (4.800\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "SAVAGE_AXIS",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_AXIS",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

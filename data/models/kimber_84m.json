@@ -1,0 +1,75 @@
+{
+  "id": "kimber_84m",
+  "category": "Modern Centerfire Bolt",
+  "make": "Kimber (USA)",
+  "model": "Model 84M Classic / Montana",
+  "caliber": ".308 Win / 7mm-08 / .243 Win",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.25,
+  "bareWeight_lb": 5.2,
+  "breechOD_in": 1.08,
+  "midBarrelOD_in": 0.66,
+  "muzzleOD_in": 0.56,
+  "receiverWidth_in": 1.22,
+  "receiverLength_in": 7.45,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "carbon_mountain",
+  "notes": "OEM Kimber Classic Walnut / Kevlar-Carbon (Claro Walnut / Kevlar); 6.32\" action screw spacing (1/4-28 UNF), Integral Mauser-Style Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.563,
+    "frontX_in": 0.78,
+    "rearX_in": -5.783,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (6 9/16\" C2C, Pt A 1.047\", Pt B 0.672\")"
+  },
+  "recoilLug": {
+    "width_in": 1.074,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.537,
+    "type": "Integral Mauser-Style Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.759,
+    "magWellEndX_in": 0.48,
+    "magWellWidth_in": 0.854,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.97,
+    "bottomMetalType": "Alloy Hinged Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Kimber Classic Walnut / Kevlar-Carbon",
+    "basePreset": "carbon_mountain",
+    "material": "Claro Walnut / Kevlar",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Model 84M Classic / Montana Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "KIMBER_84M",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:KIMBER_84M",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

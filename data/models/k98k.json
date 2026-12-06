@@ -1,0 +1,144 @@
+{
+  "id": "k98k",
+  "category": "Military Bolt & Rimfire",
+  "make": "Mauser (Germany)",
+  "model": "Karabiner 98k",
+  "caliber": "7.92x57mm Mauser",
+  "actionFamily": "turn_bolt",
+  "actionType": "Controlled-Feed M98 Turn-Bolt",
+  "barrelLength_in": 23.6,
+  "overallLength_in": 43.7,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "Classic Mauser 98 large-ring action with 3rd safety lug, integral recoil lug, and 5-round internal box magazine.",
+  "sourceUrl": "https://www.americanrifleman.org/content/exploded-view-mauser-k98k/",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 8.6,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.41,
+  "receiverLength_in": 8.75,
+  "actionScrews": {
+    "centerToCenter_in": 7.835,
+    "frontX_in": 1.1,
+    "rearX_in": -6.735,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-22 (Mauser 98)",
+    "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.25,
+    "thickness_in": 0.35,
+    "depthBelowReceiver_in": 0.65,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.4,
+    "magWellEndX_in": 0.75,
+    "magWellWidth_in": 1.02,
+    "magWellDepth_in": 2.15,
+    "triggerGuardLen_in": 8.45,
+    "bottomMetalType": "Staggered Internal Box + Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.035,
+    "tangRelief_in": 0.025,
+    "sidewallMin_in": 0.28
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Large-Ring Mauser 98 Receiver (1.410\" Ring OD)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Stepped Military Barrel (7.92x57mm)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "Controlled-Feed Bolt with 3rd Safety Lug",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Non-Rotating Claw Extractor & Collar",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "3-Position Wing Safety & Bolt Shroud",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#6",
+      "name": "Two-Stage Military Trigger & Sear Assembly",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#7",
+      "name": "Milled Magazine Box & Trigger Guard (7.835\" C2C)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#8",
+      "name": "W-Spring Follower & Removable Floorplate",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#9",
+      "name": "Front & Rear Guard Screws + Capture Screws",
+      "material": "blued_steel",
+      "qty": 4
+    },
+    {
+      "key": "#10",
+      "name": "Cross-Bolt Recoil Lug Pin",
+      "material": "blued_steel",
+      "qty": 1
+    }
+  ],
+  "oemStock": {
+    "name": "Mauser K98k Laminated Military Stock",
+    "basePreset": "military_m95",
+    "material": "Beech Laminate",
+    "lop_in": 13.1,
+    "dropComb_in": 0.55,
+    "dropHeel_in": 1.45,
+    "forendLength_in": 18.2,
+    "forendWidth_in": 1.61
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+    "minorModNotes": [
+      "mauser_m48 (intermediate length \u2014 requires 0.215\" pillar shift)",
+      "mauser_m96 (small-ring \u2014 requires skim bedding)"
+    ],
+    "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "MAUSER_98_LR",
+  "contoursRef": [
+    "k98k:#7"
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "contours:traced",
+    "fidelity:verified_bom_and_specs",
+    "footprint:MAUSER_98_LR",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

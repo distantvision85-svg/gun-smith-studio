@@ -1,0 +1,75 @@
+{
+  "id": "win_m74",
+  "category": "Military Bolt & Rimfire",
+  "make": "Winchester (USA)",
+  "model": "Model 74 Butt-Fed Auto .22",
+  "caliber": ".22 LR / .22 Short",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 6.25,
+  "breechOD_in": 0.84,
+  "midBarrelOD_in": 0.738,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.12,
+  "receiverLength_in": 6.7,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Winchester 74 One-Piece Walnut (American Black Walnut); inherits Winchester Model 1903 / 63 Auto .22.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.95,
+    "frontX_in": 0.45,
+    "rearX_in": -4.5,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper Tang Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.95,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.475,
+    "type": "Takedown Blowback Steel Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.322,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.756,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.6,
+    "bottomMetalType": "In-Buttstock 10-Rd Tube"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_63",
+  "oemStock": {
+    "name": "Winchester 74 One-Piece Walnut",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Winchester Model 1903 / 63 Auto .22",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_63",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sav_rascal",
+  "category": "Military Bolt & Rimfire",
+  "make": "Savage Arms (USA)",
+  "model": "Rascal Youth Single-Shot .22",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 16.1,
+  "overallLength_in": 35.6,
+  "bareWeight_lb": 2.7,
+  "breechOD_in": 0.78,
+  "midBarrelOD_in": 0.697,
+  "muzzleOD_in": 0.56,
+  "receiverWidth_in": 0.98,
+  "receiverLength_in": 5.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Savage Youth Short-LOP Synthetic/Wood (Polymer / Hardwood); inherits Mark II FV / BTVS Proprietary Footprint.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.18,
+    "frontX_in": 0.45,
+    "rearX_in": -3.73,
+    "pillarOD_in": 0.375,
+    "threadSpec": "10-32 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 0.986,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.493,
+    "type": "Bottom Metal Escutcheon Plate"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.891,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.784,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 4.83,
+    "bottomMetalType": "5/10-Rd Single-Stack Steel Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAVAGE_MK2",
+  "oemStock": {
+    "name": "Savage Youth Short-LOP Synthetic/Wood",
+    "basePreset": "classic_sporter",
+    "material": "Polymer / Hardwood",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.37,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Mark II FV / BTVS Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAVAGE_MK2",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

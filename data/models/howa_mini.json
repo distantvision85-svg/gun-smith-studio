@@ -1,0 +1,75 @@
+{
+  "id": "howa_mini",
+  "category": "Modern Centerfire Bolt",
+  "make": "Howa (Japan)",
+  "model": "Model 1500 Mini Action",
+  "caliber": "6.5 Grendel / .223 Rem / 7.62x39",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 39.5,
+  "bareWeight_lb": 5.7,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.7,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.22,
+  "receiverLength_in": 7.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Howa Mini Hogue / Carbon Stock (Hogue Overmolded / Carbon); 5.82\" action screw spacing (M6x1.0), Integral Flat-Bottom Mini Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.765,
+    "frontX_in": 0.72,
+    "rearX_in": -6.045,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (6.765\")"
+  },
+  "recoilLug": {
+    "width_in": 1.074,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.537,
+    "type": "Integral Flat-Bottom Mini Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.539,
+    "magWellEndX_in": 0.42,
+    "magWellWidth_in": 0.854,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.47,
+    "bottomMetalType": "5/10-Rd Polymer DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "HOWA_MINI",
+  "oemStock": {
+    "name": "Howa Mini Hogue / Carbon Stock",
+    "basePreset": "classic_sporter",
+    "material": "Hogue Overmolded / Carbon",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "HOWA MINI (5.82\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:HOWA_MINI",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

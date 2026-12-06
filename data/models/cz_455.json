@@ -1,0 +1,76 @@
+{
+  "id": "cz_455",
+  "category": "Military Bolt & Rimfire",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 455 Varmint / Lux",
+  "caliber": ".22 LR / .17 HMR / .22 WMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 20.5,
+  "overallLength_in": 38.5,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.1,
+  "receiverLength_in": 6.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM CZ 455 American Walnut / Thumbhole (Turkish Walnut); 5.63\" action screw spacing (M5x0.8), Integral Action Tenon.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.5,
+    "frontX_in": 0.55,
+    "rearX_in": -4.95,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5x0.8",
+    "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+    "cz455_centerToCenter_in": 6.125
+  },
+  "recoilLug": {
+    "width_in": 0.85,
+    "thickness_in": 0.2,
+    "depthBelowReceiver_in": 0.38,
+    "type": "Integral Action Tenon"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.1,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.68,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.1,
+    "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "CZ_457",
+  "oemStock": {
+    "name": "CZ 455 American Walnut / Thumbhole",
+    "basePreset": "classic_sporter",
+    "material": "Turkish Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.66,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_457",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

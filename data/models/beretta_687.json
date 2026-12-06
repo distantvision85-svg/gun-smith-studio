@@ -1,0 +1,75 @@
+{
+  "id": "beretta_687",
+  "category": "Shotgun",
+  "make": "Beretta (Italy)",
+  "model": "687 Silver Pigeon III O/U",
+  "caliber": "12 / 20 / 28 Gauge O/U",
+  "actionFamily": "lever",
+  "actionType": "Shotgun (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 47.5,
+  "bareWeight_lb": 7.3,
+  "breechOD_in": 1.25,
+  "midBarrelOD_in": 1.097,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.56,
+  "receiverLength_in": 4.95,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Beretta Grade 2.5 Oil-Finished Walnut (European Walnut); inherits 686 Silver Pigeon I Proprietary Footprint.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.936,
+    "frontX_in": 0.528,
+    "rearX_in": -3.408,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Rod",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.324,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.678,
+    "type": "Low-Profile Boxlock O/U Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.755,
+    "magWellEndX_in": 0.228,
+    "magWellWidth_in": 1.047,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.586,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "BERETTA_686",
+  "oemStock": {
+    "name": "Beretta Grade 2.5 Oil-Finished Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.72
+  },
+  "crossCompatibility": {
+    "footprintLabel": "686 Silver Pigeon I Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 5 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BERETTA_686",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

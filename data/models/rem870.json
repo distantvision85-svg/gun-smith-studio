@@ -1,0 +1,107 @@
+{
+  "id": "rem870",
+  "category": "Shotgun",
+  "make": "Remington (USA)",
+  "model": "Model 870 Wingmaster / Express",
+  "caliber": "12 Gauge",
+  "actionFamily": "turn_bolt",
+  "actionType": "Dual-Action-Bar Pump Action",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 48.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Milled steel receiver pump shotgun with two-piece buttstock (through-bolt) and forend tube.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Remington_Model_870",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 7.5,
+  "breechOD_in": 1.32,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.86,
+  "receiverWidth_in": 1.44,
+  "receiverLength_in": 8.2,
+  "actionScrews": {
+    "centerToCenter_in": 8.313,
+    "frontX_in": 0.902,
+    "rearX_in": -7.411,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 Through-Bolt",
+    "source": "Boyds CNC Inlet Spec (8 5/16\" Stock Bolt, 1.500\" Rec W)"
+  },
+  "recoilLug": {
+    "width_in": 1.238,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.634,
+    "type": "Milled Steel 870 Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.998,
+    "magWellEndX_in": 0.602,
+    "magWellWidth_in": 0.979,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.374,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Remington Model 870 Wingmaster / Express OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 12.2,
+    "forendWidth_in": 1.6
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington 870 Pump Two-Piece",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 5 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "REM_870",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Milled Steel 870 Receiver",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "28\" Vent-Rib Barrel & Mag Tube",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#3",
+      "name": "Breech Bolt, Locking Block & Action Bars",
+      "material": "in_the_white",
+      "qty": 3
+    },
+    {
+      "key": "#4",
+      "name": "Pinned Aluminum Trigger Plate Assembly",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "1/4-28 Buttstock Bolt & Forend Tube Nut",
+      "material": "blued_steel",
+      "qty": 2
+    }
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:shotgun",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:REM_870",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

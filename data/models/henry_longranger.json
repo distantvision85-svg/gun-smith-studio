@@ -1,0 +1,75 @@
+{
+  "id": "henry_longranger",
+  "category": "Lever-Action",
+  "make": "Henry Repeating Arms (USA)",
+  "model": "Long Ranger Geared Lever",
+  "caliber": ".308 Win / .223 Rem / 6.5 CM",
+  "actionFamily": "lever",
+  "actionType": "Lever-Action (lever)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 40.5,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.7,
+  "muzzleOD_in": 0.59,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 7.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Henry Long Ranger Checkered Walnut (American Walnut); 5.3\" action screw spacing (Through-Bolt Stock Screw), Flat Rear Alloy Receiver Face.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.3,
+    "frontX_in": 0.5,
+    "rearX_in": -4.8,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Through-Bolt Stock Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.091,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.546,
+    "type": "Flat Rear Alloy Receiver Face"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.468,
+    "magWellEndX_in": 0.2,
+    "magWellWidth_in": 0.868,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.95,
+    "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "HENRY_LONGRANGER",
+  "oemStock": {
+    "name": "Henry Long Ranger Checkered Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "American Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "HENRY LONGRANGER (5.3\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:HENRY_LONGRANGER",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

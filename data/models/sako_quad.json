@@ -1,0 +1,75 @@
+{
+  "id": "sako_quad",
+  "category": "Military Bolt & Rimfire",
+  "make": "Sako (Finland)",
+  "model": "Sako Quad / Finnfire II",
+  "caliber": ".22 LR / .17 HMR / .22 WMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 40.3,
+  "bareWeight_lb": 6.0,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.14,
+  "receiverLength_in": 6.95,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Sako Quad Synthetic / Hunter Walnut (Polymer / Walnut); 5.68\" action screw spacing (M6x1.0), Quick-Change Barrel Recoil Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.619,
+    "frontX_in": 0.65,
+    "rearX_in": -2.969,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (3.619\" C2C, Pt A 0.911\", Pt B 0.696\")"
+  },
+  "recoilLug": {
+    "width_in": 1.003,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.502,
+    "type": "Quick-Change Barrel Recoil Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.531,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.798,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.33,
+    "bottomMetalType": "5/10-Rd Polymer Rimfire DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAKO_QUAD",
+  "oemStock": {
+    "name": "Sako Quad Synthetic / Hunter Walnut",
+    "basePreset": "classic_sporter",
+    "material": "Polymer / Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAKO QUAD (5.68\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAKO_QUAD",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

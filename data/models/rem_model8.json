@@ -1,0 +1,75 @@
+{
+  "id": "rem_model8",
+  "category": "Semi-Auto & MSR",
+  "make": "Remington (USA)",
+  "model": "Model 8 / 81 Woodsmaster",
+  "caliber": ".35 Rem / .300 Savage / .30 Rem",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 8.2,
+  "breechOD_in": 1.06,
+  "midBarrelOD_in": 0.957,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Remington 81 Pistol-Grip American Walnut (American Black Walnut); inherits Remington Model 8 / 81 Long-Recoil.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.2,
+    "frontX_in": 0.65,
+    "rearX_in": -5.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Tang Screw + Forend Screw",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Long-Recoil Shrouded Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.822,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.85,
+    "bottomMetalType": "5-Rd Fixed Box Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "REM_MODEL8",
+  "oemStock": {
+    "name": "Remington 81 Pistol-Grip American Walnut",
+    "basePreset": "two_piece_lever",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Remington Model 8 / 81 Long-Recoil",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:REM_MODEL8",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

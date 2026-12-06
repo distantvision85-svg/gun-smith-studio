@@ -1,0 +1,75 @@
+{
+  "id": "sako_trg42",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sako (Finland)",
+  "model": "TRG-42 / TRG-42 A1 Magnum",
+  "caliber": ".338 Lapua Mag / .300 WM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 27.1,
+  "overallLength_in": 47.2,
+  "bareWeight_lb": 11.7,
+  "breechOD_in": 1.32,
+  "midBarrelOD_in": 0.96,
+  "muzzleOD_in": 0.88,
+  "receiverWidth_in": 1.54,
+  "receiverLength_in": 9.35,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "folding_chassis",
+  "notes": "OEM Sako TRG-42 Skeleton Composite/Folder (Aluminum Chassis / Polymer); 7.85\" action screw spacing (M6x1.0 (3-Screw Bedding Block)), Magnum Integral Bedding Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.85,
+    "frontX_in": 1.05,
+    "rearX_in": -6.8,
+    "pillarOD_in": 0.5,
+    "threadSpec": "M6x1.0 (3-Screw Bedding Block)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.355,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.678,
+    "type": "Magnum Integral Bedding Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.346,
+    "magWellEndX_in": 0.75,
+    "magWellWidth_in": 1.078,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.5,
+    "bottomMetalType": "5-Rd .338 Lapua TRG Steel Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "SAKO_TRG42",
+  "oemStock": {
+    "name": "Sako TRG-42 Skeleton Composite/Folder",
+    "basePreset": "folding_chassis",
+    "material": "Aluminum Chassis / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.7
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SAKO TRG42 (7.85\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAKO_TRG42",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

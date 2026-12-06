@@ -1,0 +1,167 @@
+/* Gun-Smith Studio — Streamlined CAD Workspace Stylesheet (v5.2 / Modular v14) */
+:root {
+  --bg-app: #0d1117;
+  --bg-panel: #141a23;
+  --bg-card: #192230;
+  --bg-input: #111722;
+  --border-subtle: #263142;
+  --border-strong: #36455c;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.18);
+  --sidebar-w: 308px;
+  --radius-card: 10px;
+  --radius-ctrl: 7px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-app);
+  color: #e5e7eb;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono { font-family: 'JetBrains Mono', monospace; }
+
+/* Unified Workspace Frame */
+header.studio-header {
+  padding: 0.45rem 0.875rem;
+}
+
+@media (min-width: 1024px) {
+  body.studio-body {
+    height: 100vh;
+    overflow: hidden;
+  }
+  #workspace-shell {
+    flex: 1 1 0%;
+    min-height: 0;
+  }
+  #control-sidebar {
+    width: var(--sidebar-w) !important;
+    height: 100%;
+    overflow-y: auto;
+  }
+  main.studio-main {
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+  }
+}
+
+/* Sidebar Accordion Cards */
+details.sidebar-sec {
+  border-radius: var(--radius-card);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+details.sidebar-sec[open] {
+  border-color: var(--border-strong);
+}
+details.sidebar-sec > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.625rem 0.75rem;
+}
+details.sidebar-sec > summary::-webkit-details-marker { display: none; }
+details.sidebar-sec[open] > summary .sec-chevron { transform: rotate(90deg); }
+.sec-chevron { transition: transform 0.16s ease; }
+
+/* Crisp Custom Scrollbars */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #10151e; }
+::-webkit-scrollbar-thumb { background: #2d3748; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+/* Precision Range Sliders */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  background: #273142;
+  border-radius: 999px;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid #0d1117;
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.45);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.16);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+/* Accessible Focus Rings */
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Canvas & Viewport Framing */
+.canvas-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  overflow: hidden;
+}
+
+/* Swatches & Active States */
+.skin-swatch {
+  background-size: cover;
+  background-position: center;
+  border: 2px solid transparent;
+  border-radius: var(--radius-ctrl);
+  transition: all 0.15s ease;
+}
+.skin-swatch.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+.nav-btn.active {
+  background: var(--accent-soft);
+  color: #f1f5f9;
+  border-color: var(--accent);
+}
+
+/* High-Contrast & Blueprint Theme Modes */
+body.ui-high-contrast aside,
+body.ui-high-contrast details.sidebar-sec,
+body.ui-high-contrast header {
+  border-color: #64748b !important;
+}
+#pane-blueprints.bp-theme-blueprint svg { background: #0a1b36 !important; }
+#pane-blueprints.bp-theme-light svg { background: #f8fafc !important; filter: invert(0.92) hue-rotate(180deg); }
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 60;
+  transform: translateY(80px);
+  opacity: 0;
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+.toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}

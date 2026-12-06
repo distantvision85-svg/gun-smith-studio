@@ -1,0 +1,75 @@
+{
+  "id": "ruger_9644",
+  "category": "Lever-Action",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Model 96/44 & 96/22 Rotary Lever",
+  "caliber": ".44 Magnum / .22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Lever-Action (rimfire)",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 38.0,
+  "bareWeight_lb": 5.8,
+  "breechOD_in": 0.98,
+  "midBarrelOD_in": 0.822,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Ruger 96 One-Piece Hardwood Lever Stock (American Hardwood); inherits Ruger 10/22 Standard Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": null,
+    "frontX_in": 0.0,
+    "rearX_in": null,
+    "pillarOD_in": 0.375,
+    "threadSpec": "12-24 UNF (Single Takedown Screw)",
+    "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+  },
+  "recoilLug": {
+    "width_in": 0.92,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.35,
+    "type": "Front V-Block Barrel Clamp"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.85,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.48,
+    "triggerGuardLen_in": 5.65,
+    "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_1022",
+  "oemStock": {
+    "name": "Ruger 96 One-Piece Hardwood Lever Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Hardwood",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger 10/22 Standard Receiver",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_1022",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

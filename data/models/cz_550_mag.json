@@ -1,0 +1,75 @@
+{
+  "id": "cz_550_mag",
+  "category": "Modern Centerfire Bolt",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 550 Safari Magnum",
+  "caliber": ".375 H&H / .416 Rigby / .458 Lott",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 25.0,
+  "overallLength_in": 46.5,
+  "bareWeight_lb": 9.3,
+  "breechOD_in": 1.26,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.7,
+  "receiverWidth_in": 1.48,
+  "receiverLength_in": 9.45,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM CZ 550 Safari Cross-Bolted Walnut (Turkish Walnut w/ Twin Crossbolts); 8.25\" action screw spacing (M6x1.0 + Twin Crossbolts), Integral Magnum Mauser Lug + Crossbolts.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 8.0,
+    "frontX_in": 1.2,
+    "rearX_in": -6.8,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0 + Twin Crossbolts",
+    "source": "Boyds CNC Inlet Spec (8.000\" C2C, Pt A 1.250\", Pt B 0.813\")"
+  },
+  "recoilLug": {
+    "width_in": 1.302,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.651,
+    "type": "Integral Magnum Mauser Lug + Crossbolts"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.42,
+    "magWellEndX_in": 0.9,
+    "magWellWidth_in": 1.036,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 8.9,
+    "bottomMetalType": "5-Rd Drop-Belly Steel Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "CZ_550_MAG",
+  "oemStock": {
+    "name": "CZ 550 Safari Cross-Bolted Walnut",
+    "basePreset": "classic_sporter",
+    "material": "Turkish Walnut w/ Twin Crossbolts",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.0,
+    "forendWidth_in": 1.64
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 550 MAG (8.25\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_550_MAG",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

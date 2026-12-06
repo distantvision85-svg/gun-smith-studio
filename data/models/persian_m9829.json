@@ -1,0 +1,75 @@
+{
+  "id": "persian_m9829",
+  "category": "Military Bolt & Rimfire",
+  "make": "BRNO (Czechoslovakia/Iran)",
+  "model": "Persian Mauser M98/29 Long Rifle",
+  "caliber": "7.92x57mm Mauser",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 29.1,
+  "overallLength_in": 49.2,
+  "bareWeight_lb": 9.2,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.41,
+  "receiverLength_in": 8.55,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Persian M98/29 European Walnut Stock (European Walnut); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Large-Ring Mauser 98 Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.835,
+    "frontX_in": 1.1,
+    "rearX_in": -6.735,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-22 (Mauser 98)",
+    "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.25,
+    "thickness_in": 0.35,
+    "depthBelowReceiver_in": 0.65,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.4,
+    "magWellEndX_in": 0.75,
+    "magWellWidth_in": 1.02,
+    "magWellDepth_in": 2.15,
+    "triggerGuardLen_in": 8.45,
+    "bottomMetalType": "Staggered Internal Box + Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MAUSER_98_LR",
+  "oemStock": {
+    "name": "Persian M98/29 European Walnut Stock",
+    "basePreset": "military_m95",
+    "material": "European Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.57
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MAUSER_98_LR",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

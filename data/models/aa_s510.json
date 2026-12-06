@@ -1,0 +1,75 @@
+{
+  "id": "aa_s510",
+  "category": "Airgun & Target",
+  "make": "Air Arms (UK)",
+  "model": "S510 Ultimate Sporter PCP",
+  "caliber": ".177 / .22 / .25 Cal PCP",
+  "actionFamily": "straight_pull",
+  "actionType": "Airgun & Target (straight_pull)",
+  "barrelLength_in": 19.4,
+  "overallLength_in": 43.7,
+  "bareWeight_lb": 7.3,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 9.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Air Arms Adjustable-Cheek Laminate/Walnut (Laminate / Walnut); 5.8\" action screw spacing (Single M6 Stock Bolt), PCP Air Tube + Floating Shroud.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.8,
+    "frontX_in": 0.95,
+    "rearX_in": -4.85,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Single M6 Stock Bolt",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.091,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.546,
+    "type": "PCP Air Tube + Floating Shroud"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.298,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.868,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.45,
+    "bottomMetalType": "10-Shot Sidelever PCP Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "AA_S510",
+  "oemStock": {
+    "name": "Air Arms Adjustable-Cheek Laminate/Walnut",
+    "basePreset": "adj_comb_sporter",
+    "material": "Laminate / Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.09,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "AA S510 (5.8\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:AA_S510",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

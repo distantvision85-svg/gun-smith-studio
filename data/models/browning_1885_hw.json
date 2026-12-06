@@ -1,0 +1,75 @@
+{
+  "id": "browning_1885_hw",
+  "category": "Single-Shot & Historical",
+  "make": "Browning / Winchester (Japan)",
+  "model": "Model 1885 High Wall",
+  "caliber": ".45-70 / .30-06 / .270 Win",
+  "actionFamily": "lever",
+  "actionType": "Single-Shot & Historical (lever)",
+  "barrelLength_in": 28.0,
+  "overallLength_in": 44.0,
+  "bareWeight_lb": 8.75,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.9,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 5.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Browning 1885 Gloss Walnut Two-Piece (Grade I American Walnut); 4.1\" action screw spacing (Upper/Lower Tang Screws), Falling-Block High-Wall Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.1,
+    "frontX_in": 0.42,
+    "rearX_in": -3.68,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.162,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.581,
+    "type": "Falling-Block High-Wall Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.876,
+    "magWellEndX_in": 0.12,
+    "magWellWidth_in": 0.924,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.75,
+    "bottomMetalType": "Two-Piece Schnabel Forend & Tang Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WIN_1885",
+  "oemStock": {
+    "name": "Browning 1885 Gloss Walnut Two-Piece",
+    "basePreset": "two_piece_lever",
+    "material": "Grade I American Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "WIN 1885 (4.1\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:lever",
+    "category:single_shot_historical",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WIN_1885",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

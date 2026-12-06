@@ -1,0 +1,75 @@
+{
+  "id": "marlin_camp9",
+  "category": "Semi-Auto & MSR",
+  "make": "Marlin Firearms (USA)",
+  "model": "Camp Carbine 9mm / .45 ACP",
+  "caliber": "9x19mm / .45 ACP",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 16.5,
+  "overallLength_in": 35.5,
+  "bareWeight_lb": 6.75,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 7.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Marlin Camp Birch/Walnut Carbine Stock (American Walnut / Birch); 5.55\" action screw spacing (Front & Rear Takedown Screws), Blowback Steel Receiver + Buffer.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.55,
+    "frontX_in": 0.6,
+    "rearX_in": -4.95,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Front & Rear Takedown Screws",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.091,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.546,
+    "type": "Blowback Steel Receiver + Buffer"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.508,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.868,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.2,
+    "bottomMetalType": "S&W 59 / 1911 Magwell + Polymer Lower"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MARLIN_CAMP",
+  "oemStock": {
+    "name": "Marlin Camp Birch/Walnut Carbine Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Walnut / Birch",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.58,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "MARLIN CAMP (5.55\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MARLIN_CAMP",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

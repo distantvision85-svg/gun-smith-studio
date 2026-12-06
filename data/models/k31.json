@@ -1,0 +1,107 @@
+{
+  "id": "k31",
+  "category": "Straight-Pull",
+  "make": "W+F Bern (Switzerland)",
+  "model": "Schmidt-Rubin K31",
+  "caliber": "7.5x55mm Swiss",
+  "actionFamily": "straight_pull",
+  "actionType": "Straight-Pull Cam-Sleeve",
+  "barrelLength_in": 25.67,
+  "overallLength_in": 43.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "Swiss precision straight-pull carbine with detachable 6-round magazine and free-floated barrel.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/K31",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 8.8,
+  "breechOD_in": 1.24,
+  "midBarrelOD_in": 0.75,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.44,
+  "receiverLength_in": 8.4,
+  "actionScrews": {
+    "centerToCenter_in": 6.75,
+    "frontX_in": 0.85,
+    "rearX_in": -5.9,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Swiss)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.18,
+    "thickness_in": 0.32,
+    "depthBelowReceiver_in": 0.58,
+    "type": "Integral Receiver Lug + Front Barrel Band"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.1,
+    "magWellEndX_in": 0.5,
+    "magWellWidth_in": 1.02,
+    "magWellDepth_in": 2.05,
+    "triggerGuardLen_in": 7.35,
+    "bottomMetalType": "6-Rd Detachable Staggered Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "K31 Straight-Pull Receiver (Front Locking)",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "25.6\" Free-Floated 7.5x55mm Swiss Barrel",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "Operating Rod, Cam Sleeve & Twin-Lug Bolt",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Ring Safety & Two-Stage Match Trigger",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "6-Round Detachable Box Magazine & Trigger Guard",
+      "material": "blued_steel",
+      "qty": 2
+    }
+  ],
+  "oemStock": {
+    "name": "W+F Bern Schmidt-Rubin K31 OEM Factory Stock",
+    "basePreset": "military_m95",
+    "material": "American Black Walnut",
+    "lop_in": 13.2,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 18.5,
+    "forendWidth_in": 1.6
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Swiss K31 Straight-Pull (6.750\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "SWISS_K31",
+  "tags": [
+    "action:straight_pull",
+    "category:straight_pull",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:SWISS_K31",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

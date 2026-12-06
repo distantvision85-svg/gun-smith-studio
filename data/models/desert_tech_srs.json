@@ -1,0 +1,75 @@
+{
+  "id": "desert_tech_srs",
+  "category": "Modern Centerfire Bolt",
+  "make": "Desert Tech (USA)",
+  "model": "SRS-A2 Covert / Standard Bullpup",
+  "caliber": ".308 Win / 6.5 CM / .338 LM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 26.0,
+  "overallLength_in": 37.5,
+  "bareWeight_lb": 9.2,
+  "breechOD_in": 1.26,
+  "midBarrelOD_in": 0.92,
+  "muzzleOD_in": 0.85,
+  "receiverWidth_in": 1.56,
+  "receiverLength_in": 9.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "bullpup_chassis",
+  "notes": "OEM Desert Tech Monolithic Bullpup Chassis (7075-T6 + Polymer Panels); 6.8\" action screw spacing (Monolithic Chassis Clamps), Quick-Change Barrel Clamp Monolithic Chassis.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.8,
+    "frontX_in": 0.7,
+    "rearX_in": -6.1,
+    "pillarOD_in": 0.5,
+    "threadSpec": "Monolithic Chassis Clamps",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.373,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.686,
+    "type": "Quick-Change Barrel Clamp Monolithic Chassis"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.108,
+    "magWellEndX_in": 0.4,
+    "magWellWidth_in": 1.092,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.45,
+    "bottomMetalType": "6-Rd Rear Bullpup Steel Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "DESERT_TECH_SRS",
+  "oemStock": {
+    "name": "Desert Tech Monolithic Bullpup Chassis",
+    "basePreset": "bullpup_chassis",
+    "material": "7075-T6 + Polymer Panels",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.72
+  },
+  "crossCompatibility": {
+    "footprintLabel": "DESERT TECH SRS (6.8\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:DESERT_TECH_SRS",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ruger_rpr_rf",
+  "category": "Military Bolt & Rimfire",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Ruger Precision Rimfire",
+  "caliber": ".22 LR / .22 WMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 18.0,
+  "overallLength_in": 35.1,
+  "bareWeight_lb": 6.8,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.84,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 7.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM Ruger Quick-Fit Precision Chassis (Glass-Filled Nylon Chassis); 5.2\" action screw spacing (1/4-28 UNF), Molded Glass-Filled Chassis Block.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.2,
+    "frontX_in": 0.5,
+    "rearX_in": -4.7,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.162,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.581,
+    "type": "Molded Glass-Filled Chassis Block"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.412,
+    "magWellEndX_in": 0.2,
+    "magWellWidth_in": 0.924,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.85,
+    "bottomMetalType": "10/22 BX-15 / BX-1 Rotary Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_RPR_RF",
+  "oemStock": {
+    "name": "Ruger Quick-Fit Precision Chassis",
+    "basePreset": "modern_chassis",
+    "material": "Glass-Filled Nylon Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 9.36,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "RUGER RPR RF (5.2\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_RPR_RF",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

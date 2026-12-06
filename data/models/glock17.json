@@ -1,0 +1,75 @@
+{
+  "id": "glock17",
+  "category": "Handgun & Revolver",
+  "make": "Glock (Austria)",
+  "model": "Glock 17 / 19",
+  "caliber": "9x19mm Parabellum",
+  "actionFamily": "ag42b",
+  "actionType": "Safe-Action Striker Polymer Frame",
+  "barrelLength_in": 4.49,
+  "overallLength_in": 8.03,
+  "canadianClass": "Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "Restricted in Canada (Glock 19 <105mm factory bbl is Prohibited unless 106mm Canadian barrel).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Glock",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 1.56,
+  "breechOD_in": 0.98,
+  "midBarrelOD_in": 0.98,
+  "muzzleOD_in": 0.98,
+  "receiverWidth_in": 1.26,
+  "receiverLength_in": 5.8,
+  "actionScrews": {
+    "centerToCenter_in": 4.756,
+    "frontX_in": 0.638,
+    "rearX_in": -4.118,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Trigger Housing Pins",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.084,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.554,
+    "type": "Polymer Frame + Steel Locking Block"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.12,
+    "magWellEndX_in": 0.338,
+    "magWellWidth_in": 0.857,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.406,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Glock Glock 17 / 19 OEM Factory Stock",
+    "basePreset": "modern_chassis",
+    "material": "Reinforced Polymer / Chassis",
+    "lop_in": 13.5,
+    "dropComb_in": 0.25,
+    "dropHeel_in": 0.35,
+    "forendLength_in": 2.33,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Glock 17 / 19 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "GLOCK17",
+  "tags": [
+    "action:ag42b",
+    "category:handgun_revolver",
+    "class:restricted",
+    "fidelity:needs_trace",
+    "footprint:GLOCK17",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

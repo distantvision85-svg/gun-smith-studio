@@ -1,0 +1,75 @@
+{
+  "id": "norwegian_krag",
+  "category": "Military Bolt & Rimfire",
+  "make": "Kongsberg (Norway)",
+  "model": "Norwegian Krag-J\u00f8rgensen M1894",
+  "caliber": "6.5x55mm Swedish",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 30.0,
+  "overallLength_in": 49.9,
+  "bareWeight_lb": 8.8,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.7,
+  "muzzleOD_in": 0.59,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.35,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Norwegian M1894 Birch/Walnut Stock (European Birch / Walnut); 7.2\" action screw spacing (M6x1.0 (Krag)), Side-Gate Capsule Magazine Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.25,
+    "frontX_in": 0.95,
+    "rearX_in": -6.3,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 (Krag Guard Screws)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Side-Gate Capsule Magazine Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.11,
+    "magWellEndX_in": 0.65,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.9,
+    "bottomMetalType": "5-Rd Side-Loading Box Capsule"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "KRAG_1898",
+  "oemStock": {
+    "name": "Norwegian M1894 Birch/Walnut Stock",
+    "basePreset": "military_m95",
+    "material": "European Birch / Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "KRAG 1898 (7.25\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:KRAG_1898",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

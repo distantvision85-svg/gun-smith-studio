@@ -1,0 +1,75 @@
+{
+  "id": "sako75",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sako (Finland)",
+  "model": "Sako 75 Hunter (Action III)",
+  "caliber": ".308 Win / .243 Win / 7mm-08",
+  "actionFamily": "turn_bolt",
+  "actionType": "3-Lug Push-Feed Turn-Bolt",
+  "barrelLength_in": 22.4,
+  "overallLength_in": 42.3,
+  "bareWeight_lb": 7.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "Classic Finnish 3-lug action with integral flat-bottom recoil lug, tapered dovetail optics rails, and flush double-stack steel detachable magazine.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sako_75",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.683,
+    "frontX_in": 0.85,
+    "rearX_in": -5.833,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (6.683\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.12,
+    "thickness_in": 0.285,
+    "depthBelowReceiver_in": 0.54,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.95,
+    "magWellEndX_in": 0.48,
+    "magWellWidth_in": 0.95,
+    "magWellDepth_in": 1.9,
+    "triggerGuardLen_in": 7.3,
+    "bottomMetalType": "Sako 75 Flush Steel DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.34,
+  "receiverLength_in": 8.05,
+  "oemStock": {
+    "name": "Sako Sako 75 Hunter (Action III) OEM Factory Stock",
+    "basePreset": "monte_carlo",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 11.65,
+    "forendWidth_in": 1.5
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Sako 75 Action III (6.690\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "SAKO_75",
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:SAKO_75",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

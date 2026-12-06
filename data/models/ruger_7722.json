@@ -1,0 +1,75 @@
+{
+  "id": "ruger_7722",
+  "category": "Military Bolt & Rimfire",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Model 77/22 All-Weather / Sporter",
+  "caliber": ".22 LR / .22 WMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 39.25,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 0.92,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.59,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.8,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Ruger 77/22 Walnut / Zytel Boat-Paddle (American Walnut / Zytel); 5.65\" action screw spacing (1/4-28 UNF), Barrel V-Block + Receiver Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.5,
+    "frontX_in": 0.65,
+    "rearX_in": -6.85,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-28 UNF",
+    "source": "Boyds CNC Inlet Spec (7 1/2\" C2C, Pt A 0.938\", Pt B 0.750\")"
+  },
+  "recoilLug": {
+    "width_in": 1.038,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.519,
+    "type": "Barrel V-Block + Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.514,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.826,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.3,
+    "bottomMetalType": "10-Rd Flush Rotary Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_7722",
+  "oemStock": {
+    "name": "Ruger 77/22 Walnut / Zytel Boat-Paddle",
+    "basePreset": "classic_sporter",
+    "material": "American Walnut / Zytel",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "RUGER 7722 (5.65\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_7722",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

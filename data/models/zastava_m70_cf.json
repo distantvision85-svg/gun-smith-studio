@@ -1,0 +1,75 @@
+{
+  "id": "zastava_m70_cf",
+  "category": "Modern Centerfire Bolt",
+  "make": "Zastava Arms (Serbia)",
+  "model": "M70 Commercial Mauser 98",
+  "caliber": ".30-06 / 8x57mm / .375 H&H",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 24.0,
+  "overallLength_in": 44.5,
+  "bareWeight_lb": 7.7,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.73,
+  "muzzleOD_in": 0.61,
+  "receiverWidth_in": 1.41,
+  "receiverLength_in": 8.55,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "bavarian_hogback",
+  "notes": "OEM Zastava Bavarian Hogback Walnut (Serbian Walnut); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Integral Flat-Bottom Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.835,
+    "frontX_in": 1.1,
+    "rearX_in": -6.735,
+    "pillarOD_in": 0.375,
+    "threadSpec": "1/4-22 (Mauser 98)",
+    "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+  },
+  "recoilLug": {
+    "width_in": 1.25,
+    "thickness_in": 0.35,
+    "depthBelowReceiver_in": 0.65,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.4,
+    "magWellEndX_in": 0.75,
+    "magWellWidth_in": 1.02,
+    "magWellDepth_in": 2.15,
+    "triggerGuardLen_in": 8.45,
+    "bottomMetalType": "Staggered Internal Box + Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MAUSER_98_LR",
+  "oemStock": {
+    "name": "Zastava Bavarian Hogback Walnut",
+    "basePreset": "bavarian_hogback",
+    "material": "Serbian Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.48,
+    "forendWidth_in": 1.57
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MAUSER_98_LR",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

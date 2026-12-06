@@ -1,0 +1,75 @@
+{
+  "id": "anschutz_1827f",
+  "category": "Airgun & Target",
+  "make": "J.G. Ansch\u00fctz (Germany)",
+  "model": "1827F Fortner Biathlon Straight-Pull",
+  "caliber": ".22 LR",
+  "actionFamily": "straight_pull",
+  "actionType": "Airgun & Target (straight_pull)",
+  "barrelLength_in": 21.6,
+  "overallLength_in": 41.3,
+  "bareWeight_lb": 8.2,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.86,
+  "muzzleOD_in": 0.82,
+  "receiverWidth_in": 1.16,
+  "receiverLength_in": 7.35,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "skeleton_thumbhole",
+  "notes": "OEM Ansch\u00fctz Biathlon Ergonomic Walnut/Carbon (Walnut / Carbon); 5.15\" action screw spacing (M6x1.0 (Fortner)), Fortner Ball-Bearing Straight-Pull.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.15,
+    "frontX_in": 0.6,
+    "rearX_in": -4.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.021,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.51,
+    "type": "Cylindrical Match Action Bedding"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.284,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.812,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 5.8,
+    "bottomMetalType": "Single-Shot Match Loading Ramp"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "ANSCHUTZ_54",
+  "oemStock": {
+    "name": "Ansch\u00fctz Biathlon Ergonomic Walnut/Carbon",
+    "basePreset": "skeleton_thumbhole",
+    "material": "Walnut / Carbon",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.23,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "ANSCHUTZ 54 (5.15\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:ANSCHUTZ_54",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

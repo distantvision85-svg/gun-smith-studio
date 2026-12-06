@@ -1,0 +1,75 @@
+{
+  "id": "mannlicher_schon",
+  "category": "Modern Centerfire Bolt",
+  "make": "Steyr-Mannlicher (Austria)",
+  "model": "Mannlicher-Sch\u00f6nauer M1903 / MCA",
+  "caliber": "6.5x54mm MS / .30-06 / .243",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 40.5,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.14,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.57,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 8.15,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "mannlicher",
+  "notes": "OEM Mannlicher-Sch\u00f6nauer Full-Length Stutzen (Austrian Walnut); 7.12\" action screw spacing (M6x1.0 (Steyr)), Split-Bridge Receiver + Front Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.12,
+    "frontX_in": 0.9,
+    "rearX_in": -6.22,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Steyr)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.162,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.581,
+    "type": "Split-Bridge Receiver + Front Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.087,
+    "magWellEndX_in": 0.6,
+    "magWellWidth_in": 0.924,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.77,
+    "bottomMetalType": "5-Rd Spool Rotary Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MANNLICHER_SCHON",
+  "oemStock": {
+    "name": "Mannlicher-Sch\u00f6nauer Full-Length Stutzen",
+    "basePreset": "mannlicher",
+    "material": "Austrian Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "MANNLICHER SCHON (7.12\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MANNLICHER_SCHON",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

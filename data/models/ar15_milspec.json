@@ -1,0 +1,101 @@
+{
+  "id": "ar15_milspec",
+  "category": "Semi-Auto & MSR",
+  "make": "Colt / Mil-Spec (USA)",
+  "model": "AR-15 / M4 Mil-Spec Platform",
+  "caliber": "5.56x45mm NATO / .223 Rem",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 16.0,
+  "overallLength_in": 32.5,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 0.98,
+  "midBarrelOD_in": 0.75,
+  "muzzleOD_in": 0.72,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 7.75,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "folding_chassis",
+  "notes": "OEM Mil-Spec Collapsible / A2 Fixed Stock (7075-T6 + Polymer); 5.95\" action screw spacing (Buffer Tube Thread (1-3/16-16)), Forged Upper/Lower + Buffer Tube.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_bom_and_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.95,
+    "frontX_in": 0.65,
+    "rearX_in": -5.3,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Buffer Tube Thread (1-3/16-16)",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Forged Upper/Lower + Buffer Tube"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.682,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.6,
+    "bottomMetalType": "STANAG 30-Rd Magwell + Pistol Grip"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "AR15_MILSPEC",
+  "oemStock": {
+    "name": "Mil-Spec Collapsible / A2 Fixed Stock",
+    "basePreset": "folding_chassis",
+    "material": "7075-T6 + Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.32,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "AR15 MILSPEC (5.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "7075-T6 Forged Upper & Lower Receivers",
+      "material": "anodized_6061",
+      "qty": 2
+    },
+    {
+      "key": "#2",
+      "name": "16\" 5.56 Barrel, Barrel Nut & Gas Block",
+      "material": "parkerized",
+      "qty": 3
+    },
+    {
+      "key": "#3",
+      "name": "Bolt Carrier Group & Charging Handle",
+      "material": "parkerized",
+      "qty": 2
+    },
+    {
+      "key": "#4",
+      "name": "Buffer Tube, Recoil Spring & Castle Nut",
+      "material": "anodized_6061",
+      "qty": 3
+    }
+  ],
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:AR15_MILSPEC",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

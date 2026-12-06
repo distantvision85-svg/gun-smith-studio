@@ -1,0 +1,75 @@
+{
+  "id": "carcano_m9141",
+  "category": "Military Bolt & Rimfire",
+  "make": "Terni / Armaguerra (Italy)",
+  "model": "Carcano M91/41 Long Rifle",
+  "caliber": "6.5x52mm Carcano",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 27.2,
+  "overallLength_in": 46.1,
+  "bareWeight_lb": 8.2,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.7,
+  "muzzleOD_in": 0.59,
+  "receiverWidth_in": 1.26,
+  "receiverLength_in": 7.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "OEM Carcano M91/41 Beech/Walnut Full Stock (Italian Beech / Walnut); 6.232\" action screw spacing (M6x1.0 (Carcano)), Integral Receiver Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.232,
+    "frontX_in": 0.836,
+    "rearX_in": -5.396,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Carcano)",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.084,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.554,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.779,
+    "magWellEndX_in": 0.536,
+    "magWellWidth_in": 0.857,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.882,
+    "bottomMetalType": "Standard Bottom Metal / Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "CARCANO91",
+  "oemStock": {
+    "name": "Carcano M91/41 Beech/Walnut Full Stock",
+    "basePreset": "military_m95",
+    "material": "Italian Beech / Walnut",
+    "lop_in": 13.0,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Carcano M91 / M38 Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CARCANO91",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

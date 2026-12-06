@@ -1,0 +1,75 @@
+{
+  "id": "keltec_su16",
+  "category": "Semi-Auto & MSR",
+  "make": "Kel-Tec (USA)",
+  "model": "SU-16A / SU-16C Folding",
+  "caliber": "5.56x45mm NATO",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 18.5,
+  "overallLength_in": 37.4,
+  "bareWeight_lb": 5.0,
+  "breechOD_in": 0.94,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "folding_chassis",
+  "notes": "OEM Kel-Tec Integrated Folding Polymer Stock (Zytel Polymer); 5.8\" action screw spacing (Cross-Pin Pivot Folding Hinge), Polymer Piston Receiver + Bipod Forend.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.8,
+    "frontX_in": 0.6,
+    "rearX_in": -5.2,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Cross-Pin Pivot Folding Hinge",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.214,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Polymer Piston Receiver + Bipod Forend"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.648,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.966,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.45,
+    "bottomMetalType": "STANAG Magwell + Under-Folder Stock"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "KELTEC_SU16",
+  "oemStock": {
+    "name": "Kel-Tec Integrated Folding Polymer Stock",
+    "basePreset": "folding_chassis",
+    "material": "Zytel Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 9.62,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "KELTEC SU16 (5.8\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:KELTEC_SU16",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

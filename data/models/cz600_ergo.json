@@ -1,0 +1,75 @@
+{
+  "id": "cz600_ergo",
+  "category": "Modern Centerfire Bolt",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 600 Ergo Thumbhole",
+  "caliber": ".308 Win / 6.5 CM / .30-06",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 39.5,
+  "bareWeight_lb": 6.4,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.946,
+  "muzzleOD_in": 0.64,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "thumbhole",
+  "notes": "OEM CZ 600 Fiber-Reinforced Thumbhole (Fiberglass Polymer); inherits CZ 557 / 600 Flat-Bottom (6.850\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.5,
+    "frontX_in": 0.9,
+    "rearX_in": -6.6,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (7 1/2\" LA)"
+  },
+  "recoilLug": {
+    "width_in": 1.15,
+    "thickness_in": 0.3,
+    "depthBelowReceiver_in": 0.56,
+    "type": "Integral Flat-Bottom Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.05,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.9,
+    "triggerGuardLen_in": 7.45,
+    "bottomMetalType": "CZ Hinged Floorplate / DBM"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "CZ_557",
+  "oemStock": {
+    "name": "CZ 600 Fiber-Reinforced Thumbhole",
+    "basePreset": "thumbhole",
+    "material": "Fiberglass Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 557 / 600 Flat-Bottom (6.850\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_557",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

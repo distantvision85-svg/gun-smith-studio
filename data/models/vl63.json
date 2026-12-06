@@ -1,0 +1,249 @@
+{
+  "id": "vl63",
+  "category": "Lever-Action",
+  "make": "Sako (Finland)",
+  "model": "VL63 Finnwolf",
+  "caliber": ".243 Win / .308 Win",
+  "actionFamily": "lever",
+  "actionType": "Rack-and-Pinion Rotating-Bolt Lever",
+  "barrelLength_in": 22.875,
+  "overallLength_in": 42.875,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "monte_carlo",
+  "notes": "1963-1974 Finnish Sako VL63 Finnwolf (.243 Win) with 60-deg dual-rack-and-pinion hinged lever, 3-lug rotating breech bolt (#310), internal forend hammer (#511), tapered Sako dovetail (#661/#662), and flush 3-rd or contoured 4-rd double-stack magazine (#610).",
+  "sourceUrl": "https://cornellpubs.com/product/1870/",
+  "fidelity_status": "verified_traced",
+  "verified_parts": [
+    {
+      "partNo": "#155",
+      "subsystem": "Optics Interface",
+      "part": "Scope Mount Block Screws (4.5mm, 4 pcs)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#171",
+      "subsystem": "Barrel & Sights",
+      "part": "Barrel .243 Win Standard (22.875\" L, 1.120\" breech OD, 0.580\" muzzle OD)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#200",
+      "subsystem": "Receiver",
+      "part": "Receiver Complete with Removable Side Plates (1.100\" W slab frame) & #209 Dowels",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#207",
+      "subsystem": "Receiver",
+      "part": "Contoured Sloped Receiver Rear Piece (blends into walnut wrist)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#214",
+      "subsystem": "Magazine System",
+      "part": "Forward Magazine Catch Body, Catch (#213), Pin (#215) & Spring (#216)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#217/#219",
+      "subsystem": "Stock & Hardware",
+      "part": "Front & Rear Fastening Screws + Bases (#218/#220, 6.500\" C-to-C)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#301/#314",
+      "subsystem": "Bolt Assembly",
+      "part": "Telescoping Bolt Body & Slide Assembly",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#302/#318",
+      "subsystem": "Bolt Assembly",
+      "part": "Firing Pin, Firing Pin Spring (#318) & Dowel (#319)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#303/#304",
+      "subsystem": "Rack & Pinion Drive",
+      "part": "Left & Right Pivoting Connector Links + Pin (#326)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#310",
+      "subsystem": "Bolt Assembly",
+      "part": "3-Lug Rotating Breech Bolt (120\u00b0 radial lockup)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#320/#323",
+      "subsystem": "Bolt Assembly",
+      "part": "Extractor (#320), Ejector (#323) & Ejector Spring (#324)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#401/#402",
+      "subsystem": "Rack & Pinion Drive",
+      "part": "Twin Left & Right Horizontal Toothed Racks",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#411/#412",
+      "subsystem": "Lever & Trigger",
+      "part": "Fixed Circular Trigger Guard Bow & Trigger Guard Pin (#412)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#413/#415",
+      "subsystem": "Lever & Trigger",
+      "part": "60\u00b0 Hinged Teardrop Finger Lever, Pin (#414), Spring (#415) & Catch (#416)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#419",
+      "subsystem": "Rack & Pinion Drive",
+      "part": "Twin 12-Tooth Meshing Rack Levers (2 pcs) on Transverse Axles",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#500/#510",
+      "subsystem": "Fire Control",
+      "part": "Hammer Catch (Sear) & Hammer Catch Spring",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#511/#515",
+      "subsystem": "Fire Control",
+      "part": "Internal Forend Hammer, Hammer Spring (#513) & Forward Guide Rod (#515)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#521/#523",
+      "subsystem": "Fire Control",
+      "part": "Curved Sporting Trigger Blade, Pin (#522) & Trigger Spring (#523)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#527",
+      "subsystem": "Fire Control",
+      "part": "Silent Rear Sliding Bar Safety & Front Safety (#503)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#610",
+      "subsystem": "Magazine System",
+      "part": "Flush 3-Rd / Contoured 4-Rd Double-Stack Box Magazine (2.83\" / 72mm max OAL)",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#653/#655",
+      "subsystem": "Stock & Hardware",
+      "part": "Cross-Bolt Recoil Lug & Circular Side Forend Escutcheon Nut",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#661/#662",
+      "subsystem": "Optics Interface",
+      "part": "Pre-Installed Front & Rear Tapered Sako Dovetail Scope Mount Blocks",
+      "status": "Verified"
+    },
+    {
+      "partNo": "#700",
+      "subsystem": "Stock & Hardware",
+      "part": "One-Piece Monte Carlo Walnut Stock (13.75\" LOP, lever_linkage_mortise)",
+      "status": "Verified"
+    }
+  ],
+  "scraped_sources": [
+    {
+      "label": "Custom Shop VL63 Flat Mag",
+      "url": "https://www.customshopinc.com/product/sako-vl63-finnwolf-flat-bottom-magazine/"
+    },
+    {
+      "label": "RifleMags WR 8-Rd VL63 Mag",
+      "url": "https://riflemags.co.uk/wr-sako-vl63-finnwolf-8-round-308-243-magazine/"
+    },
+    {
+      "label": "eBay OEM #323 Ejector",
+      "url": "https://www.ebay.com/itm/144841746386"
+    },
+    {
+      "label": "eBay OEM #415 Lever Spring",
+      "url": "https://www.ebay.com/itm/134353998555"
+    },
+    {
+      "label": "eBay OEM #523 Trigger Spring",
+      "url": "https://www.ebay.com/itm/134353976376"
+    },
+    {
+      "label": "LSB Auctions VL63 .243",
+      "url": "https://lsbauctions.com/rare-sako-vl63-finnwolf-243-win-detachable-mag-lever-rifle-cr/"
+    }
+  ],
+  "bareWeight_lb": 6.75,
+  "breechOD_in": 1.12,
+  "midBarrelOD_in": 0.78,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.1,
+  "receiverLength_in": 6.2,
+  "actionScrews": {
+    "centerToCenter_in": 6.5,
+    "frontX_in": 0.85,
+    "rearX_in": -6.75,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6x1.0 (Sako)",
+    "source": "Verified Factory Schematic"
+  },
+  "recoilLug": {
+    "width_in": 1.05,
+    "thickness_in": 0.28,
+    "depthBelowReceiver_in": 0.55,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.1,
+    "magWellEndX_in": 0.5,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.95,
+    "triggerGuardLen_in": 6.8,
+    "bottomMetalType": "Detachable Box + 60\u00b0 Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.035,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.27
+  },
+  "oemStock": {
+    "name": "Sako VL63 Finnwolf Monte Carlo Walnut",
+    "basePreset": "monte_carlo",
+    "material": "European Walnut",
+    "lop_in": 13.6,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 1.38,
+    "forendLength_in": 11.25,
+    "forendWidth_in": 1.62
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Sako VL63 Finnwolf Lever (6.500\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "SAKO_VL63",
+  "contoursRef": [
+    "vl63:#171",
+    "vl63:#200",
+    "vl63:#411",
+    "vl63:#413",
+    "vl63:#521"
+  ],
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "contours:traced",
+    "fidelity:verified_traced",
+    "footprint:SAKO_VL63",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

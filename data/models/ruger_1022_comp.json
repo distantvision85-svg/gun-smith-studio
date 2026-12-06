@@ -1,0 +1,75 @@
+{
+  "id": "ruger_1022_comp",
+  "category": "Military Bolt & Rimfire",
+  "make": "Sturm, Ruger (USA)",
+  "model": "10/22 Competition Custom Shop",
+  "caliber": ".22 LR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 16.1,
+  "overallLength_in": 35.6,
+  "bareWeight_lb": 6.0,
+  "breechOD_in": 0.92,
+  "midBarrelOD_in": 0.915,
+  "muzzleOD_in": 0.84,
+  "receiverWidth_in": 1.18,
+  "receiverLength_in": 6.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "adj_comb_sporter",
+  "notes": "OEM Ruger Dual-Bedded Adjustable Laminate (Hardwood Laminate); inherits Ruger 10/22 Standard Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": null,
+    "frontX_in": 0.0,
+    "rearX_in": null,
+    "pillarOD_in": 0.375,
+    "threadSpec": "12-24 UNF (Single Takedown Screw)",
+    "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+  },
+  "recoilLug": {
+    "width_in": 0.92,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.35,
+    "type": "Front V-Block Barrel Clamp"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.85,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.94,
+    "magWellDepth_in": 1.48,
+    "triggerGuardLen_in": 5.65,
+    "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_1022",
+  "oemStock": {
+    "name": "Ruger Dual-Bedded Adjustable Laminate",
+    "basePreset": "adj_comb_sporter",
+    "material": "Hardwood Laminate",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.37,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger 10/22 Standard Receiver",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_1022",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "cz457_jaguar",
+  "category": "Military Bolt & Rimfire",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 457 Jaguar (28.6\" Long)",
+  "caliber": ".22 LR",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 28.6,
+  "overallLength_in": 48.1,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 0.86,
+  "midBarrelOD_in": 0.749,
+  "muzzleOD_in": 0.58,
+  "receiverWidth_in": 1.1,
+  "receiverLength_in": 6.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "bavarian_hogback",
+  "notes": "OEM CZ 457 Laser-Engraved Beechwood (European Beech); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.5,
+    "frontX_in": 0.55,
+    "rearX_in": -4.95,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5x0.8",
+    "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+    "cz455_centerToCenter_in": 6.125
+  },
+  "recoilLug": {
+    "width_in": 0.85,
+    "thickness_in": 0.2,
+    "depthBelowReceiver_in": 0.38,
+    "type": "Integral Action Tenon"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.1,
+    "magWellEndX_in": 0.15,
+    "magWellWidth_in": 0.68,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.1,
+    "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.035,
+    "beddingSkim_in": 0.025,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.26
+  },
+  "footprintId": "CZ_457",
+  "oemStock": {
+    "name": "CZ 457 Laser-Engraved Beechwood",
+    "basePreset": "bavarian_hogback",
+    "material": "European Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 13.5,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_457",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

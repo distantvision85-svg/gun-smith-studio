@@ -1,0 +1,75 @@
+{
+  "id": "hung_35m",
+  "category": "Military Bolt & Rimfire",
+  "make": "F\u00c9G Budapest (Hungary)",
+  "model": "F\u00c9G 35M Infantry Rifle",
+  "caliber": "8x56mmR Mannlicher",
+  "actionFamily": "turn_bolt",
+  "actionType": "Military Bolt & Rimfire (turn_bolt)",
+  "barrelLength_in": 23.6,
+  "overallLength_in": 43.1,
+  "bareWeight_lb": 8.9,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.926,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM Hungarian 35M Two-Piece Walnut Stock (European Walnut); inherits Hungarian 35M / 43M Two-Piece Bolt.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.35,
+    "frontX_in": 0.65,
+    "rearX_in": -5.7,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Two-Piece Receiver Socket",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.197,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.598,
+    "type": "Rear-Socket Split Military Stock"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.906,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.952,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.0,
+    "bottomMetalType": "5-Rd Protruding Box Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "HUNGARIAN_35M",
+  "oemStock": {
+    "name": "Hungarian 35M Two-Piece Walnut Stock",
+    "basePreset": "two_piece_lever",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 12.27,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Hungarian 35M / 43M Two-Piece Bolt",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:HUNGARIAN_35M",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

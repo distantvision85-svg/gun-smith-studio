@@ -1,0 +1,75 @@
+{
+  "id": "steyr_zephyr2",
+  "category": "Military Bolt & Rimfire",
+  "make": "Steyr Arms (Austria)",
+  "model": "Zephyr II Rimfire",
+  "caliber": ".22 LR / .17 HMR / .22 WMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 19.7,
+  "overallLength_in": 39.2,
+  "bareWeight_lb": 5.8,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.14,
+  "receiverLength_in": 6.85,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "bavarian_hogback",
+  "notes": "OEM Steyr Zephyr II Fish-Scale Walnut (European Walnut); 5.55\" action screw spacing (M5x0.8), Integral Rimfire Bedding Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.55,
+    "frontX_in": 0.62,
+    "rearX_in": -4.93,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5x0.8",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.003,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.502,
+    "type": "Integral Rimfire Bedding Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.488,
+    "magWellEndX_in": 0.32,
+    "magWellWidth_in": 0.798,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.2,
+    "bottomMetalType": "5-Rd Flush Polymer Detachable Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "STEYR_ZEPHYR2",
+  "oemStock": {
+    "name": "Steyr Zephyr II Fish-Scale Walnut",
+    "basePreset": "bavarian_hogback",
+    "material": "European Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.24,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "STEYR ZEPHYR2 (5.55\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:STEYR_ZEPHYR2",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

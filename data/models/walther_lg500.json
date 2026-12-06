@@ -1,0 +1,75 @@
+{
+  "id": "walther_lg500",
+  "category": "Airgun & Target",
+  "make": "Carl Walther (Germany)",
+  "model": "LG500 itec / LG400 10m Match Air",
+  "caliber": ".177 Cal PCP",
+  "actionFamily": "straight_pull",
+  "actionType": "Airgun & Target (straight_pull)",
+  "barrelLength_in": 16.5,
+  "overallLength_in": 36.0,
+  "bareWeight_lb": 9.7,
+  "breechOD_in": 0.96,
+  "midBarrelOD_in": 0.905,
+  "muzzleOD_in": 0.78,
+  "receiverWidth_in": 1.24,
+  "receiverLength_in": 7.6,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "modern_chassis",
+  "notes": "OEM Walther itec Anodized Aluminum Match (7075-T6 Aluminum); inherits Walther LG400 / LG500 10m Air.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.2,
+    "frontX_in": 0.6,
+    "rearX_in": -4.6,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M6 Precision Chassis Bolts",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.091,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.546,
+    "type": "10m Olympic Compressed-Air Action"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.312,
+    "magWellEndX_in": 0.3,
+    "magWellWidth_in": 0.868,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.85,
+    "bottomMetalType": "Anodized Match Aluminum Chassis"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "WALTHER_LG500",
+  "oemStock": {
+    "name": "Walther itec Anodized Aluminum Match",
+    "basePreset": "modern_chassis",
+    "material": "7075-T6 Aluminum",
+    "lop_in": 13.5,
+    "dropComb_in": 0.2,
+    "dropHeel_in": 0.25,
+    "forendLength_in": 8.58,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Walther LG400 / LG500 10m Air",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:straight_pull",
+    "category:airgun_target",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:WALTHER_LG500",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "xbolt_stalker",
+  "category": "Modern Centerfire Bolt",
+  "make": "Browning / Miroku (Japan)",
+  "model": "X-Bolt Composite Stalker",
+  "caliber": ".308 Win / .30-06 / .243",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 41.5,
+  "bareWeight_lb": 6.5,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.926,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 8.1,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Browning Dura-Touch Matte Composite (Composite Polymer); inherits Browning X-Bolt (6.650\" C2C).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.25,
+    "frontX_in": 0.8,
+    "rearX_in": -3.45,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (SA 4 1/4\", LA 5\")",
+    "centerToCenter_LA_in": 5.0
+  },
+  "recoilLug": {
+    "width_in": 1.14,
+    "thickness_in": 0.28,
+    "depthBelowReceiver_in": 0.54,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.8,
+    "magWellEndX_in": 0.4,
+    "magWellWidth_in": 1.05,
+    "magWellDepth_in": 1.75,
+    "triggerGuardLen_in": 7.25,
+    "bottomMetalType": "Flush Detachable Rotary Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.025,
+    "sidewallMin_in": 0.27
+  },
+  "footprintId": "BROWNING_XBOLT",
+  "oemStock": {
+    "name": "Browning Dura-Touch Matte Composite",
+    "basePreset": "classic_sporter",
+    "material": "Composite Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Browning X-Bolt (6.650\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:BROWNING_XBOLT",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

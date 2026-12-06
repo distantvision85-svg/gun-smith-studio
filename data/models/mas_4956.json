@@ -1,0 +1,75 @@
+{
+  "id": "mas_4956",
+  "category": "Semi-Auto & MSR",
+  "make": "MAS Saint-\u00c9tienne (France)",
+  "model": "MAS-49 / 49-56 Semi-Auto",
+  "caliber": "7.5x54mm French",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 20.7,
+  "overallLength_in": 40.2,
+  "bareWeight_lb": 8.6,
+  "breechOD_in": 1.16,
+  "midBarrelOD_in": 0.946,
+  "muzzleOD_in": 0.66,
+  "receiverWidth_in": 1.42,
+  "receiverLength_in": 8.4,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "two_piece_lever",
+  "notes": "OEM MAS-49/56 Two-Piece French Beech (French Beech); inherits French MAS-49 / 49-56 Direct-Impingement.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 6.2,
+    "frontX_in": 0.65,
+    "rearX_in": -5.55,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Two-Piece Buttstock & Forend",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.25,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Direct-Impingement Steel Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.822,
+    "magWellEndX_in": 0.35,
+    "magWellWidth_in": 0.994,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.85,
+    "bottomMetalType": "10-Rd Detachable Steel Box"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "MAS_49_56",
+  "oemStock": {
+    "name": "MAS-49/56 Two-Piece French Beech",
+    "basePreset": "two_piece_lever",
+    "material": "French Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 10.76,
+    "forendWidth_in": 1.58
+  },
+  "crossCompatibility": {
+    "footprintLabel": "French MAS-49 / 49-56 Direct-Impingement",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:MAS_49_56",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

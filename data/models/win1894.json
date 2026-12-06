@@ -1,0 +1,75 @@
+{
+  "id": "win1894",
+  "category": "Lever-Action",
+  "make": "Winchester (USA)",
+  "model": "Model 1894",
+  "caliber": ".30-30 Winchester",
+  "actionFamily": "lever",
+  "actionType": "Falling-Block Locking-Bolt Lever",
+  "barrelLength_in": 20.0,
+  "overallLength_in": 38.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "John Browning's iconic deer rifle; top-ejecting two-piece stock with drop-floor lever linkage.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_1894",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 6.8,
+  "breechOD_in": 1.06,
+  "midBarrelOD_in": 0.74,
+  "muzzleOD_in": 0.62,
+  "receiverWidth_in": 1.14,
+  "receiverLength_in": 6.0,
+  "actionScrews": {
+    "centerToCenter_in": 4.92,
+    "frontX_in": 0.66,
+    "rearX_in": -4.26,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Upper/Lower Tang Screw",
+    "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+  },
+  "recoilLug": {
+    "width_in": 0.98,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.502,
+    "type": "Flat Rear Lever Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.12,
+    "magWellEndX_in": 0.338,
+    "magWellWidth_in": 0.843,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.406,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Winchester Model 1894 OEM Factory Stock",
+    "basePreset": "english_straight",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 10.4,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Winchester Model 94 Two-Piece",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "WIN_94",
+  "tags": [
+    "action:lever",
+    "category:lever_action",
+    "class:non_restricted",
+    "fidelity:needs_trace",
+    "footprint:WIN_94",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

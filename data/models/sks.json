@@ -1,0 +1,101 @@
+{
+  "id": "sks",
+  "category": "Semi-Auto & MSR",
+  "make": "Tula / Norinco (USSR/China)",
+  "model": "SKS-45 Carbine",
+  "caliber": "7.62x39mm",
+  "actionFamily": "ag42b",
+  "actionType": "Short-Stroke Gas Piston Tilting Bolt",
+  "barrelLength_in": 20.5,
+  "overallLength_in": 40.2,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "military_m95",
+  "notes": "Ubiquitous surplus carbine (pinned 5-rd fixed box mag in Canada; check current FRT variants).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/SKS",
+  "fidelity_status": "verified_bom_and_specs",
+  "bareWeight_lb": 8.5,
+  "breechOD_in": 1.1,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 8.2,
+  "actionScrews": {
+    "centerToCenter_in": 6.724,
+    "frontX_in": 0.902,
+    "rearX_in": -5.822,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Crossbolt + Trigger Latch",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.187,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Integral Recoil Lug + Crossbolt"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.998,
+    "magWellEndX_in": 0.602,
+    "magWellWidth_in": 0.938,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 7.374,
+    "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Tula / Norinco SKS-45 Carbine OEM Factory Stock",
+    "basePreset": "military_m95",
+    "material": "American Black Walnut",
+    "lop_in": 13.2,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 15.58,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "SKS-45 Carbine Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "SKS",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "Milled SKS Receiver & Crossbolt Lug",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "20.5\" 7.62x39 Barrel & Gas Tube",
+      "material": "blued_steel",
+      "qty": 2
+    },
+    {
+      "key": "#3",
+      "name": "Tilting Bolt & Carrier Assembly",
+      "material": "in_the_white",
+      "qty": 2
+    },
+    {
+      "key": "#4",
+      "name": "10-Rd Hinged Fixed Magazine & Trigger Group",
+      "material": "blued_steel",
+      "qty": 2
+    }
+  ],
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:SKS",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

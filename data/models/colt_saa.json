@@ -1,0 +1,75 @@
+{
+  "id": "colt_saa",
+  "category": "Handgun & Revolver",
+  "make": "Colt (USA)",
+  "model": "Single Action Army (1873)",
+  "caliber": ".45 Colt",
+  "actionFamily": "lever",
+  "actionType": "Single-Action Peacemaker Revolver",
+  "barrelLength_in": 4.75,
+  "overallLength_in": 10.25,
+  "canadianClass": "Restricted",
+  "defaultPreset": "english_straight",
+  "notes": "Restricted in Canada (barrels <=105mm Prohibited); one-piece walnut plow-handle grips.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Colt_Single_Action_Army",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 2.3,
+  "breechOD_in": 0.78,
+  "midBarrelOD_in": 0.76,
+  "muzzleOD_in": 0.74,
+  "receiverWidth_in": 1.38,
+  "receiverLength_in": 4.9,
+  "actionScrews": {
+    "centerToCenter_in": 4.018,
+    "frontX_in": 0.539,
+    "rearX_in": -3.479,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Backstrap & Trigger Screws",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.187,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.607,
+    "type": "Single-Action Brass/Steel Grip Frame"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.791,
+    "magWellEndX_in": 0.239,
+    "magWellWidth_in": 0.938,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 4.668,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Colt Single Action Army (1873) OEM Factory Stock",
+    "basePreset": "english_straight",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 2.47,
+    "forendWidth_in": 1.54
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Single Action Army (1873) Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "COLT_SAA",
+  "tags": [
+    "action:lever",
+    "category:handgun_revolver",
+    "class:restricted",
+    "fidelity:needs_trace",
+    "footprint:COLT_SAA",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

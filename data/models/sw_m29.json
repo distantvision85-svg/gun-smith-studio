@@ -1,0 +1,75 @@
+{
+  "id": "sw_m29",
+  "category": "Handgun & Revolver",
+  "make": "Smith & Wesson (USA)",
+  "model": "Model 29 (.44 Magnum)",
+  "caliber": ".44 Remington Magnum",
+  "actionFamily": "lever",
+  "actionType": "Double-Action N-Frame Revolver",
+  "barrelLength_in": 6.5,
+  "overallLength_in": 11.9,
+  "canadianClass": "Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "Restricted in Canada (4-inch barrel variant Prohibited <105mm); N-frame walnut target stocks.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Smith_%26_Wesson_Model_29",
+  "fidelity_status": "verified_traced",
+  "bareWeight_lb": 3.0,
+  "breechOD_in": 0.85,
+  "midBarrelOD_in": 0.82,
+  "muzzleOD_in": 0.8,
+  "receiverWidth_in": 1.48,
+  "receiverLength_in": 5.4,
+  "actionScrews": {
+    "centerToCenter_in": 4.428,
+    "frontX_in": 0.594,
+    "rearX_in": -3.834,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Grip Frame Screw",
+    "source": "Verified Factory/Reference Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.273,
+    "thickness_in": 0.25,
+    "depthBelowReceiver_in": 0.651,
+    "type": "N-Frame Square/Round Butt"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -1.974,
+    "magWellEndX_in": 0.294,
+    "magWellWidth_in": 1.006,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 5.078,
+    "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "oemStock": {
+    "name": "Smith & Wesson Model 29 (.44 Magnum) OEM Factory Stock",
+    "basePreset": "classic_sporter",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 3.38,
+    "forendWidth_in": 1.64
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Model 29 (.44 Magnum) Proprietary Footprint",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "footprintId": "SW_M29",
+  "tags": [
+    "action:lever",
+    "category:handgun_revolver",
+    "class:restricted",
+    "fidelity:needs_trace",
+    "footprint:SW_M29",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "browning_xbolt",
+  "category": "Modern Centerfire Bolt",
+  "make": "Browning / Miroku (Japan)",
+  "model": "X-Bolt Hunter / Speed",
+  "caliber": ".308 Win / 6.5 PRC / .30-06",
+  "actionFamily": "turn_bolt",
+  "actionType": "60-Degree 3-Lug Turn-Bolt",
+  "barrelLength_in": 22.0,
+  "overallLength_in": 42.0,
+  "bareWeight_lb": 6.5,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "carbon_mountain",
+  "notes": "60-degree 3-lug action with tang safety, detachable rotary magazine, and factory front/rear glass bedding points.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Browning_X-Bolt",
+  "fidelity_status": "verified_bom_and_specs",
+  "actionScrews": {
+    "centerToCenter_in": 4.25,
+    "frontX_in": 0.8,
+    "rearX_in": -3.45,
+    "pillarOD_in": 0.438,
+    "threadSpec": "M6x1.0",
+    "source": "Boyds CNC Inlet Spec (SA 4 1/4\", LA 5\")",
+    "centerToCenter_LA_in": 5.0
+  },
+  "recoilLug": {
+    "width_in": 1.14,
+    "thickness_in": 0.28,
+    "depthBelowReceiver_in": 0.54,
+    "type": "Integral Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.8,
+    "magWellEndX_in": 0.4,
+    "magWellWidth_in": 1.05,
+    "magWellDepth_in": 1.75,
+    "triggerGuardLen_in": 7.25,
+    "bottomMetalType": "Flush Detachable Rotary Magazine"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.025,
+    "sidewallMin_in": 0.27
+  },
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.59,
+  "receiverWidth_in": 1.32,
+  "receiverLength_in": 8.1,
+  "oemStock": {
+    "name": "Browning / Miroku X-Bolt Hunter / Speed OEM Factory Stock",
+    "basePreset": "carbon_mountain",
+    "material": "American Black Walnut",
+    "lop_in": 13.5,
+    "dropComb_in": 0.45,
+    "dropHeel_in": 1.05,
+    "forendLength_in": 11.44,
+    "forendWidth_in": 1.48
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Browning X-Bolt (6.650\" C2C)",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "footprintId": "BROWNING_XBOLT",
+  "verified_parts": [
+    {
+      "key": "#1",
+      "name": "X-Bolt Receiver w/ Tang Safety",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#2",
+      "name": "Free-Floated Barrel & Integral Lug",
+      "material": "blued_steel",
+      "qty": 1
+    },
+    {
+      "key": "#3",
+      "name": "60-Degree 3-Lug Bolt & Unlock Button",
+      "material": "in_the_white",
+      "qty": 1
+    },
+    {
+      "key": "#4",
+      "name": "Feather Trigger Housing",
+      "material": "anodized_6061",
+      "qty": 1
+    },
+    {
+      "key": "#5",
+      "name": "Flush Detachable Rotary Magazine",
+      "material": "anodized_6061",
+      "qty": 1
+    }
+  ],
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_bom_and_specs",
+    "footprint:BROWNING_XBOLT",
+    "oem_stock:present",
+    "parts:verified"
+  ]
+}

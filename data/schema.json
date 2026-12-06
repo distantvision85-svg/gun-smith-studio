@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gunsmithstudio.local/schemas/gun_gunstock_database.v3.1.schema.json",
+  "title": "Gun-Smith Studio Firearm & Stock CAD Database v3.1 (Normalized)",
+  "type": "object",
+  "required": [
+    "version",
+    "total_encyclopedia_entries",
+    "encyclopedia_entries"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "total_encyclopedia_entries": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "encyclopedia_entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "make",
+          "model",
+          "caliber",
+          "actionFamily",
+          "barrelLength_in",
+          "overallLength_in",
+          "bareWeight_lb",
+          "breechOD_in",
+          "midBarrelOD_in",
+          "muzzleOD_in",
+          "receiverWidth_in",
+          "receiverLength_in",
+          "canadianClass",
+          "fidelity_status",
+          "footprintId",
+          "actionScrews",
+          "recoilLug",
+          "lowerInlet",
+          "tolerances",
+          "tags"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "barrelLength_in": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "overallLength_in": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "bareWeight_lb": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "breechOD_in": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "midBarrelOD_in": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "muzzleOD_in": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "receiverWidth_in": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "receiverLength_in": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "canadianClass": {
+            "type": "string",
+            "enum": [
+              "Non-Restricted",
+              "Restricted",
+              "Prohibited"
+            ]
+          },
+          "fidelity_status": {
+            "type": "string",
+            "enum": [
+              "needs_trace",
+              "parametric_baseline",
+              "verified_bom_and_specs",
+              "verified_specs",
+              "verified_traced"
+            ]
+          },
+          "footprintId": {
+            "type": "string",
+            "pattern": "^[A-Z0-9_]+$"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 4
+          },
+          "contoursRef": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

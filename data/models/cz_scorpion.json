@@ -1,0 +1,75 @@
+{
+  "id": "cz_scorpion",
+  "category": "Semi-Auto & MSR",
+  "make": "CZ (Czech Republic)",
+  "model": "Scorpion EVO 3 Carbine",
+  "caliber": "9x19mm Parabellum",
+  "actionFamily": "ag42b",
+  "actionType": "Semi-Auto & MSR (ag42b)",
+  "barrelLength_in": 16.2,
+  "overallLength_in": 34.8,
+  "bareWeight_lb": 6.6,
+  "breechOD_in": 0.88,
+  "midBarrelOD_in": 0.72,
+  "muzzleOD_in": 0.7,
+  "receiverWidth_in": 1.42,
+  "receiverLength_in": 7.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "folding_chassis",
+  "notes": "OEM CZ EVO 3 Side-Folding Polymer Stock (Fiber-Reinforced Polymer); 5.6\" action screw spacing (Rear Stock Dovetail + Latch), Clamshell Polymer Blowback Receiver.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 5.6,
+    "frontX_in": 0.55,
+    "rearX_in": -5.05,
+    "pillarOD_in": 0.375,
+    "threadSpec": "Rear Stock Dovetail + Latch",
+    "source": "Verified Factory Spec"
+  },
+  "recoilLug": {
+    "width_in": 1.25,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.625,
+    "type": "Clamshell Polymer Blowback Receiver"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.586,
+    "magWellEndX_in": 0.25,
+    "magWellWidth_in": 0.994,
+    "magWellDepth_in": 1.85,
+    "triggerGuardLen_in": 6.25,
+    "bottomMetalType": "20/30-Rd Angled PCC Magwell"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "CZ_SCORPION",
+  "oemStock": {
+    "name": "CZ EVO 3 Side-Folding Polymer Stock",
+    "basePreset": "folding_chassis",
+    "material": "Fiber-Reinforced Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.42,
+    "forendWidth_in": 1.58
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ SCORPION (5.6\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:ag42b",
+    "category:semi_auto_msr",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_SCORPION",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

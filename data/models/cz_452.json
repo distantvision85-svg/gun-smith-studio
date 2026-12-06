@@ -1,0 +1,75 @@
+{
+  "id": "cz_452",
+  "category": "Military Bolt & Rimfire",
+  "make": "CZ (Czech Republic)",
+  "model": "CZ 452 American / Lux",
+  "caliber": ".22 LR / .17 HMR",
+  "actionFamily": "rimfire",
+  "actionType": "Military Bolt & Rimfire (rimfire)",
+  "barrelLength_in": 22.5,
+  "overallLength_in": 40.2,
+  "bareWeight_lb": 6.1,
+  "breechOD_in": 0.86,
+  "midBarrelOD_in": 0.68,
+  "muzzleOD_in": 0.6,
+  "receiverWidth_in": 1.08,
+  "receiverLength_in": 6.9,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM CZ 452 Classic Walnut / Hogback Beech (Turkish Walnut / Beech); 5.95\" action screw spacing (M5x0.8 (Barrel Lug + Rear)), Barrel-Mounted Front Lug.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 3.235,
+    "frontX_in": 0.85,
+    "rearX_in": -2.385,
+    "pillarOD_in": 0.375,
+    "threadSpec": "M5x0.8 (Barrel Lug + Rear)",
+    "source": "Boyds CNC Inlet Spec (3.235\" C2C, Pt A 0.990\", Pt B 0.712\")"
+  },
+  "recoilLug": {
+    "width_in": 0.95,
+    "thickness_in": 0.275,
+    "depthBelowReceiver_in": 0.475,
+    "type": "Barrel-Mounted Front Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -2.482,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.756,
+    "magWellDepth_in": 1.45,
+    "triggerGuardLen_in": 6.6,
+    "bottomMetalType": "5/10-Rd Rimfire Detachable Mag"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "CZ_452",
+  "oemStock": {
+    "name": "CZ 452 Classic Walnut / Hogback Beech",
+    "basePreset": "classic_sporter",
+    "material": "Turkish Walnut / Beech",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 11.7,
+    "forendWidth_in": 1.42
+  },
+  "crossCompatibility": {
+    "footprintLabel": "CZ 452 (5.95\" C2C)",
+    "minorModNotes": [],
+    "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+  },
+  "tags": [
+    "action:rimfire",
+    "category:military_bolt_rimfire",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:CZ_452",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}

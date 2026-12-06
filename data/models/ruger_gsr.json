@@ -1,0 +1,75 @@
+{
+  "id": "ruger_gsr",
+  "category": "Modern Centerfire Bolt",
+  "make": "Sturm, Ruger (USA)",
+  "model": "Gunsite Scout Rifle",
+  "caliber": ".308 Win / 5.56 / .450 BM",
+  "actionFamily": "turn_bolt",
+  "actionType": "Modern Centerfire Bolt (turn_bolt)",
+  "barrelLength_in": 16.5,
+  "overallLength_in": 36.0,
+  "bareWeight_lb": 7.0,
+  "breechOD_in": 1.18,
+  "midBarrelOD_in": 0.978,
+  "muzzleOD_in": 0.7,
+  "receiverWidth_in": 1.36,
+  "receiverLength_in": 8.05,
+  "canadianClass": "Non-Restricted",
+  "defaultPreset": "classic_sporter",
+  "notes": "OEM Ruger Black Laminate / Composite (Laminate / Polymer); inherits Ruger M77 Hawkeye Angled-Screw.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+  "fidelity_status": "verified_specs",
+  "actionScrews": {
+    "centerToCenter_in": 7.063,
+    "frontX_in": 0.95,
+    "rearX_in": -6.113,
+    "pillarOD_in": 0.438,
+    "threadSpec": "1/4-28 UNF (Angled Front)",
+    "source": "Boyds CNC Inlet Spec (SA 7 1/16\", LA 7 11/16\")"
+  },
+  "recoilLug": {
+    "width_in": 1.18,
+    "thickness_in": 0.34,
+    "depthBelowReceiver_in": 0.66,
+    "type": "Integral Angled Receiver Lug"
+  },
+  "lowerInlet": {
+    "magWellStartX_in": -3.2,
+    "magWellEndX_in": 0.55,
+    "magWellWidth_in": 0.96,
+    "magWellDepth_in": 1.98,
+    "triggerGuardLen_in": 7.75,
+    "bottomMetalType": "Ruger Hinged Floorplate"
+  },
+  "tolerances": {
+    "freeFloatGap_in": 0.04,
+    "beddingSkim_in": 0.03,
+    "tangRelief_in": 0.02,
+    "sidewallMin_in": 0.275
+  },
+  "footprintId": "RUGER_M77",
+  "oemStock": {
+    "name": "Ruger Black Laminate / Composite",
+    "basePreset": "classic_sporter",
+    "material": "Laminate / Polymer",
+    "lop_in": 13.5,
+    "dropComb_in": 0.42,
+    "dropHeel_in": 0.92,
+    "forendLength_in": 8.58,
+    "forendWidth_in": 1.52
+  },
+  "crossCompatibility": {
+    "footprintLabel": "Ruger M77 Hawkeye Angled-Screw",
+    "minorModNotes": [],
+    "summary": "Drop-in stock footprint shared with 10 catalog model(s); verify barrel contour & bottom-metal cut."
+  },
+  "tags": [
+    "action:turn_bolt",
+    "category:modern_centerfire_bolt",
+    "class:non_restricted",
+    "fidelity:verified_specs",
+    "footprint:RUGER_M77",
+    "oem_stock:present",
+    "parts:none"
+  ]
+}
