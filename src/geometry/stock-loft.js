@@ -1,4 +1,4 @@
-import { buildStockProfileCurves } from './stock-profiles.js?v=121';
+import { buildStockProfileCurves } from './stock-profiles.js?v=122';
 // Gun-Smith Studio v88 — Unified Curved-Rib Gunstock Lofting, Spline Curves & Dual-Inlet Geometry
 export function createStockLoftEngine({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, V3_MACHINING_SPECS,
@@ -419,10 +419,11 @@ function catmullRom2D(pts, u) {
             if (y > grooveY) y = grooveY;
           }
 
-          // Right-side (+Z) straight-pull bolt handle relief notch on Steyr M95M
-          if (state.rifleId === 'm95m' && x < -4.95 && x > -6.15 && sinT > 0.55 && cosT > 0.20) {
+          // Smooth feathered sporter bolt-handle scallop on Steyr M95M (+Z side)
+          if (state.rifleId === 'm95m' && x < -4.95 && x > -6.15 && sinT > 0.35 && cosT > 0.12) {
             const nU = Math.sin(((x - -6.15) / 1.20) * Math.PI);
-            y -= 0.34 * nU * Math.max(0, cosT);
+            const sMask = smoothstep(0.35, 0.88, sinT) * smoothstep(0.12, 0.68, cosT);
+            y -= 0.24 * nU * nU * sMask;
           }
 
           // Smooth rounded forend nose taper at very tip (u > 0.97)

@@ -116,7 +116,8 @@ export function buildM95MAssembly(ctx) {
             });
             // Flush slotted rear tang screw seated inside rounded tang tail
             const tangScrew = new THREE.Mesh(new THREE.CylinderGeometry(0.10, 0.10, 0.06, 16), boltSteelMat);
-            tangScrew.position.set(rearScrewX, -0.24, 0);
+            const tangPinX = -7.22;
+            tangScrew.position.set(tangPinX, -0.24, 0);
             upperGrp.add(tangScrew);
             const tangScrewSlot = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.025, 0.03), recessSlotMat);
             tangScrewSlot.position.set(rearScrewX, -0.205, 0);
@@ -562,9 +563,9 @@ export function buildM95MAssembly(ctx) {
             lowerGrp.add(tgBow);
 
             // 5g. Flush Wrist-Conforming Rounded-Tip Rear Mounting Tang + Slotted Rear Action Screw
-            const rTailX = Math.min(-7.15, rearScrewX);
+            const rTailX = -7.22;
             const rtDx = rTailX - (-6.30);
-            const rtDy = lowerTangY2 - tgTopY;
+            const rtDy = (lowerTangY2 + 0.14) - tgTopY;
             const rtLen = Math.hypot(rtDx, rtDy);
             const rtAngle = Math.atan2(rtDy, rtDx) + Math.PI;
             const rTangGrp = new THREE.Group();
@@ -747,9 +748,9 @@ export function buildM95MAssembly(ctx) {
             const rBotY = lowerTangY2 + 0.02;
             const rLen = Math.max(0.72, rTopY - rBotY);
             const rPillar = new THREE.Mesh(new THREE.CylinderGeometry(0.1875, 0.1875, rLen, 18), brassPillarMat);
-            rPillar.position.set(rearScrewX, (rTopY + rBotY) * 0.5, 0);
+            rPillar.position.set(-7.22, (rTopY + rBotY) * 0.5, 0);
             hwGrp.add(rPillar);
-            addSlottedScrew(hwGrp, rearScrewX, rTopY + 0.12, rBotY - 0.04, 0.105, 0.21, true);
+            addSlottedScrew(hwGrp, -7.22, rTopY + 0.12, rBotY + 0.06, 0.105, 0.21, true);
 
             // Transverse Recoil Crossbolt bearing behind recoil lug spur (X = -1.36", Y = -1.04", clear of front pillar)
             const crossShaft = new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.135, 1.76, 16), boltSteelMat);

@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — Modular ES Orchestrator
-// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js, vl63-assembly.js,
+// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=122, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
 import { createStudioStore } from './state/store.js';
 import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js';
@@ -19,11 +19,11 @@ import {
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js';
 import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=115';
 import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=113';
-import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=102';
+import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=122';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=113';
 import { createPBRMaterialBank } from './scene/pbr-materials.js';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=110';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=121';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=122';
 import { createBlueprints2D } from './views/blueprints-2d.js';
 import { createCadExporters } from './cad/cad-exports.js';
 import { bindStudioUI } from './ui/ui-bindings.js?v=111';
