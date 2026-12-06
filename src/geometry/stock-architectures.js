@@ -28,7 +28,7 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
   const recLen = rifle.receiverLength || 6.50;
   const recZoneEnd = Math.min(-5.2, -(recLen - 0.35));
   const targetWall = Number.isFinite(params.sidewallTarget) ? params.sidewallTarget : (preset.sidewallTarget || 0.24);
-  const userBoxiness = Number.isFinite(params.cheekBoxiness) ? params.cheekBoxiness : (userBoxiness);
+  const userBoxiness = Number.isFinite(params.cheekBoxiness) ? Math.min(2.5, params.cheekBoxiness) : (preset.boxiness || 2.1);
   const userWristPinch = Number.isFinite(params.wristPinch) ? params.wristPinch : 0.10;
 
   const userRecHalfW = Number.isFinite(params.receiverStockWidth) ? (params.receiverStockWidth * 0.5) : null;

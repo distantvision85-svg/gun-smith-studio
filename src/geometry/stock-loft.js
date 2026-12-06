@@ -67,13 +67,13 @@ function catmullRom2D(pts, u) {
       const toeX = xButt + buttH * Math.tan(pitchRad);
 
       // Standardized smooth wrist saddle & comb nose (eliminates V-notch canyon behind tang)
-      const tangY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.22 : -0.26;
-      const bridgeY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.10 : -0.18;
+      const tangY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.46 : -0.42;
+      const bridgeY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.20 : -0.24;
       const wristRiseX = tangTailX - 1.25;
       const combNoseX = tangTailX - 2.45;
       const combNoseY = -p.dropComb;
       const saddleDip = lerp(0.14, 0.28, gripOn);
-      const saddleY = Math.max(combNoseY - 0.34, Math.min(tangY - 0.18, combNoseY - saddleDip));
+      const saddleY = Math.max(combNoseY - 0.28, Math.min(tangY - 0.14, combNoseY - saddleDip));
 
       let combRearX = Math.min(combNoseX - 2.20, xButt + 2.35);
       let combRearY = lerp(combNoseY, heelY, 0.72);
