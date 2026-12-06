@@ -42,74 +42,62 @@ function catmullRom2D(pts, u) {
       }
     }
 
-    // Build paired (Top, Bottom) modern sporter control polylines for seamless 1-piece carved stock geometry
+    // Build paired (Top, Bottom) standardized ergonomic stock control polylines anchored to active receiver tang
     function getUnifiedStockControlCurves() {
       const p = state.params;
       const rifle = RIFLE_PROFILES[state.rifleId];
       const preset = STOCK_PRESETS[state.presetId];
       const { xButt, xForend } = getStockBounds();
       const pitchRad = (p.pitch * Math.PI) / 180;
-      const gripOn = Math.min(1, p.gripDepth / 1.15);
+      const gripOn = Math.min(1, Math.max(0, (p.gripDepth || 0) / 1.25));
       const angleRad = ((p.gripAngle || 52) * Math.PI) / 180;
+
+      // Receiver & tang datums (all rear stations anchor relative to tangTailX so long receivers never pinch)
+      const recLen = rifle.receiverLength || 6.50;
+      const rearScrewX = rifle.rearScrewX !== undefined ? rifle.rearScrewX : -(recLen + 0.50);
+      const tangTailX = Math.min(-6.10, Math.min(-(recLen - 0.15), rearScrewX - 0.20));
+      const bridgeX = Math.min(-4.40, -(recLen * 0.72));
+      const magRearBellyX = Math.min(-4.10, -(recLen * 0.56));
+      const trigArchX = tangTailX + 0.55;
 
       // Buttplate heel & pitched toe
       const heelY = -p.dropHeel;
-      const buttH = 4.55; // Modern sporter buttplate height (~4.55")
+      const buttH = 4.55;
       const toeY = heelY - buttH;
       const toeX = xButt + buttH * Math.tan(pitchRad);
 
-      // Comb architecture (Classic Straight, Monte Carlo Step, Bavarian Hogback, Benchrest)
-      const combNoseX = -9.85;
+      // Standardized smooth wrist saddle & comb nose (eliminates V-notch canyon behind tang)
+      const tangY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.22 : -0.26;
+      const bridgeY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.10 : -0.18;
+      const wristRiseX = tangTailX - 1.25;
+      const combNoseX = tangTailX - 2.45;
       const combNoseY = -p.dropComb;
-      let combRearX = xButt + 2.35;
+      const saddleDip = lerp(0.14, 0.28, gripOn);
+      const saddleY = Math.max(combNoseY - 0.34, Math.min(tangY - 0.18, combNoseY - saddleDip));
+
+      let combRearX = Math.min(combNoseX - 2.20, xButt + 2.35);
       let combRearY = lerp(combNoseY, heelY, 0.72);
       let combMidY = lerp(combNoseY, heelY, 0.36);
-
       if (preset.combType === 'monte_carlo') {
-        combRearX = xButt + 2.75;
+        combRearX = Math.min(combNoseX - 2.20, xButt + 2.75);
         combMidY = combNoseY + 0.02;
-        combRearY = combNoseY - 0.04; // Distinct raised parallel Monte Carlo shelf before crisp step-down to heel
+        combRearY = combNoseY - 0.04;
       } else if (preset.combType === 'hogback') {
-        combMidY = combNoseY + 0.40; // Pronounced arched Bavarian swine-back
-        combRearY = lerp(combNoseY, heelY, 0.42) + 0.22;
+        combMidY = combNoseY + 0.32;
+        combRearY = lerp(combNoseY, heelY, 0.45) + 0.16;
       } else if (preset.combType === 'benchrest') {
         combMidY = combNoseY - 0.01;
         combRearY = heelY + 0.04;
       }
 
-      // Wrist thumb saddle (crisp concave dip behind upper tang)
-      const saddleX = -7.85;
-      const saddleY = lerp(-0.68, -1.52, gripOn) - p.dropComb * 0.20;
-
-      // Pistol grip cap position driven cleanly by Grip Depth + Grip Rake Angle (collapses for English Straight Grip)
-      const gripDrop = p.gripDepth < 0.25 ? p.gripDepth * 1.1 : (1.55 + p.gripDepth * 1.48);
-      const gripCapFrontX = -6.75 - Math.cos(angleRad) * gripDrop;
-      const gripCapFrontY = -1.95 - Math.sin(angleRad) * gripDrop;
-      const capSpan = 0.85 * Math.max(0.25, gripOn);
-      const gripCapRearX = gripCapFrontX - capSpan * 0.90;
-      const gripCapRearY = gripCapFrontY + capSpan * 0.42;
-
-      // Clean cove behind grip cap transitioning into straight diagonal toe line (or raised thumbhole bridge)
-      const coveX = Math.min(-9.85, gripCapRearX - 0.95);
-      const coveY = preset.thumbhole
-        ? (saddleY - 0.72)
-        : (p.gripDepth < 0.25 ? lerp(-1.95, -2.25, 0.5) : lerp(-2.72, -3.12, gripOn));
-
-      // Forend schnabel dip
-      const schnabelDip = p.forendTip === 'schnabel' ? -0.34 : 0;
-      const benchForend = preset.combType === 'benchrest' ? -0.38 : 0;
-
-      const recLen = rifle.receiverLength || 6.50;
-      const rearScrewX = rifle.rearScrewX !== undefined ? rifle.rearScrewX : -(recLen + 0.50);
-      const tangTailX = Math.min(-6.40, Math.min(-(recLen - 0.15), rearScrewX - 0.35));
-      const wristRiseX = Math.min(saddleX - 0.55, tangTailX - 1.05);
-      const bridgeX = Math.min(-4.60, -(recLen * 0.74));
-      // v114: Authentic sporter wood-line height along receiver equator (exposes upper receiver, port & bolt handle)
+      // Action equator & forend top line
       const isM95R = rifle.id === 'm95m';
       const breechTopY = isM95R ? 0.24 : Math.max(0.22, Math.min(0.36, (rifle.breechOD || 1.15) * 0.24));
       const recCrestY = isM95R ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
       const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
       const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
+
+      // Lower belly & standardized anatomical pistol grip / straight grip / thumbhole
       const isM95ExposedMag = (rifle.id === 'm95m');
       const magDepthNeeded = rifle.id === 'vl63' ? 2.16 : ((rifle.magBoxDepth || 1.90) + 0.14);
       const magBellyY = isM95ExposedMag ? -1.56 : Math.min(-1.86, -magDepthNeeded);
@@ -118,38 +106,60 @@ function catmullRom2D(pts, u) {
         : (rifle.id === 'vl63'
             ? -2.06
             : Math.min(-1.66, -Math.max(rifle.recoilLugDepth || 0.96, magDepthNeeded * 0.86) - 0.34));
-      const trigArchX = Math.min(-6.15, tangTailX + 0.95);
-      const magRearBellyX = Math.min(-4.35, -(recLen * 0.58));
+      const trigArchY = Math.min(-1.82, magBellyY - 0.10);
 
-      // 12 Paired Top & Bottom Control Stations dynamically fitted to receiver, tang, barrel & magazine
+      let gripCapFrontX, gripCapFrontY, gripCapRearX, gripCapRearY, coveX, coveY;
+      if (p.gripDepth < 0.25) {
+        gripCapFrontX = tangTailX - 0.75;
+        gripCapFrontY = trigArchY - 0.12;
+        gripCapRearX = tangTailX - 1.95;
+        gripCapRearY = lerp(trigArchY, toeY, 0.22);
+        coveX = tangTailX - 3.15;
+        coveY = lerp(trigArchY, toeY, 0.34);
+      } else {
+        const gripDrop = 0.95 + Math.min(1.85, p.gripDepth) * 0.72;
+        gripCapFrontX = trigArchX - 0.85 - Math.cos(angleRad) * gripDrop * 0.92;
+        gripCapFrontY = trigArchY - Math.sin(angleRad) * gripDrop;
+        const capLen = 1.05 * Math.max(0.55, gripOn);
+        gripCapRearX = gripCapFrontX - capLen * 0.92;
+        gripCapRearY = gripCapFrontY + capLen * 0.28;
+        coveX = gripCapRearX - 1.25;
+        coveY = preset.thumbhole
+          ? (saddleY - 0.85)
+          : Math.max(toeY + 1.15, Math.min(trigArchY - 0.55, gripCapRearY + 0.58));
+      }
+
+      const schnabelDip = p.forendTip === 'schnabel' ? -0.34 : 0;
+      const benchForend = preset.combType === 'benchrest' ? -0.38 : 0;
+
       const topPts = [
-        [xButt, heelY],                                              // 0: Buttplate Heel
-        [xButt + 1.15, preset.combType === 'monte_carlo' ? lerp(heelY, combRearY, 0.22) : lerp(heelY, combRearY, 0.5)], // 1: Heel Transition / Monte Carlo Step
-        [combRearX, combRearY],                                      // 2: Rear of Comb Crest
-        [(combRearX + combNoseX) * 0.5, combMidY],                   // 3: Mid Comb Crest
-        [combNoseX, combNoseY],                                      // 4: Crisp Nose of Comb
-        [wristRiseX, lerp(saddleY, combNoseY, 0.34)],                // 5: Rear Wrist Rise behind tang
-        [tangTailX, rifle.id === 'm95m' || recLen >= 7.2 ? -0.18 : Math.max(-0.36, saddleY * 0.42)], // 6: Rear Tang Cradle Tail
-        [bridgeX, rifle.id === 'm95m' || recLen >= 7.2 ? -0.08 : -0.20], // 7: Upper Tang / Rear Bridge Cheek
-        [magRearBellyX, recCrestY],                                  // 8: Action Sidewall Crest
-        [0.0, breechTopY],                                           // 9: Receiver Front Face / Breech
-        [xForend * 0.55, forendMidY],                                // 10: Mid Forend Rail
-        [xForend, forendTipY]                                        // 11: Forend Tip
+        [xButt, heelY],
+        [xButt + 1.15, preset.combType === 'monte_carlo' ? lerp(heelY, combRearY, 0.22) : lerp(heelY, combRearY, 0.5)],
+        [combRearX, combRearY],
+        [(combRearX + combNoseX) * 0.5, combMidY],
+        [combNoseX, combNoseY],
+        [wristRiseX, saddleY],
+        [tangTailX, tangY],
+        [bridgeX, bridgeY],
+        [magRearBellyX, recCrestY],
+        [0.0, breechTopY],
+        [xForend * 0.55, forendMidY],
+        [xForend, forendTipY]
       ];
 
       const botPts = [
-        [toeX, toeY],                                                // 0: Buttplate Toe (Pitched)
-        [lerp(toeX, coveX, 0.22), preset.combType === 'benchrest' ? toeY + 0.32 : lerp(toeY, coveY, 0.22)], // 1: Rear Toe Line
-        [lerp(toeX, coveX, 0.48), preset.combType === 'benchrest' ? toeY + 0.46 : lerp(toeY, coveY, 0.48)], // 2: Mid Toe Line
-        [lerp(toeX, coveX, 0.78), preset.combType === 'benchrest' ? coveY - 0.35 : (preset.thumbhole ? lerp(toeY, coveY, 0.85) : lerp(toeY, coveY, 0.78))], // 3: Front Toe Line
-        [coveX, coveY],                                              // 4: Concave Cove / Open Thumbhole Upper Void
-        [preset.thumbhole ? gripCapRearX + 0.25 : gripCapRearX, preset.thumbhole ? (saddleY - 0.72) : gripCapRearY], // 5: Rear Edge of Grip Cap (or Thumbhole upper bridge)
-        [preset.thumbhole ? -6.85 : gripCapFrontX, preset.thumbhole ? Math.min(-2.12, magBellyY - 0.14) : gripCapFrontY], // 6: Front Edge of Grip Cap
-        [trigArchX, Math.min(-2.12, magBellyY - 0.14)],              // 7: Concave Trigger Guard Arch / Front Grip Sweep
-        [magRearBellyX, magBellyY],                                  // 8: Rear of Magazine Belly (houses full mag depth)
-        [0.0, frontBellyY],                                          // 9: Receiver Front Underside (houses recoil lug & front mag)
-        [xForend * 0.55, Math.min(-1.24, -(getBarrelRadiusAtX(xForend * 0.55, rifle) + 0.82)) + benchForend], // 10: Mid Forend Belly
-        [xForend, Math.min(-0.88, -(getBarrelRadiusAtX(xForend, rifle) + 0.52)) + schnabelDip + benchForend]  // 11: Forend Tip Underside
+        [toeX, toeY],
+        [lerp(toeX, coveX, 0.25), preset.combType === 'benchrest' ? toeY + 0.30 : lerp(toeY, coveY, 0.25)],
+        [lerp(toeX, coveX, 0.52), preset.combType === 'benchrest' ? toeY + 0.42 : lerp(toeY, coveY, 0.52)],
+        [lerp(toeX, coveX, 0.78), preset.combType === 'benchrest' ? coveY - 0.32 : (preset.thumbhole ? lerp(toeY, coveY, 0.85) : lerp(toeY, coveY, 0.78))],
+        [coveX, coveY],
+        [preset.thumbhole ? gripCapRearX + 0.25 : gripCapRearX, preset.thumbhole ? (saddleY - 0.85) : gripCapRearY],
+        [preset.thumbhole ? trigArchX - 0.85 : gripCapFrontX, preset.thumbhole ? trigArchY : gripCapFrontY],
+        [trigArchX, trigArchY],
+        [magRearBellyX, magBellyY],
+        [0.0, frontBellyY],
+        [xForend * 0.55, Math.min(-1.24, -(getBarrelRadiusAtX(xForend * 0.55, rifle) + 0.82)) + benchForend],
+        [xForend, Math.min(-0.88, -(getBarrelRadiusAtX(xForend, rifle) + 0.52)) + schnabelDip + benchForend]
       ];
 
       return { topPts, botPts, gripCapFrontX, gripCapFrontY, gripCapRearX, gripCapRearY, coveX, coveY };
