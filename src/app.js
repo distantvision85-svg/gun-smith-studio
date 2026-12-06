@@ -7,7 +7,7 @@ import { clamp, smoothstep, lerp } from './geometry/math.js';
 import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js';
 import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js';
 import { filterIdsByTags, searchCatalog } from './data/search.js';
-import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=113';
+import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=120';
 import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js';
 import {
   superellipseUnit,
@@ -23,7 +23,7 @@ import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=102';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=113';
 import { createPBRMaterialBank } from './scene/pbr-materials.js';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=110';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=119';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=120';
 import { createBlueprints2D } from './views/blueprints-2d.js';
 import { createCadExporters } from './cad/cad-exports.js';
 import { bindStudioUI } from './ui/ui-bindings.js?v=111';

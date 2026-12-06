@@ -1,0 +1,264 @@
+// Gun-Smith Studio v120 — Independent Per-Category Photo-Calibrated Stock Profile Builders
+const lerp = (a, b, t) => a + (b - a) * t;
+
+function sharedDatums(ctx) {
+  const { p, rifle, xButt, xForend, getBarrelRadiusAtX } = ctx;
+  const recLen = rifle.receiverLength || 6.50;
+  const trigX = rifle.id === 'vl63' ? -5.36 : (rifle.id === 'm95m' ? -5.60 : Math.min(-5.40, -(recLen * 0.80)));
+  const trigArchX = trigX - 0.85;
+  const magRearBellyX = Math.min(-4.10, -(recLen * 0.56));
+  const pitchRad = ((p.pitch || 3.5) * Math.PI) / 180;
+  const heelY = -(p.dropHeel || 1.0);
+  const buttH = Number.isFinite(p.buttHeight) ? p.buttHeight : 4.55;
+  const toeY = heelY - buttH;
+  const toeX = xButt + buttH * Math.tan(pitchRad);
+
+  const isM95 = rifle.id === 'm95m';
+  const breechTopY = isM95 ? 0.24 : Math.max(0.22, Math.min(0.36, (rifle.breechOD || 1.15) * 0.24));
+  const recCrestY = isM95 ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
+  const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
+  const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
+  const magDepthNeeded = rifle.id === 'vl63' ? 2.16 : ((rifle.magBoxDepth || 1.90) + 0.14);
+  const magBellyY = isM95 ? -1.56 : Math.min(-1.86, -magDepthNeeded);
+  const frontBellyY = isM95
+    ? -1.48
+    : (rifle.id === 'vl63'
+        ? -2.06
+        : Math.min(-1.66, -Math.max(rifle.recoilLugDepth || 0.96, magDepthNeeded * 0.86) - 0.34));
+  const trigArchY = Math.min(-1.78, magBellyY - 0.08);
+  const forendMidBotY = Math.min(-1.24, -(getBarrelRadiusAtX(xForend * 0.55, rifle) + 0.82));
+  const forendTipBotY = Math.min(-0.88, -(getBarrelRadiusAtX(xForend, rifle) + 0.52));
+
+  return {
+    p, rifle, xButt, xForend, recLen, trigX, trigArchX, magRearBellyX,
+    heelY, buttH, toeY, toeX, breechTopY, recCrestY, forendMidY, forendTipY,
+    magBellyY, frontBellyY, trigArchY, forendMidBotY, forendTipBotY
+  };
+}
+
+function packCurves(d, cfg) {
+  const { xButt, xForend, heelY, toeX, toeY, magRearBellyX, recCrestY, breechTopY, forendMidY, forendTipY, trigArchX, trigArchY, magBellyY, frontBellyY } = d;
+  const topPts = [
+    [xButt, heelY],
+    [cfg.heelStepX, cfg.heelStepY],
+    [cfg.combRearX, cfg.combRearY],
+    [(cfg.combRearX + cfg.combNoseX) * 0.5, cfg.combMidY],
+    [cfg.combNoseX, cfg.combNoseY],
+    [cfg.wristX, cfg.saddleY],
+    [cfg.tangTailX, cfg.tangY],
+    [cfg.bridgeX, cfg.bridgeY],
+    [magRearBellyX, recCrestY],
+    [0.0, breechTopY],
+    [xForend * 0.55, cfg.forendMidY ?? forendMidY],
+    [xForend, cfg.forendTipY ?? forendTipY]
+  ];
+  const botPts = [
+    [toeX, toeY],
+    [lerp(toeX, cfg.coveX, 0.25), cfg.toe1Y],
+    [lerp(toeX, cfg.coveX, 0.52), cfg.toe2Y],
+    [lerp(toeX, cfg.coveX, 0.78), cfg.toe3Y],
+    [cfg.coveX, cfg.coveY],
+    [cfg.gripCapRearX, cfg.gripCapRearY],
+    [cfg.gripCapFrontX, cfg.gripCapFrontY],
+    [trigArchX, trigArchY],
+    [magRearBellyX, magBellyY],
+    [0.0, frontBellyY],
+    [xForend * 0.55, cfg.forendMidBotY],
+    [xForend, cfg.forendTipBotY]
+  ];
+  return {
+    topPts, botPts,
+    gripCapFrontX: cfg.gripCapFrontX, gripCapFrontY: cfg.gripCapFrontY,
+    gripCapRearX: cfg.gripCapRearX, gripCapRearY: cfg.gripCapRearY,
+    coveX: cfg.coveX, coveY: cfg.coveY
+  };
+}
+
+function buildClassicSporterCurves(d) {
+  const gripOn = Math.min(1, Math.max(0.25, (d.p.gripDepth || 1.2) / 1.25));
+  const angleRad = ((d.p.gripAngle || 52) * Math.PI) / 180;
+  const gripDrop = 0.85 + Math.min(1.85, d.p.gripDepth || 1.2) * 0.65;
+  const gripCapFrontX = d.trigArchX - 0.38 - Math.cos(angleRad) * gripDrop * 0.68;
+  const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
+  const gripCapRearX = gripCapFrontX - 1.15 * Math.max(0.6, gripOn);
+  const gripCapRearY = gripCapFrontY + 0.14;
+  const coveX = gripCapRearX - 1.15;
+  const coveY = Math.max(d.toeY + 1.15, Math.min(d.trigArchY - 0.55, gripCapRearY + 0.56));
+  const combNoseY = -(d.p.dropComb || 0.45);
+  const tangY = -0.42;
+  const saddleY = Math.max(combNoseY - 0.24, Math.min(tangY - 0.12, combNoseY - 0.18));
+  const combRearX = Math.min(coveX - 2.2, d.xButt + 2.30);
+  const combRearY = lerp(combNoseY, d.heelY, 0.72);
+  const schnabel = d.p.forendTip === 'schnabel' ? -0.32 : 0;
+  return packCurves(d, {
+    heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
+    combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
+    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.18,
+    coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
+    toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
+    forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + schnabel
+  });
+}
+
+function buildMonteCarloCurves(d) {
+  const gripOn = Math.min(1, Math.max(0.4, (d.p.gripDepth || 1.32) / 1.25));
+  const angleRad = ((d.p.gripAngle || 52) * Math.PI) / 180;
+  const gripDrop = 0.90 + Math.min(1.85, d.p.gripDepth || 1.32) * 0.68;
+  const gripCapFrontX = d.trigArchX - 0.36 - Math.cos(angleRad) * gripDrop * 0.66;
+  const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
+  const gripCapRearX = gripCapFrontX - 1.18 * gripOn;
+  const gripCapRearY = gripCapFrontY + 0.16;
+  const coveX = gripCapRearX - 1.10;
+  const coveY = Math.max(d.toeY + 1.20, Math.min(d.trigArchY - 0.50, gripCapRearY + 0.60));
+  const combNoseY = -(d.p.dropComb || 0.30);
+  const tangY = -0.40;
+  const saddleY = Math.max(combNoseY - 0.28, Math.min(tangY - 0.14, combNoseY - 0.22));
+  const combRearX = Math.min(coveX - 2.3, d.xButt + 2.85);
+  const combRearY = combNoseY - 0.03;
+  return packCurves(d, {
+    heelStepX: d.xButt + 1.20, heelStepY: lerp(d.heelY, combRearY, 0.18),
+    combRearX, combRearY, combMidY: combNoseY + 0.03,
+    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.20,
+    coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
+    toe1Y: lerp(d.toeY, coveY, 0.24), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.78),
+    forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + (d.p.forendTip === 'schnabel' ? -0.34 : 0)
+  });
+}
+
+function buildBavarianHogbackCurves(d) {
+  const angleRad = ((d.p.gripAngle || 50) * Math.PI) / 180;
+  const gripDrop = 0.92 + Math.min(1.85, d.p.gripDepth || 1.32) * 0.66;
+  const gripCapFrontX = d.trigArchX - 0.35 - Math.cos(angleRad) * gripDrop * 0.64;
+  const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
+  const gripCapRearX = gripCapFrontX - 1.12;
+  const gripCapRearY = gripCapFrontY + 0.20;
+  const coveX = gripCapRearX - 1.15;
+  const coveY = Math.max(d.toeY + 1.15, Math.min(d.trigArchY - 0.55, gripCapRearY + 0.62));
+  const combNoseY = -(d.p.dropComb || 0.42);
+  const tangY = -0.44;
+  const saddleY = Math.max(combNoseY - 0.26, Math.min(tangY - 0.12, combNoseY - 0.20));
+  const combRearX = Math.min(coveX - 2.1, d.xButt + 2.40);
+  const combRearY = lerp(combNoseY, d.heelY, 0.48) + 0.18;
+  return packCurves(d, {
+    heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
+    combRearX, combRearY, combMidY: combNoseY + 0.36,
+    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.20,
+    coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
+    toe1Y: lerp(d.toeY, coveY, 0.26), toe2Y: lerp(d.toeY, coveY, 0.54), toe3Y: lerp(d.toeY, coveY, 0.80),
+    forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY - 0.38
+  });
+}
+
+function buildMannlicherCurves(d) {
+  const c = buildBavarianHogbackCurves(d);
+  c.topPts[10][1] = d.forendMidY * 0.92;
+  c.topPts[11][1] = d.forendTipY * 0.88;
+  c.botPts[10][1] = d.forendMidBotY + 0.22;
+  c.botPts[11][1] = d.forendTipBotY + 0.14;
+  return c;
+}
+
+function buildEnglishStraightCurves(d) {
+  const gripCapFrontX = d.trigArchX - 1.05;
+  const gripCapRearX = gripCapFrontX - 1.15;
+  const coveX = gripCapRearX - 1.15;
+  const gripCapFrontY = lerp(d.trigArchY, d.toeY, 0.11);
+  const gripCapRearY = lerp(d.trigArchY, d.toeY, 0.22);
+  const coveY = lerp(d.trigArchY, d.toeY, 0.33);
+  const combNoseY = -(d.p.dropComb || 0.48);
+  const tangY = -0.42;
+  const saddleY = Math.max(combNoseY - 0.18, Math.min(tangY - 0.10, combNoseY - 0.14));
+  const combRearX = Math.min(coveX - 2.2, d.xButt + 2.30);
+  const combRearY = lerp(combNoseY, d.heelY, 0.74);
+  return packCurves(d, {
+    heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
+    combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.38),
+    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.20,
+    coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
+    toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.75),
+    forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY + 0.06
+  });
+}
+
+function buildBenchrestCurves(d) {
+  const angleRad = (Math.max(68, d.p.gripAngle || 74) * Math.PI) / 180;
+  const gripDrop = 1.25 + Math.min(1.85, d.p.gripDepth || 1.70) * 0.72;
+  const gripCapFrontX = d.trigArchX - 0.28 - Math.cos(angleRad) * gripDrop * 0.55;
+  const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
+  const gripCapRearX = gripCapFrontX - 1.15;
+  const gripCapRearY = gripCapFrontY + 0.08;
+  const coveX = gripCapRearX - 1.05;
+  const coveY = Math.max(d.toeY + 0.85, gripCapRearY + 0.82);
+  const combNoseY = -(d.p.dropComb || 0.28);
+  const tangY = -0.36;
+  const saddleY = Math.max(combNoseY - 0.26, Math.min(tangY - 0.14, combNoseY - 0.22));
+  const combRearX = Math.min(coveX - 2.2, d.xButt + 2.20);
+  const combRearY = Math.max(d.heelY + 0.04, combNoseY - 0.08);
+  return packCurves(d, {
+    heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
+    combRearX, combRearY, combMidY: combNoseY - 0.02,
+    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.16,
+    coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
+    toe1Y: d.toeY + 0.24, toe2Y: d.toeY + 0.34, toe3Y: coveY - 0.28,
+    forendMidBotY: d.forendMidBotY - 0.42, forendTipBotY: d.forendTipBotY - 0.42
+  });
+}
+
+function buildMilitaryFullCurves(d) {
+  const angleRad = (46 * Math.PI) / 180;
+  const gripDrop = 0.95;
+  const gripCapFrontX = d.trigArchX - 0.42 - Math.cos(angleRad) * gripDrop * 0.68;
+  const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
+  const gripCapRearX = gripCapFrontX - 1.15;
+  const gripCapRearY = gripCapFrontY + 0.20;
+  const coveX = gripCapRearX - 1.20;
+  const coveY = Math.max(d.toeY + 1.25, gripCapRearY + 0.42);
+  const combNoseY = -(d.p.dropComb || 0.52);
+  const tangY = -0.38;
+  const saddleY = Math.max(combNoseY - 0.20, Math.min(tangY - 0.12, combNoseY - 0.16));
+  const combRearX = Math.min(coveX - 2.2, d.xButt + 2.25);
+  const combRearY = lerp(combNoseY, d.heelY, 0.72);
+  return packCurves(d, {
+    heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
+    combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
+    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.16,
+    coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
+    toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
+    forendMidY: d.forendMidY + 0.12, forendTipY: d.forendTipY + 0.10,
+    forendMidBotY: d.forendMidBotY - 0.14, forendTipBotY: d.forendTipBotY - 0.12
+  });
+}
+
+const BUILDERS = {
+  classic_sporter: buildClassicSporterCurves,
+  monte_carlo: buildMonteCarloCurves,
+  bavarian_hogback: buildBavarianHogbackCurves,
+  mannlicher: buildMannlicherCurves,
+  english_straight: buildEnglishStraightCurves,
+  benchrest: buildBenchrestCurves,
+  military_full: buildMilitaryFullCurves
+};
+
+export function resolveProfileFamily(presetId, preset, p) {
+  if (preset && preset.profileFamily && BUILDERS[preset.profileFamily]) return preset.profileFamily;
+  if (p && p.gripDepth < 0.25) return 'english_straight';
+  if (presetId === 'mannlicher') return 'mannlicher';
+  if (presetId === 'military_m95') return 'military_full';
+  if (presetId === 'english_straight' || presetId === 'two_piece_lever') return 'english_straight';
+  if (preset && preset.combType === 'monte_carlo') return 'monte_carlo';
+  if (preset && preset.combType === 'hogback') return 'bavarian_hogback';
+  if (preset && preset.combType === 'benchrest') return 'benchrest';
+  return 'classic_sporter';
+}
+
+export function buildStockProfileCurves(ctx) {
+  const d = sharedDatums(ctx);
+  const family = resolveProfileFamily(ctx.presetId, ctx.preset, ctx.p);
+  return BUILDERS[family](d);
+}

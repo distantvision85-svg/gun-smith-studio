@@ -470,6 +470,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       monte_carlo: {
         name: 'Monte Carlo Sporter',
+        profileFamily: 'monte_carlo',
         tag: 'Scoped Ergonomics (VL63 Factory)',
         desc: 'Raised parallel comb shelf with a distinct rear step-down to the heel. Elevates eye alignment cleanly to telescopic optics while keeping buttplate shoulder seating low.',
         combType: 'monte_carlo',
@@ -478,6 +479,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       bavarian_hogback: {
         name: 'European / Bavarian Hogback',
+        profileFamily: 'bavarian_hogback',
         tag: 'Alpine Open-Sight & Driven Hunt',
         desc: 'Distinctive arched "swine-back" comb that drops rapidly toward the heel, paired with a sculpted Bavarian double-rabbet cheekpiece and curved Schnabel forend tip.',
         combType: 'hogback',
@@ -486,6 +488,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       mannlicher: {
         name: 'Mannlicher Full-Length (Stutzen)',
+        profileFamily: 'mannlicher',
         tag: 'Classic Full-Stock Carbine',
         desc: 'Continuous full-length forend extending to a steel nose cap near the muzzle, giving classic European balance, barrel protection, and unmistakable silhouette.',
         combType: 'hogback',
@@ -494,6 +497,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       thumbhole: {
         name: 'Thumbhole Sporter / Varmint',
+        chassisArchitecture: 'thumbhole_extruded',
         tag: 'Precision Offhand & Bench',
         desc: 'Vertical ergonomic pistol grip with an enclosed thumbhole cutout and lower bridge strut. Reduces wrist torque for crisp trigger break paired with a wider beavertail forend.',
         combType: 'monte_carlo',
@@ -502,6 +506,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       benchrest: {
         name: 'Precision / Tactical Benchrest',
+        profileFamily: 'benchrest',
         tag: 'Sandbag Tracking & Prone',
         desc: 'Wide flat-bottomed forend (2.25"+) for front rest tracking, near-vertical grip, high straight comb for large-objective scopes, and a flat rear bag-rider toe line.',
         combType: 'benchrest',
@@ -510,6 +515,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       english_straight: {
         name: 'English Straight Grip (Express)',
+        profileFamily: 'english_straight',
         tag: 'Fast-Handling Upland & Brush',
         desc: 'Trim straight wrist with no pistol grip projection, slender splinter forend, and brisk pointability for quick snap-shooting in heavy timber.',
         combType: 'straight',
@@ -518,6 +524,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       prs_crossover: {
         name: 'Precision Rifle / PRS Crossover',
+        profileFamily: 'benchrest',
         tag: 'Modern Match & Long-Range',
         desc: 'Vertical pistol grip, hardware-adjustable cheek riser with dual guide posts, flat bag-rider toe line, and wide flat-bottomed forend.',
         combType: 'benchrest',
@@ -529,6 +536,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       modern_chassis: {
         name: 'Modern Modular Chassis (Billet + AR Grip)',
+        chassisArchitecture: 'billet_chassis',
         tag: 'CNC Billet Chassis System',
         desc: 'CNC-machined billet aluminum bedding cradle with detachable vertical AR grip, skeletonized adjustable buttstock, cheek riser & M-LOK forend.',
         combType: 'benchrest',
@@ -539,6 +547,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       adj_comb_sporter: {
         name: 'Adjustable-Comb Sporter / Hunter',
+        chassisArchitecture: 'adjustable_composite',
         tag: 'Modern Scoped Hybrid',
         desc: 'Classic hunting sporter profile upgraded with a hardware-elevated cheek riser & dual locking thumbwheels for high-ring optic alignment.',
         combType: 'straight',
@@ -548,6 +557,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       military_m95: {
         name: 'Original Military M95 / M95M Full Stock',
+        profileFamily: 'military_full',
         tag: 'Historical Military Issue',
         desc: 'Straight military wrist, full-length barrel channel with upper wooden handguard, #508330 front bayonet band, #508460 middle band & #508480 steel buttplate.',
         combType: 'straight',
@@ -557,6 +567,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       folding_chassis: {
         name: 'Folding Tactical Chassis (CADEX / AI AX)',
+        chassisArchitecture: 'billet_chassis',
         chassis: true,
         tag: 'Engineered Folding Billet Chassis',
         desc: 'Octagonal chamfered aluminum forend shroud, machined steel rear folding hinge block, 86° vertical AR grip, twin-post adjustable cheek riser, and integrated rear bag-rider rail.',
@@ -578,6 +589,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       skeleton_thumbhole: {
         name: 'Skeletonized Adjustable Thumbhole (At-One / GRS)',
+        chassisArchitecture: 'adjustable_composite',
         tag: 'Ergonomic Adjustable Thumbhole',
         desc: 'Dual-bridge ergonomic thumbhole cutout combined with a twin-post adjustable cheek riser, push-button LOP spacer stack, and flat-bottomed precision forend.',
         combType: 'straight',
@@ -589,6 +601,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
       },
       bullpup_chassis: {
         name: 'Engineered Bullpup Conversion Chassis',
+        chassisArchitecture: 'billet_chassis',
         chassis: true,
         tag: 'Compact Rearward-Action Bullpup',
         desc: 'Compact engineered bullpup layout with extended forward trigger-linkage rail, vertical 88° forward tactical grip, high-line cheek pad, and shortened rear buttpad.',
@@ -611,6 +624,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
 
   classic_sporter: {
     name: 'Classic Custom Sporter',
+        profileFamily: 'classic_sporter',
     tag: 'Flat-Cheek Free-Floated Hunting Sporter',
     desc: 'Slender flat-cheeked receiver section, tapered sporter forend with ebony tip cap, shadowline cheekpiece, and true boolean bedding inlet.',
     chassisArchitecture: 'superellipse_precision',
