@@ -1,15 +1,10 @@
 steps:
-  - name: '[invalid URL]'
-    args: ['build', '-t', '[invalid URL]', '.']
-  - name: '[invalid URL]'
-    args: ['push', '[invalid URL]']
-  - name: '[invalid URL]'
+  - name: 'google/cloud-sdk:slim'
     entrypoint: gcloud
     args:
       - 'run'
       - 'deploy'
       - 'gun-smith-studio'
-      - '--image=[invalid URL]'
+      - '--source=.'
       - '--region=us-west1'
-images:
-  - '[invalid URL]/gun-smith-studio:$COMMIT_SHA'
+      - '--quiet'
