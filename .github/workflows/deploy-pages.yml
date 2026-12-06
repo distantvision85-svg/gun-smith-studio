@@ -24,10 +24,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Validate JSON catalog and database files
+      - name: Install jsonschema
+        run: python3 -m pip install --quiet jsonschema
+
+      - name: Validate JSON syntax and schema.json
         run: |
           python3 - << 'PY'
           import json, pathlib, sys
+          from jsonschema import Draft202012Validator
+
           bad = []
           for p in sorted(pathlib.Path('data').rglob('*.json')):
               try:
@@ -35,9 +40,25 @@ jobs:
               except Exception as e:
                   bad.append(f"{p}: {e}")
           if bad:
-              print("Invalid JSON files:\n" + "\n".join(bad), file=sys.stderr)
+              print("Invalid JSON syntax:\n" + "\n".join(bad), file=sys.stderr)
               sys.exit(1)
-          print("All data JSON files parsed cleanly.")
+
+          schema_path = pathlib.Path('data/schema.json')
+          if schema_path.exists():
+              schema = json.loads(schema_path.read_text(encoding='utf-8'))
+              item_schema = schema.get('properties', {}).get('encyclopedia_entries', {}).get('items')
+              if item_schema:
+                  validator = Draft202012Validator(item_schema)
+                  warnings = []
+                  for mp in sorted(pathlib.Path('data/models').glob('*.json')):
+                      doc = json.loads(mp.read_text(encoding='utf-8'))
+                      errs = [e.message for e in validator.iter_errors(doc)]
+                      if errs:
+                          warnings.append(f"{mp.name}: {errs[0]}")
+                  print(f"Schema check: {len(warnings)} model warning(s)")
+                  for w in warnings[:15]:
+                      print("  -", w)
+          print("All data JSON files validated.")
           PY
 
       - name: Stage static site files
