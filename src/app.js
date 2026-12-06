@@ -17,7 +17,7 @@ import {
   buildBilletChassisGroup
 } from './geometry/stock-architectures.js';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js';
-import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=113';
+import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=115';
 import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=113';
 import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=102';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=113';

@@ -395,8 +395,8 @@ export function buildVL63Assembly(ctx) {
 
     // Open-sided twin-plate triangular trigger/sear housing + stationary curved #521 trigger
     [-0.18, 0.18].forEach((zP) => {
-      const tPlate = new THREE.Mesh(new THREE.BoxGeometry(1.05, 0.62, 0.08), darkSteelMat);
-      tPlate.position.set(-5.55, -0.88, zP);
+      const tPlate = new THREE.Mesh(new THREE.BoxGeometry(1.05, 1.28, 0.08), darkSteelMat);
+      tPlate.position.set(-5.55, -1.21, zP);
       vlTrigGrp.add(tPlate);
     });
 
@@ -409,7 +409,7 @@ export function buildVL63Assembly(ctx) {
     trigShape.quadraticCurveTo(0.02, -0.40, 0.07, 0.0);
     trigShape.closePath();
     const trigGeom = new THREE.ExtrudeGeometry(trigShape, { depth: 0.10, curveSegments: 28, bevelEnabled: true, bevelThickness: 0.012, bevelSize: 0.012, bevelSegments: 3 });
-    trigGeom.translate(-5.52, -1.22, -0.05);
+    trigGeom.translate(-5.36, -1.86, -0.05);
     vlTrigGrp.add(new THREE.Mesh(trigGeom, boltSteelMat));
 
     tagPartGroup(vlTrigGrp, 'VL63 16-Tooth Tabbed Gears (#419), Hammer Cradle (#210/#511) & Trigger (#521)', 'Photo-exact 16-tooth tabbed #419 gears, #210/#511 hammer assembly & stationary #521 trigger');
@@ -426,7 +426,7 @@ export function buildVL63Assembly(ctx) {
     // by 60 deg while swinging the +X triangular front drive arm UPWARD into the #419 gears.
     // v113: Wrist-hugging VL63 lever pivot & natural -12 deg closed grip-sweep angle
     const pivX = -4.78;
-    const pivY = -1.30;
+    const pivY = -1.84;
     const leverGrp = new THREE.Group();
     leverGrp.position.set(pivX, pivY - ex * 2.15, 0);
     leverGrp.rotation.z = 0.21 + cyc * (Math.PI / 3);
