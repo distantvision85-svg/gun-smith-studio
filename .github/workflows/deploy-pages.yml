@@ -26,12 +26,10 @@ jobs:
 
       - name: Validate JSON catalog and database files
         run: |
-          python3 - << 'EOF'
+          python3 - << 'PY'
           import json, pathlib, sys
           bad = []
-          for p in sorted(pathlib.Path('.').rglob('*.json')):
-              if '.git' in p.parts or 'node_modules' in p.parts:
-                  continue
+          for p in sorted(pathlib.Path('data').rglob('*.json')):
               try:
                   json.loads(p.read_text(encoding='utf-8'))
               except Exception as e:
@@ -39,8 +37,17 @@ jobs:
           if bad:
               print("Invalid JSON files:\n" + "\n".join(bad), file=sys.stderr)
               sys.exit(1)
-          print("All JSON files parsed cleanly.")
-          EOF
+          print("All data JSON files parsed cleanly.")
+          PY
+
+      - name: Stage static site files
+        run: |
+          mkdir -p _site
+          cp index.html .nojekyll _site/
+          for d in src css assets data; do
+            [ -d "$d" ] && cp -rL "$d" _site/
+          done
+          chmod -R a+rX _site
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -48,7 +55,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
