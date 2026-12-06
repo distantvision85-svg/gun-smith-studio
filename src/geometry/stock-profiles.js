@@ -77,16 +77,16 @@ function packCurves(d, cfg) {
 function buildClassicSporterCurves(d) {
   const gripOn = Math.min(1, Math.max(0.25, (d.p.gripDepth || 1.2) / 1.25));
   const angleRad = ((d.p.gripAngle || 52) * Math.PI) / 180;
-  const gripDrop = 0.85 + Math.min(1.85, d.p.gripDepth || 1.2) * 0.65;
-  const gripCapFrontX = d.trigArchX - 0.38 - Math.cos(angleRad) * gripDrop * 0.68;
+  const gripDrop = 0.62 + Math.min(1.85, d.p.gripDepth || 1.2) * 0.56;
+  const gripCapFrontX = d.trigArchX - 0.48 - Math.cos(angleRad) * gripDrop * 0.72;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
   const gripCapRearX = gripCapFrontX - 1.15 * Math.max(0.6, gripOn);
   const gripCapRearY = gripCapFrontY + 0.14;
   const coveX = gripCapRearX - 1.15;
   const coveY = Math.max(d.toeY + 1.15, Math.min(d.trigArchY - 0.55, gripCapRearY + 0.56));
   const combNoseY = -(d.p.dropComb || 0.45);
-  const tangY = -0.42;
-  const saddleY = Math.max(combNoseY - 0.24, Math.min(tangY - 0.12, combNoseY - 0.18));
+  const tangY = -0.18;
+  const saddleY = Math.min(-0.92, combNoseY - 0.44);
   const combRearX = Math.min(coveX - 2.2, d.xButt + 2.30);
   const combRearY = lerp(combNoseY, d.heelY, 0.72);
   const schnabel = d.p.forendTip === 'schnabel' ? -0.32 : 0;
@@ -94,7 +94,7 @@ function buildClassicSporterCurves(d) {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.18,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.02,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + schnabel
@@ -112,15 +112,15 @@ function buildMonteCarloCurves(d) {
   const coveX = gripCapRearX - 1.10;
   const coveY = Math.max(d.toeY + 1.20, Math.min(d.trigArchY - 0.50, gripCapRearY + 0.60));
   const combNoseY = -(d.p.dropComb || 0.30);
-  const tangY = -0.40;
-  const saddleY = Math.max(combNoseY - 0.28, Math.min(tangY - 0.14, combNoseY - 0.22));
+  const tangY = -0.18;
+  const saddleY = Math.min(-0.90, combNoseY - 0.48);
   const combRearX = Math.min(coveX - 2.3, d.xButt + 2.85);
   const combRearY = combNoseY - 0.03;
   return packCurves(d, {
     heelStepX: d.xButt + 1.20, heelStepY: lerp(d.heelY, combRearY, 0.18),
     combRearX, combRearY, combMidY: combNoseY + 0.03,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.20,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.24), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + (d.p.forendTip === 'schnabel' ? -0.34 : 0)
@@ -137,15 +137,15 @@ function buildBavarianHogbackCurves(d) {
   const coveX = gripCapRearX - 1.15;
   const coveY = Math.max(d.toeY + 1.15, Math.min(d.trigArchY - 0.55, gripCapRearY + 0.62));
   const combNoseY = -(d.p.dropComb || 0.42);
-  const tangY = -0.44;
-  const saddleY = Math.max(combNoseY - 0.26, Math.min(tangY - 0.12, combNoseY - 0.20));
+  const tangY = -0.18;
+  const saddleY = Math.min(-0.94, combNoseY - 0.46);
   const combRearX = Math.min(coveX - 2.1, d.xButt + 2.40);
   const combRearY = lerp(combNoseY, d.heelY, 0.48) + 0.18;
   return packCurves(d, {
     heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
     combRearX, combRearY, combMidY: combNoseY + 0.36,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.20,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.26), toe2Y: lerp(d.toeY, coveY, 0.54), toe3Y: lerp(d.toeY, coveY, 0.80),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY - 0.38
@@ -177,7 +177,7 @@ function buildEnglishStraightCurves(d) {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.38),
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.20,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.75),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY + 0.06

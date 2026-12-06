@@ -59,10 +59,11 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
     boxiness = userBoxiness;
   } else if (midX > recZoneEnd - 4.2) {
     const tG = smoothstep(recZoneEnd - 4.2, recZoneEnd, midX);
-    const wristPinch = Math.exp(-Math.pow((midX - (recZoneEnd - 0.95)) / 0.80, 2)) * userWristPinch;
-    zTop = lerp(wristHalfW * 0.62, recHalfW * 0.84, tG) - wristPinch * 0.35;
-    zBot = lerp(wristHalfW, recHalfW * 0.82, tG) - wristPinch * 0.65;
-    boxiness = lerp(2.1, 3.0, tG);
+    const slimW = Math.min(wristHalfW, 0.56);
+    const wristPinch = Math.exp(-Math.pow((midX - (recZoneEnd - 1.35)) / 1.05, 2)) * Math.max(0.10, userWristPinch);
+    zTop = lerp(slimW * 0.64, recHalfW * 0.78, Math.pow(tG, 1.4)) - wristPinch * 0.35;
+    zBot = lerp(slimW * 0.92, recHalfW * 0.76, Math.pow(tG, 1.4)) - wristPinch * 0.55;
+    boxiness = lerp(1.90, 2.25, tG);
   } else {
     const tB = clamp((-10.0 - midX) / Math.max(1, -10.0 - bounds.xButt), 0, 1);
     zTop = lerp(wristHalfW * 0.60, buttHalfW * 0.52, tB);

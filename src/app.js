@@ -15,7 +15,7 @@ import {
   buildThumbholeStockGroup,
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup
-} from './geometry/stock-architectures.js';
+} from './geometry/stock-architectures.js?v=121';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js';
 import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=115';
 import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=113';
@@ -23,7 +23,7 @@ import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=102';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=113';
 import { createPBRMaterialBank } from './scene/pbr-materials.js';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=110';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=120';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=121';
 import { createBlueprints2D } from './views/blueprints-2d.js';
 import { createCadExporters } from './cad/cad-exports.js';
 import { bindStudioUI } from './ui/ui-bindings.js?v=111';
