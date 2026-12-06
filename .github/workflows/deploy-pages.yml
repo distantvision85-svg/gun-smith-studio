@@ -61,6 +61,9 @@ jobs:
           print("All data JSON files validated.")
           PY
 
+      - name: Run 655-model geometry sanity audit
+        run: python3 scripts/audit_models.py
+
       - name: Stage static site files
         run: |
           mkdir -p _site

@@ -1,0 +1,50 @@
+{
+  "models_scanned": 655,
+  "models_with_findings": 5,
+  "rule_counts": {
+    "mid_barrel_bulge": 4,
+    "screw_c2c_mismatch": 1
+  },
+  "findings": [
+    {
+      "id": "cz457_atone",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 Varmint At-One",
+      "issues": [
+        "mid_barrel_bulge: midBarrelOD (0.905\") > breechOD (0.88\")"
+      ]
+    },
+    {
+      "id": "cz457_lrp",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 LRP (Long Range Precision)",
+      "issues": [
+        "mid_barrel_bulge: midBarrelOD (0.905\") > breechOD (0.88\")"
+      ]
+    },
+    {
+      "id": "cz457_provarm",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 ProVarmint Suppressor-Ready",
+      "issues": [
+        "mid_barrel_bulge: midBarrelOD (0.905\") > breechOD (0.88\")"
+      ]
+    },
+    {
+      "id": "ruger_1022_target",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 Target / Target Lite",
+      "issues": [
+        "mid_barrel_bulge: midBarrelOD (0.957\") > breechOD (0.92\")"
+      ]
+    },
+    {
+      "id": "vl63",
+      "make": "Sako (Finland)",
+      "model": "VL63 Finnwolf",
+      "issues": [
+        "screw_c2c_mismatch: |frontX(0.85)-rearX(-6.75)|=7.60\" vs C2C=6.50\""
+      ]
+    }
+  ]
+}
