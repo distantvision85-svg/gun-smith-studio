@@ -42,7 +42,7 @@ function catmullRom2D(pts, u) {
       }
     }
 
-    // Build paired (Top, Bottom) standardized ergonomic stock control polylines anchored to active receiver tang
+    // Build paired (Top, Bottom) standardized ergonomic stock control polylines anchored to trigger & tang
     function getUnifiedStockControlCurves() {
       const p = state.params;
       const rifle = RIFLE_PROFILES[state.rifleId];
@@ -50,15 +50,13 @@ function catmullRom2D(pts, u) {
       const { xButt, xForend } = getStockBounds();
       const pitchRad = (p.pitch * Math.PI) / 180;
       const gripOn = Math.min(1, Math.max(0, (p.gripDepth || 0) / 1.25));
-      const angleRad = ((p.gripAngle || 52) * Math.PI) / 180;
+      const angleRad = ((p.gripAngle || 55) * Math.PI) / 180;
 
-      // Receiver & tang datums (all rear stations anchor relative to tangTailX so long receivers never pinch)
+      // Trigger & receiver datums (anchor pistol grip to actual trigger reach ~1.9"-2.2")
       const recLen = rifle.receiverLength || 6.50;
-      const rearScrewX = rifle.rearScrewX !== undefined ? rifle.rearScrewX : -(recLen + 0.50);
-      const tangTailX = Math.min(-6.10, Math.min(-(recLen - 0.15), rearScrewX - 0.20));
-      const bridgeX = Math.min(-4.40, -(recLen * 0.72));
+      const trigX = rifle.id === 'vl63' ? -5.36 : (rifle.id === 'm95m' ? -5.60 : Math.min(-5.40, -(recLen * 0.80)));
+      const trigArchX = trigX - 0.85;
       const magRearBellyX = Math.min(-4.10, -(recLen * 0.56));
-      const trigArchX = tangTailX + 0.55;
 
       // Buttplate heel & pitched toe
       const heelY = -p.dropHeel;
@@ -66,14 +64,57 @@ function catmullRom2D(pts, u) {
       const toeY = heelY - buttH;
       const toeX = xButt + buttH * Math.tan(pitchRad);
 
-      // Standardized smooth wrist saddle & comb nose (eliminates V-notch canyon behind tang)
-      const tangY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.46 : -0.42;
-      const bridgeY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.20 : -0.24;
-      const wristRiseX = tangTailX - 1.25;
-      const combNoseX = tangTailX - 2.45;
+      // Action equator & forend top line
+      const isM95R = rifle.id === 'm95m';
+      const breechTopY = isM95R ? 0.24 : Math.max(0.22, Math.min(0.36, (rifle.breechOD || 1.15) * 0.24));
+      const recCrestY = isM95R ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
+      const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
+      const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
+
+      // Lower belly & trigger-anchored pistol grip (real rifle reach + flat oval grip cap)
+      const isM95ExposedMag = (rifle.id === 'm95m');
+      const magDepthNeeded = rifle.id === 'vl63' ? 2.16 : ((rifle.magBoxDepth || 1.90) + 0.14);
+      const magBellyY = isM95ExposedMag ? -1.56 : Math.min(-1.86, -magDepthNeeded);
+      const frontBellyY = isM95ExposedMag
+        ? -1.48
+        : (rifle.id === 'vl63'
+            ? -2.06
+            : Math.min(-1.66, -Math.max(rifle.recoilLugDepth || 0.96, magDepthNeeded * 0.86) - 0.34));
+      const trigArchY = Math.min(-1.78, magBellyY - 0.08);
+
+      let gripCapFrontX, gripCapFrontY, gripCapRearX, gripCapRearY, coveX, coveY;
+      if (p.gripDepth < 0.25) {
+        gripCapFrontX = trigArchX - 1.05;
+        gripCapFrontY = trigArchY - 0.14;
+        gripCapRearX = gripCapFrontX - 1.15;
+        gripCapRearY = lerp(trigArchY, toeY, 0.22);
+        coveX = gripCapRearX - 1.15;
+        coveY = lerp(trigArchY, toeY, 0.34);
+      } else {
+        const gripDrop = 0.85 + Math.min(1.85, p.gripDepth) * 0.68;
+        gripCapFrontX = trigArchX - 0.38 - Math.cos(angleRad) * gripDrop * 0.68;
+        gripCapFrontY = trigArchY - Math.sin(angleRad) * gripDrop;
+        const capLen = 1.15 * Math.max(0.60, gripOn);
+        gripCapRearX = gripCapFrontX - capLen;
+        gripCapRearY = gripCapFrontY + 0.14 * gripOn;
+        coveX = gripCapRearX - 1.15;
+        coveY = Math.max(toeY + 1.15, Math.min(trigArchY - 0.55, gripCapRearY + 0.55));
+      }
+
+      // Align top stations [4..7] directly above bot stations [4..7] to eliminate diagonal rib & checkering shear
+      const combNoseX = coveX;
+      const wristRiseX = gripCapRearX;
+      const tangTailX = gripCapFrontX + 0.15;
+      const bridgeX = trigArchX + 0.20;
+
+      const tangY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.44 : -0.40;
+      const bridgeY = (rifle.id === 'm95m' || recLen >= 6.8) ? -0.18 : -0.22;
       const combNoseY = -p.dropComb;
-      const saddleDip = lerp(0.14, 0.28, gripOn);
-      const saddleY = Math.max(combNoseY - 0.28, Math.min(tangY - 0.14, combNoseY - saddleDip));
+      const saddleDip = lerp(0.12, 0.24, gripOn);
+      const saddleY = Math.max(combNoseY - 0.26, Math.min(tangY - 0.12, combNoseY - saddleDip));
+      if (preset.thumbhole && p.gripDepth >= 0.25) {
+        coveY = saddleY - 0.85;
+      }
 
       let combRearX = Math.min(combNoseX - 2.20, xButt + 2.35);
       let combRearY = lerp(combNoseY, heelY, 0.72);
@@ -88,45 +129,6 @@ function catmullRom2D(pts, u) {
       } else if (preset.combType === 'benchrest') {
         combMidY = combNoseY - 0.01;
         combRearY = heelY + 0.04;
-      }
-
-      // Action equator & forend top line
-      const isM95R = rifle.id === 'm95m';
-      const breechTopY = isM95R ? 0.24 : Math.max(0.22, Math.min(0.36, (rifle.breechOD || 1.15) * 0.24));
-      const recCrestY = isM95R ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
-      const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
-      const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
-
-      // Lower belly & standardized anatomical pistol grip / straight grip / thumbhole
-      const isM95ExposedMag = (rifle.id === 'm95m');
-      const magDepthNeeded = rifle.id === 'vl63' ? 2.16 : ((rifle.magBoxDepth || 1.90) + 0.14);
-      const magBellyY = isM95ExposedMag ? -1.56 : Math.min(-1.86, -magDepthNeeded);
-      const frontBellyY = isM95ExposedMag
-        ? -1.48
-        : (rifle.id === 'vl63'
-            ? -2.06
-            : Math.min(-1.66, -Math.max(rifle.recoilLugDepth || 0.96, magDepthNeeded * 0.86) - 0.34));
-      const trigArchY = Math.min(-1.82, magBellyY - 0.10);
-
-      let gripCapFrontX, gripCapFrontY, gripCapRearX, gripCapRearY, coveX, coveY;
-      if (p.gripDepth < 0.25) {
-        gripCapFrontX = tangTailX - 0.75;
-        gripCapFrontY = trigArchY - 0.12;
-        gripCapRearX = tangTailX - 1.95;
-        gripCapRearY = lerp(trigArchY, toeY, 0.22);
-        coveX = tangTailX - 3.15;
-        coveY = lerp(trigArchY, toeY, 0.34);
-      } else {
-        const gripDrop = 0.95 + Math.min(1.85, p.gripDepth) * 0.72;
-        gripCapFrontX = trigArchX - 0.85 - Math.cos(angleRad) * gripDrop * 0.92;
-        gripCapFrontY = trigArchY - Math.sin(angleRad) * gripDrop;
-        const capLen = 1.05 * Math.max(0.55, gripOn);
-        gripCapRearX = gripCapFrontX - capLen * 0.92;
-        gripCapRearY = gripCapFrontY + capLen * 0.28;
-        coveX = gripCapRearX - 1.25;
-        coveY = preset.thumbhole
-          ? (saddleY - 0.85)
-          : Math.max(toeY + 1.15, Math.min(trigArchY - 0.55, gripCapRearY + 0.58));
       }
 
       const schnabelDip = p.forendTip === 'schnabel' ? -0.34 : 0;
@@ -651,7 +653,7 @@ function catmullRom2D(pts, u) {
         uSteps = 44; rSteps = 20;
       } else {
         // Pistol grip checkering anchored strictly between grip cap rear and behind trigger guard arch
-        const gripFrontX = Math.min(curves.botPts[7][0] - 0.35, curves.gripCapFrontX + 0.65);
+        const gripFrontX = Math.min(curves.botPts[7][0] - 0.25, curves.gripCapFrontX + 0.35);
         const gripRearX = Math.min(curves.gripCapRearX + 0.18, gripFrontX - 0.85);
         const sStart = solveCurveAtX(curves.botPts, gripRearX);
         const sEnd = solveCurveAtX(curves.botPts, gripFrontX);
