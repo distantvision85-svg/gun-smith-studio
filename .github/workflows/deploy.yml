@@ -1,0 +1,91 @@
+name: Deploy Gun-Smith Studio (Pages + Cloud Run)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: gss-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy-pages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Syntax-check JS modules
+        run: find src -name "*.js" -print0 | xargs -0 -n1 node --check
+
+      - name: Stamp commit SHA cache-busters
+        run: |
+          SHA="${GITHUB_SHA::8}"
+          python3 - "$SHA" << 'EOF'
+          import pathlib, re, sys
+          sha = sys.argv[1]
+          pat = re.compile(r'(\.(?:js|css))\?v=[A-Za-z0-9_-]+')
+          for p in [pathlib.Path("index.html"), *pathlib.Path("src").rglob("*.js")]:
+              if p.exists():
+                  txt = p.read_text(encoding="utf-8")
+                  new_txt = pat.sub(rf'\1?v={sha}', txt)
+                  if new_txt != txt:
+                      p.write_text(new_txt, encoding="utf-8")
+          EOF
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  deploy-cloud-run:
+    runs-on: ubuntu-latest
+    if: ${{ secrets.GCP_SA_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stamp commit SHA cache-busters
+        run: |
+          SHA="${GITHUB_SHA::8}"
+          python3 - "$SHA" << 'EOF'
+          import pathlib, re, sys
+          sha = sys.argv[1]
+          pat = re.compile(r'(\.(?:js|css))\?v=[A-Za-z0-9_-]+')
+          for p in [pathlib.Path("index.html"), *pathlib.Path("src").rglob("*.js")]:
+              if p.exists():
+                  txt = p.read_text(encoding="utf-8")
+                  new_txt = pat.sub(rf'\1?v={sha}', txt)
+                  if new_txt != txt:
+                      p.write_text(new_txt, encoding="utf-8")
+          EOF
+
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+        with:
+          project_id: gun-smith-studio
+
+      - name: Deploy to Cloud Run
+        run: |
+          gcloud run deploy gun-smith-studio \
+            --source . \
+            --region us-west1 \
+            --allow-unauthenticated \
+            --memory 2Gi \
+            --cpu 2 \
+            --timeout 300 \
+            --min-instances 0 \
+            --max-instances 2 \
+            --update-env-vars "GSS_AUTH_USER=distantvision85@gmail.com" \
+            --set-secrets="GSS_AUTH_PASS=gss-auth-pass:latest"

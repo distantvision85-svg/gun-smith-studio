@@ -176,10 +176,22 @@ class StudioHandler(SimpleHTTPRequestHandler):
         ".json": "application/json; charset=utf-8",
     }
 
+    ALLOWED_ORIGINS = {
+        "https://distantvision85-svg.github.io",
+        "http://localhost:8000",
+        "http://127.0.0.1:8000",
+    }
+
     def end_headers(self):
-        self.send_header("Access-Control-Allow-Origin", "*")
+        origin = self.headers.get("Origin", "")
+        if origin in self.ALLOWED_ORIGINS:
+            self.send_header("Access-Control-Allow-Origin", origin)
+            self.send_header("Access-Control-Allow-Credentials", "true")
+            self.send_header("Vary", "Origin")
+        else:
+            self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization")
         self.send_header("Cross-Origin-Opener-Policy", "same-origin")
         self.send_header("Cross-Origin-Embedder-Policy", "credentialless")
         if self.path.split("?")[0].endswith((".js", ".html", "/")):
@@ -226,8 +238,6 @@ class StudioHandler(SimpleHTTPRequestHandler):
         return False
 
     def do_GET(self):
-        if not self._check_basic_auth():
-            return
         parsed = urlparse(self.path)
         path = parsed.path
 
@@ -243,6 +253,8 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 "cad": get_cad_capabilities(),
                 "segmentation": get_segmentation_capabilities(),
             })
+        if not self._check_basic_auth():
+            return
 
         if path.startswith("/api/jobs/") and path.endswith("/stream"):
             job_id = path.split("/")[3]
