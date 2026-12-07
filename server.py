@@ -222,6 +222,9 @@ class StudioHandler(SimpleHTTPRequestHandler):
             return True
         expected_user = os.environ.get("GSS_AUTH_USER", "admin")
         auth = self.headers.get("Authorization", "")
+        api_token = os.environ.get("GSS_API_TOKEN", "")
+        if api_token and auth.startswith("Bearer ") and hmac.compare_digest(auth[7:].strip(), api_token):
+            return True
         if auth.startswith("Basic "):
             try:
                 decoded = base64.b64decode(auth[6:].strip()).decode("utf-8")

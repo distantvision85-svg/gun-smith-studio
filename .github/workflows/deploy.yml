@@ -22,17 +22,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Syntax-check JS modules
-        run: find src -name "*.js" -print0 | xargs -0 -n1 node --check
+      - name: Syntax-check JS modules & JSON data
+        run: |
+          find src -name "*.js" -print0 | xargs -0 -n1 node --check
+          python3 - << 'EOF'
+          import json, pathlib
+          for p in pathlib.Path("data").glob("*.json"):
+              json.loads(p.read_text(encoding="utf-8"))
+          print("All top-level data/*.json files valid.")
+          EOF
 
-      - name: Stamp commit SHA cache-busters
+      - name: Stage static web assets & stamp commit SHA cache-busters
         run: |
           SHA="${GITHUB_SHA::8}"
+          mkdir -p _site
+          cp index.html _site/
+          for d in css src data assets; do [ -d "$d" ] && cp -r "$d" _site/; done
           python3 - "$SHA" << 'EOF'
           import pathlib, re, sys
           sha = sys.argv[1]
           pat = re.compile(r'(\.(?:js|css))\?v=[A-Za-z0-9_-]+')
-          for p in [pathlib.Path("index.html"), *pathlib.Path("src").rglob("*.js")]:
+          for p in [pathlib.Path("_site/index.html"), *pathlib.Path("_site/src").rglob("*.js")]:
               if p.exists():
                   txt = p.read_text(encoding="utf-8")
                   new_txt = pat.sub(rf'\1?v={sha}', txt)
@@ -43,7 +53,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
 
@@ -52,8 +62,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Stamp commit SHA cache-busters
+      - name: Validate Python server & stamp cache-busters
         run: |
+          python3 -m py_compile server.py scripts/extract_stock_silhouettes.py
           SHA="${GITHUB_SHA::8}"
           python3 - "$SHA" << 'EOF'
           import pathlib, re, sys

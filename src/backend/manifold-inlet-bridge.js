@@ -1,3 +1,5 @@
+const CLOUD_RUN_BASE = (typeof location !== 'undefined' && location.hostname.endsWith('github.io')) ? 'https://gun-smith-studio-659234514529.us-west1.run.app' : '';
+
 /**
  * Gun-Smith Studio v88 — Hybrid Modeling Engine Bridge
  * 1. Fast Interactive Tier: Lazy-loads manifold-3d WASM (with spatial vertex welding)
@@ -97,7 +99,7 @@ export function subtractWithManifold(THREE, stockGeometry, cutterGeometries) {
 /**
  * Cloud Run Python manifold3d boolean subtraction (POST /api/cad/boolean).
  */
-export async function subtractWithCloudManifold(THREE, stockGeometry, cutterGeometries, apiBase = '') {
+export async function subtractWithCloudManifold(THREE, stockGeometry, cutterGeometries, apiBase = CLOUD_RUN_BASE) {
   if (typeof window !== 'undefined' && window.location.protocol === 'file:') return null;
   try {
     const serialize = (geom) => {
@@ -127,7 +129,8 @@ export async function subtractWithCloudManifold(THREE, stockGeometry, cutterGeom
 }
 
 export async function submitServerJob(endpoint, payload, onProgress = null) {
-  const res = await fetch('/api/jobs/submit', {
+  const res = await fetch(`${CLOUD_RUN_BASE}/api/jobs/submit`, {
+    credentials: 'include',
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ type: endpoint, payload }),
@@ -136,7 +139,7 @@ export async function submitServerJob(endpoint, payload, onProgress = null) {
   const { job_id } = await res.json();
 
   return new Promise((resolve, reject) => {
-    const es = new EventSource(`/api/jobs/${job_id}/stream`);
+    const es = new EventSource(`${CLOUD_RUN_BASE}/api/jobs/${job_id}/stream`, { withCredentials: true });
     es.onmessage = (evt) => {
       try {
         const msg = JSON.parse(evt.data);
@@ -147,7 +150,7 @@ export async function submitServerJob(endpoint, payload, onProgress = null) {
     };
     es.onerror = () => {
       es.close();
-      fetch(`/api/jobs/${job_id}`).then(r => r.json()).then(d => {
+      fetch(`${CLOUD_RUN_BASE}/api/jobs/${job_id}`, { credentials: 'include' }).then(r => r.json()).then(d => {
         if (d.status === 'done') resolve(d.result);
         else reject(new Error(d.error || 'SSE stream interrupted'));
       }).catch(reject);
@@ -156,7 +159,7 @@ export async function submitServerJob(endpoint, payload, onProgress = null) {
 }
 
 export async function getEngineHealth() {
-  const res = await fetch('/api/health');
+  const res = await fetch(`${CLOUD_RUN_BASE}/api/health`);
   if (!res.ok) throw new Error(`Health check failed: ${res.status}`);
   return res.json();
 }

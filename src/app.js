@@ -3844,7 +3844,9 @@ function bootGunSmithStudio() {
           const p = state.params;
           showToast('Compiling precision B-Rep .STEP via Cloud Run build123d...');
           try {
-            const resp = await fetch('/api/cad/compile', {
+            const _apiBase = location.hostname.endsWith('github.io') ? 'https://gun-smith-studio-659234514529.us-west1.run.app' : '';
+            const resp = await fetch(`${_apiBase}/api/cad/compile`, {
+              credentials: 'include',
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({
