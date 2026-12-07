@@ -1,0 +1,32 @@
+{
+  "bavarian_hogback": {
+    "file": "refs/stock_style_examples/bavarian_hogback.jpg",
+    "bytes": 96685,
+    "source": "https://i.redd.it/trmogboqzzd01.jpg"
+  },
+  "thumbhole_sporter": {
+    "file": "refs/stock_style_examples/thumbhole_sporter.jpg",
+    "bytes": 78635,
+    "source": "https://richardsmicrofitgunstocks.com/content/uploads/2020/08/DualGripThumbhole-AAAClaro-Side-01-scaled.jpg"
+  },
+  "mannlicher_stutzen": {
+    "file": "refs/stock_style_examples/mannlicher_stutzen.jpg",
+    "bytes": 41365,
+    "source": "https://www.akah.de/mstream.jpg?id=17519883&p=6784342"
+  },
+  "billet_chassis_mdt": {
+    "file": "refs/stock_style_examples/billet_chassis_mdt.jpg",
+    "bytes": 67646,
+    "source": "https://mdttac.ca/cdn/shop/files/106828-BLK.jpg?v=1782247060"
+  },
+  "adjustable_composite_grs": {
+    "file": "refs/stock_style_examples/adjustable_composite_grs.jpg",
+    "bytes": 63803,
+    "source": "https://cdn11.bigcommerce.com/s-xmhi0n0qqr/images/stencil/1280x1280/products/3384/10912/p_GROUP-9151_grsCustomDefault_1__57579.1715874473.jpg?c=1"
+  },
+  "fclass_benchrest": {
+    "file": "refs/stock_style_examples/fclass_benchrest.png",
+    "bytes": 892743,
+    "source": "https://www.prestigiouswoodstocks.com/cdn/shop/files/20230921_163958_inPixio.png?v=1695658403&width=1946"
+  }
+}
