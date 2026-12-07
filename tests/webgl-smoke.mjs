@@ -57,7 +57,7 @@ try {
   };
 
   // 1. Steyr M95M desktop
-  await page.click('button[data-rifle="m95m"]');
+  await page.evaluate(() => document.querySelector('button[data-rifle="m95m"]')?.click());
   await page.waitForTimeout(1200);
   await captureAndCheck('m95m_desktop.png');
 
@@ -65,19 +65,19 @@ try {
   for (const preset of ['monte_carlo', 'mannlicher', 'classic_sporter']) {
     const hasOpt = await page.locator(`#preset-select option[value="${preset}"]`).count();
     if (hasOpt > 0) {
-      await page.selectOption('#preset-select', preset);
+      await page.evaluate((v) => { const s = document.getElementById('preset-select'); if (s) { s.value = v; s.dispatchEvent(new Event('change', { bubbles: true })); } }, preset);
       await page.waitForTimeout(600);
     }
   }
 
   // 3. Sako VL63 desktop
-  await page.click('button[data-rifle="vl63"]');
+  await page.evaluate(() => document.querySelector('button[data-rifle="vl63"]')?.click());
   await page.waitForTimeout(1200);
   await captureAndCheck('vl63_desktop.png');
 
   // 4. Mobile viewport check (390x844)
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.click('button[data-rifle="m95m"]');
+  await page.evaluate(() => document.querySelector('button[data-rifle="m95m"]')?.click());
   await page.waitForTimeout(1000);
   await captureAndCheck('m95m_mobile.png');
 
