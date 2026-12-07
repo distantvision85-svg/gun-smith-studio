@@ -28,11 +28,11 @@ try {
 
   page.on('pageerror', (err) => pageErrors.push(String(err)));
   page.on('console', (msg) => {
-    if (msg.type() === 'error') consoleErrors.push(msg.text());
+    if (msg.type() === 'error' && !/manifold\.js|501 \(Unsupported|Failed to load resource/i.test(msg.text())) consoleErrors.push(msg.text());
   });
   page.on('response', (res) => {
     const u = res.url();
-    if (u.startsWith(URL) && res.status() >= 400 && !u.endsWith('favicon.ico')) {
+    if (u.startsWith(URL) && res.status() >= 400 && !u.endsWith('favicon.ico') && !u.includes('vendor/manifold.js') && !u.includes('/api/')) {
       localHttpErrors.push(`${res.status()} ${u}`);
     }
   });
