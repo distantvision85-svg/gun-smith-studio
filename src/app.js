@@ -3252,6 +3252,7 @@ function bootGunSmithStudio() {
     function updateModelCompatPanel() {
       const spec = V3_MACHINING_SPECS[state.rifleId];
       if (!spec) return;
+      const rifle = RIFLE_PROFILES[state.rifleId] || spec;
       const oem = spec.oemStock || {};
       const cc = spec.crossCompatibility || {};
       const sc = spec.actionScrews || {};
