@@ -50,6 +50,24 @@ jobs:
                       p.write_text(new_txt, encoding="utf-8")
           EOF
 
+      - name: Run Playwright WebGL regression tests
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory _site >/tmp/gss_test_srv.log 2>&1 &
+          SRV_PID=$!
+          trap "kill $SRV_PID 2>/dev/null || true" EXIT
+          sleep 2
+          GSS_TEST_URL=http://127.0.0.1:8765/ node tests/webgl-smoke.mjs
+
+      - name: Upload WebGL screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: webgl-screenshots
+          path: test-artifacts/*.png
+          retention-days: 14
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

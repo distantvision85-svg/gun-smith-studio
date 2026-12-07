@@ -1,0 +1,93 @@
+import fs from 'fs';
+import path from 'path';
+import { chromium } from 'playwright';
+
+const URL = process.env.GSS_TEST_URL || 'http://127.0.0.1:8765/';
+const OUT = path.resolve('test-artifacts');
+fs.mkdirSync(OUT, { recursive: true });
+
+const pageErrors = [];
+const consoleErrors = [];
+const localHttpErrors = [];
+
+const browser = await chromium.launch({
+  headless: true,
+  args: [
+    '--no-sandbox',
+    '--enable-webgl',
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--ignore-gpu-blocklist'
+  ]
+});
+
+try {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 840 } });
+  const page = await context.newPage();
+
+  page.on('pageerror', (err) => pageErrors.push(String(err)));
+  page.on('console', (msg) => {
+    if (msg.type() === 'error') consoleErrors.push(msg.text());
+  });
+  page.on('response', (res) => {
+    const u = res.url();
+    if (u.startsWith(URL) && res.status() >= 400 && !u.endsWith('favicon.ico')) {
+      localHttpErrors.push(`${res.status()} ${u}`);
+    }
+  });
+
+  await page.goto(URL, { waitUntil: 'networkidle', timeout: 45000 });
+
+  // Open 3D Stock & Fitment Studio from dashboard
+  const studioBtn = page.locator('button[data-preset-mode="stock_studio"]');
+  if (await studioBtn.isVisible().catch(() => false)) {
+    await studioBtn.click();
+  }
+  await page.waitForSelector('canvas', { state: 'visible', timeout: 20000 });
+  await page.waitForTimeout(1500);
+
+  const captureAndCheck = async (name) => {
+    const file = path.join(OUT, name);
+    const buf = await page.screenshot({ path: file });
+    if (buf.length < 15000) {
+      throw new Error(`Screenshot ${name} looks blank (${buf.length} bytes)`);
+    }
+    console.log(`PASS screenshot: ${name} (${(buf.length / 1024).toFixed(1)} KB)`);
+  };
+
+  // 1. Steyr M95M desktop
+  await page.click('button[data-rifle="m95m"]');
+  await page.waitForTimeout(1200);
+  await captureAndCheck('m95m_desktop.png');
+
+  // 2. Cycle key stock presets to catch curve/loft crashes
+  for (const preset of ['monte_carlo', 'mannlicher', 'classic_sporter']) {
+    const hasOpt = await page.locator(`#preset-select option[value="${preset}"]`).count();
+    if (hasOpt > 0) {
+      await page.selectOption('#preset-select', preset);
+      await page.waitForTimeout(600);
+    }
+  }
+
+  // 3. Sako VL63 desktop
+  await page.click('button[data-rifle="vl63"]');
+  await page.waitForTimeout(1200);
+  await captureAndCheck('vl63_desktop.png');
+
+  // 4. Mobile viewport check (390x844)
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.click('button[data-rifle="m95m"]');
+  await page.waitForTimeout(1000);
+  await captureAndCheck('m95m_mobile.png');
+
+  if (pageErrors.length || consoleErrors.length || localHttpErrors.length) {
+    console.error('Page errors:', pageErrors);
+    console.error('Console errors:', consoleErrors);
+    console.error('Local HTTP errors:', localHttpErrors);
+    process.exit(1);
+  }
+  console.log('ALL WEBGL REGRESSION CHECKS PASSED (0 errors, 3 non-blank renders).');
+} finally {
+  await browser.close();
+}
