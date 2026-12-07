@@ -3850,7 +3850,7 @@ function bootGunSmithStudio() {
             const resp = await fetch(`${_apiBase}/api/cad/compile`, {
               credentials: 'include',
               method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
+              headers: Object.assign({ 'Content-Type': 'application/json' }, (localStorage.getItem('gss_api_token') ? { Authorization: 'Bearer ' + localStorage.getItem('gss_api_token') } : {})),
               body: JSON.stringify({
                 formats: ['step'],
                 recipe: (() => {
@@ -4009,3 +4009,5 @@ window.__gssRenderFootprintRefs = function(rifle, footprintId) {
   }
   window.__gssFootprintRefsPromise.then(paint);
 };
+
+;(function(){ const el = document.getElementById('set-cloudrun-token'); if (el) el.value = localStorage.getItem('gss_api_token') || ''; })();

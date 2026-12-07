@@ -1,3 +1,4 @@
+function getAuthHeaders_() { const t = (typeof localStorage !== 'undefined' && localStorage.getItem('gss_api_token')) || ''; return t ? { 'Content-Type': 'application/json', Authorization: 'Bearer ' + t } : { 'Content-Type': 'application/json' }; }
 const CLOUD_RUN_BASE = (typeof location !== 'undefined' && location.hostname.endsWith('github.io')) ? 'https://gun-smith-studio-659234514529.us-west1.run.app' : '';
 
 /**
@@ -108,7 +109,7 @@ export async function subtractWithCloudManifold(THREE, stockGeometry, cutterGeom
     };
     const resp = await fetch(`${apiBase}/api/cad/boolean`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: getAuthHeaders_(),
       body: JSON.stringify({
         stock: serialize(stockGeometry),
         cutters: cutterGeometries.map(serialize),
@@ -132,7 +133,7 @@ export async function submitServerJob(endpoint, payload, onProgress = null) {
   const res = await fetch(`${CLOUD_RUN_BASE}/api/jobs/submit`, {
     credentials: 'include',
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: getAuthHeaders_(),
     body: JSON.stringify({ type: endpoint, payload }),
   });
   if (!res.ok) throw new Error(`Job submit failed: ${res.status}`);
