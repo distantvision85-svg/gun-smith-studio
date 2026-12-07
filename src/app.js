@@ -28,6 +28,8 @@ import { createBlueprints2D } from './views/blueprints-2d.js';
 import { createCadExporters } from './cad/cad-exports.js';
 import { bindStudioUI } from './ui/ui-bindings.js?v=111';
 import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=114';
+import { loadPhotoSilhouettes } from './geometry/photo-silhouette-loader.js?v=125';
+loadPhotoSilhouettes().then(() => { if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); });
 
 EXTRA_SLIDER_DEFS_V78.forEach(d => {
   if (!SLIDER_DEFS.some(x => x.key === d.key)) SLIDER_DEFS.push(d);

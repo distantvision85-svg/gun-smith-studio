@@ -1,3 +1,4 @@
+import { getPhotoProfile, samplePhotoStation } from './photo-silhouette-loader.js?v=125';
 // Gun-Smith Studio v120 — Independent Per-Category Photo-Calibrated Stock Profile Builders
 const lerp = (a, b, t) => a + (b - a) * t;
 
@@ -257,8 +258,39 @@ export function resolveProfileFamily(presetId, preset, p) {
   return 'classic_sporter';
 }
 
+const FAMILY_TO_SILHOUETTE = {
+  classic_sporter: 'classic_sporter',
+  monte_carlo: 'monte_carlo',
+  military_full: 'military_m95m',
+  english_straight: 'english_straight',
+  mannlicher: 'mannlicher_full',
+  two_piece_lever: 'lever_two_piece',
+  thumbhole: 'thumbhole_sporter',
+  tactical_chassis: 'tactical_chassis',
+  bullpup_chassis: 'bullpup_chassis'
+};
+
 export function buildStockProfileCurves(ctx) {
   const d = sharedDatums(ctx);
   const family = resolveProfileFamily(ctx.presetId, ctx.preset, ctx.p);
-  return BUILDERS[family](d);
+  const curves = BUILDERS[family](d);
+  const silKey = FAMILY_TO_SILHOUETTE[family] || ctx.presetId;
+  if (getPhotoProfile(silKey)) {
+    const stockLen = Math.max(12, d.xForend - d.xButt);
+    const blend = 0.35;
+    const midY = (d.heelY + d.toeY) * 0.5;
+    curves.topPts = curves.topPts.map(([x, y]) => {
+      if (x >= -5.8) return [x, y];
+      const u = (x - d.xButt) / stockLen;
+      const s = samplePhotoStation(silKey, u, stockLen);
+      return s ? [x, lerp(y, midY + s.yTop, blend)] : [x, y];
+    });
+    curves.botPts = curves.botPts.map(([x, y]) => {
+      if (x >= -5.8) return [x, y];
+      const u = (x - d.xButt) / stockLen;
+      const s = samplePhotoStation(silKey, u, stockLen);
+      return s ? [x, lerp(y, midY + s.yBot, blend)] : [x, y];
+    });
+  }
+  return curves;
 }
