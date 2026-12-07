@@ -49,7 +49,6 @@ jobs:
 
   deploy-cloud-run:
     runs-on: ubuntu-latest
-    if: ${{ secrets.GCP_SA_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
 
