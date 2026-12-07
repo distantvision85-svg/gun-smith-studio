@@ -15,7 +15,7 @@ import {
   buildThumbholeStockGroup,
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup
-} from './geometry/stock-architectures.js?v=123';
+} from './geometry/stock-architectures.js?v=124';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js';
 import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=115';
 import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=113';
