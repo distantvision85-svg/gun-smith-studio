@@ -165,3 +165,18 @@ body.ui-high-contrast header {
   transform: translateY(0);
   opacity: 1;
 }
+
+/* Compact Mobile Header & Single-Row Camera Toolbar */
+.studio-header { min-height: 36px; padding: 4px 8px !important; }
+.studio-header button { padding: 4px 6px !important; }
+.gss-cam-toolbar { scrollbar-width: none; -ms-overflow-style: none; }
+.gss-cam-toolbar::-webkit-scrollbar { display: none; }
+.gss-cam-toolbar .cam-btn,
+.gss-cam-toolbar select,
+.gss-cam-toolbar #btn-autorotate {
+  padding: 2px 7px !important;
+  font-size: 10.5px !important;
+  line-height: 1.3 !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+}

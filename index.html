@@ -160,16 +160,16 @@
   </div>
 
   <!-- Top Header & View Pane Switcher -->
-  <header class="studio-header hidden bg-[#141a23] border-b border-slate-800 flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 sticky top-0 z-40">
+  <header class="studio-header hidden bg-[#141a23] border-b border-slate-800 flex flex-nowrap items-center justify-between gap-1.5 px-2 py-1 sticky top-0 z-40">
     <!-- Left: Sidebar Toggle + Brand + Active Model (xl+) -->
-    <div class="flex items-center gap-2.5 shrink-0 min-w-0">
+    <div class="flex items-center gap-1.5 min-w-0 flex-1">
       <button type="button" id="btn-header-menu" class="p-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center transition shrink-0" title="Open App Menu" aria-label="Open App Menu">
         <svg class="w-4 h-4 text-slate-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
       <button type="button" id="btn-toggle-sidebar" class="p-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center transition shrink-0" title="Toggle Controls Sidebar (Expand Display Area)" aria-label="Toggle Sidebar">
         <i data-lucide="panel-left" class="w-4 h-4 text-blue-400"></i>
       </button>
-      <h1 class="text-sm font-semibold tracking-tight text-white whitespace-nowrap">Gun-Smith Studio</h1>
+      <h1 class="text-xs sm:text-sm font-semibold tracking-tight text-white truncate">Gun-Smith Studio</h1>
       <span id="hdr-active-rifle" class="hidden sm:inline-block text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 border border-blue-500/35 text-blue-200 truncate max-w-[200px]">Steyr-Mannlicher M95M</span>
     </div>
     <!-- Right: Compact Action Controls -->
@@ -577,9 +577,9 @@
           </div>
         </div>
         <!-- 3D Viewport Toolbar (Below Visualizer) -->
-        <div class="bg-[#141a23]/90 border-t border-slate-800 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-1">
-            <span class="text-[11px] text-slate-400 mr-1">Camera:</span>
+        <div class="gss-cam-toolbar bg-[#141a23]/90 border-t border-slate-800 px-2 py-1 flex flex-nowrap items-center justify-between gap-1.5 overflow-x-auto">
+          <div class="flex flex-nowrap items-center gap-1 shrink-0">
+            <span class="hidden sm:inline text-[10px] text-slate-400 mr-0.5">Camera:</span>
             <button type="button" data-cam="iso" class="cam-btn px-2 py-1 text-[11px] rounded bg-blue-500/20 text-blue-300 border border-blue-500/40">3/4 Iso</button>
             <button type="button" data-cam="left" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Left Cheek</button>
             <button type="button" data-cam="right" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Right Action</button>
@@ -587,7 +587,7 @@
             <button type="button" data-cam="butt" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Butt Cast</button>
             <button type="button" data-cam="inlet" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Inlet Zoom</button>
           </div>
-          <div class="flex items-center gap-2">
+          <div class="flex items-center gap-1 shrink-0">
             <select id="lighting-select" class="bg-slate-800 border border-slate-700 rounded px-2 py-1 text-[11px] text-slate-200">
               <option value="workshop">Workshop Warm</option>
               <option value="daylight">Daylight Neutral</option>
