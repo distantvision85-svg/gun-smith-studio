@@ -34,8 +34,11 @@ loadPhotoSilhouettes().then(() => { if (typeof rebuildRifle3D === 'function') re
 EXTRA_SLIDER_DEFS_V78.forEach(d => {
   if (!SLIDER_DEFS.some(x => x.key === d.key)) SLIDER_DEFS.push(d);
 });
+if (!SLIDER_DEFS.some(x => x.key === 'photoBlend')) {
+  SLIDER_DEFS.push({ key: 'photoBlend', label: 'Photo Silhouette Blend', min: 0, max: 100, step: 5, unit: '%' });
+}
 Object.values(RIFLE_PROFILES).forEach(rp => {
-  if (rp && rp.defaults) rp.defaults = Object.assign({}, DEFAULT_EXTRA_PARAMS_V78, rp.defaults);
+  if (rp && rp.defaults) rp.defaults = Object.assign({ photoBlend: 0 }, DEFAULT_EXTRA_PARAMS_V78, rp.defaults);
 });
 
 // Sync VL63 default profile baseline to verified CAD specs (1.10" receiver, 6.20" length, 22.875" barrel)
@@ -1652,6 +1655,7 @@ function bootGunSmithStudio() {
   // =========================================================================
     function fmtDim(val, unit = 'in') {
       if (unit === 'deg') return `${val.toFixed(1)}°`;
+      if (unit === '%') return `${Math.round(val || 0)}%`;
       if (state.metricUnits) return `${(val * 25.4).toFixed(1)} mm`;
       return `${val.toFixed(2)}"`;
     }
@@ -2191,6 +2195,7 @@ function bootGunSmithStudio() {
       return params;
     }
 
+    window.__selectRifle = selectRifle;
     function selectRifle(rifleId) {
       state.rifleId = rifleId;
       const r = RIFLE_PROFILES[rifleId];

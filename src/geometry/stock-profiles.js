@@ -303,9 +303,10 @@ export function buildStockProfileCurves(ctx) {
   const family = resolveProfileFamily(ctx.presetId, ctx.preset, ctx.p);
   const curves = BUILDERS[family](d);
   const silKey = FAMILY_TO_SILHOUETTE[family] || ctx.presetId;
-  if (getPhotoProfile(silKey)) {
+  const photoProf = getPhotoProfile(silKey);
+  const blend = Math.max(0, Math.min(1, ((ctx.p && ctx.p.photoBlend) || 0) / 100));
+  if (photoProf && photoProf.bareStockValid && blend > 0) {
     const stockLen = Math.max(12, d.xForend - d.xButt);
-    const blend = 0.0; // Disabled until bare-stock butt-left studio silhouettes replace full-rifle GrabCut refs
     const midY = (d.heelY + d.toeY) * 0.5;
     curves.topPts = curves.topPts.map(([x, y]) => {
       if (x >= -5.8) return [x, y];

@@ -70,10 +70,22 @@ try {
     }
   }
 
+  // 2B. Exercise Photo Silhouette Blend slider at 50%
+  await page.evaluate(() => {
+    const sl = document.getElementById('sl-photoBlend');
+    if (sl) { sl.value = '50'; sl.dispatchEvent(new Event('input', { bubbles: true })); sl.dispatchEvent(new Event('change', { bubbles: true })); }
+  });
+  await page.waitForTimeout(600);
+
   // 3. Sako VL63 desktop
   await page.evaluate(() => document.querySelector('button[data-rifle="vl63"]')?.click());
   await page.waitForTimeout(1200);
   await captureAndCheck('vl63_desktop.png');
+
+  // 3B. Remington 700 SA desktop
+  await page.evaluate(() => { if (typeof window.__selectRifle === 'function') window.__selectRifle('rem700sa'); });
+  await page.waitForTimeout(1200);
+  await captureAndCheck('rem700sa_desktop.png');
 
   // 4. Mobile viewport check (390x844)
   await page.setViewportSize({ width: 390, height: 844 });
@@ -87,7 +99,7 @@ try {
     console.error('Local HTTP errors:', localHttpErrors);
     process.exit(1);
   }
-  console.log('ALL WEBGL REGRESSION CHECKS PASSED (0 errors, 3 non-blank renders).');
+  console.log('ALL WEBGL REGRESSION CHECKS PASSED (0 errors, 4 non-blank renders).');
 } finally {
   await browser.close();
 }
