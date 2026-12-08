@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — Modular ES Orchestrator
-// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=126, vl63-assembly.js,
+// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=127, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
 import { createStudioStore } from './state/store.js';
 import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js';
@@ -7,7 +7,7 @@ import { clamp, smoothstep, lerp } from './geometry/math.js';
 import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js';
 import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js';
 import { filterIdsByTags, searchCatalog } from './data/search.js';
-import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=126';
+import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=127';
 import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js';
 import {
   superellipseUnit,
@@ -16,22 +16,22 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=126';
+} from './geometry/stock-architectures.js?v=127';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js';
-import { buildRifleAccessories } from './geometry/accessories.js?v=126';
-import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=126';
-import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=126';
-import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=126';
-import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=126';
+import { buildRifleAccessories } from './geometry/accessories.js?v=127';
+import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=127';
+import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=127';
+import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=127';
+import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=127';
 import { createPBRMaterialBank } from './scene/pbr-materials.js';
-import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=126';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=126';
+import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=127';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=127';
 import { createBlueprints2D } from './views/blueprints-2d.js';
 import { createCadExporters } from './cad/cad-exports.js';
-import { bindStudioUI } from './ui/ui-bindings.js?v=126';
-import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=126';
-import { loadPhotoSilhouettes } from './geometry/photo-silhouette-loader.js?v=126';
-import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=126';
+import { bindStudioUI } from './ui/ui-bindings.js?v=127';
+import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=127';
+import { loadPhotoSilhouettes } from './geometry/photo-silhouette-loader.js?v=127';
+import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=127';
 loadPhotoSilhouettes().then(() => { if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); });
 
 EXTRA_SLIDER_DEFS_V78.forEach(d => {

@@ -140,7 +140,8 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       keyLight = new THREE.DirectionalLight(0xfff1dc, 1.38);
       keyLight.position.set(14, 22, 18);
       keyLight.castShadow = true;
-      keyLight.shadow.mapSize.set(2048, 2048);
+      const shRes = window.innerWidth < 768 ? 1024 : 2048;
+      keyLight.shadow.mapSize.set(shRes, shRes);
       if (keyLight.shadow.camera) {
         keyLight.shadow.camera.left = -26;
         keyLight.shadow.camera.right = 26;
