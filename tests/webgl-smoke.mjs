@@ -91,6 +91,27 @@ try {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.evaluate(() => document.querySelector('button[data-rifle="m95m"]')?.click());
   await page.waitForTimeout(1000);
+  // Verify sticky top visualizer + unified sidebar feature dropdown on mobile
+  const mobileAudit = await page.evaluate(() => {
+    const sel = document.getElementById('sidebar-feature-select');
+    const main = document.querySelector('main.studio-main');
+    if (sel) {
+      const dimOpt = Array.from(sel.options).find(o => /parametric/i.test(o.textContent));
+      if (dimOpt) { sel.value = dimOpt.value; sel.dispatchEvent(new Event('change', { bubbles: true })); }
+    }
+    const r = main ? main.getBoundingClientRect() : null;
+    return {
+      dropdownOptions: sel ? sel.options.length : 0,
+      mainHeight: r ? Math.round(r.height) : 0,
+      caliber: document.getElementById('badge-caliber')?.textContent?.trim() || '',
+      preset: document.getElementById('sec-preset-badge')?.textContent?.trim() || ''
+    };
+  });
+  console.log('MOBILE UX & MODEL SCRAPE:', JSON.stringify(mobileAudit));
+  if (mobileAudit.dropdownOptions < 6 || mobileAudit.mainHeight > 440) {
+    throw new Error('Mobile sticky visualizer or dropdown failed: ' + JSON.stringify(mobileAudit));
+  }
+  await page.waitForTimeout(400);
   await captureAndCheck('m95m_mobile.png');
 
   if (pageErrors.length || consoleErrors.length || localHttpErrors.length) {

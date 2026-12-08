@@ -193,6 +193,11 @@
   <div id="workspace-shell" class="hidden flex-1 flex flex-col lg:flex-row lg:min-h-0">
     <!-- Left Parametric Control Sidebar (Each Section Defaults to Rolled-Up Header State) -->
     <aside id="control-sidebar" class="order-2 lg:order-1 w-full lg:w-[308px] bg-[#141a23] border-t lg:border-t-0 lg:border-r border-slate-800 flex-shrink-0 lg:overflow-y-auto p-3 space-y-2.5">
+      <!-- Unified Feature Selector Dropdown -->
+      <div id="sidebar-feature-bar" class="sticky top-0 z-10 -mx-3 -mt-3 px-3 py-2 bg-[#141a23]/95 backdrop-blur border-b border-slate-800 flex items-center gap-2">
+        <label for="sidebar-feature-select" class="text-[10px] font-semibold uppercase tracking-wider text-blue-300 shrink-0">Feature</label>
+        <select id="sidebar-feature-select" class="flex-1 min-w-0 bg-[#1b2330] border border-blue-500/40 rounded-md px-2 py-1.5 text-xs font-medium text-white focus:outline-none focus:border-blue-400"></select>
+      </div>
       <!-- 1. Rifle Make & Model -->
       <details class="sidebar-sec rounded-lg bg-[#18202c] border border-slate-700/80 overflow-hidden">
         <summary class="px-3 py-2.5 flex items-center justify-between gap-2 hover:bg-[#1f2938] transition select-none">
@@ -204,8 +209,8 @@
         </summary>
         <div class="px-3 pb-3 pt-1.5 border-t border-slate-800/80 space-y-2">
           <div class="relative">
-            <input id="rifle-search-input" type="text" placeholder="Filter 655 models or footprint (e.g. Rem 700, M95, HW97)..." class="w-full bg-[#111722] border border-slate-700 rounded-md px-2.5 py-1.5 text-[11px] text-white placeholder-slate-500 focus:outline-none focus:border-blue-400">
-            <span id="rifle-search-count" class="absolute right-2 top-1.5 text-[10px] font-mono text-slate-400">655</span>
+            <input id="rifle-search-input" type="text" placeholder="Filter 682 models or footprint (e.g. Rem 700, M95, HW97)..." class="w-full bg-[#111722] border border-slate-700 rounded-md px-2.5 py-1.5 text-[11px] text-white placeholder-slate-500 focus:outline-none focus:border-blue-400">
+            <span id="rifle-search-count" class="absolute right-2 top-1.5 text-[10px] font-mono text-slate-400">682</span>
           </div>
           <div id="cat-filter-pills" class="flex flex-wrap gap-1">
             <button type="button" data-cat-filter="all" class="cat-pill px-1.5 py-0.5 rounded text-[10px] font-medium bg-blue-500/25 border border-blue-500/60 text-blue-200">All</button>
@@ -511,11 +516,11 @@
     </aside>
 
     <!-- Right Main Content Panes -->
-    <main class="studio-main order-1 lg:order-2 flex-1 min-w-0 flex flex-col bg-[#0d1117] lg:min-h-0 lg:overflow-hidden">
+    <main class="studio-main order-1 lg:order-2 sticky top-0 z-20 h-[44vh] min-h-[250px] max-h-[420px] border-b border-slate-800 shadow-lg lg:static lg:h-auto lg:max-h-none lg:border-b-0 lg:shadow-none flex-1 min-w-0 flex flex-col bg-[#0d1117] lg:min-h-0 lg:overflow-hidden">
       <!-- PANE 1: 3D STUDIO -->
-      <section id="pane-studio3d" class="pane-view flex-1 flex flex-col min-h-[540px] lg:min-h-0">
+      <section id="pane-studio3d" class="pane-view flex-1 flex flex-col h-full min-h-0">
         <!-- 3D Canvas Host (Top-First Layout) -->
-        <div id="webgl-host-main" class="relative flex-1 min-h-[420px] bg-gradient-to-b from-[#151923] via-[#10131a] to-[#0b0d12]">
+        <div id="webgl-host-main" class="relative flex-1 min-h-[200px] lg:min-h-[420px] bg-gradient-to-b from-[#151923] via-[#10131a] to-[#0b0d12]">
           <!-- Floating HUD Overlay (Minimized by Default) -->
           <div class="absolute top-2.5 left-2.5 z-10 flex flex-col gap-1.5 max-w-xs">
             <details id="hud-info-details" class="pointer-events-auto group">
@@ -727,7 +732,7 @@
       </section>
 
       <!-- PANE 6: MECHANICAL PARTS ASSEMBLY VIEW (NO STOCK, EXPLODED + BOLT CYCLE + PARTS LEGEND) -->
-      <section id="pane-assembly" class="pane-view hidden flex-1 flex flex-col min-h-[540px] lg:min-h-0">
+      <section id="pane-assembly" class="pane-view hidden flex-1 flex flex-col h-full min-h-0">
         <div class="flex-1 flex flex-col lg:flex-row min-h-0">
           <div class="flex-1 flex flex-col min-h-0">
           <div id="webgl-host-assembly" class="relative flex-1 min-h-[380px] bg-gradient-to-b from-[#131722] via-[#0e1118] to-[#090b10]">
@@ -996,6 +1001,15 @@
                 <option value="90">Compact (90%)</option>
                 <option value="100" selected>Standard (100%)</option>
                 <option value="110">Large (110%)</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-300">Features Below Visualizer</span>
+              <select id="set-feature-stack-count" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-xs text-slate-200">
+                <option value="1" selected>1 (Dropdown Focus)</option>
+                <option value="2">2 Stacked</option>
+                <option value="3">3 Stacked</option>
+                <option value="all">All Stacked</option>
               </select>
             </div>
             <div class="flex items-center justify-between gap-2">

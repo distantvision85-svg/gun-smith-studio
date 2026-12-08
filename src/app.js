@@ -29,6 +29,7 @@ import { createCadExporters } from './cad/cad-exports.js';
 import { bindStudioUI } from './ui/ui-bindings.js?v=111';
 import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=114';
 import { loadPhotoSilhouettes } from './geometry/photo-silhouette-loader.js?v=125';
+import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=126';
 loadPhotoSilhouettes().then(() => { if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); });
 
 EXTRA_SLIDER_DEFS_V78.forEach(d => {
@@ -4020,3 +4021,6 @@ window.__gssRenderFootprintRefs = function(rifle, footprintId) {
 };
 
 ;(function(){ const el = document.getElementById('set-cloudrun-token'); if (el) el.value = localStorage.getItem('gss_api_token') || ''; })();
+
+
+if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initSidebarFeatureSwitcher); } else { initSidebarFeatureSwitcher(); }
