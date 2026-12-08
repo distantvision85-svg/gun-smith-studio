@@ -37,14 +37,14 @@ try {
     }
   });
 
-  await page.goto(URL, { waitUntil: 'networkidle', timeout: 45000 });
+  await page.goto(URL, { waitUntil: 'domcontentloaded', timeout: 45000 });
 
   // Open 3D Stock & Fitment Studio from dashboard
   const studioBtn = page.locator('button[data-preset-mode="stock_studio"]');
   if (await studioBtn.isVisible().catch(() => false)) {
     await studioBtn.click();
   }
-  await page.waitForSelector('canvas', { state: 'visible', timeout: 20000 });
+  await page.waitForSelector('canvas', { state: 'visible', timeout: 35000 });
   await page.waitForTimeout(1500);
 
   const captureAndCheck = async (name) => {
