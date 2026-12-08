@@ -384,6 +384,66 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 )
                 return self._send_json(result)
 
+            if path == "/api/catalog/upsert":
+                import re as _re, urllib.request as _ureq, urllib.error as _uerr
+                make = str(body.get("make") or "").strip()
+                model = str(body.get("model") or "").strip()
+                caliber = str(body.get("caliber") or "").strip()
+                if not make or not model:
+                    return self._send_json({"ok": False, "error": "Missing required fields: make and model"}, status=400)
+                raw_id = str(body.get("id") or f"{make}_{model}").lower()
+                mid = _re.sub(r"[^a-z0-9]+", "_", raw_id).strip("_")
+                entry = dict(body)
+                entry.update({
+                    "id": mid,
+                    "make": make,
+                    "model": model,
+                    "caliber": caliber or "TBD",
+                    "category": str(body.get("category") or "Modern Centerfire Bolt").strip(),
+                    "actionFamily": str(body.get("actionFamily") or "turn_bolt").strip(),
+                    "footprintId": str(body.get("footprintId") or "CUSTOM").strip(),
+                    "fidelity_status": str(body.get("fidelity_status") or "needs_trace").strip(),
+                })
+                gh_token = os.environ.get("GITHUB_SYNC_TOKEN", "").strip()
+                gh_repo = os.environ.get("GITHUB_SYNC_REPO", "distantvision85-svg/gun-smith-studio").strip()
+                gh_branch = os.environ.get("GITHUB_SYNC_BRANCH", "main").strip()
+                if not gh_token:
+                    return self._send_json({"ok": False, "error": "GITHUB_SYNC_TOKEN not configured on Cloud Run"}, status=503)
+                api_url = f"https://api.github.com/repos/{gh_repo}/contents/data/models/{mid}.json"
+                gh_headers = {
+                    "Authorization": f"Bearer {gh_token}",
+                    "Accept": "application/vnd.github+json",
+                    "User-Agent": "GunSmithStudio-CloudRun/1.0",
+                }
+                existing_sha = None
+                try:
+                    get_req = _ureq.Request(f"{api_url}?ref={gh_branch}", headers=gh_headers)
+                    existing_sha = json.loads(_ureq.urlopen(get_req, timeout=10).read().decode()).get("sha")
+                except _uerr.HTTPError as he:
+                    if he.code != 404:
+                        raise
+                content_b64 = base64.b64encode((json.dumps(entry, indent=2) + "\n").encode("utf-8")).decode("ascii")
+                put_payload = {
+                    "message": f"Catalog upsert: {make} {model} ({mid})",
+                    "content": content_b64,
+                    "branch": gh_branch,
+                }
+                if existing_sha:
+                    put_payload["sha"] = existing_sha
+                put_req = _ureq.Request(
+                    api_url,
+                    data=json.dumps(put_payload).encode("utf-8"),
+                    headers={**gh_headers, "Content-Type": "application/json"},
+                    method="PUT",
+                )
+                put_res = json.loads(_ureq.urlopen(put_req, timeout=15).read().decode())
+                return self._send_json({
+                    "ok": True,
+                    "id": mid,
+                    "path": f"data/models/{mid}.json",
+                    "commit": put_res.get("commit", {}).get("sha"),
+                })
+
             if path == "/api/jobs/submit":
                 job_type = body.get("type")
                 if not job_type:
