@@ -419,6 +419,16 @@ function catmullRom2D(pts, u) {
             if (y > grooveY) y = grooveY;
           }
 
+          // Automatic underside inlet (trigger housing, bottom metal & mag well) tracking manual steel alignment
+          if (cosT < -0.22) {
+            const dualIn = evaluateDualInletAtX(x - _relX, RIFLE_PROFILES[state.rifleId]);
+            if (dualIn && dualIn.lowerHalfW > 0 && Math.abs(zRelInlet) < dualIn.lowerHalfW * 1.04) {
+              const lRatio = Math.min(0.99, Math.abs(zRelInlet) / (dualIn.lowerHalfW * 1.04));
+              const pocketCeilingY = yOffInlet - Math.max(0.28, (dualIn.lowerHeight || 1.15) * 0.45) * (1 - 0.15 * lRatio * lRatio);
+              if (y < pocketCeilingY) y = Math.min(rib.top.y - 0.18, pocketCeilingY);
+            }
+          }
+
           // Smooth feathered sporter bolt-handle scallop on Steyr M95M (+Z side)
           if (state.rifleId === 'm95m' && x < -4.95 && x > -6.15 && sinT > 0.35 && cosT > 0.12) {
             const nU = Math.sin(((x - -6.15) / 1.20) * Math.PI);

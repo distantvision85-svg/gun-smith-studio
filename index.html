@@ -524,7 +524,10 @@
         <div class="px-3 pb-3 pt-2 border-t border-slate-800/80 space-y-2.5">
           <div class="flex items-center justify-between">
             <span class="text-[10px] text-slate-400">11 Stock Spline Sliders</span>
-            <button type="button" id="btn-unit-toggle" class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">IN / MM</button>
+            <div class="flex items-center gap-1.5">
+              <button type="button" id="btn-reset-params" class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/15 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40" title="Reset all parametric sliders to rifle & preset defaults">Reset Defaults</button>
+              <button type="button" id="btn-unit-toggle" class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">IN / MM</button>
+            </div>
           </div>
           <div id="sliders-container" class="space-y-2.5"></div>
         </div>

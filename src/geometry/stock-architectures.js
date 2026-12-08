@@ -33,10 +33,10 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
 
   const userRecHalfW = Number.isFinite(params.receiverStockWidth) ? (params.receiverStockWidth * 0.5) : null;
   const recHalfW = userRecHalfW || Math.max(
-    ((rifle.receiverWidth || 1.15) * 0.5) + targetWall,
-    rifle.id === 'm95m' ? 0.90 : 0.74
+    ((rifle.receiverWidth || 1.15) * 0.5) + Math.min(targetWall, 0.22),
+    rifle.id === 'm95m' ? 0.80 : 0.70
   );
-  const wristHalfW = Number.isFinite(params.wristWidth) ? (params.wristWidth * 0.5) : 0.64;
+  const wristHalfW = Number.isFinite(params.wristWidth) ? (params.wristWidth * 0.5) : 0.50;
   const buttHalfW = Number.isFinite(params.buttWidth) ? (params.buttWidth * 0.5) : 0.84;
   const forendHalfW = Math.max(
     (params.forendWidth || 1.48) * 0.5,
@@ -53,17 +53,20 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
     zBot = lerp(recHalfW * 0.96, forendHalfW * (preset.flatForendBelly ? 1.02 : 0.88), tF);
     boxiness = lerp(userBoxiness, preset.flatForendBelly ? 4.6 : 2.6, tF);
   } else if (midX > recZoneEnd) {
-    const tR = smoothstep(recZoneEnd, -0.8, midX);
-    zTop = lerp(recHalfW * 0.74, recHalfW, tR);
-    zBot = lerp(recHalfW * 0.74, recHalfW * 0.96, tR);
-    boxiness = lerp(2.05, userBoxiness, tR);
+    // Begin tapering cleanly behind the magazine so the trigger zone is slim and sleek
+    const tR = smoothstep(recZoneEnd, -2.2, midX);
+    const trigHalfW = Math.min(wristHalfW * 1.06, recHalfW * 0.66);
+    zTop = lerp(trigHalfW * 0.92, recHalfW, tR);
+    zBot = lerp(trigHalfW * 0.96, recHalfW * 0.94, tR);
+    boxiness = lerp(1.82, Math.min(userBoxiness, 2.2), tR);
   } else if (midX > recZoneEnd - 4.2) {
     const tG = smoothstep(recZoneEnd - 4.2, recZoneEnd, midX);
-    const slimW = Math.min(wristHalfW, 0.52);
-    const wristPinch = Math.sin(tG * Math.PI) * Math.max(0.08, userWristPinch);
-    zTop = lerp(slimW * 0.58, recHalfW * 0.74, tG) - wristPinch * 0.25;
-    zBot = lerp(slimW * 0.84, recHalfW * 0.74, tG) - wristPinch * 0.35;
-    boxiness = lerp(1.85, 2.05, tG);
+    const slimW = Math.min(wristHalfW, 0.48);
+    const trigHalfW = Math.min(wristHalfW * 1.06, recHalfW * 0.66);
+    const wristPinch = Math.sin(tG * Math.PI) * Math.max(0.07, userWristPinch);
+    zTop = lerp(slimW * 0.72, trigHalfW * 0.92, tG) - wristPinch * 0.20;
+    zBot = lerp(slimW * 0.88, trigHalfW * 0.96, tG) - wristPinch * 0.24;
+    boxiness = lerp(1.75, 1.82, tG);
   } else {
     const tB = clamp((-10.0 - midX) / Math.max(1, -10.0 - bounds.xButt), 0, 1);
     zTop = lerp(wristHalfW * 0.60, buttHalfW * 0.52, tB);

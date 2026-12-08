@@ -2039,7 +2039,19 @@ function bootGunSmithStudio() {
       if (pBadge) pBadge.textContent = preset.name;
       const uBadge = document.getElementById('sec-unit-badge');
       if (uBadge) uBadge.textContent = state.metricUnits ? 'MM' : 'IN';
-      const uBtn = document.getElementById('btn-unit-toggle');
+      const uBtn = const btnResetParams = document.getElementById('btn-reset-params');
+      if (btnResetParams) {
+        btnResetParams.addEventListener('click', () => {
+          const rProf = RIFLE_PROFILES[state.rifleId] || {};
+          const pDef = STOCK_PRESETS[state.presetId] || {};
+          state.params = Object.assign({}, DEFAULT_EXTRA_PARAMS_V78, rProf.defaults || {}, pDef.params || {});
+          if (typeof buildSliders === 'function') buildSliders();
+          if (typeof rebuildAll === 'function') rebuildAll();
+          else if (typeof rebuild === 'function') rebuild();
+          if (typeof showToast === 'function') showToast('Parametric sliders reset to defaults');
+        });
+      }
+      document.getElementById('btn-unit-toggle');
       if (uBtn) {
         uBtn.textContent = state.metricUnits ? 'MM (Metric)' : 'IN (Imperial)';
         uBtn.className = state.metricUnits

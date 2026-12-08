@@ -194,9 +194,9 @@ body.ui-high-contrast header {
   }
   main.studio-main {
     flex: 0 0 auto;
-    height: var(--gss-viz-h, 38dvh);
-    min-height: 190px;
-    max-height: 74dvh;
+    height: var(--gss-viz-h, 38dvh) !important;
+    min-height: 190px !important;
+    max-height: 74dvh !important;
     position: relative;
     overflow: hidden;
   }
