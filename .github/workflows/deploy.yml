@@ -93,6 +93,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      - name: Wait for pages artifact propagation
+        run: sleep 5
       - id: deployment
         uses: actions/deploy-pages@v5
 
