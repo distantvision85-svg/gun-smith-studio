@@ -541,7 +541,40 @@
         <!-- 3D Canvas Host (Top-First Layout) -->
         <div id="webgl-host-main" class="relative flex-1 min-h-[200px] lg:min-h-[420px] bg-gradient-to-b from-[#151923] via-[#10131a] to-[#0b0d12]">
           <!-- Floating HUD Overlay (Minimized by Default) -->
-          <div class="absolute top-2.5 left-2.5 z-10 flex flex-col gap-1.5 max-w-xs">
+          <!-- Top-Left Eye Icon Toggle for Slide-Away View Controls -->
+          <button type="button" id="btn-view-drawer-toggle" class="absolute top-2 left-2 z-30 w-8 h-8 rounded-full bg-[#11141c]/85 hover:bg-[#1a202c]/95 backdrop-blur border border-slate-700/80 text-blue-300 flex items-center justify-center shadow transition" title="Toggle View &amp; Camera Controls" aria-label="Toggle View Controls">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+
+          <!-- Combined View + Zoom + Lighting Drawer (Slides Away to Left) -->
+          <div id="view-controls-drawer" class="bg-[#11141c]/92 backdrop-blur-md border border-slate-700/80 rounded-xl p-2 shadow-2xl space-y-1.5">
+            <div class="flex items-center gap-1">
+              <button type="button" id="btn-zoom-in" class="w-7 h-7 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono shrink-0" title="Zoom In">+</button>
+              <button type="button" id="btn-zoom-out" class="w-7 h-7 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono shrink-0" title="Zoom Out">&minus;</button>
+              <button type="button" id="btn-cam-reset" class="flex-1 h-7 px-2 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-blue-300 text-[11px] font-medium" title="Reset Camera">Center</button>
+              <button type="button" id="btn-autorotate" class="h-7 px-2 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 text-[10.5px] flex items-center gap-1 shrink-0" title="Toggle Auto-Orbit">
+                <i data-lucide="refresh-cw" class="w-3 h-3"></i><span>Orbit</span>
+              </button>
+            </div>
+            <div class="grid grid-cols-3 gap-1">
+              <button type="button" data-cam="iso" class="cam-btn px-1.5 py-1 text-[10.5px] rounded bg-blue-500/20 text-blue-300 border border-blue-500/40">3/4 Iso</button>
+              <button type="button" data-cam="left" class="cam-btn px-1.5 py-1 text-[10.5px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Left</button>
+              <button type="button" data-cam="right" class="cam-btn px-1.5 py-1 text-[10.5px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Right</button>
+              <button type="button" data-cam="top" class="cam-btn px-1.5 py-1 text-[10.5px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Top</button>
+              <button type="button" data-cam="butt" class="cam-btn px-1.5 py-1 text-[10.5px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Butt</button>
+              <button type="button" data-cam="inlet" class="cam-btn px-1.5 py-1 text-[10.5px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Inlet</button>
+            </div>
+            <select id="lighting-select" class="w-full bg-slate-800 border border-slate-700 rounded px-2 py-1 text-[11px] text-slate-200">
+              <option value="workshop">Workshop Warm</option>
+              <option value="daylight">Daylight Neutral</option>
+              <option value="dramatic">Dramatic Studio Rim</option>
+            </select>
+          </div>
+
+          <div class="absolute top-2 left-11 z-10 flex flex-col gap-1.5 max-w-xs">
             <details id="hud-info-details" class="pointer-events-auto group">
               <summary class="list-none cursor-pointer select-none inline-flex items-center gap-1.5 bg-[#11141c]/85 hover:bg-[#1a202c]/95 backdrop-blur border border-slate-700/80 rounded-full px-2.5 py-1 text-[11px] text-slate-200 shadow">
                 <span class="text-blue-400 font-semibold">ℹ</span>
@@ -573,39 +606,12 @@
           <div class="hidden sm:block absolute bottom-3 left-3 z-10 pointer-events-none text-[11px] text-slate-400 bg-[#11141c]/75 backdrop-blur px-2.5 py-1 rounded border border-slate-800">
             Drag to Rotate • Scroll / Pinch to Zoom • Right-Drag / Shift-Drag to Pan • Double-Click to Center
           </div>
-          <div class="absolute bottom-2 right-10 lg:right-3 z-10 flex items-center gap-1 bg-[#11141c]/85 backdrop-blur p-1 rounded-lg border border-slate-700/80">
-            <button type="button" id="btn-zoom-in" class="w-7 h-7 rounded hover:bg-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono" title="Zoom In">+</button>
-            <button type="button" id="btn-zoom-out" class="w-7 h-7 rounded hover:bg-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono" title="Zoom Out">&minus;</button>
-            <button type="button" id="btn-cam-reset" class="px-2 h-7 rounded hover:bg-slate-700 text-blue-300 text-[11px] font-medium" title="Reset Camera">Center</button>
-          </div>
           <button type="button" id="viz-resize-handle" class="lg:hidden" title="Drag to resize visualizer height" aria-label="Drag to resize visualizer height">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
               <line x1="14" y1="6" x2="6" y2="14"/>
               <line x1="14" y1="10" x2="10" y2="14"/>
             </svg>
           </button>
-        </div>
-        <!-- 3D Viewport Toolbar (Below Visualizer) -->
-        <div class="gss-cam-toolbar bg-[#141a23]/90 border-t border-slate-800 px-2 py-1 flex flex-nowrap items-center justify-between gap-1.5 overflow-x-auto">
-          <div class="flex flex-nowrap items-center gap-1 shrink-0">
-            <span class="hidden sm:inline text-[10px] text-slate-400 mr-0.5">Camera:</span>
-            <button type="button" data-cam="iso" class="cam-btn px-2 py-1 text-[11px] rounded bg-blue-500/20 text-blue-300 border border-blue-500/40">3/4 Iso</button>
-            <button type="button" data-cam="left" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Left Cheek</button>
-            <button type="button" data-cam="right" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Right Action</button>
-            <button type="button" data-cam="top" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Top Plan</button>
-            <button type="button" data-cam="butt" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Butt Cast</button>
-            <button type="button" data-cam="inlet" class="cam-btn px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700">Inlet Zoom</button>
-          </div>
-          <div class="flex items-center gap-1 shrink-0">
-            <select id="lighting-select" class="bg-slate-800 border border-slate-700 rounded px-2 py-1 text-[11px] text-slate-200">
-              <option value="workshop">Workshop Warm</option>
-              <option value="daylight">Daylight Neutral</option>
-              <option value="dramatic">Dramatic Studio Rim</option>
-            </select>
-            <button type="button" id="btn-autorotate" class="px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 flex items-center gap-1">
-              <i data-lucide="refresh-cw" class="w-3 h-3"></i><span>Auto-Orbit</span>
-            </button>
-          </div>
         </div>
       </section>
 
@@ -1333,6 +1339,16 @@
 
   <script>
     (function () {
+      
+      const eyeBtn = document.getElementById('btn-view-drawer-toggle');
+      const viewDrawer = document.getElementById('view-controls-drawer');
+      if (eyeBtn && viewDrawer) {
+        eyeBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const isOpen = viewDrawer.classList.toggle('open');
+          eyeBtn.classList.toggle('active', isOpen);
+        });
+      }
       const handle = document.getElementById('viz-resize-handle');
       const mainEl = document.querySelector('main.studio-main');
       if (!handle || !mainEl) return;
