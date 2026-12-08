@@ -1,0 +1,26 @@
+{
+  "id": "winchester_model_1894",
+  "model": "Winchester Model 1894",
+  "category": "rifle",
+  "overall_length_in": "37.8",
+  "barrel_length_in": "20",
+  "weight_lb": "6.8",
+  "magazine_capacity": "6-7",
+  "action_screw_spacing_in": "4.920",
+  "action_screw_thread": "M6x1.0",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Integral Receiver Lug",
+  "magwell_wxd_in": "0.775x1.85",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".30-30 Win",
+  "footprintId": "WIN_94"
+}

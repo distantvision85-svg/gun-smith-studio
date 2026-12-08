@@ -1,0 +1,26 @@
+{
+  "id": "carl_gustafs_ag_m_42b",
+  "model": "Carl Gustafs AG m/42B",
+  "category": "rifle",
+  "overall_length_in": "47.8",
+  "barrel_length_in": "24.5",
+  "weight_lb": "10.4",
+  "magazine_capacity": "10",
+  "action_screw_spacing_in": "7.462",
+  "action_screw_thread": "M6x1.0",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Integral Receiver Lug",
+  "magwell_wxd_in": "0.993x1.85",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": "6.5x55mm Swedish",
+  "footprintId": "AG42_HAKIM"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "marlin_model_1895",
+  "model": "Marlin Model 1895",
+  "category": "rifle",
+  "overall_length_in": "34.25",
+  "barrel_length_in": "16.10",
+  "length_of_pull_in": "13.38",
+  "weight_lb": "7.1",
+  "magazine_capacity": "5+1",
+  "action_screw_spacing_in": "5.166",
+  "action_screw_thread": "M6x1.0",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Integral Receiver Lug",
+  "magwell_wxd_in": "0.843x1.85",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".45-70 Gov't",
+  "footprintId": "MARLIN_336"
+}

@@ -101,6 +101,10 @@ class JobManager:
             "error": None,
         }
         with self._lock:
+            cutoff = time.time() - 1800
+            for old_id in [k for k, v in self._jobs.items() if v.get("updated_at", 0) < cutoff]:
+                self._jobs.pop(old_id, None)
+                self._subscribers.pop(old_id, None)
             self._jobs[job_id] = record
             self._subscribers[job_id] = []
 
@@ -212,6 +216,8 @@ class StudioHandler(SimpleHTTPRequestHandler):
 
     def _read_json(self) -> dict:
         length = int(self.headers.get("Content-Length", "0") or "0")
+        if length > 25 * 1024 * 1024:
+            raise ValueError("Payload exceeds 25 MB limit")
         raw = self.rfile.read(length) if length > 0 else b"{}"
         return json.loads(raw.decode("utf-8") or "{}")
 
@@ -225,6 +231,10 @@ class StudioHandler(SimpleHTTPRequestHandler):
         api_token = os.environ.get("GSS_API_TOKEN", "")
         if api_token and auth.startswith("Bearer ") and hmac.compare_digest(auth[7:].strip(), api_token):
             return True
+        expected_token = os.environ.get("GSS_API_TOKEN", "").strip()
+        if expected_token and auth.startswith("Bearer "):
+            if hmac.compare_digest(auth[7:].strip(), expected_token):
+                return True
         if auth.startswith("Basic "):
             try:
                 decoded = base64.b64decode(auth[6:].strip()).decode("utf-8")

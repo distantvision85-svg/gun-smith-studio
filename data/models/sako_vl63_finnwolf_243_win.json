@@ -1,0 +1,29 @@
+{
+  "id": "sako_vl63_finnwolf_243_win",
+  "model": "sako_vl63_finnwolf_243_win",
+  "category": "rifle",
+  "barrel_length_in": "22",
+  "weight_lb": "9.5",
+  "magazine_capacity": "4",
+  "length_of_pull_in": 13.75,
+  "comb_drop_in": 0.85,
+  "forend_length_in": 11.5,
+  "action_features": "{\"crossSectionType\":\"slab_sided\",\"hasLeverSweep\":true,\"hasBoltNotch\":false,\"notes\":\"Sako Finnwolf VL63 lever-action featuring a solid-top, side-ejecting receiver with integrated tapered dovetails and a rack-and-pinion rotating bolt mechanism.\"}",
+  "photo_overall_height_in": 9.445,
+  "photo_butt_height_in": 4.808,
+  "photo_muzzle_od_est_in": 0.572,
+  "editor_alignment": "{\"stockX\":0,\"stockY\":0,\"stockZ\":0,\"steelX\":1.175,\"steelY\":0,\"steelZ\":0,\"steelPitchDeg\":0}",
+  "editor_transforms": "{\"stock\":{\"rotX\":0,\"rotY\":0,\"rotZ\":0,\"scaleX\":1,\"scaleY\":1,\"scaleZ\":1},\"steel\":{\"rotX\":0,\"rotY\":0,\"rotZ\":0,\"scaleX\":1,\"scaleY\":1,\"scaleZ\":1}}",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".243 Win",
+  "footprintId": "SAKO_VL63"
+}

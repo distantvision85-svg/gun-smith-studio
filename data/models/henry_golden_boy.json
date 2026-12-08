@@ -1,0 +1,27 @@
+{
+  "id": "henry_golden_boy",
+  "model": "Henry Golden Boy",
+  "category": "rifle",
+  "overall_length_in": "38.5",
+  "barrel_length_in": "20",
+  "length_of_pull_in": "14",
+  "weight_lb": "6.75",
+  "magazine_capacity": "16 LR / 21 shorts",
+  "action_screw_spacing_in": "4.756",
+  "action_screw_thread": "M6x1.0",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Integral Receiver Lug",
+  "magwell_wxd_in": "0.734x1.85",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".22 LR",
+  "footprintId": "HENRY_H001"
+}

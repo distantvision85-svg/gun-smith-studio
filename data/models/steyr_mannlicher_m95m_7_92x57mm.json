@@ -1,0 +1,28 @@
+{
+  "id": "steyr_mannlicher_m95m_7_92x57mm",
+  "model": "steyr_mannlicher_m95m_7_92x57mm",
+  "category": "rifle",
+  "overall_length_in": 43,
+  "barrel_length_in": 23.5,
+  "weight_lb": 8.5,
+  "magazine_capacity": 5,
+  "length_of_pull_in": 13.5,
+  "comb_drop_in": 1.65,
+  "forend_length_in": 15.2,
+  "action_features": "{\"crossSectionType\":\"split_bridge\",\"hasLeverSweep\":true,\"hasBoltNotch\":false,\"notes\":\"M95M 8mm Mauser conversion with internal box magazine feed system and modified stock housing.\"}",
+  "photo_overall_height_in": 6.227,
+  "photo_butt_height_in": 3.383,
+  "photo_muzzle_od_est_in": 0.972,
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": "7.92x57mm Mauser",
+  "footprintId": "STEYR_M95"
+}

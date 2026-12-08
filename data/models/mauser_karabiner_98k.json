@@ -1,0 +1,26 @@
+{
+  "id": "mauser_karabiner_98k",
+  "model": "Mauser Karabiner 98k",
+  "category": "rifle",
+  "overall_length_in": "43.7",
+  "barrel_length_in": "23.62",
+  "weight_lb": "8.4",
+  "magazine_capacity": "5",
+  "action_screw_spacing_in": "7.835",
+  "action_screw_thread": "1/4-22 (Mauser 98)",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Integral Flat-Bottom Lug",
+  "magwell_wxd_in": "1.02x2.15",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": "7.92x57mm Mauser",
+  "footprintId": "MAUSER_98_LR"
+}

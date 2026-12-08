@@ -1,0 +1,26 @@
+{
+  "id": "lee_enfield_no_4_mk_i",
+  "model": "Lee-Enfield No. 4 Mk I",
+  "category": "rifle",
+  "overall_length_in": "44.45",
+  "barrel_length_in": "25.2",
+  "weight_lb": "9.24",
+  "magazine_capacity": "10",
+  "action_screw_spacing_in": "6.806",
+  "action_screw_thread": "1/4-28 UNF",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Sandwiched / Integral Lug",
+  "magwell_wxd_in": "0.925x1.85",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".303 British",
+  "footprintId": "ENFIELD_NO4"
+}

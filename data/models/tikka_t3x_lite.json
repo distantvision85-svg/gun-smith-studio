@@ -1,0 +1,26 @@
+{
+  "id": "tikka_t3x_lite",
+  "model": "Tikka T3x Lite",
+  "category": "rifle",
+  "overall_length_in": "42.6",
+  "barrel_length_in": "22.4",
+  "weight_lb": "6.4",
+  "magazine_capacity": "3+1",
+  "action_screw_spacing_in": "6.890",
+  "action_screw_thread": "M6x1.0",
+  "pillar_od_in": "0.438",
+  "recoil_lug_type": "Mortised Stock Steel Lug",
+  "magwell_wxd_in": "0.92x1.85",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".308 Win / 6.5 Creedmoor",
+  "footprintId": "TIKKA_T3X"
+}

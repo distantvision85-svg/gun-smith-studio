@@ -1,0 +1,26 @@
+{
+  "id": "cz_457",
+  "model": "CZ 457",
+  "category": "rifle",
+  "overall_length_in": "33.8",
+  "barrel_length_in": "20.7",
+  "weight_lb": "7.7",
+  "magazine_capacity": "5 rounds",
+  "action_screw_spacing_in": "5.630",
+  "action_screw_thread": "M5x0.8",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Integral Action Tenon",
+  "magwell_wxd_in": "0.68x1.45",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".22 LR",
+  "footprintId": "CZ_457"
+}

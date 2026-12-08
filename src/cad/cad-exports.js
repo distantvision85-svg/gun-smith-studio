@@ -1,3 +1,4 @@
+import { downloadBlob } from './exporters.js';
 // Gun-Smith Studio v88 — STL, 2D/CNC DXF, and Parametric JSON CAD Exporters
 export function createCadExporters({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS,
@@ -6,16 +7,6 @@ export function createCadExporters({
   getUnifiedStockControlCurves, lerp, loadCaliperMeasurements,
   computeEnvelopeKPIs, showToast
 }) {
-    function downloadBlob(blob, filename) {
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = filename;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      URL.revokeObjectURL(url);
-    }
 
     function getStlExportUnitInfo() {
       const sel = document.getElementById('exp-stl-units');

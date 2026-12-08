@@ -1,0 +1,24 @@
+{
+  "id": "ruger_10_22_carbine_22_lr",
+  "model": "ruger_10_22_carbine_22_lr",
+  "category": "rifle",
+  "overall_length_in": "37",
+  "barrel_length_in": "18.5",
+  "weight_lb": "4.5-6.1",
+  "magazine_capacity": "10",
+  "photo_overall_height_in": 7.02,
+  "photo_butt_height_in": 4.212,
+  "photo_muzzle_od_est_in": 0.661,
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".22 LR",
+  "footprintId": "RUGER_1022"
+}

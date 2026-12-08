@@ -25,9 +25,9 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 MODELS_DIR = os.path.join(DATA_DIR, "models")
-CATALOGS_DIR = os.path.join(DATA_DIR, "catalogs")
+CATALOGS_DIR = os.path.join(DATA_DIR, "Catalogs")
 
-TODAY = "2026-11-27"
+TODAY = date.today().isoformat()
 
 FIDELITY_MAP = {
     "verified_traced": "verified_traced",

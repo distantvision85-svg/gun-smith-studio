@@ -1,0 +1,20 @@
+{
+  "id": "steyr_m95m",
+  "model": "Steyr M95M",
+  "category": "rifle",
+  "photo_overall_height_in": 6.227,
+  "photo_butt_height_in": 3.383,
+  "photo_muzzle_od_est_in": 0.972,
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": "7.92x57mm Mauser",
+  "footprintId": "STEYR_M95"
+}

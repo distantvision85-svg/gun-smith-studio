@@ -1,0 +1,26 @@
+{
+  "id": "mosin_nagant_m91_30",
+  "model": "Mosin-Nagant M91/30",
+  "category": "rifle",
+  "overall_length_in": "48.5",
+  "barrel_length_in": "28.8",
+  "weight_lb": "8.8",
+  "magazine_capacity": "5",
+  "action_screw_spacing_in": "6.970",
+  "action_screw_thread": "1/4-28 UNF",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Sandwiched / Integral Lug",
+  "magwell_wxd_in": "0.938x1.85",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": "7.62x54mmR",
+  "footprintId": "MOSIN_9130"
+}

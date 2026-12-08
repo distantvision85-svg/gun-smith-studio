@@ -1,0 +1,26 @@
+{
+  "id": "ruger_10_22_carbine",
+  "model": "Ruger 10/22 Carbine",
+  "category": "rifle",
+  "overall_length_in": "37",
+  "barrel_length_in": "18.5",
+  "weight_lb": "5",
+  "magazine_capacity": "10",
+  "action_screw_spacing_in": "5.248",
+  "action_screw_thread": "M6x1.0",
+  "pillar_od_in": "0.375",
+  "recoil_lug_type": "Integral Receiver Lug",
+  "magwell_wxd_in": "0.802x1.45",
+  "fidelity_status": "parametric_baseline",
+  "tags": [
+    "action:unknown",
+    "category:rifle",
+    "fidelity:parametric_baseline",
+    "class:non_restricted",
+    "footprint:CUSTOM",
+    "parts:none"
+  ],
+  "updatedAt": "2026-12-07T10:51:34.730Z",
+  "caliber": ".22 LR",
+  "footprintId": "RUGER_1022"
+}
