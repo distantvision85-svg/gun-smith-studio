@@ -570,11 +570,17 @@
           <div class="hidden sm:block absolute bottom-3 left-3 z-10 pointer-events-none text-[11px] text-slate-400 bg-[#11141c]/75 backdrop-blur px-2.5 py-1 rounded border border-slate-800">
             Drag to Rotate • Scroll / Pinch to Zoom • Right-Drag / Shift-Drag to Pan • Double-Click to Center
           </div>
-          <div class="absolute bottom-3 right-3 z-10 flex items-center gap-1 bg-[#11141c]/85 backdrop-blur p-1 rounded-lg border border-slate-700/80">
+          <div class="absolute bottom-2 right-10 lg:right-3 z-10 flex items-center gap-1 bg-[#11141c]/85 backdrop-blur p-1 rounded-lg border border-slate-700/80">
             <button type="button" id="btn-zoom-in" class="w-7 h-7 rounded hover:bg-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono" title="Zoom In">+</button>
             <button type="button" id="btn-zoom-out" class="w-7 h-7 rounded hover:bg-slate-700 text-slate-200 flex items-center justify-center text-sm font-mono" title="Zoom Out">&minus;</button>
             <button type="button" id="btn-cam-reset" class="px-2 h-7 rounded hover:bg-slate-700 text-blue-300 text-[11px] font-medium" title="Reset Camera">Center</button>
           </div>
+          <button type="button" id="viz-resize-handle" class="lg:hidden" title="Drag to resize visualizer height" aria-label="Drag to resize visualizer height">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="14" y1="6" x2="6" y2="14"/>
+              <line x1="14" y1="10" x2="10" y2="14"/>
+            </svg>
+          </button>
         </div>
         <!-- 3D Viewport Toolbar (Below Visualizer) -->
         <div class="gss-cam-toolbar bg-[#141a23]/90 border-t border-slate-800 px-2 py-1 flex flex-nowrap items-center justify-between gap-1.5 overflow-x-auto">
@@ -1321,5 +1327,49 @@
     </div>
   </div>
   <script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {})); }</script>
+
+  <script>
+    (function () {
+      const handle = document.getElementById('viz-resize-handle');
+      const mainEl = document.querySelector('main.studio-main');
+      if (!handle || !mainEl) return;
+
+      const saved = parseInt(localStorage.getItem('gss_mobile_viz_h') || '', 10);
+      if (Number.isFinite(saved) && saved >= 190) {
+        document.documentElement.style.setProperty('--gss-viz-h', saved + 'px');
+      }
+
+      let dragging = false;
+      let startY = 0;
+      let startH = 0;
+
+      handle.addEventListener('pointerdown', (e) => {
+        dragging = true;
+        startY = e.clientY;
+        startH = mainEl.getBoundingClientRect().height;
+        handle.setPointerCapture(e.pointerId);
+        e.preventDefault();
+      });
+
+      handle.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        const maxH = Math.round(window.innerHeight * 0.74);
+        const nextH = Math.max(190, Math.min(maxH, Math.round(startH + (e.clientY - startY))));
+        document.documentElement.style.setProperty('--gss-viz-h', nextH + 'px');
+        window.dispatchEvent(new Event('resize'));
+      });
+
+      const stop = (e) => {
+        if (!dragging) return;
+        dragging = false;
+        const finalH = Math.round(mainEl.getBoundingClientRect().height);
+        localStorage.setItem('gss_mobile_viz_h', String(finalH));
+        window.dispatchEvent(new Event('resize'));
+        if (handle.hasPointerCapture(e.pointerId)) handle.releasePointerCapture(e.pointerId);
+      };
+      handle.addEventListener('pointerup', stop);
+      handle.addEventListener('pointercancel', stop);
+    })();
+  </script>
 </body>
 </html>
