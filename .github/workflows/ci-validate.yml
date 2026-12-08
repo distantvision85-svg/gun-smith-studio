@@ -1,0 +1,24 @@
+name: CI Syntax & Catalog Validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check Python syntax
+        run: python3 -m py_compile server.py scripts/*.py
+      - name: Check JS syntax
+        run: find src -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Validate catalog JSON integrity
+        run: python3 scripts/ci_check.py

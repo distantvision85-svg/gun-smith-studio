@@ -5,3 +5,6 @@ node_modules/
 .clasp.json
 .clasprc.json
 __pycache__/
+*.py[cod]
+.env.*
+*.bak

@@ -193,7 +193,14 @@ class StudioHandler(SimpleHTTPRequestHandler):
             self.send_header("Access-Control-Allow-Credentials", "true")
             self.send_header("Vary", "Origin")
         else:
-            self.send_header("Access-Control-Allow-Origin", "*")
+            origin = (self.headers.get("Origin") or "").strip()
+        extra_origins = [o.strip() for o in os.environ.get("GSS_ALLOWED_ORIGINS", "").split(",") if o.strip()]
+        allowed = {"https://distantvision85-svg.github.io", *extra_origins}
+        if origin in allowed or origin.startswith(("http://localhost:", "http://127.0.0.1:")):
+            self.send_header("Access-Control-Allow-Origin", origin)
+            self.send_header("Vary", "Origin")
+        else:
+            self.send_header("Access-Control-Allow-Origin", "https://distantvision85-svg.github.io")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization")
         self.send_header("Cross-Origin-Opener-Policy", "same-origin")
@@ -383,6 +390,40 @@ class StudioHandler(SimpleHTTPRequestHandler):
                     source_model_id=body.get("sourceModelId"),
                 )
                 return self._send_json(result)
+
+            if path == "/api/ai/generate":
+                import urllib.request as _ureq, urllib.error as _uerr
+                api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+                if not api_key:
+                    return self._send_json({"ok": False, "error": "GEMINI_API_KEY not configured on Cloud Run"}, status=503)
+                model = str(body.get("model") or "gemini-2.5-flash").strip()
+                prompt = str(body.get("prompt") or "").strip()
+                contents = body.get("contents")
+                if not contents and not prompt:
+                    return self._send_json({"ok": False, "error": "Missing prompt or contents"}, status=400)
+                req_body = {"contents": contents if contents else [{"parts": [{"text": prompt}]}]}
+                if body.get("systemInstruction"):
+                    si = body["systemInstruction"]
+                    req_body["systemInstruction"] = si if isinstance(si, dict) else {"parts": [{"text": str(si)}]}
+                if isinstance(body.get("generationConfig"), dict):
+                    req_body["generationConfig"] = body["generationConfig"]
+                g_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+                g_req = _ureq.Request(
+                    g_url,
+                    data=json.dumps(req_body).encode("utf-8"),
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                try:
+                    g_res = json.loads(_ureq.urlopen(g_req, timeout=45).read().decode("utf-8"))
+                    text = ""
+                    cands = g_res.get("candidates") or []
+                    if cands:
+                        parts = (cands[0].get("content") or {}).get("parts") or []
+                        text = "".join(p.get("text", "") for p in parts)
+                    return self._send_json({"ok": True, "model": model, "text": text, "raw": g_res})
+                except _uerr.HTTPError as he:
+                    return self._send_json({"ok": False, "error": f"Gemini HTTP {he.code}", "detail": he.read().decode("utf-8", "replace")[:400]}, status=502)
 
             if path == "/api/catalog/upsert":
                 import re as _re, urllib.request as _ureq, urllib.error as _uerr
