@@ -560,7 +560,7 @@
       "model": "AT / AX Chassis Rifle",
       "caliber": ".308 Win / .338 Lapua",
       "actionFamily": "turn_bolt",
-      "actionType": "60° 6-Lug Flat-Bottomed Bonded Action",
+      "actionType": "60\u00b0 6-Lug Flat-Bottomed Bonded Action",
       "barrelLength_in": 24,
       "overallLength_in": 44.5,
       "canadianClass": "Non-Restricted",
@@ -631,7 +631,7 @@
     {
       "id": "anschutz_1710",
       "category": "Military Bolt & Rimfire",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 1710 D HB Classic / Monte Carlo",
       "caliber": ".22 LR",
       "actionFamily": "rimfire",
@@ -646,7 +646,7 @@
       "receiverLength_in": 7.4,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "monte_carlo",
-      "notes": "OEM Anschütz 1710 Hand-Checkered Walnut (German Walnut); inherits Anschütz 1710 / 1761 Match Sporter.",
+      "notes": "OEM Ansch\u00fctz 1710 Hand-Checkered Walnut (German Walnut); inherits Ansch\u00fctz 1710 / 1761 Match Sporter.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -679,7 +679,7 @@
       },
       "footprintId": "ANSCHUTZ_1710",
       "oemStock": {
-        "name": "Anschütz 1710 Hand-Checkered Walnut",
+        "name": "Ansch\u00fctz 1710 Hand-Checkered Walnut",
         "basePreset": "monte_carlo",
         "material": "German Walnut",
         "lop_in": 13.5,
@@ -689,7 +689,7 @@
         "forendWidth_in": 1.42
       },
       "crossCompatibility": {
-        "footprintLabel": "Anschütz 1710 / 1761 Match Sporter",
+        "footprintLabel": "Ansch\u00fctz 1710 / 1761 Match Sporter",
         "minorModNotes": [],
         "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
       },
@@ -706,7 +706,7 @@
     {
       "id": "anschutz_1761",
       "category": "Military Bolt & Rimfire",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 1761 D HB / Thumbhole",
       "caliber": ".22 LR / .17 HMR / .22 WMR",
       "actionFamily": "rimfire",
@@ -721,7 +721,7 @@
       "receiverLength_in": 7.15,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "thumbhole",
-      "notes": "OEM Anschütz 1761 Flat-Bottom Walnut Thumbhole (German Walnut); inherits Anschütz 1710 / 1761 Match Sporter.",
+      "notes": "OEM Ansch\u00fctz 1761 Flat-Bottom Walnut Thumbhole (German Walnut); inherits Ansch\u00fctz 1710 / 1761 Match Sporter.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -754,7 +754,7 @@
       },
       "footprintId": "ANSCHUTZ_1710",
       "oemStock": {
-        "name": "Anschütz 1761 Flat-Bottom Walnut Thumbhole",
+        "name": "Ansch\u00fctz 1761 Flat-Bottom Walnut Thumbhole",
         "basePreset": "thumbhole",
         "material": "German Walnut",
         "lop_in": 13.5,
@@ -764,7 +764,7 @@
         "forendWidth_in": 1.42
       },
       "crossCompatibility": {
-        "footprintLabel": "Anschütz 1710 / 1761 Match Sporter",
+        "footprintLabel": "Ansch\u00fctz 1710 / 1761 Match Sporter",
         "minorModNotes": [],
         "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
       },
@@ -781,7 +781,7 @@
     {
       "id": "anschutz_1827f",
       "category": "Airgun & Target",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "1827F Fortner Biathlon Straight-Pull",
       "caliber": ".22 LR",
       "actionFamily": "straight_pull",
@@ -796,7 +796,7 @@
       "receiverLength_in": 7.35,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "skeleton_thumbhole",
-      "notes": "OEM Anschütz Biathlon Ergonomic Walnut/Carbon (Walnut / Carbon); 5.15\" action screw spacing (M6x1.0 (Fortner)), Fortner Ball-Bearing Straight-Pull.",
+      "notes": "OEM Ansch\u00fctz Biathlon Ergonomic Walnut/Carbon (Walnut / Carbon); 5.15\" action screw spacing (M6x1.0 (Fortner)), Fortner Ball-Bearing Straight-Pull.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -829,7 +829,7 @@
       },
       "footprintId": "ANSCHUTZ_54",
       "oemStock": {
-        "name": "Anschütz Biathlon Ergonomic Walnut/Carbon",
+        "name": "Ansch\u00fctz Biathlon Ergonomic Walnut/Carbon",
         "basePreset": "skeleton_thumbhole",
         "material": "Walnut / Carbon",
         "lop_in": 13.5,
@@ -856,7 +856,7 @@
     {
       "id": "anschutz_54",
       "category": "Military Bolt & Rimfire",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 54 Match (1907 / 1913)",
       "caliber": ".22 LR",
       "actionFamily": "rimfire",
@@ -871,7 +871,7 @@
       "receiverLength_in": 7.4,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "benchrest",
-      "notes": "OEM Anschütz 1913 Super Match Walnut/Alloy (Walnut / Machined Alloy); 5.15\" action screw spacing (M6x1.0), Cylindrical Match Action Bedding.",
+      "notes": "OEM Ansch\u00fctz 1913 Super Match Walnut/Alloy (Walnut / Machined Alloy); 5.15\" action screw spacing (M6x1.0), Cylindrical Match Action Bedding.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -904,7 +904,7 @@
       },
       "footprintId": "ANSCHUTZ_54",
       "oemStock": {
-        "name": "Anschütz 1913 Super Match Walnut/Alloy",
+        "name": "Ansch\u00fctz 1913 Super Match Walnut/Alloy",
         "basePreset": "benchrest",
         "material": "Walnut / Machined Alloy",
         "lop_in": 13.5,
@@ -931,7 +931,7 @@
     {
       "id": "anschutz_64",
       "category": "Airgun & Target",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 64 MP-R / Sporter",
       "caliber": ".22 LR",
       "actionFamily": "rimfire",
@@ -946,7 +946,7 @@
       "receiverLength_in": 7.2,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "benchrest",
-      "notes": "OEM Anschütz 64 Multi-Purpose Beech/Walnut (European Beech / Walnut); 5.2\" action screw spacing (M6x1.0 (Match 64)), Cylindrical 64 Match Action.",
+      "notes": "OEM Ansch\u00fctz 64 Multi-Purpose Beech/Walnut (European Beech / Walnut); 5.2\" action screw spacing (M6x1.0 (Match 64)), Cylindrical 64 Match Action.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -979,7 +979,7 @@
       },
       "footprintId": "ANSCHUTZ_64",
       "oemStock": {
-        "name": "Anschütz 64 Multi-Purpose Beech/Walnut",
+        "name": "Ansch\u00fctz 64 Multi-Purpose Beech/Walnut",
         "basePreset": "benchrest",
         "material": "European Beech / Walnut",
         "lop_in": 13.5,
@@ -1258,7 +1258,7 @@
       "id": "arc_cdg",
       "category": "Modern Centerfire Bolt",
       "make": "American Rifle Co. (USA)",
-      "model": "Coup de Grâce / Nucleus SA (Rem 700 SA)",
+      "model": "Coup de Gr\u00e2ce / Nucleus SA (Rem 700 SA)",
       "caliber": "6.5 CM / 6mm GT / .308",
       "actionFamily": "turn_bolt",
       "actionType": "Modern Centerfire Bolt (turn_bolt)",
@@ -5405,7 +5405,7 @@
       "receiverLength_in": 4.7,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "bavarian_hogback",
-      "notes": "OEM Blaser K95 Grade 4 Bavarian Walnut (Exhibition European Walnut); 3.85\" action screw spacing (Through-Bolt Stock Rod), Jäger Tilting-Block Monoblock.",
+      "notes": "OEM Blaser K95 Grade 4 Bavarian Walnut (Exhibition European Walnut); 3.85\" action screw spacing (Through-Bolt Stock Rod), J\u00e4ger Tilting-Block Monoblock.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -5420,7 +5420,7 @@
         "width_in": 1.091,
         "thickness_in": 0.275,
         "depthBelowReceiver_in": 0.546,
-        "type": "Jäger Tilting-Block Monoblock"
+        "type": "J\u00e4ger Tilting-Block Monoblock"
       },
       "lowerInlet": {
         "magWellStartX_in": -1.756,
@@ -8648,7 +8648,7 @@
       "id": "carcano_m91ts",
       "category": "Military Bolt & Rimfire",
       "make": "Brescia / Terni (Italy)",
-      "model": "Carcano M91 TS (Truppé Speciali)",
+      "model": "Carcano M91 TS (Trupp\u00e9 Speciali)",
       "caliber": "6.5x52mm Carcano",
       "actionFamily": "turn_bolt",
       "actionType": "Military Bolt & Rimfire (turn_bolt)",
@@ -9865,7 +9865,7 @@
       "receiverLength_in": 6.85,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "classic_sporter",
-      "notes": "OEM Cooper AAA Claro Walnut Sporter (AAA Claro Walnut); inherits Anschütz 1710 / 1761 Match Sporter.",
+      "notes": "OEM Cooper AAA Claro Walnut Sporter (AAA Claro Walnut); inherits Ansch\u00fctz 1710 / 1761 Match Sporter.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -9908,7 +9908,7 @@
         "forendWidth_in": 1.42
       },
       "crossCompatibility": {
-        "footprintLabel": "Anschütz 1710 / 1761 Match Sporter",
+        "footprintLabel": "Ansch\u00fctz 1710 / 1761 Match Sporter",
         "minorModNotes": [],
         "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
       },
@@ -10379,7 +10379,7 @@
       "model": "CZ 457 Varmint / Lux",
       "caliber": ".22 LR / .17 HMR",
       "actionFamily": "turn_bolt",
-      "actionType": "60° Rimfire Turn-Bolt",
+      "actionType": "60\u00b0 Rimfire Turn-Bolt",
       "barrelLength_in": 20.5,
       "overallLength_in": 38.6,
       "canadianClass": "Non-Restricted",
@@ -10711,7 +10711,7 @@
       "model": "CZ 457 American / MTR",
       "caliber": ".22 LR / .17 HMR",
       "actionFamily": "turn_bolt",
-      "actionType": "60° Twin-Extractor Rimfire Bolt",
+      "actionType": "60\u00b0 Twin-Extractor Rimfire Bolt",
       "barrelLength_in": 20.5,
       "overallLength_in": 38.8,
       "canadianClass": "Non-Restricted",
@@ -12207,7 +12207,7 @@
     {
       "id": "czech_vz24",
       "category": "Military Bolt & Rimfire",
-      "make": "Československá Zbrojovka Brno",
+      "make": "\u010ceskoslovensk\u00e1 Zbrojovka Brno",
       "model": "Czech Vz. 24 Short Mauser",
       "caliber": "7.92x57mm Mauser",
       "actionFamily": "turn_bolt",
@@ -13039,7 +13039,7 @@
       "model": "Lee-Enfield No. 4 Mk I",
       "caliber": ".303 British",
       "actionFamily": "turn_bolt",
-      "actionType": "Rear-Locking 60° Turn-Bolt",
+      "actionType": "Rear-Locking 60\u00b0 Turn-Bolt",
       "barrelLength_in": 25.2,
       "overallLength_in": 44.5,
       "canadianClass": "Non-Restricted",
@@ -16249,8 +16249,8 @@
     {
       "id": "hung_35m",
       "category": "Military Bolt & Rimfire",
-      "make": "FÉG Budapest (Hungary)",
-      "model": "FÉG 35M Infantry Rifle",
+      "make": "F\u00c9G Budapest (Hungary)",
+      "model": "F\u00c9G 35M Infantry Rifle",
       "caliber": "8x56mmR Mannlicher",
       "actionFamily": "turn_bolt",
       "actionType": "Military Bolt & Rimfire (turn_bolt)",
@@ -16324,8 +16324,8 @@
     {
       "id": "hung_43m",
       "category": "Military Bolt & Rimfire",
-      "make": "FÉG Budapest (Hungary)",
-      "model": "FÉG 43M / G98/40 (8mm Mauser)",
+      "make": "F\u00c9G Budapest (Hungary)",
+      "model": "F\u00c9G 43M / G98/40 (8mm Mauser)",
       "caliber": "7.92x57mm Mauser",
       "actionFamily": "turn_bolt",
       "actionType": "Military Bolt & Rimfire (turn_bolt)",
@@ -17631,8 +17631,8 @@
       "crossCompatibility": {
         "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
         "minorModNotes": [
-          "mauser_m48 (intermediate length — requires 0.215\" pillar shift)",
-          "mauser_m96 (small-ring — requires skim bedding)"
+          "mauser_m48 (intermediate length \u2014 requires 0.215\" pillar shift)",
+          "mauser_m96 (small-ring \u2014 requires skim bedding)"
         ],
         "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
       },
@@ -18255,7 +18255,7 @@
       "id": "krag_1898",
       "category": "Military Bolt & Rimfire",
       "make": "Springfield Armory (USA)",
-      "model": "M1898 Krag-Jørgensen",
+      "model": "M1898 Krag-J\u00f8rgensen",
       "caliber": ".30-40 Krag",
       "actionFamily": "turn_bolt",
       "actionType": "Military Bolt & Rimfire (turn_bolt)",
@@ -19540,85 +19540,85 @@
         {
           "partNo": "Key 2",
           "subsystem": "Bolt Assembly",
-          "part": "Bolt Body, 8x57 (Numrich #990030, p.1 — twin guide ribs, front vent hole, 90° handle)",
+          "part": "Bolt Body, 8x57 (Numrich #990030, p.1 \u2014 twin guide ribs, front vent hole, 90\u00b0 handle)",
           "status": "Verified"
         },
         {
           "partNo": "Key 3",
           "subsystem": "Bolt Assembly",
-          "part": "Bolt Body, 8x50R & 8x56R Ref. (p.2 — stripped w/ straight handle)",
+          "part": "Bolt Body, 8x50R & 8x56R Ref. (p.2 \u2014 stripped w/ straight handle)",
           "status": "Verified"
         },
         {
           "partNo": "Key 4",
           "subsystem": "Bolt Assembly",
-          "part": "Bolt Head, 8x57 (Numrich #507410, p.4, $56.06 — dual front lugs + helical cam stem)",
+          "part": "Bolt Head, 8x57 (Numrich #507410, p.4, $56.06 \u2014 dual front lugs + helical cam stem)",
           "status": "Verified"
         },
         {
           "partNo": "Key 5",
           "subsystem": "Bolt Assembly",
-          "part": "Firing Pin (Numrich #507420, p.5, $26.81 — rear threads + flanged striker tip)",
+          "part": "Firing Pin (Numrich #507420, p.5, $26.81 \u2014 rear threads + flanged striker tip)",
           "status": "Verified"
         },
         {
           "partNo": "Key 6",
           "subsystem": "Bolt Assembly",
-          "part": "Firing Pin Spring (Numrich #507430, p.6, $8.23 — ~29-coil helical mainspring)",
+          "part": "Firing Pin Spring (Numrich #507430, p.6, $8.23 \u2014 ~29-coil helical mainspring)",
           "status": "Verified"
         },
         {
           "partNo": "Key 7",
           "subsystem": "Bolt Assembly",
-          "part": "Firing Pin Retaining Nut (Numrich #507440, p.7, $10.06 — stepped disc w/ radial wedge notch)",
+          "part": "Firing Pin Retaining Nut (Numrich #507440, p.7, $10.06 \u2014 stepped disc w/ radial wedge notch)",
           "status": "Verified"
         },
         {
           "partNo": "Key 8",
           "subsystem": "Bolt Assembly",
-          "part": "Cocking Piece, Late Type (Numrich #507450, p.8, $18.58 — diamond-checkered ear, long sear catch & side rails)",
+          "part": "Cocking Piece, Late Type (Numrich #507450, p.8, $18.58 \u2014 diamond-checkered ear, long sear catch & side rails)",
           "status": "Verified"
         },
         {
           "partNo": "Key 9",
           "subsystem": "Bolt Assembly",
-          "part": "Safety (Numrich #507460, p.9-10, $18.58 — 5-rib serrated thumb paddle & curved cam foot)",
+          "part": "Safety (Numrich #507460, p.9-10, $18.58 \u2014 5-rib serrated thumb paddle & curved cam foot)",
           "status": "Verified"
         },
         {
           "partNo": "Key 10",
           "subsystem": "Bolt Assembly",
-          "part": "Safety Screw (Numrich #507480, p.9,11, $4.57 — slotted shouldered pivot screw)",
+          "part": "Safety Screw (Numrich #507480, p.9,11, $4.57 \u2014 slotted shouldered pivot screw)",
           "status": "Verified"
         },
         {
           "partNo": "Key 11",
           "subsystem": "Bolt Assembly",
-          "part": "Extractor, 8x57 (Numrich #990640, p.12 — rimless 8x57 claw; ref 8x50R #507500)",
+          "part": "Extractor, 8x57 (Numrich #990640, p.12 \u2014 rimless 8x57 claw; ref 8x50R #507500)",
           "status": "Verified"
         },
         {
           "partNo": "Key 12",
           "subsystem": "Fire Control",
-          "part": "Sear Retaining Pin (Numrich #532380, p.12,15, $3.35 — domed-head cylindrical pin)",
+          "part": "Sear Retaining Pin (Numrich #532380, p.12,15, $3.35 \u2014 domed-head cylindrical pin)",
           "status": "Verified"
         },
         {
           "partNo": "Key 13",
           "subsystem": "Magazine System",
-          "part": "Magazine Catch Spring Screw (Numrich #507370, p.12,16, $3.35 — short slotted machine screw)",
+          "part": "Magazine Catch Spring Screw (Numrich #507370, p.12,16, $3.35 \u2014 short slotted machine screw)",
           "status": "Verified"
         },
         {
           "partNo": "Key 14",
           "subsystem": "Magazine System",
-          "part": "Magazine Catch Spring (Numrich #507520, p.13, $7.61 — curved leaf spring)",
+          "part": "Magazine Catch Spring (Numrich #507520, p.13, $7.61 \u2014 curved leaf spring)",
           "status": "Verified"
         },
         {
           "partNo": "Key 15",
           "subsystem": "Magazine System",
-          "part": "Magazine Catch, 8x57 (Numrich #507590, p.14,18, $17.37 — elongated lever w/ integral leaf spring & serrated thumb pad)",
+          "part": "Magazine Catch, 8x57 (Numrich #507590, p.14,18, $17.37 \u2014 elongated lever w/ integral leaf spring & serrated thumb pad)",
           "status": "Verified"
         },
         {
@@ -19630,61 +19630,61 @@
         {
           "partNo": "Key 17",
           "subsystem": "Stock & Hardware",
-          "part": "Trigger Guard Screw, Front (Numrich #507740, p.23, $3.35 — thick shank, wide slotted head)",
+          "part": "Trigger Guard Screw, Front (Numrich #507740, p.23, $3.35 \u2014 thick shank, wide slotted head)",
           "status": "Verified"
         },
         {
           "partNo": "Key 18",
           "subsystem": "Magazine System",
-          "part": "Magazine Housing Cross Screw (Numrich #507780, p.24-25, $3.35 — transverse retaining screw)",
+          "part": "Magazine Housing Cross Screw (Numrich #507780, p.24-25, $3.35 \u2014 transverse retaining screw)",
           "status": "Verified"
         },
         {
           "partNo": "Key 19",
           "subsystem": "Stock & Hardware",
-          "part": "Trigger Guard Screw, Rear (Numrich #507790, p.24,26, $3.35 — long slender blued shank)",
+          "part": "Trigger Guard Screw, Rear (Numrich #507790, p.24,26, $3.35 \u2014 long slender blued shank)",
           "status": "Verified"
         },
         {
           "partNo": "Key 20",
           "subsystem": "Magazine System",
-          "part": "Cartridge Follower Assembly, 8x57 (Numrich #1181480, p.27,36, $23.46 — split-window leaf spring + articulated arm; Follower #507880)",
+          "part": "Cartridge Follower Assembly, 8x57 (Numrich #1181480, p.27,36, $23.46 \u2014 split-window leaf spring + articulated arm; Follower #507880)",
           "status": "Verified"
         },
         {
           "partNo": "Key 21",
           "subsystem": "Magazine System",
-          "part": "Leaf Spring Follower Assembly (Numrich #507910, p.29,38, $11.89 — arched flat spring w/ threaded boss)",
+          "part": "Leaf Spring Follower Assembly (Numrich #507910, p.29,38, $11.89 \u2014 arched flat spring w/ threaded boss)",
           "status": "Verified"
         },
         {
           "partNo": "Key 22",
           "subsystem": "Magazine System",
-          "part": "Follower Base & Magazine Housing Filler (Numrich #507940, p.30,39, $10.66 — machined U-channel filler block)",
+          "part": "Follower Base & Magazine Housing Filler (Numrich #507940, p.30,39, $10.66 \u2014 machined U-channel filler block)",
           "status": "Verified"
         },
         {
           "partNo": "Key 23",
           "subsystem": "Magazine System",
-          "part": "Follower Assembly Retaining Pin (Numrich #507960, p.30,40, $3.35 — flat-head cross pin)",
+          "part": "Follower Assembly Retaining Pin (Numrich #507960, p.30,40, $3.35 \u2014 flat-head cross pin)",
           "status": "Verified"
         },
         {
           "partNo": "Key 24",
           "subsystem": "Magazine System",
-          "part": "Follower Assembly Leaf Spring Screw (Numrich #507980, p.31,41, $3.35 — domed slotted screw)",
+          "part": "Follower Assembly Leaf Spring Screw (Numrich #507980, p.31,41, $3.35 \u2014 domed slotted screw)",
           "status": "Verified"
         },
         {
           "partNo": "Key 25",
           "subsystem": "Fire Control",
-          "part": "Trigger (Numrich #507990, p.31,42, $13.71 — Z-shaped bar w/ horizontal sear-trip arm & curved bow)",
+          "part": "Trigger (Numrich #507990, p.31,42, $13.71 \u2014 Z-shaped bar w/ horizontal sear-trip arm & curved bow)",
           "status": "Verified"
         },
         {
           "partNo": "Key 26",
           "subsystem": "Fire Control",
-          "part": "Sear (Numrich #508010, p.32,43, $10.06 — wedge sear block w/ pivot eye)",
+          "part": "Sear (Numrich #508010, p.32,43, $10.06 \u2014 wedge sear block w/ pivot eye)",
           "status": "Verified"
         },
         {
@@ -19696,7 +19696,7 @@
         {
           "partNo": "Key 28",
           "subsystem": "Fire Control",
-          "part": "Sear Spring (Numrich #508040, p.33,45, $3.35 — 10-coil helical compression spring)",
+          "part": "Sear Spring (Numrich #508040, p.33,45, $3.35 \u2014 10-coil helical compression spring)",
           "status": "Verified"
         },
         {
@@ -19880,7 +19880,7 @@
       "id": "mannlicher_schon",
       "category": "Modern Centerfire Bolt",
       "make": "Steyr-Mannlicher (Austria)",
-      "model": "Mannlicher-Schönauer M1903 / MCA",
+      "model": "Mannlicher-Sch\u00f6nauer M1903 / MCA",
       "caliber": "6.5x54mm MS / .30-06 / .243",
       "actionFamily": "turn_bolt",
       "actionType": "Modern Centerfire Bolt (turn_bolt)",
@@ -19894,7 +19894,7 @@
       "receiverLength_in": 8.15,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "mannlicher",
-      "notes": "OEM Mannlicher-Schönauer Full-Length Stutzen (Austrian Walnut); 7.12\" action screw spacing (M6x1.0 (Steyr)), Split-Bridge Receiver + Front Lug.",
+      "notes": "OEM Mannlicher-Sch\u00f6nauer Full-Length Stutzen (Austrian Walnut); 7.12\" action screw spacing (M6x1.0 (Steyr)), Split-Bridge Receiver + Front Lug.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -19927,7 +19927,7 @@
       },
       "footprintId": "MANNLICHER_SCHON",
       "oemStock": {
-        "name": "Mannlicher-Schönauer Full-Length Stutzen",
+        "name": "Mannlicher-Sch\u00f6nauer Full-Length Stutzen",
         "basePreset": "mannlicher",
         "material": "Austrian Walnut",
         "lop_in": 13.5,
@@ -21265,7 +21265,7 @@
     {
       "id": "mas36",
       "category": "Military Bolt & Rimfire",
-      "make": "MAS Saint-Étienne (France)",
+      "make": "MAS Saint-\u00c9tienne (France)",
       "model": "MAS-36",
       "caliber": "7.5x54mm French",
       "actionFamily": "turn_bolt",
@@ -21340,7 +21340,7 @@
     {
       "id": "mas_4956",
       "category": "Semi-Auto & MSR",
-      "make": "MAS Saint-Étienne (France)",
+      "make": "MAS Saint-\u00c9tienne (France)",
       "model": "MAS-49 / 49-56 Semi-Auto",
       "caliber": "7.5x54mm French",
       "actionFamily": "ag42b",
@@ -22110,7 +22110,7 @@
       "receiverLength_in": 4.65,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "bavarian_hogback",
-      "notes": "OEM Merkel K5 Hogback European Walnut (Grade 4 European Walnut); 3.8\" action screw spacing (Through-Bolt Stock Rod), Jäger Tilting-Block Receiver.",
+      "notes": "OEM Merkel K5 Hogback European Walnut (Grade 4 European Walnut); 3.8\" action screw spacing (Through-Bolt Stock Rod), J\u00e4ger Tilting-Block Receiver.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
       "fidelity_status": "verified_specs",
       "actionScrews": {
@@ -22125,7 +22125,7 @@
         "width_in": 1.074,
         "thickness_in": 0.275,
         "depthBelowReceiver_in": 0.537,
-        "type": "Jäger Tilting-Block Receiver"
+        "type": "J\u00e4ger Tilting-Block Receiver"
       },
       "lowerInlet": {
         "magWellStartX_in": -1.728,
@@ -22170,7 +22170,7 @@
     {
       "id": "mex_m1910",
       "category": "Military Bolt & Rimfire",
-      "make": "Fábrica Nacional (Mexico)",
+      "make": "F\u00e1brica Nacional (Mexico)",
       "model": "Mexican Mauser M1910 / M1936",
       "caliber": "7x57mm Mauser",
       "actionFamily": "turn_bolt",
@@ -23435,7 +23435,7 @@
       "id": "norwegian_krag",
       "category": "Military Bolt & Rimfire",
       "make": "Kongsberg (Norway)",
-      "model": "Norwegian Krag-Jørgensen M1894",
+      "model": "Norwegian Krag-J\u00f8rgensen M1894",
       "caliber": "6.5x55mm Swedish",
       "actionFamily": "turn_bolt",
       "actionType": "Military Bolt & Rimfire (turn_bolt)",
@@ -30133,7 +30133,7 @@
       "model": "Ruger American Rifle",
       "caliber": ".308 Win / 6.5 Creedmoor",
       "actionFamily": "turn_bolt",
-      "actionType": "3-Lug 70° Bolt w/ Power Bedding",
+      "actionType": "3-Lug 70\u00b0 Bolt w/ Power Bedding",
       "barrelLength_in": 22,
       "overallLength_in": 42,
       "canadianClass": "Non-Restricted",
@@ -33356,7 +33356,7 @@
       "id": "sako_l46",
       "category": "Modern Centerfire Bolt",
       "make": "Sako (Finland)",
-      "model": "Sako L46 Riihimäki Micro",
+      "model": "Sako L46 Riihim\u00e4ki Micro",
       "caliber": ".222 Rem / .22 Hornet / .218 Bee",
       "actionFamily": "turn_bolt",
       "actionType": "Modern Centerfire Bolt (turn_bolt)",
@@ -42003,7 +42003,7 @@
       "model": "T3x Lite",
       "caliber": ".308 Win / 6.5 Creedmoor",
       "actionFamily": "turn_bolt",
-      "actionType": "70° Two-Lug Turn-Bolt",
+      "actionType": "70\u00b0 Two-Lug Turn-Bolt",
       "barrelLength_in": 22.4,
       "overallLength_in": 42.6,
       "canadianClass": "Non-Restricted",
@@ -43550,7 +43550,7 @@
         {
           "partNo": "#310",
           "subsystem": "Bolt Assembly",
-          "part": "3-Lug Rotating Breech Bolt (120° radial lockup)",
+          "part": "3-Lug Rotating Breech Bolt (120\u00b0 radial lockup)",
           "status": "Verified"
         },
         {
@@ -43574,7 +43574,7 @@
         {
           "partNo": "#413/#415",
           "subsystem": "Lever & Trigger",
-          "part": "60° Hinged Teardrop Finger Lever, Pin (#414), Spring (#415) & Catch (#416)",
+          "part": "60\u00b0 Hinged Teardrop Finger Lever, Pin (#414), Spring (#415) & Catch (#416)",
           "status": "Verified"
         },
         {
@@ -43684,7 +43684,7 @@
         "magWellWidth_in": 0.94,
         "magWellDepth_in": 1.95,
         "triggerGuardLen_in": 6.8,
-        "bottomMetalType": "Detachable Box + 60° Lever Linkage"
+        "bottomMetalType": "Detachable Box + 60\u00b0 Lever Linkage"
       },
       "tolerances": {
         "freeFloatGap_in": 0.035,
@@ -44179,7 +44179,7 @@
     {
       "id": "wby_mk22",
       "category": "Military Bolt & Rimfire",
-      "make": "Weatherby / Anschütz (Germany)",
+      "make": "Weatherby / Ansch\u00fctz (Germany)",
       "model": "Mark XXII Bolt / Semi-Auto .22",
       "caliber": ".22 LR",
       "actionFamily": "rimfire",
@@ -44408,7 +44408,7 @@
       "model": "Mark V Deluxe",
       "caliber": ".300 Wby Mag / .257 Wby",
       "actionFamily": "turn_bolt",
-      "actionType": "9-Lug 54° Short-Throw Bolt",
+      "actionType": "9-Lug 54\u00b0 Short-Throw Bolt",
       "barrelLength_in": 26,
       "overallLength_in": 46.6,
       "canadianClass": "Non-Restricted",
@@ -47489,7 +47489,7 @@
       "overallLength_in": 45.5,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "benchrest",
-      "notes": "'King of the .22s' — heavy target barrel and wide beavertail marksman stock.",
+      "notes": "'King of the .22s' \u2014 heavy target barrel and wide beavertail marksman stock.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_52",
       "fidelity_status": "needs_trace",
       "bareWeight_lb": 11,
@@ -48239,7 +48239,7 @@
       "overallLength_in": 42.5,
       "canadianClass": "Non-Restricted",
       "defaultPreset": "classic_sporter",
-      "notes": "'The Rifleman's Rifle' — controlled-round feed claw extractor, 3-position wing safety, flat-bottomed integral lug.",
+      "notes": "'The Rifleman's Rifle' \u2014 controlled-round feed claw extractor, 3-position wing safety, flat-bottomed integral lug.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_70",
       "fidelity_status": "needs_trace",
       "bareWeight_lb": 7.25,
@@ -50571,7 +50571,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "7.92x57mm Mauser"
     },
     {
       "id": "sako_vl63_finnwolf_243_win",
@@ -50598,7 +50599,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".243 Win"
     },
     {
       "id": "steyr_mannlicher_m95m_7_92x57mm",
@@ -50624,7 +50626,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "7.92x57mm Mauser"
     },
     {
       "id": "ruger_10_22_carbine_22_lr",
@@ -50646,7 +50649,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "sako_vl63_finnwolf",
@@ -50673,7 +50677,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".243 Win / .308 Win"
     },
     {
       "id": "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
@@ -50692,7 +50697,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".308 Win / 6.5 CM / .300 WM"
     },
     {
       "id": "henry_golden_boy",
@@ -50717,7 +50723,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "marlin_model_1895",
@@ -50742,7 +50749,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".45-70 Gov't"
     },
     {
       "id": "winchester_model_1894",
@@ -50766,7 +50774,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".30-30 Win"
     },
     {
       "id": "winchester_model_1873",
@@ -50791,7 +50800,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".44-40 Win / .357 Mag"
     },
     {
       "id": "schmidt_rubin_model_1911_k11",
@@ -50815,7 +50825,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "7.5x55mm Swiss"
     },
     {
       "id": "ross_mk_iii_model_1910",
@@ -50839,7 +50850,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".303 British"
     },
     {
       "id": "blaser_r8_professional",
@@ -50864,7 +50876,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".308 Win / .300 Win Mag"
     },
     {
       "id": "carl_gustafs_ag_m_42b",
@@ -50888,7 +50901,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "6.5x55mm Swedish"
     },
     {
       "id": "cz_457",
@@ -50912,7 +50926,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "winchester_model_70",
@@ -50937,7 +50952,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".30-06 Springfield / .308 Win"
     },
     {
       "id": "savage_model_110",
@@ -50961,7 +50977,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".308 Win / 6.5 Creedmoor"
     },
     {
       "id": "tikka_t3x_lite",
@@ -50985,7 +51002,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".308 Win / 6.5 Creedmoor"
     },
     {
       "id": "marlin_model_336",
@@ -51009,7 +51027,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".30-30 Win"
     },
     {
       "id": "winchester_model_94_carbine",
@@ -51034,7 +51053,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".30-30 Win"
     },
     {
       "id": "ruger_10_22_carbine",
@@ -51058,7 +51078,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "lee_enfield_no_4_mk_i",
@@ -51082,7 +51103,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".303 British"
     },
     {
       "id": "mosin_nagant_m91_30",
@@ -51106,7 +51128,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "7.62x54mmR"
     },
     {
       "id": "schmidt_rubin_k31",
@@ -51130,7 +51153,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "7.5x55mm Swiss"
     },
     {
       "id": "mauser_karabiner_98k",
@@ -51154,7 +51178,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "7.92x57mm Mauser"
     },
     {
       "id": "remington_model_700_short_action",
@@ -51179,7 +51204,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": ".308 Win / 6.5 Creedmoor"
     },
     {
       "id": "steyr_mannlicher_m95m",
@@ -51203,7 +51229,8 @@
         "footprint:CUSTOM",
         "parts:none"
       ],
-      "updatedAt": "2026-12-07T10:51:34.730Z"
+      "updatedAt": "2026-12-07T10:51:34.730Z",
+      "caliber": "7.92x57mm Mauser"
     }
   ],
   "updatedAt": "2026-12-07T10:51:34.730Z"

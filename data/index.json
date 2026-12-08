@@ -93,7 +93,7 @@
     },
     {
       "id": "anschutz_1710",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 1710 D HB Classic / Monte Carlo",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "rimfire",
@@ -104,7 +104,7 @@
     },
     {
       "id": "anschutz_1761",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 1761 D HB / Thumbhole",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "rimfire",
@@ -115,7 +115,7 @@
     },
     {
       "id": "anschutz_1827f",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "1827F Fortner Biathlon Straight-Pull",
       "category": "Airgun & Target",
       "actionFamily": "straight_pull",
@@ -126,7 +126,7 @@
     },
     {
       "id": "anschutz_54",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 54 Match (1907 / 1913)",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "rimfire",
@@ -137,7 +137,7 @@
     },
     {
       "id": "anschutz_64",
-      "make": "J.G. Anschütz (Germany)",
+      "make": "J.G. Ansch\u00fctz (Germany)",
       "model": "Model 64 MP-R / Sporter",
       "category": "Airgun & Target",
       "actionFamily": "rimfire",
@@ -182,7 +182,7 @@
     {
       "id": "arc_cdg",
       "make": "American Rifle Co. (USA)",
-      "model": "Coup de Grâce / Nucleus SA (Rem 700 SA)",
+      "model": "Coup de Gr\u00e2ce / Nucleus SA (Rem 700 SA)",
       "category": "Modern Centerfire Bolt",
       "actionFamily": "turn_bolt",
       "footprintId": "REM700_SA",
@@ -1249,7 +1249,7 @@
     {
       "id": "carcano_m91ts",
       "make": "Brescia / Terni (Italy)",
-      "model": "Carcano M91 TS (Truppé Speciali)",
+      "model": "Carcano M91 TS (Trupp\u00e9 Speciali)",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
       "footprintId": "CARCANO91",
@@ -1765,7 +1765,7 @@
     },
     {
       "id": "czech_vz24",
-      "make": "Československá Zbrojovka Brno",
+      "make": "\u010ceskoslovensk\u00e1 Zbrojovka Brno",
       "model": "Czech Vz. 24 Short Mauser",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
@@ -2348,8 +2348,8 @@
     },
     {
       "id": "hung_35m",
-      "make": "FÉG Budapest (Hungary)",
-      "model": "FÉG 35M Infantry Rifle",
+      "make": "F\u00c9G Budapest (Hungary)",
+      "model": "F\u00c9G 35M Infantry Rifle",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
       "footprintId": "HUNGARIAN_35M",
@@ -2359,8 +2359,8 @@
     },
     {
       "id": "hung_43m",
-      "make": "FÉG Budapest (Hungary)",
-      "model": "FÉG 43M / G98/40 (8mm Mauser)",
+      "make": "F\u00c9G Budapest (Hungary)",
+      "model": "F\u00c9G 43M / G98/40 (8mm Mauser)",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
       "footprintId": "HUNGARIAN_35M",
@@ -2624,7 +2624,7 @@
     {
       "id": "krag_1898",
       "make": "Springfield Armory (USA)",
-      "model": "M1898 Krag-Jørgensen",
+      "model": "M1898 Krag-J\u00f8rgensen",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
       "footprintId": "KRAG_1898",
@@ -2822,7 +2822,7 @@
     {
       "id": "mannlicher_schon",
       "make": "Steyr-Mannlicher (Austria)",
-      "model": "Mannlicher-Schönauer M1903 / MCA",
+      "model": "Mannlicher-Sch\u00f6nauer M1903 / MCA",
       "category": "Modern Centerfire Bolt",
       "actionFamily": "turn_bolt",
       "footprintId": "MANNLICHER_SCHON",
@@ -3019,7 +3019,7 @@
     },
     {
       "id": "mas36",
-      "make": "MAS Saint-Étienne (France)",
+      "make": "MAS Saint-\u00c9tienne (France)",
       "model": "MAS-36",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
@@ -3030,7 +3030,7 @@
     },
     {
       "id": "mas_4956",
-      "make": "MAS Saint-Étienne (France)",
+      "make": "MAS Saint-\u00c9tienne (France)",
       "model": "MAS-49 / 49-56 Semi-Auto",
       "category": "Semi-Auto & MSR",
       "actionFamily": "ag42b",
@@ -3151,7 +3151,7 @@
     },
     {
       "id": "mex_m1910",
-      "make": "Fábrica Nacional (Mexico)",
+      "make": "F\u00e1brica Nacional (Mexico)",
       "model": "Mexican Mauser M1910 / M1936",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
@@ -3328,7 +3328,7 @@
     {
       "id": "norwegian_krag",
       "make": "Kongsberg (Norway)",
-      "model": "Norwegian Krag-Jørgensen M1894",
+      "model": "Norwegian Krag-J\u00f8rgensen M1894",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "turn_bolt",
       "footprintId": "KRAG_1898",
@@ -4747,7 +4747,7 @@
     {
       "id": "sako_l46",
       "make": "Sako (Finland)",
-      "model": "Sako L46 Riihimäki Micro",
+      "model": "Sako L46 Riihim\u00e4ki Micro",
       "category": "Modern Centerfire Bolt",
       "actionFamily": "turn_bolt",
       "footprintId": "SAKO_L461",
@@ -6286,7 +6286,7 @@
     },
     {
       "id": "wby_mk22",
-      "make": "Weatherby / Anschütz (Germany)",
+      "make": "Weatherby / Ansch\u00fctz (Germany)",
       "model": "Mark XXII Bolt / Semi-Auto .22",
       "category": "Military Bolt & Rimfire",
       "actionFamily": "rimfire",
@@ -7217,7 +7217,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "7.92x57mm Mauser"
     },
     {
       "id": "sako_vl63_finnwolf_243_win",
@@ -7228,7 +7229,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".243 Win"
     },
     {
       "id": "steyr_mannlicher_m95m_7_92x57mm",
@@ -7239,7 +7241,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "7.92x57mm Mauser"
     },
     {
       "id": "ruger_10_22_carbine_22_lr",
@@ -7250,7 +7253,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "sako_vl63_finnwolf",
@@ -7261,7 +7265,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".243 Win / .308 Win"
     },
     {
       "id": "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
@@ -7272,7 +7277,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".308 Win / 6.5 CM / .300 WM"
     },
     {
       "id": "henry_golden_boy",
@@ -7283,7 +7289,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "marlin_model_1895",
@@ -7294,7 +7301,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".45-70 Gov't"
     },
     {
       "id": "winchester_model_1894",
@@ -7305,7 +7313,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".30-30 Win"
     },
     {
       "id": "winchester_model_1873",
@@ -7316,7 +7325,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".44-40 Win / .357 Mag"
     },
     {
       "id": "schmidt_rubin_model_1911_k11",
@@ -7327,7 +7337,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "7.5x55mm Swiss"
     },
     {
       "id": "ross_mk_iii_model_1910",
@@ -7338,7 +7349,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".303 British"
     },
     {
       "id": "blaser_r8_professional",
@@ -7349,7 +7361,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".308 Win / .300 Win Mag"
     },
     {
       "id": "carl_gustafs_ag_m_42b",
@@ -7360,7 +7373,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "6.5x55mm Swedish"
     },
     {
       "id": "cz_457",
@@ -7371,7 +7385,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "winchester_model_70",
@@ -7382,7 +7397,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".30-06 Springfield / .308 Win"
     },
     {
       "id": "savage_model_110",
@@ -7393,7 +7409,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".308 Win / 6.5 Creedmoor"
     },
     {
       "id": "tikka_t3x_lite",
@@ -7404,7 +7421,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".308 Win / 6.5 Creedmoor"
     },
     {
       "id": "marlin_model_336",
@@ -7415,7 +7433,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".30-30 Win"
     },
     {
       "id": "winchester_model_94_carbine",
@@ -7426,7 +7445,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".30-30 Win"
     },
     {
       "id": "ruger_10_22_carbine",
@@ -7437,7 +7457,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".22 LR"
     },
     {
       "id": "lee_enfield_no_4_mk_i",
@@ -7448,7 +7469,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".303 British"
     },
     {
       "id": "mosin_nagant_m91_30",
@@ -7459,7 +7481,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "7.62x54mmR"
     },
     {
       "id": "schmidt_rubin_k31",
@@ -7470,7 +7493,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "7.5x55mm Swiss"
     },
     {
       "id": "mauser_karabiner_98k",
@@ -7481,7 +7505,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "7.92x57mm Mauser"
     },
     {
       "id": "remington_model_700_short_action",
@@ -7492,7 +7517,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": ".308 Win / 6.5 Creedmoor"
     },
     {
       "id": "steyr_mannlicher_m95m",
@@ -7503,7 +7529,8 @@
       "footprintId": null,
       "fidelity_status": "parametric_baseline",
       "contourCount": 0,
-      "updatedAt": "2026-12-06T10:50:15.521Z"
+      "updatedAt": "2026-12-06T10:50:15.521Z",
+      "caliber": "7.92x57mm Mauser"
     }
   ]
 }

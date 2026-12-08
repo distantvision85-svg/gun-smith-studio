@@ -574,3 +574,48 @@ export function buildBilletChassisGroup(THREE, rifle, params, preset, bounds, ch
 
   return group;
 }
+
+export function getAccessoryDatums(rifle, preset, params, xForend, evaluateStation, opts = {}) {
+  const recLen = rifle.receiverLength || 6.50;
+  const recW = rifle.receiverWidth || 1.15;
+  const pname = String((preset && preset.name) || '').toLowerCase();
+  const specs = (preset && preset.chassisSpecs) || {};
+  const isBillet = preset && preset.chassisArchitecture === 'billet_chassis';
+  const isCadex = pname.includes('cadex') || pname.includes('dual strike');
+  const isAccElite = pname.includes('acc elite');
+  const isKrg = pname.includes('whiskey') || pname.includes('krg');
+  const isUltralight = pname.includes('hnt26') || pname.includes('xlr') || (specs.weightLb && specs.weightLb <= 2.6);
+  const hasArcaBuiltIn = isBillet && (/arca/i.test(String(specs.railInterface || '')) || isAccElite || isKrg || isUltralight);
+
+  const recTopY = isCadex ? 1.27 : Math.max(0.62, recW * 0.52);
+  const railX = -recLen * 0.46;
+  const railLen = Math.min(7.2, Math.max(4.8, recLen * 0.90));
+  const scopeBaseY = recTopY + (opts.showPicRail && !isCadex ? 0.24 : 0.0);
+  const scopeY = Math.max(opts.scopeHeightIn || 1.50, scopeBaseY + 0.72);
+  const scopeX = railX + 0.35;
+
+  const effForend = Math.max(6.5, isBillet ? Math.max(8.5, params.forendLength || specs.forendLengthIn || 12.5) : xForend);
+  const bipodX = Math.max(2.5, Math.min(effForend - 1.35, 13.5));
+
+  let forendBellyY;
+  if (isBillet) {
+    if (isAccElite || isKrg || isUltralight) {
+      const bellyH = isUltralight ? 0.36 : 0.48;
+      forendBellyY = -1.05 - bellyH * 0.5 - (hasArcaBuiltIn ? 0.18 : 0.0);
+    } else {
+      forendBellyY = isCadex ? -1.12 : -0.96;
+    }
+  } else {
+    const st = evaluateStation(bipodX);
+    forendBellyY = (st && Number.isFinite(st.yBot)) ? st.yBot : -1.05;
+  }
+
+  return {
+    recTopY, railX, railLen, isCadex, hasArcaBuiltIn,
+    scopeBaseY, scopeY, scopeX,
+    effForend, bipodX, forendBellyY,
+    forendHalfW: Math.max(0.72, (params.forendWidth || 1.65) * 0.5),
+    muzzleX: rifle.barrelLength || 22.0,
+    muzzleOD: rifle.muzzleOD || 0.65
+  };
+}
