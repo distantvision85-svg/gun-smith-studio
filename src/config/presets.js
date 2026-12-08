@@ -799,6 +799,110 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     }
   },
 
+  mdt_hnt26: {
+    name: 'MDT HNT26 Carbon Hunting Chassis',
+    tag: 'Ultralight Carbon + Magnesium Folding',
+    desc: 'Backcountry folding carbon-fiber and magnesium hunting chassis with V-block bedding, slim forend, and adjustable comb/LOP.',
+    chassisArchitecture: 'billet_chassis',
+    chassis: true,
+    bullpup: false,
+    adjCheekRiser: true,
+    combType: 'straight',
+    thumbhole: false,
+    defaultSkin: 'carbon_twill',
+    defaultFinish: 'matte',
+    chassisSpecs: { material: 'Carbon Fiber + Magnesium', weightLb: 1.9, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 10.5, lopRangeIn: '12.5-14.5', folding: true, railInterface: 'M-LOK / ARCA Option' },
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 4.4, sidewallTarget: 0.24, lop: 13.5, dropComb: 0.22, dropHeel: 0.28, castOff: 0.0, forendLength: 11.5, forendWidth: 1.65, gripDepth: 1.65, gripAngle: 80, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
+  },
+
+  mdt_acc_elite: {
+    name: 'MDT ACC Elite PRS Competition Chassis',
+    tag: '6.1 lb Billet + Full ARCA + Weight-Tunable',
+    desc: 'Heavy 6061-T6 billet PRS competition chassis with SRS-X Elite skeleton buttstock, vertical grip with connector bar, and long flat ARCA forend.',
+    chassisArchitecture: 'billet_chassis',
+    chassis: true,
+    bullpup: false,
+    adjCheekRiser: true,
+    flatForendBelly: true,
+    bagRiderHook: true,
+    combType: 'benchrest',
+    thumbhole: false,
+    defaultSkin: 'carbon_twill',
+    defaultFinish: 'matte',
+    chassisSpecs: { material: '6061-T6 Billet Aluminum', weightLb: 6.1, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.35, forendLengthIn: 17.0, lopRangeIn: '12.25-14.75', folding: false, railInterface: 'Full-Length ARCA + M-LOK Weights' },
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.065, cheekBoxiness: 5.4, sidewallTarget: 0.30, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 16.5, forendWidth: 2.05, gripDepth: 1.90, gripAngle: 85, pitch: 0.4, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+  },
+
+  mdt_xrs: {
+    name: 'MDT XRS Hybrid Crossover Chassis',
+    tag: '6061 Aluminum Spine + Polymer Stock Panels',
+    desc: 'Traditional stock ergonomics over a full-length 6061 aluminum V-block core with 12.5" M-LOK forend, AICS mags, and swappable angled/vertical grips.',
+    chassisArchitecture: 'superellipse_precision',
+    chassis: true,
+    bullpup: false,
+    adjCheekRiser: true,
+    flatForendBelly: true,
+    combType: 'benchrest',
+    thumbhole: false,
+    defaultSkin: 'carbon_twill',
+    defaultFinish: 'matte',
+    chassisSpecs: { material: '6061 Aluminum Core + Polymer Panels', weightLb: 3.9, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 12.5, lopRangeIn: '13.0-15.0', folding: false, railInterface: 'M-LOK (Optional Enclosed ARCA)' },
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 3.6, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.24, dropHeel: 0.30, castOff: 0.0, forendLength: 12.5, forendWidth: 1.95, gripDepth: 1.72, gripAngle: 78, pitch: 0.8, cheekRelief: 0.15, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+  },
+
+  krg_whiskey3: {
+    name: 'KRG Whiskey-3 Pro Tactical Chassis',
+    tag: 'Monolithic ARCA Forend + Folding Backbone',
+    desc: 'Precision aluminum bedding backbone with 13.25" monolithic ARCA/M-LOK forend, tool-less multi-axis cheekpiece, and folding stock option.',
+    chassisArchitecture: 'billet_chassis',
+    chassis: true,
+    bullpup: false,
+    adjCheekRiser: true,
+    flatForendBelly: true,
+    bagRiderHook: true,
+    combType: 'benchrest',
+    thumbhole: false,
+    defaultSkin: 'carbon_twill',
+    defaultFinish: 'matte',
+    chassisSpecs: { material: 'Monolithic Aluminum + Polymer Panels', weightLb: 4.3, bedding: 'Aluminum Backbone', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 13.25, lopRangeIn: '12.8-14.6', folding: true, railInterface: 'Integrated ARCA + 3/6/9 M-LOK' },
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 5.0, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.20, dropHeel: 0.26, castOff: 0.0, forendLength: 13.25, forendWidth: 1.92, gripDepth: 1.85, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+  },
+
+  cadex_dual_strike: {
+    name: 'Cadex Dual Strike ELR Sniper Chassis',
+    tag: 'Heavy Billet + 20 MOA Dual Rail + Reverse Fold',
+    desc: 'Heavy-duty 6061-T6 billet reverse-folding chassis with enclosed 20 MOA dual top rail, 1.80" max barrel tube, and tool-free skeleton stock.',
+    chassisArchitecture: 'billet_chassis',
+    chassis: true,
+    bullpup: false,
+    adjCheekRiser: true,
+    flatForendBelly: true,
+    bagRiderHook: true,
+    combType: 'benchrest',
+    thumbhole: false,
+    defaultSkin: 'carbon_twill',
+    defaultFinish: 'matte',
+    chassisSpecs: { material: '6061-T6 Billet Aluminum', weightLb: 6.4, bedding: 'Detachable Base Billet', magSystem: 'AICS / CIP / .50', maxBarrelOD: 1.80, forendLengthIn: 15.5, lopRangeIn: '12.95-14.57', folding: true, railInterface: '20 MOA Full-Length Dual Top Rail + Tube' },
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.080, cheekBoxiness: 5.6, sidewallTarget: 0.34, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 15.5, forendWidth: 2.15, gripDepth: 1.92, gripAngle: 84, pitch: 0.4, cheekRelief: 0.0, padThick: 0.95, cheekStyle: 'none', forendTip: 'rounded' }
+  },
+
+  xlr_element4: {
+    name: 'XLR Element 4.0 Modular / Magnesium Chassis',
+    tag: '22-28 oz Block + Machined RRS ARCA + Carbon Stock',
+    desc: 'Minimalist billet or magnesium center block with machined RRS 1.5" ARCA dovetail, built-in bubble level, and AR-pattern carbon buttstock/grip.',
+    chassisArchitecture: 'billet_chassis',
+    chassis: true,
+    bullpup: false,
+    adjCheekRiser: true,
+    flatForendBelly: true,
+    combType: 'straight',
+    thumbhole: false,
+    defaultSkin: 'carbon_twill',
+    defaultFinish: 'matte',
+    chassisSpecs: { material: '6061-T6 Aluminum or Magnesium', weightLb: 2.4, bedding: 'Multi-Point Radial Cut', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 12.0, lopRangeIn: '12.5-14.5', folding: true, railInterface: 'Machined RRS 1.5" ARCA + Bubble Level' },
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 4.8, sidewallTarget: 0.26, lop: 13.5, dropComb: 0.20, dropHeel: 0.24, castOff: 0.0, forendLength: 12.25, forendWidth: 1.78, gripDepth: 1.78, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
+  },
+
   // --- 5 NEW v78 STOCK PROFILES ---
   safari_express: {
     name: 'Heavy Magnum Safari Express',

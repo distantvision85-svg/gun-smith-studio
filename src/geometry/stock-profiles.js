@@ -274,7 +274,7 @@ const BUILDERS = {
 };
 
 export function resolveProfileFamily(presetId, preset, p) {
-  if (presetId && /chassis|tactical|prs|bullpup/i.test(presetId)) return 'tactical_chassis';
+  if (presetId && /chassis|tactical|bullpup|mdt_hnt26|mdt_acc_elite|krg_whiskey3|cadex_dual_strike|xlr_element4/i.test(presetId)) return 'tactical_chassis';
   if (preset && preset.profileFamily && BUILDERS[preset.profileFamily]) return preset.profileFamily;
   if (p && p.gripDepth < 0.25) return 'english_straight';
   if (presetId === 'mannlicher') return 'mannlicher';
@@ -286,12 +286,37 @@ export function resolveProfileFamily(presetId, preset, p) {
   return 'classic_sporter';
 }
 
+const PRESET_TO_SILHOUETTE = {
+  classic_sporter: 'classic_sporter',
+  safari_express: 'classic_sporter',
+  featherweight_mountain: 'classic_sporter',
+  monte_carlo: 'monte_carlo',
+  bavarian_hogback: 'bavarian_hogback',
+  english_straight: 'english_straight',
+  two_piece_lever: 'lever_two_piece',
+  military_m95: 'military_m95m',
+  mannlicher: 'mannlicher_full',
+  barracuda_thumbhole: 'thumbhole_sporter',
+  prs_crossover: 'prs_crossover',
+  fclass_open_benchrest: 'fclass_benchrest',
+  aics_ax_billet: 'tactical_chassis',
+  desert_tech_bullpup: 'bullpup_chassis',
+  mdt_hnt26: 'mdt_hnt26',
+  mdt_acc_elite: 'mdt_acc_elite',
+  mdt_xrs: 'mdt_xrs',
+  krg_whiskey3: 'krg_whiskey3',
+  cadex_dual_strike: 'cadex_dual_strike',
+  xlr_element4: 'xlr_element4'
+};
+
 const FAMILY_TO_SILHOUETTE = {
   classic_sporter: 'classic_sporter',
   monte_carlo: 'monte_carlo',
+  bavarian_hogback: 'bavarian_hogback',
   military_full: 'military_m95m',
   english_straight: 'english_straight',
   mannlicher: 'mannlicher_full',
+  benchrest: 'fclass_benchrest',
   two_piece_lever: 'lever_two_piece',
   thumbhole: 'thumbhole_sporter',
   tactical_chassis: 'tactical_chassis',
@@ -302,7 +327,7 @@ export function buildStockProfileCurves(ctx) {
   const d = sharedDatums(ctx);
   const family = resolveProfileFamily(ctx.presetId, ctx.preset, ctx.p);
   const curves = BUILDERS[family](d);
-  const silKey = FAMILY_TO_SILHOUETTE[family] || ctx.presetId;
+  const silKey = PRESET_TO_SILHOUETTE[ctx.presetId] || FAMILY_TO_SILHOUETTE[family] || ctx.presetId;
   const photoProf = getPhotoProfile(silKey);
   const blend = Math.max(0, Math.min(1, ((ctx.p && ctx.p.photoBlend) || 0) / 100));
   if (photoProf && photoProf.bareStockValid && blend > 0) {

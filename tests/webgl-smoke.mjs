@@ -62,7 +62,7 @@ try {
   await captureAndCheck('m95m_desktop.png');
 
   // 2. Cycle key stock presets to catch curve/loft crashes
-  for (const preset of ['monte_carlo', 'mannlicher', 'classic_sporter']) {
+  for (const preset of ['monte_carlo', 'mannlicher', 'mdt_hnt26', 'cadex_dual_strike', 'classic_sporter']) {
     const hasOpt = await page.locator(`#preset-select option[value="${preset}"]`).count();
     if (hasOpt > 0) {
       await page.evaluate((v) => { const s = document.getElementById('preset-select'); if (s) { s.value = v; s.dispatchEvent(new Event('change', { bubbles: true })); } }, preset);
