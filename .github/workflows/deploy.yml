@@ -20,7 +20,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Syntax-check JS modules & JSON data
         run: |
@@ -62,18 +62,18 @@ jobs:
 
       - name: Upload WebGL screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: webgl-screenshots
           path: test-artifacts/*.png
           retention-days: 14
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   deploy-cloud-run:
     runs-on: ubuntu-latest
@@ -81,7 +81,7 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Validate Python server & stamp cache-busters
         run: |
@@ -99,12 +99,12 @@ jobs:
                       p.write_text(new_txt, encoding="utf-8")
           EOF
 
-      - uses: google-github-actions/auth@v2
+      - uses: google-github-actions/auth@v3
         with:
           workload_identity_provider: projects/659234514529/locations/global/workloadIdentityPools/github-pool/providers/github-provider
           service_account: github-deployer@gun-smith-studio.iam.gserviceaccount.com
 
-      - uses: google-github-actions/setup-gcloud@v2
+      - uses: google-github-actions/setup-gcloud@v3
         with:
           project_id: gun-smith-studio
 

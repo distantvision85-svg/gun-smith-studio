@@ -317,6 +317,23 @@ class StudioHandler(SimpleHTTPRequestHandler):
             if path == "/api/trace":
                 return self._handle_trace(body)
 
+            if path == "/api/cad/union":
+                import trimesh, numpy as np
+                raw_meshes = body.get("meshes") or []
+                tms = [trimesh.Trimesh(vertices=np.asarray(m["vertices"], dtype=float), faces=np.asarray(m["faces"], dtype=int), process=True) for m in raw_meshes if m.get("vertices") and m.get("faces")]
+                if not tms:
+                    return self._send_json({"ok": False, "error": "No meshes provided"}, 422)
+                try:
+                    unioned = trimesh.boolean.union(tms, engine="manifold") if len(tms) > 1 else tms[0]
+                except Exception:
+                    unioned = trimesh.util.concatenate(tms)
+                return self._send_json({
+                    "ok": True,
+                    "watertight": bool(getattr(unioned, "is_watertight", False)),
+                    "vertices": unioned.vertices.tolist(),
+                    "faces": unioned.faces.tolist()
+                })
+
             if path == "/api/cad/boolean":
                 stock_mesh = body.get("stock") or {}
                 cutters = body.get("cutters") or []
