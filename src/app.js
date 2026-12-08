@@ -2110,7 +2110,10 @@ function bootGunSmithStudio() {
       document.getElementById('cheek-select').value = p.cheekStyle;
       document.getElementById('forend-tip-select').value = p.forendTip;
       document.getElementById('preset-select').value = state.presetId;
-      document.getElementById('preset-desc').textContent = preset.desc;
+      const _cs = preset.chassisSpecs;
+      document.getElementById('preset-desc').textContent = _cs
+        ? `${preset.desc} [${_cs.material} · ${_cs.weightLb} lb · ${_cs.bedding} · ${_cs.magSystem} · Max ${_cs.maxBarrelOD}" bbl · ${_cs.railInterface}${_cs.folding ? ' · Folding' : ''}]`
+        : preset.desc;
       document.getElementById('badge-caliber').textContent = rifle.caliber;
       const pBadge = document.getElementById('sec-preset-badge');
       if (pBadge) pBadge.textContent = preset.name;
