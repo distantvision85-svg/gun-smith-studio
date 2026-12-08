@@ -1,3 +1,4 @@
+import { buildBilletChassisGroupImpl } from './chassis-builder.js?v=128';
 /**
  * Gun-Smith Studio v73 — Sculpted 4-Architecture Stock Geometry Engine
  *   1. 'superellipse_precision' -> Flat-cheeked receiver + tapered sporter / MDT CRBN / Walnut tactical
@@ -36,8 +37,8 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
     ((rifle.receiverWidth || 1.15) * 0.5) + Math.min(targetWall, 0.22),
     rifle.id === 'm95m' ? 0.80 : 0.70
   );
-  const wristHalfW = Number.isFinite(params.wristWidth) ? (params.wristWidth * 0.5) : 0.50;
-  const buttHalfW = Number.isFinite(params.buttWidth) ? (params.buttWidth * 0.5) : 0.84;
+  const wristHalfW = Number.isFinite(params.wristWidth) ? clamp(params.wristWidth * 0.5, 0.40, 0.62) : 0.48;
+  const buttHalfW = Number.isFinite(params.buttWidth) ? clamp(params.buttWidth * 0.5, 0.66, 0.88) : 0.74;
   const forendHalfW = Math.max(
     (params.forendWidth || 1.48) * 0.5,
     ((rifle.breechOD || 1.12) * 0.5) + 0.18
@@ -49,9 +50,9 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
 
   if (midX >= 0) {
     const tF = clamp(midX / Math.max(1, bounds.xForend), 0, 1);
-    zTop = lerp(recHalfW, forendHalfW * 0.94, tF);
-    zBot = lerp(recHalfW * 0.96, forendHalfW * (preset.flatForendBelly ? 1.02 : 0.88), tF);
-    boxiness = lerp(userBoxiness, preset.flatForendBelly ? 4.6 : 2.6, tF);
+    zTop = lerp(recHalfW * 0.96, forendHalfW * (preset.flatForendBelly ? 0.96 : 0.74), tF);
+    zBot = lerp(recHalfW * 0.90, forendHalfW * (preset.flatForendBelly ? 1.02 : 0.64), tF);
+    boxiness = lerp(userBoxiness, preset.flatForendBelly ? 4.2 : 1.95, tF);
   } else if (midX > recZoneEnd) {
     // Begin tapering cleanly behind the magazine so the trigger zone is slim and sleek
     const tR = smoothstep(recZoneEnd, -2.2, midX);
@@ -69,9 +70,9 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
     boxiness = lerp(1.75, 1.82, tG);
   } else {
     const tB = clamp((-10.0 - midX) / Math.max(1, -10.0 - bounds.xButt), 0, 1);
-    zTop = lerp(wristHalfW * 0.60, buttHalfW * 0.52, tB);
-    zBot = lerp(wristHalfW * 1.05, buttHalfW, tB);
-    boxiness = preset.bagRiderHook ? 3.2 : 2.2;
+    zTop = lerp(wristHalfW * 0.64, buttHalfW * 0.43, tB);
+    zBot = lerp(wristHalfW * 0.96, buttHalfW, tB);
+    boxiness = preset.bagRiderHook ? 2.8 : 2.02;
   }
 
   return { zTop, zBot, boxiness };
@@ -419,163 +420,7 @@ export function buildAdjustableCompositeGroup(THREE, coreGeom, params, bounds, s
 }
 
 export function buildBilletChassisGroup(THREE, rifle, params, preset, bounds, chassisMat, gripMat) {
-  const group = new THREE.Group();
-  const recLen = rifle.receiverLength || 6.50;
-  const recW = Math.max(1.48, (rifle.receiverWidth || 1.25) + 0.38);
-  const isBullpup = Boolean(preset.bullpup);
-  const specs = preset.chassisSpecs || {};
-  const pname = String(preset.name || '').toLowerCase();
-  const isCadex = pname.includes('cadex') || pname.includes('dual strike');
-  const isAccElite = pname.includes('acc elite');
-  const isKrg = pname.includes('whiskey') || pname.includes('krg');
-  const isUltralight = pname.includes('hnt26') || pname.includes('xlr') || (specs.weightLb && specs.weightLb <= 2.6);
-  const hasFolding = Boolean(specs.folding);
-  const hasArca = /arca/i.test(String(specs.railInterface || '')) || isAccElite || isKrg || isUltralight;
-
-  const addPart = (mesh, name) => {
-    mesh.castShadow = true;
-    mesh.receiveShadow = true;
-    mesh.userData.isStockPart = true;
-    if (name) mesh.name = name;
-    group.add(mesh);
-    return mesh;
-  };
-
-  // Closed-wall octagonal hollow shroud via ExtrudeGeometry (100% manifold, no open cylinder)
-  const makeClosedShroud = (outerR, innerR, len) => {
-    const outer = new THREE.Shape();
-    for (let i = 0; i < 8; i++) {
-      const a = (i / 8) * Math.PI * 2 + Math.PI / 8;
-      const x = Math.cos(a) * outerR, y = Math.sin(a) * outerR;
-      if (i === 0) outer.moveTo(x, y); else outer.lineTo(x, y);
-    }
-    outer.closePath();
-    const hole = new THREE.Path();
-    for (let i = 0; i < 16; i++) {
-      const a = -(i / 16) * Math.PI * 2;
-      const x = Math.cos(a) * innerR, y = Math.sin(a) * innerR;
-      if (i === 0) hole.moveTo(x, y); else hole.lineTo(x, y);
-    }
-    hole.closePath();
-    outer.holes.push(hole);
-    const g = new THREE.ExtrudeGeometry(outer, { depth: len, bevelEnabled: false, steps: 1 });
-    g.rotateY(Math.PI / 2);
-    return g;
-  };
-
-  // 1. Central CNC Action Block
-  const blockLen = isBullpup ? recLen + 5.5 : (isUltralight ? recLen + 1.4 : recLen + 2.2);
-  const blockH = isUltralight ? 1.85 : 2.25;
-  const blockCenterX = isBullpup ? -recLen * 0.5 - 1.5 : -recLen * 0.5 + 0.3;
-  const actionBlock = addPart(new THREE.Mesh(new THREE.BoxGeometry(blockLen, blockH, recW), chassisMat), 'stock_core_solid');
-  actionBlock.position.set(blockCenterX, -blockH * 0.5, 0);
-
-  // 2. Forend / Handguard Architecture (closed manifold per chassis type)
-  const hgLen = Math.max(8.5, params.forendLength || specs.forendLengthIn || 12.5);
-  const fw = Math.max(1.45, params.forendWidth || (isUltralight ? 1.62 : 1.95));
-
-  if (isAccElite || isKrg || isUltralight) {
-    // Open-top U-channel competition / hunting forend with flat belly
-    const bellyH = isUltralight ? 0.36 : 0.48;
-    const wallH = isUltralight ? 0.82 : 1.08;
-    const wallT = isUltralight ? 0.22 : 0.28;
-    const belly = addPart(new THREE.Mesh(new THREE.BoxGeometry(hgLen, bellyH, fw), chassisMat));
-    belly.position.set(hgLen * 0.5 + 0.5, -1.05, 0);
-    for (const side of [-1, 1]) {
-      const wall = addPart(new THREE.Mesh(new THREE.BoxGeometry(hgLen, wallH, wallT), chassisMat));
-      wall.position.set(hgLen * 0.5 + 0.5, -1.05 + (bellyH + wallH) * 0.5 - 0.04, side * (fw * 0.5 - wallT * 0.5));
-    }
-    if (hasArca) {
-      const arca = addPart(new THREE.Mesh(new THREE.BoxGeometry(hgLen * 0.96, 0.20, 1.50), gripMat));
-      arca.position.set(hgLen * 0.5 + 0.5, -1.05 - bellyH * 0.5 - 0.08, 0);
-    }
-    if (isAccElite) {
-      // Barricade stop + external competition weight blocks
-      const stop = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.72, fw * 0.82), gripMat));
-      stop.position.set(0.35, -1.42, 0);
-      for (const wx of [3.5, 7.5, 11.5]) {
-        if (wx < hgLen - 1.5) {
-          for (const side of [-1, 1]) {
-            const wt = addPart(new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.48, 0.14), gripMat));
-            wt.position.set(wx + 0.5, -0.58, side * (fw * 0.5 + 0.05));
-          }
-        }
-      }
-    }
-  } else {
-    // Closed-wall octagonal free-float tube (Cadex Dual Strike, AICS AX, Bullpup)
-    const outerR = isCadex ? 1.12 : 0.96;
-    const innerR = isCadex ? 0.86 : 0.74;
-    const hgMesh = addPart(new THREE.Mesh(makeClosedShroud(outerR, innerR, hgLen), chassisMat));
-    hgMesh.position.set(0.55, 0.0, 0);
-    if (isCadex) {
-      // Full-length enclosed 20 MOA Picatinny dual top rail spanning receiver + shroud
-      const railLen = hgLen + recLen * 0.85;
-      const topRail = addPart(new THREE.Mesh(new THREE.BoxGeometry(railLen, 0.30, 0.84), gripMat));
-      topRail.position.set(hgLen * 0.5 + 0.55 - recLen * 0.40, outerR + 0.12, 0);
-      const railBridge = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.10, 0.45, 0.86), chassisMat));
-      railBridge.position.set(-recLen * 0.35, outerR * 0.72, 0);
-    }
-  }
-
-  // 3. Vertical Pistol Grip (+ ACC Elite connector bar)
-  const gripX = isBullpup ? 1.8 : -recLen - 1.25;
-  const grip = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.42, 3.80, 1.16), gripMat));
-  grip.position.set(gripX, -3.35, 0);
-  grip.rotation.z = THREE.MathUtils.degToRad(90 - (params.gripAngle || 82));
-
-  if (isAccElite && !isBullpup) {
-    const connBar = addPart(new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.28, 0.45), chassisMat));
-    connBar.position.set(gripX - 1.0, -4.65, 0);
-  }
-
-  // 4. Buttstock Architecture (Folding hinge, Ultralight carbon boom vs Skeleton truss)
-  if (!isBullpup) {
-    const hingeX = -recLen - 1.35;
-    if (hasFolding) {
-      const hingeBlock = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.95, 1.55, recW * 0.96), chassisMat));
-      hingeBlock.position.set(hingeX, -0.95, 0);
-      const pin = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 1.80, 12), gripMat));
-      pin.position.set(hingeX, -0.95, recW * 0.5 + 0.10);
-    }
-
-    const buttLen = Math.max(6.5, Math.abs(bounds.xButt) - recLen - 1.5);
-    const trussMidX = -recLen - 1.5 - buttLen * 0.5;
-
-    if (isUltralight) {
-      // Slim tubular carbon-fiber boom buttstock (HNT26 / XLR Element 4.0)
-      const boom = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.46, buttLen, 16), gripMat));
-      boom.rotation.z = Math.PI / 2;
-      boom.position.set(trussMidX, -0.82, 0);
-      const cheek = addPart(new THREE.Mesh(new THREE.BoxGeometry(3.8, 0.62, 1.26), gripMat));
-      cheek.position.set(trussMidX - 0.3, -(params.dropComb || 0.22), 0);
-      const buttPlate = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.75, 4.55, 1.38), gripMat));
-      buttPlate.position.set(bounds.xButt, -2.25, 0);
-    } else {
-      // Skeletonized precision truss buttstock (ACC Elite / KRG / Cadex / AICS)
-      const topBeam = addPart(new THREE.Mesh(new THREE.BoxGeometry(buttLen, 0.72, 1.10), chassisMat));
-      topBeam.position.set(trussMidX, -0.78, 0);
-      const botStrut = addPart(new THREE.Mesh(new THREE.BoxGeometry(buttLen * 0.92, 0.56, 0.92), chassisMat));
-      botStrut.position.set(trussMidX, -3.55, 0);
-      botStrut.rotation.z = THREE.MathUtils.degToRad(isAccElite || isCadex ? -4 : -12);
-      const buttPlate = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.85, 4.95, 1.52), gripMat));
-      buttPlate.position.set(bounds.xButt, -2.55, 0);
-      const cheekRiser = addPart(new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.80, 1.46), gripMat));
-      cheekRiser.position.set(trussMidX - 0.4, -(params.dropComb || 0.22), 0);
-      // Dual steel cheek-riser guide posts
-      for (const px of [-1.2, 0.6]) {
-        const post = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 1.05, 10), chassisMat));
-        post.position.set(trussMidX + px, -0.58, 0);
-      }
-      if (isAccElite || isCadex || isKrg) {
-        // Integrated rear bag rider / monopod rail
-        const bagRider = addPart(new THREE.Mesh(new THREE.BoxGeometry(buttLen * 0.55, 0.30, 0.96), gripMat));
-        bagRider.position.set(bounds.xButt + buttLen * 0.30, -4.45, 0);
-      }
-    }
-  }
-
-  return group;
+  return buildBilletChassisGroupImpl(THREE, rifle, params, preset, bounds, chassisMat, gripMat);
 }
 
 export function getAccessoryDatums(rifle, preset, params, xForend, evaluateStation, opts = {}) {

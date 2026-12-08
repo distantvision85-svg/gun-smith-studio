@@ -10,7 +10,7 @@ function sharedDatums(ctx) {
   const magRearBellyX = Math.min(-4.10, -(recLen * 0.56));
   const pitchRad = ((p.pitch || 3.5) * Math.PI) / 180;
   const heelY = -(p.dropHeel || 1.0);
-  const buttH = Number.isFinite(p.buttHeight) ? p.buttHeight : 4.55;
+  const buttH = Number.isFinite(p.buttHeight) ? Math.max(4.15, Math.min(5.45, p.buttHeight)) : 4.70;
   const toeY = heelY - buttH;
   const toeX = xButt + buttH * Math.tan(pitchRad);
 
@@ -19,16 +19,12 @@ function sharedDatums(ctx) {
   const recCrestY = isM95 ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
   const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
   const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
-  const magDepthNeeded = rifle.id === 'vl63' ? 2.16 : ((rifle.magBoxDepth || 1.90) + 0.14);
-  const magBellyY = isM95 ? -1.56 : Math.min(-1.86, -magDepthNeeded);
-  const frontBellyY = isM95
-    ? -1.48
-    : (rifle.id === 'vl63'
-        ? -2.06
-        : Math.min(-1.66, -Math.max(rifle.recoilLugDepth || 0.96, magDepthNeeded * 0.86) - 0.34));
-  const trigArchY = Math.min(-1.78, magBellyY - 0.08);
-  const forendMidBotY = Math.min(-1.24, -(getBarrelRadiusAtX(xForend * 0.55, rifle) + 0.82));
-  const forendTipBotY = Math.min(-0.88, -(getBarrelRadiusAtX(xForend, rifle) + 0.52));
+  const magDepthNeeded = rifle.id === 'vl63' ? 1.96 : (isM95 ? 1.50 : Math.max(1.48, Math.min(1.82, (rifle.magBoxDepth || 1.68) + 0.04)));
+  const magBellyY = -magDepthNeeded;
+  const frontBellyY = isM95 ? -1.36 : (rifle.id === 'vl63' ? -1.82 : -Math.max(1.32, Math.min(1.66, Math.max(rifle.recoilLugDepth || 0.92, magDepthNeeded * 0.80) + 0.22)));
+  const trigArchY = Math.max(magBellyY + 0.10, -1.56);
+  const forendMidBotY = -Math.max(0.88, Math.min(1.12, getBarrelRadiusAtX(xForend * 0.55, rifle) + 0.54));
+  const forendTipBotY = -Math.max(0.62, Math.min(0.82, getBarrelRadiusAtX(xForend, rifle) + 0.36));
 
   return {
     p, rifle, xButt, xForend, recLen, trigX, trigArchX, magRearBellyX,
@@ -78,7 +74,7 @@ function packCurves(d, cfg) {
 function buildClassicSporterCurves(d) {
   const gripOn = Math.min(1, Math.max(0.25, (d.p.gripDepth || 1.2) / 1.25));
   const angleRad = ((d.p.gripAngle || 52) * Math.PI) / 180;
-  const gripDrop = 0.48 + Math.min(1.85, d.p.gripDepth || 1.2) * 0.44;
+  const gripDrop = 0.52 + Math.min(1.75, d.p.gripDepth || 1.15) * 0.40;
   const gripCapFrontX = d.trigArchX - 0.62 - Math.cos(angleRad) * gripDrop * 0.68;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
   const gripCapRearX = gripCapFrontX - 1.10 * Math.max(0.6, gripOn);
@@ -105,7 +101,7 @@ function buildClassicSporterCurves(d) {
 function buildMonteCarloCurves(d) {
   const gripOn = Math.min(1, Math.max(0.4, (d.p.gripDepth || 1.32) / 1.25));
   const angleRad = ((d.p.gripAngle || 52) * Math.PI) / 180;
-  const gripDrop = 0.66 + Math.min(1.85, d.p.gripDepth || 1.32) * 0.50;
+  const gripDrop = 0.58 + Math.min(1.75, d.p.gripDepth || 1.22) * 0.44;
   const gripCapFrontX = d.trigArchX - 0.56 - Math.cos(angleRad) * gripDrop * 0.62;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
   const gripCapRearX = gripCapFrontX - 1.12 * gripOn;
@@ -130,7 +126,7 @@ function buildMonteCarloCurves(d) {
 
 function buildBavarianHogbackCurves(d) {
   const angleRad = ((d.p.gripAngle || 50) * Math.PI) / 180;
-  const gripDrop = 0.66 + Math.min(1.85, d.p.gripDepth || 1.32) * 0.50;
+  const gripDrop = 0.58 + Math.min(1.75, d.p.gripDepth || 1.22) * 0.44;
   const gripCapFrontX = d.trigArchX - 0.56 - Math.cos(angleRad) * gripDrop * 0.60;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
   const gripCapRearX = gripCapFrontX - 1.10;
@@ -188,7 +184,7 @@ function buildEnglishStraightCurves(d) {
 
 function buildBenchrestCurves(d) {
   const angleRad = (Math.max(68, d.p.gripAngle || 74) * Math.PI) / 180;
-  const gripDrop = 1.25 + Math.min(1.85, d.p.gripDepth || 1.70) * 0.72;
+  const gripDrop = 1.02 + Math.min(1.85, d.p.gripDepth || 1.55) * 0.54;
   const gripCapFrontX = d.trigArchX - 0.28 - Math.cos(angleRad) * gripDrop * 0.55;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
   const gripCapRearX = gripCapFrontX - 1.15;

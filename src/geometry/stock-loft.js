@@ -363,18 +363,11 @@ function catmullRom2D(pts, u) {
           let x = midX + dxHalf * ribParam;
           let y = midY + dyHalf * ribParam;
           if (ribParam < -0.15) {
-            if (midX > 0.0 && Number.isFinite(p.forendDepth)) {
-              y -= (p.forendDepth - 1.45) * Math.min(1, midX / 4.5) * Math.abs(ribParam);
-            } else if (midX <= 0.0 && midX >= -6.2 && Number.isFinite(p.receiverStockDepth)) {
-              y -= (p.receiverStockDepth - 1.75) * Math.abs(ribParam);
-            } else if (midX < -6.2 && midX >= -10.5 && Number.isFinite(p.wristHeight)) {
-              y -= (p.wristHeight - 1.65) * Math.abs(ribParam);
-            } else if (midX < -10.5) {
-              const tToe = Math.min(1, (-10.5 - midX) / Math.max(1, -10.5 - xButt));
-              const hDelta = Number.isFinite(p.buttHeight) ? (p.buttHeight - 4.95) : 0;
-              const toeDelta = Number.isFinite(p.toeDrop) ? p.toeDrop : 0;
-              y -= (hDelta * tToe - toeDelta * tToe) * Math.abs(ribParam);
-            }
+            const wb = Math.abs(ribParam), wF = smoothstep(-0.6, 2.2, midX), wR = smoothstep(-6.8, -5.4, midX) * (1 - smoothstep(-0.6, 1.2, midX)), wW = smoothstep(-10.8, -9.2, midX) * (1 - smoothstep(-6.8, -5.4, midX)), wT = smoothstep(-9.8, xButt, midX);
+            if (wF > 0.001 && Number.isFinite(p.forendDepth)) y -= (p.forendDepth - 1.45) * 0.55 * wF * wb;
+            if (wR > 0.001 && Number.isFinite(p.receiverStockDepth)) y -= (p.receiverStockDepth - 1.75) * 0.55 * wR * wb;
+            if (wW > 0.001 && Number.isFinite(p.wristHeight)) y -= (p.wristHeight - 1.65) * 0.55 * wW * wb;
+            if (wT > 0.001 && Number.isFinite(p.toeDrop)) y += p.toeDrop * wT * wb;
           }
           let zLocal = sinT * halfW;
 
@@ -420,12 +413,13 @@ function catmullRom2D(pts, u) {
           }
 
           // Automatic underside inlet (trigger housing, bottom metal & mag well) tracking manual steel alignment
-          if (cosT < -0.22) {
+          if (cosT < -0.35) {
             const dualIn = evaluateDualInletAtX(x - _relX, RIFLE_PROFILES[state.rifleId]);
-            if (dualIn && dualIn.lowerHalfW > 0 && Math.abs(zRelInlet) < dualIn.lowerHalfW * 1.04) {
-              const lRatio = Math.min(0.99, Math.abs(zRelInlet) / (dualIn.lowerHalfW * 1.04));
-              const pocketCeilingY = yOffInlet - Math.max(0.28, (dualIn.lowerHeight || 1.15) * 0.45) * (1 - 0.15 * lRatio * lRatio);
-              if (y < pocketCeilingY) y = Math.min(rib.top.y - 0.18, pocketCeilingY);
+            const lw = dualIn && dualIn.lower ? dualIn.lower.halfWidth : 0;
+            const ld = dualIn && dualIn.lower ? dualIn.lower.recessDepth : 0;
+            if (lw > 0 && ld > 0 && Math.abs(zRelInlet) < lw * 1.02) {
+              const lRatio = Math.min(0.99, Math.abs(zRelInlet) / (lw * 1.02));
+              y = Math.min(rib.top.y - 0.22, y + ld * (1 - 0.35 * lRatio * lRatio));
             }
           }
 
