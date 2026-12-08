@@ -1,4 +1,4 @@
-import { buildStockProfileCurves } from './stock-profiles.js?v=123';
+import { buildStockProfileCurves } from './stock-profiles.js?v=126';
 // Gun-Smith Studio v88 — Unified Curved-Rib Gunstock Lofting, Spline Curves & Dual-Inlet Geometry
 export function createStockLoftEngine({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, V3_MACHINING_SPECS,
