@@ -50572,7 +50572,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "7.92x57mm Mauser"
+      "caliber": "7.92x57mm Mauser",
+      "footprintId": "STEYR_M95"
     },
     {
       "id": "sako_vl63_finnwolf_243_win",
@@ -50600,7 +50601,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".243 Win"
+      "caliber": ".243 Win",
+      "footprintId": "SAKO_VL63"
     },
     {
       "id": "steyr_mannlicher_m95m_7_92x57mm",
@@ -50627,7 +50629,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "7.92x57mm Mauser"
+      "caliber": "7.92x57mm Mauser",
+      "footprintId": "STEYR_M95"
     },
     {
       "id": "ruger_10_22_carbine_22_lr",
@@ -50650,7 +50653,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".22 LR"
+      "caliber": ".22 LR",
+      "footprintId": "RUGER_1022"
     },
     {
       "id": "sako_vl63_finnwolf",
@@ -50678,7 +50682,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".243 Win / .308 Win"
+      "caliber": ".243 Win / .308 Win",
+      "footprintId": "SAKO_VL63"
     },
     {
       "id": "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
@@ -50698,7 +50703,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".308 Win / 6.5 CM / .300 WM"
+      "caliber": ".308 Win / 6.5 CM / .300 WM",
+      "footprintId": "BERETTA_BRX1"
     },
     {
       "id": "henry_golden_boy",
@@ -50724,7 +50730,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".22 LR"
+      "caliber": ".22 LR",
+      "footprintId": "HENRY_H001"
     },
     {
       "id": "marlin_model_1895",
@@ -50750,7 +50757,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".45-70 Gov't"
+      "caliber": ".45-70 Gov't",
+      "footprintId": "MARLIN_336"
     },
     {
       "id": "winchester_model_1894",
@@ -50775,7 +50783,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".30-30 Win"
+      "caliber": ".30-30 Win",
+      "footprintId": "WIN_94"
     },
     {
       "id": "winchester_model_1873",
@@ -50801,7 +50810,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".44-40 Win / .357 Mag"
+      "caliber": ".44-40 Win / .357 Mag",
+      "footprintId": "WIN_1873"
     },
     {
       "id": "schmidt_rubin_model_1911_k11",
@@ -50826,7 +50836,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "7.5x55mm Swiss"
+      "caliber": "7.5x55mm Swiss",
+      "footprintId": "SWISS_1911"
     },
     {
       "id": "ross_mk_iii_model_1910",
@@ -50851,7 +50862,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".303 British"
+      "caliber": ".303 British",
+      "footprintId": "ROSS_MK3"
     },
     {
       "id": "blaser_r8_professional",
@@ -50877,7 +50889,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".308 Win / .300 Win Mag"
+      "caliber": ".308 Win / .300 Win Mag",
+      "footprintId": "BLASER_R8"
     },
     {
       "id": "carl_gustafs_ag_m_42b",
@@ -50902,7 +50915,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "6.5x55mm Swedish"
+      "caliber": "6.5x55mm Swedish",
+      "footprintId": "AG42_HAKIM"
     },
     {
       "id": "cz_457",
@@ -50927,7 +50941,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".22 LR"
+      "caliber": ".22 LR",
+      "footprintId": "CZ_457"
     },
     {
       "id": "winchester_model_70",
@@ -50953,7 +50968,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".30-06 Springfield / .308 Win"
+      "caliber": ".30-06 Springfield / .308 Win",
+      "footprintId": "WIN70_LA"
     },
     {
       "id": "savage_model_110",
@@ -50978,7 +50994,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".308 Win / 6.5 Creedmoor"
+      "caliber": ".308 Win / 6.5 Creedmoor",
+      "footprintId": "SAVAGE_110_LA"
     },
     {
       "id": "tikka_t3x_lite",
@@ -51003,7 +51020,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".308 Win / 6.5 Creedmoor"
+      "caliber": ".308 Win / 6.5 Creedmoor",
+      "footprintId": "TIKKA_T3X"
     },
     {
       "id": "marlin_model_336",
@@ -51028,7 +51046,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".30-30 Win"
+      "caliber": ".30-30 Win",
+      "footprintId": "MARLIN_336"
     },
     {
       "id": "winchester_model_94_carbine",
@@ -51054,7 +51073,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".30-30 Win"
+      "caliber": ".30-30 Win",
+      "footprintId": "WIN_94"
     },
     {
       "id": "ruger_10_22_carbine",
@@ -51079,7 +51099,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".22 LR"
+      "caliber": ".22 LR",
+      "footprintId": "RUGER_1022"
     },
     {
       "id": "lee_enfield_no_4_mk_i",
@@ -51104,7 +51125,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".303 British"
+      "caliber": ".303 British",
+      "footprintId": "ENFIELD_NO4"
     },
     {
       "id": "mosin_nagant_m91_30",
@@ -51129,7 +51151,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "7.62x54mmR"
+      "caliber": "7.62x54mmR",
+      "footprintId": "MOSIN_9130"
     },
     {
       "id": "schmidt_rubin_k31",
@@ -51154,7 +51177,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "7.5x55mm Swiss"
+      "caliber": "7.5x55mm Swiss",
+      "footprintId": "SWISS_K31"
     },
     {
       "id": "mauser_karabiner_98k",
@@ -51179,7 +51203,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "7.92x57mm Mauser"
+      "caliber": "7.92x57mm Mauser",
+      "footprintId": "MAUSER_98_LR"
     },
     {
       "id": "remington_model_700_short_action",
@@ -51205,7 +51230,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": ".308 Win / 6.5 Creedmoor"
+      "caliber": ".308 Win / 6.5 Creedmoor",
+      "footprintId": "REM700_SA"
     },
     {
       "id": "steyr_mannlicher_m95m",
@@ -51230,7 +51256,8 @@
         "parts:none"
       ],
       "updatedAt": "2026-12-07T10:51:34.730Z",
-      "caliber": "7.92x57mm Mauser"
+      "caliber": "7.92x57mm Mauser",
+      "footprintId": "STEYR_M95"
     }
   ],
   "updatedAt": "2026-12-07T10:51:34.730Z"

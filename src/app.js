@@ -3988,3 +3988,20 @@ window.__gssRenderFootprintRefs = function(rifle, footprintId) {
 
 
 if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initSidebarFeatureSwitcher); } else { initSidebarFeatureSwitcher(); }
+
+// Wire selectable Suppressor, Rear Monopod & Optic Profile controls
+(() => {
+  const bindChk = (id, key) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('change', () => { state[key] = el.checked; if (typeof syncUIAndScene === 'function') syncUIAndScene(); });
+  };
+  const initAccControls = () => {
+    bindChk('chk-suppressor', 'showSuppressor');
+    bindChk('chk-monopod', 'showMonopod');
+    const os = document.getElementById('sel-optic-style');
+    if (os) os.addEventListener('change', () => { state.opticStyle = os.value; if (typeof syncUIAndScene === 'function') syncUIAndScene(); });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAccControls);
+  else initAccControls();
+})();

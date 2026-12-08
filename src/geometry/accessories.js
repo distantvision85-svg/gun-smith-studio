@@ -1,4 +1,4 @@
-// Datum-Anchored Modern Accessories Builder (Scope, 1913 Rail, ARCA/M-LOK, Bipod, Muzzle Brake)
+// Datum-Anchored Modern Accessories Builder (Optics, 1913 Rail, ARCA/M-LOK, Bipod, Monopod, Brake/Suppressor)
 import { getAccessoryDatums } from './stock-architectures.js?v=124';
 
 export function buildRifleAccessories({
@@ -12,19 +12,40 @@ export function buildRifleAccessories({
   });
 
   if (state.showScope && !isAssemblyView) {
+    const style = state.opticStyle || 'standard';
     const scopeMat = new THREE.MeshStandardMaterial({ color: 0x14171c, metalness: 0.78, roughness: 0.22 });
-    const tube = new THREE.Mesh(new THREE.CylinderGeometry(0.50, 0.50, 11.5, 22), scopeMat);
+    const tubeLen = style === 'lpvo' ? 9.8 : (style === 'target_lr' ? 14.2 : 11.5);
+    const objR = style === 'lpvo' ? 0.56 : (style === 'target_lr' ? 1.12 : 0.92);
+    const tube = new THREE.Mesh(new THREE.CylinderGeometry(0.50, 0.50, tubeLen, 22), scopeMat);
     tube.rotation.z = Math.PI / 2;
     tube.position.set(accD.scopeX, accD.scopeY, 0);
     actionTarget.add(tube);
-    const objBell = new THREE.Mesh(new THREE.CylinderGeometry(0.92, 0.50, 2.4, 24), scopeMat);
+
+    const objBell = new THREE.Mesh(new THREE.CylinderGeometry(objR, 0.50, 2.4, 24), scopeMat);
     objBell.rotation.z = -Math.PI / 2;
-    objBell.position.set(accD.scopeX + 6.4, accD.scopeY, 0);
+    objBell.position.set(accD.scopeX + tubeLen * 0.5 + 1.0, accD.scopeY, 0);
     actionTarget.add(objBell);
+
+    if (style === 'target_lr') {
+      // Extended sunshade + exposed tactical elevation/windage turrets
+      const shade = new THREE.Mesh(new THREE.CylinderGeometry(objR, objR, 3.0, 24), scopeMat);
+      shade.rotation.z = Math.PI / 2;
+      shade.position.set(accD.scopeX + tubeLen * 0.5 + 3.6, accD.scopeY, 0);
+      actionTarget.add(shade);
+      const elevTurret = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.38, 0.72, 16), darkSteelMat);
+      elevTurret.position.set(accD.scopeX - 0.2, accD.scopeY + 0.72, 0);
+      actionTarget.add(elevTurret);
+      const windTurret = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.34, 0.62, 16), darkSteelMat);
+      windTurret.rotation.x = Math.PI / 2;
+      windTurret.position.set(accD.scopeX - 0.2, accD.scopeY, 0.65);
+      actionTarget.add(windTurret);
+    }
+
     const eyeBell = new THREE.Mesh(new THREE.CylinderGeometry(0.75, 0.50, 2.1, 24), scopeMat);
     eyeBell.rotation.z = Math.PI / 2;
-    eyeBell.position.set(accD.scopeX - 6.0, accD.scopeY, 0);
+    eyeBell.position.set(accD.scopeX - tubeLen * 0.5 - 0.9, accD.scopeY, 0);
     actionTarget.add(eyeBell);
+
     const ringH = Math.max(0.45, accD.scopeY - accD.scopeBaseY);
     const ringMidY = (accD.scopeY + accD.scopeBaseY) * 0.5;
     [accD.scopeX + 1.6, accD.scopeX - 2.0].forEach(rx => {
@@ -90,7 +111,33 @@ export function buildRifleAccessories({
     actionTarget.add(bpGrp);
   }
 
-  if (state.showMuzzleBrake) {
+  if (state.showMonopod && !isAssemblyView) {
+    const mpX = -(p.lop || 13.75) - 0.6;
+    const mpBase = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.32, 0.88), darkSteelMat);
+    mpBase.position.set(mpX, -4.55, 0);
+    actionTarget.add(mpBase);
+    const mpLeg = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.28, 2.2, 16), metalMat);
+    mpLeg.position.set(mpX - 0.2, -5.75, 0);
+    actionTarget.add(mpLeg);
+    const mpFoot = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.40, 0.28, 16), recessSlotMat);
+    mpFoot.position.set(mpX - 0.2, -6.95, 0);
+    actionTarget.add(mpFoot);
+  }
+
+  if (state.showSuppressor) {
+    const supGrp = new THREE.Group();
+    supGrp.position.x = ex * 4.4;
+    const canR = Math.max(0.72, accD.muzzleOD * 1.05);
+    const can = new THREE.Mesh(new THREE.CylinderGeometry(canR, canR, 7.2, 24), darkSteelMat);
+    can.rotation.z = Math.PI / 2;
+    can.position.set(accD.muzzleX + 3.4, 0, 0);
+    supGrp.add(can);
+    const collar = new THREE.Mesh(new THREE.CylinderGeometry(canR * 1.06, canR * 1.06, 0.55, 24), metalMat);
+    collar.rotation.z = Math.PI / 2;
+    collar.position.set(accD.muzzleX + 0.1, 0, 0);
+    supGrp.add(collar);
+    actionTarget.add(supGrp);
+  } else if (state.showMuzzleBrake) {
     const mbGrp = new THREE.Group();
     mbGrp.position.x = ex * 4.4;
     const brakeBody = new THREE.Mesh(new THREE.CylinderGeometry(accD.muzzleOD * 0.62, accD.muzzleOD * 0.56, 2.05, 22), darkSteelMat);

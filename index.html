@@ -460,6 +460,22 @@
                 <input type="checkbox" id="chk-brake" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
                 <span>Muzzle Brake</span>
               </label>
+              <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input type="checkbox" id="chk-suppressor" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+                <span>Suppressor</span>
+              </label>
+              <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                <input type="checkbox" id="chk-monopod" class="rounded border-slate-600 bg-slate-800 text-blue-500 focus:ring-0" />
+                <span>Rear Monopod</span>
+              </label>
+            </div>
+            <div class="mt-2 flex items-center justify-between gap-2">
+              <label for="sel-optic-style" class="text-[11px] text-slate-400">Optic Profile</label>
+              <select id="sel-optic-style" class="bg-[#1b2330] border border-slate-700 rounded-md px-2 py-1 text-[11px] text-slate-200">
+                <option value="standard" selected>Standard Hunting</option>
+                <option value="lpvo">Compact LPVO</option>
+                <option value="target_lr">Target LR + Sunshade</option>
+              </select>
             </div>          </div>
         </div>
       </details>
@@ -1304,5 +1320,6 @@
       <img id="ref-lightbox-img" src="" alt="Reference Photo" class="w-full max-h-[75vh] object-contain rounded bg-black/40" />
     </div>
   </div>
+  <script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {})); }</script>
 </body>
 </html>
