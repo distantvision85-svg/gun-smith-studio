@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { chromium } from 'playwright';
+import { chromium } from 'playwright-core';
 
 const URL = process.env.GSS_TEST_URL || 'http://127.0.0.1:8765/';
 const OUT = path.resolve('test-artifacts');
@@ -52,7 +52,8 @@ try {
     if (localHttpErrors.length) console.error('HTTP ERRORS:', localHttpErrors);
     throw err;
   }
-  await page.waitForTimeout(1500);
+  const waitFrames = (n = 3) => page.evaluate((c) => new Promise((r) => { let i = 0; const f = () => (++i >= c ? r() : requestAnimationFrame(f)); requestAnimationFrame(f); }), n);
+  await waitFrames(5);
 
   const captureAndCheck = async (name) => {
     const file = path.join(OUT, name);
@@ -65,7 +66,7 @@ try {
 
   // 1. Steyr M95M desktop
   await page.evaluate(() => document.querySelector('button[data-rifle="m95m"]')?.click());
-  await page.waitForTimeout(1200);
+  await waitFrames(4);
   await captureAndCheck('m95m_desktop.png');
 
   // 2. Cycle key stock presets to catch curve/loft crashes
@@ -73,7 +74,7 @@ try {
     const hasOpt = await page.locator(`#preset-select option[value="${preset}"]`).count();
     if (hasOpt > 0) {
       await page.evaluate((v) => { const s = document.getElementById('preset-select'); if (s) { s.value = v; s.dispatchEvent(new Event('change', { bubbles: true })); } }, preset);
-      await page.waitForTimeout(600);
+      await waitFrames(2);
     }
   }
 
@@ -82,27 +83,27 @@ try {
     const sl = document.getElementById('sl-photoBlend');
     if (sl) { sl.value = '50'; sl.dispatchEvent(new Event('input', { bubbles: true })); sl.dispatchEvent(new Event('change', { bubbles: true })); }
   });
-  await page.waitForTimeout(600);
+  await waitFrames(2);
 
   // 3. Sako VL63 desktop
   await page.evaluate(() => document.querySelector('button[data-rifle="vl63"]')?.click());
-  await page.waitForTimeout(1200);
+  await waitFrames(4);
   await captureAndCheck('vl63_desktop.png');
 
   // 3B. Remington 700 SA desktop
   await page.evaluate(() => { if (typeof window.__selectRifle === 'function') window.__selectRifle('rem700sa'); });
-  await page.waitForTimeout(1200);
+  await waitFrames(4);
   await captureAndCheck('rem700sa_desktop.png');
 
   // 3C. Multi-action regression sweep
   for (const actId of ['marlin336', 'ruger1022', 'rem870', 'aa_s510', 'm1_garand', 'colt_saa', 'sharps1874']) {
     await page.evaluate((id) => { if (typeof window.__selectRifle === 'function') window.__selectRifle(id); }, actId);
-    await page.waitForTimeout(700);
+    await waitFrames(2);
   }
   // 4. Mobile viewport check (390x844)
   await page.setViewportSize({ width: 390, height: 844 });
   await page.evaluate(() => document.querySelector('button[data-rifle="m95m"]')?.click());
-  await page.waitForTimeout(1000);
+  await waitFrames(4);
   // Verify sticky top visualizer + unified sidebar feature dropdown on mobile
   const mobileAudit = await page.evaluate(() => {
     const sel = document.getElementById('sidebar-feature-select');
@@ -123,7 +124,7 @@ try {
   if (mobileAudit.dropdownOptions < 6 || mobileAudit.mainHeight > 440) {
     throw new Error('Mobile sticky visualizer or dropdown failed: ' + JSON.stringify(mobileAudit));
   }
-  await page.waitForTimeout(400);
+  await waitFrames(2);
   await captureAndCheck('m95m_mobile.png');
 
   if (pageErrors.length || consoleErrors.length || localHttpErrors.length) {
