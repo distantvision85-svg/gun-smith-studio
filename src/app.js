@@ -30,7 +30,8 @@ import { createBlueprints2D } from './views/blueprints-2d.js';
 import { createCadExporters } from './cad/cad-exports.js';
 import { bindStudioUI } from './ui/ui-bindings.js?v=127';
 import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=127';
-import { loadPhotoSilhouettes } from './geometry/photo-silhouette-loader.js?v=127';
+import { loadPhotoSilhouettes, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=127';
+import { initPhotoWorkbench } from './ui/photo-workbench.js';
 import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=127';
 loadPhotoSilhouettes().then(() => { if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); });
 
@@ -4017,4 +4018,5 @@ if (document.readyState === 'loading') { document.addEventListener('DOMContentLo
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAccControls);
   else initAccControls();
+  initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', onApplyProfile: (prof) => { setPhotoProfile(state.presetId || 'classic_sporter', prof); if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
 })();
