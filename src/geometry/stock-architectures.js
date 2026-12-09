@@ -283,20 +283,7 @@ export function buildThumbholeStockGroup(THREE, rifle, params, preset, bounds, s
     let z = pos.getZ(i);
 
     // Lateral Z-taper along X (slimmer forend tip, pinched wrist, fuller receiver cheeks)
-    let zScale = 1.0;
-    if (x > 0) {
-      const tF = clamp(x / Math.max(1, xF), 0, 1);
-      const targetForendRatio = clamp(((params.forendWidth || 1.65) * 0.5) / baseHalfZ, 0.62, 1.18);
-      zScale = lerp(1.0, targetForendRatio * 0.88, tF);
-    } else if (x < -6.2 && x > -10.8) {
-      const pinch = Math.exp(-Math.pow((x + 8.3) / 1.35, 2)) * 0.22;
-      zScale = 1.0 - pinch;
-    } else if (x <= -10.8) {
-      const tB = clamp((-10.8 - x) / Math.max(1, -10.8 - xB), 0, 1);
-      // Taper top of comb slightly narrower than toe for authentic ergonomic cross-section
-      const combNarrow = y > -1.8 ? lerp(0.76, 0.68, clamp((y + 1.8) / 1.6, 0, 1)) : 0.94;
-      zScale = lerp(0.88, 0.96, tB) * combNarrow;
-    }
+    const zScale = 1.0;
     z *= zScale;
 
     // Subtle cast-off behind wrist
@@ -307,14 +294,14 @@ export function buildThumbholeStockGroup(THREE, rifle, params, preset, bounds, s
       const cu = clamp((-10.6 - x) / (-10.6 - (xB + 1.4)), 0, 1);
       const cv = clamp((y + 3.4) / Math.max(0.4, (-dropComb + 0.05) + 3.4), 0, 1);
       const env = Math.pow(Math.sin(cu * Math.PI), 0.55) * Math.pow(Math.sin(cv * Math.PI), 0.55);
-      z -= cheekRelief * env;
+      /* planar side */
     }
 
     // Subtle right-hand palm swell on vertical grip
     if (z * palmDir > 0.1 && x < -6.6 && x > -8.6 && y < -2.1 && y > -4.4) {
       const gx = Math.sin(clamp((x + 8.6) / 2.0, 0, 1) * Math.PI);
       const gy = Math.sin(clamp((y + 4.4) / 2.3, 0, 1) * Math.PI);
-      z += palmDir * (Number.isFinite(params.palmSwell) ? params.palmSwell : 0.09) * gx * gy;
+      /* planar side */
     }
 
     // Fallback top barrel & receiver inlet carving (ensures crisp bedding even without manifold.wasm)

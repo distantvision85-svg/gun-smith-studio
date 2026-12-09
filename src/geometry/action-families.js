@@ -166,7 +166,7 @@ export function buildCalibratedContourParts(ctx) {
     if (Array.isArray(c.pivot) && c.pivot.length === 2) {
       let py = c.pivot[1];
       if (isBottom || c.anchorToStockBelly) {
-        py = evaluateStation(c.pivot[0]).yBot + 0.34 - ex * 2.1;
+        const aType=classifyActionArchitecture(rifle);const isTwoP=["lever_tubular","break_ou","break_sxs","pump_semi_shotgun"].includes(aType);py=(isTwoP?-0.82:(evaluateStation(c.pivot[0]).yBot+0.56))-ex*2.1;
       } else if (isLug) {
         py = c.pivot[1] - ex * 0.45;
       } else {
@@ -668,12 +668,14 @@ export function buildActionForModel(ctx) {
       rifleGroup.add(bGrp);
     }
     if (!isAssemblyView || state.partVis.triggerGroup) {
-      const levPivot = new THREE.Group();
+      if(!_contourRes.hasCalibratedBottomMetal){
+const levPivot = new THREE.Group();
       levPivot.position.set(-recLen * 0.42, -0.74 - ex * 1.6, 0);
       levPivot.rotation.z = -cyc * 0.96;
       const loop = new THREE.Mesh(makeGuardBowGeom(0, -3.45, 0, -1.05, 0.42, 0.11), metalMat);
       levPivot.add(loop);
       rifleGroup.add(levPivot);
+}
       const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.72, width: 0.135, depth: 0.095, bow: 0.14 }), boltSteelMat);
       trigger.position.set(-recLen * 0.64, -0.78 - ex * 1.5, 0);
       rifleGroup.add(trigger);
