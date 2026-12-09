@@ -23,6 +23,7 @@ export function buildExtraActionFamily(arch,ctx){
       const tg=new THREE.Mesh(makeGuardBowGeom(-3.0,-4.7,-0.55,-1.42,0.44,0.08),darkSteelMat);tg.position.y=-ex*1.4;g.add(tg);
       mk(makeSculptedTriggerGeom({length:0.72,width:0.12,depth:0.08,bow:0.10}),boltSteelMat,-3.85,-0.58-ex*1.4,0,'airgun_trigger');
     }
+    if(isAssemblyView||state.xrayMode){mk(new THREE.CylinderGeometry(0.28,0.28,1.15,14),boltSteelMat,-4.2,0.02+ex*0.4,0,'airgun_hammer',0,0,Math.PI/2);mk(new THREE.CylinderGeometry(0.22,0.22,2.4,12),brassPillarMat,-2.3,-0.15+ex*0.4,0,'airgun_valve_spring',0,0,Math.PI/2);}
     if(tagPartGroup)tagPartGroup(g,isSpr?'Spring-Piston Airgun Action':'PCP Airgun Action','Breech block, dovetail rail, shroud, air cylinder & match trigger');
     rifleGroup.add(g);addActionHardware();return true;
   }
@@ -47,6 +48,7 @@ export function buildExtraActionFamily(arch,ctx){
       const tg=new THREE.Mesh(makeGuardBowGeom(-3.7,-5.3,-0.75,-1.58,0.46,0.09),darkSteelMat);tg.position.y=-ex*1.5;g.add(tg);
       mk(makeSculptedTriggerGeom({length:0.72,width:0.14,depth:0.09,bow:0.14}),boltSteelMat,-4.45,-0.78-ex*1.5,0,'semi_trigger');
     }
+    if(isAssemblyView||state.xrayMode){mk(new THREE.CylinderGeometry(0.11,0.11,6.5,12),boltSteelMat,1.2-cyc*2.2,-0.18+ex*0.4,0.34,'semi_op_rod',0,0,Math.PI/2);mk(new THREE.CylinderGeometry(0.16,0.16,4.2,12),brassPillarMat,-3.1,-0.12+ex*0.4,0,'semi_recoil_spring',0,0,Math.PI/2);}
     if(tagPartGroup)tagPartGroup(g,'Traditional Semi-Auto Action','Steel receiver, charging handle, gas system, sights & box magazine');
     rifleGroup.add(g);addActionHardware();return true;
   }
@@ -73,6 +75,7 @@ export function buildExtraActionFamily(arch,ctx){
       mk(new THREE.BoxGeometry(1.85,3.75,1.12),darkSteelMat,-2.95,-2.75,0,'pistol_grip',0,0,0.28);
       mk(new THREE.BoxGeometry(1.92,0.24,1.16),metalMat,-3.48,-4.60,0,'pistol_mag_base',0,0,0.28);
     }
+    if(isAssemblyView||state.xrayMode){mk(new THREE.CylinderGeometry(0.12,0.12,2.1,10),brassPillarMat,-3.4,-1.95,0,'handgun_mainspring',0,0,0.30);mk(new THREE.CylinderGeometry(0.05,0.05,1.8,10),boltSteelMat,-1.8,0.14,0,'handgun_firing_pin',0,0,Math.PI/2);}
     if(tagPartGroup)tagPartGroup(g,isRev?'Revolver Frame & Cylinder':'Semi-Auto Pistol Slide & Frame',isRev?'Topstrap, fluted cylinder, ejector rod, hammer & grip frame':'Reciprocating slide, sights, dust-cover frame & grip');
     rifleGroup.add(g);return true;
   }

@@ -60,6 +60,8 @@ jobs:
           import pathlib, re, sys
           sha = sys.argv[1]
           pat = re.compile(r'(\.(?:js|css))\?v=[A-Za-z0-9_-]+')
+          swp = pathlib.Path("_site/sw.js")
+          if swp.exists(): swp.write_text(re.sub(r"gss-cache-[A-Za-z0-9_-]+", f"gss-cache-{sha}", swp.read_text(encoding="utf-8")), encoding="utf-8")
           for p in [pathlib.Path("_site/index.html"), *pathlib.Path("_site/src").rglob("*.js")]:
               if p.exists():
                   txt = p.read_text(encoding="utf-8")

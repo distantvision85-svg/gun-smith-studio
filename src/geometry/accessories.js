@@ -1,11 +1,17 @@
 // Datum-Anchored Modern Accessories Builder (Optics, 1913 Rail, ARCA/M-LOK, Bipod, Monopod, Brake/Suppressor)
 import { getAccessoryDatums } from './stock-architectures.js?v=127';
+import { classifyActionArchitecture } from './action-families.js?v=127';
 
 export function buildRifleAccessories({
   THREE, state, rifle, preset, p, xForend, ex, isAssemblyView,
   evaluateStation, actionTarget,
   metalMat, darkSteelMat, boltSteelMat, recessSlotMat
 }) {
+  if(classifyActionArchitecture(rifle)==='handgun_revolver'){
+    if(state.showScope&&!isAssemblyView){const rd=new THREE.Mesh(new THREE.BoxGeometry(1.75,0.78,0.96),new THREE.MeshStandardMaterial({color:0x181c22,metalness:0.78,roughness:0.25}));rd.position.set(-1.35,1.05,0);rd.name='pistol_red_dot';actionTarget.add(rd);}
+    if(state.showBipod&&!isAssemblyView){const lt=new THREE.Mesh(new THREE.BoxGeometry(2.45,0.76,0.92),new THREE.MeshStandardMaterial({color:0x20252d,metalness:0.72,roughness:0.30}));lt.position.set(1.35,-1.28,0);lt.name='pistol_weapon_light';actionTarget.add(lt);}
+    return;
+  }
   const accD = getAccessoryDatums(rifle, preset, p, xForend, evaluateStation, {
     showPicRail: state.showPicRail,
     scopeHeightIn: state.scopeHeightIn

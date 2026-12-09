@@ -144,18 +144,15 @@ export function initBlueprintTracer({ state, showToast, switchPane, getRifleGrou
         showToast(`Injected ${key} live into 3D viewport`);
       });
 
-      document.getElementById('btn-tracer-export').addEventListener('click', () => {
-        if (tracePts.length >= 3) {
-          const { key, entry } = buildEntry();
-          window.PART_CONTOURS.components[key] = entry;
+      document.getElementById('btn-tracer-export').addEventListener('click', async () => {
+        let lastKey='part_contours';
+        if(tracePts.length>=3){const {key,entry}=buildEntry();window.PART_CONTOURS.components[key]=entry;lastKey=key;}
+        const rawUrl=(localStorage.getItem('gss_scraper_url')||document.getElementById('set-scraper-url')?.value||'').trim();
+        if(rawUrl&&/^https:\/\//.test(rawUrl)){
+          showToast('Saving traced contour to Drive...');
+          try{const res=await fetch(rawUrl,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({source:'blueprint_tracer',key:lastKey,exportedAt:new Date().toISOString(),contours:window.PART_CONTOURS})});showToast(res.ok?'Saved traced contour to Drive ✓':'Drive sync error');return;}catch(e){showToast('Drive sync failed, downloading locally');}
         }
-        const blob = new Blob([JSON.stringify(window.PART_CONTOURS, null, 2)], { type: 'application/json' });
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = 'part_contours.json';
-        a.click();
-        URL.revokeObjectURL(a.href);
-        showToast('Exported part_contours.json');
+        const b=new Blob([JSON.stringify(window.PART_CONTOURS,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='part_contours.json';a.click();URL.revokeObjectURL(a.href);showToast('Exported part_contours.json');
       });
 
       window.loadTracerImageUrl = (url, rifleId) => {
