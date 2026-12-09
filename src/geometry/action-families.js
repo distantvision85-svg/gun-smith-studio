@@ -163,7 +163,7 @@ export function buildCalibratedContourParts(ctx) {
     if (Array.isArray(c.pivot) && c.pivot.length === 2) {
       let py = c.pivot[1];
       if (isBottom || c.anchorToStockBelly) {
-        const aType=classifyActionArchitecture(rifle);const isTwoP=["lever_tubular","break_ou","break_sxs","pump_semi_shotgun"].includes(aType);py=(isTwoP?-0.82:(evaluateStation(c.pivot[0]).yBot+0.56))-ex*2.1;
+        const aType=classifyActionArchitecture(rifle);const isTwoP=["lever_tubular","break_ou","break_sxs","pump_semi_shotgun"].includes(aType);py=(isTwoP?-0.38:(evaluateStation(c.pivot[0]).yBot+0.56))-ex*2.1;
       } else if (isLug) {
         py = c.pivot[1] - ex * 0.45;
       } else {
@@ -215,6 +215,7 @@ export function buildActionForModel(ctx) {
   const magCenterX = (magStart + magEnd) * 0.5;
   const magWDatum = Math.min(1.15, Math.max(0.55, fpLi.magWellWidth_in || 0.84));
   const magHDatum = Math.min(1.65, Math.max(0.85, (fpLi.magWellDepth_in || 2.10) * 0.58));
+  const makeChRec=(l,h,w,r=0.14)=>{const sh=new THREE.Shape(),hw=w*0.5,hh=h*0.5;sh.moveTo(-hw,-hh+0.04);sh.lineTo(-hw,hh-r);sh.absarc(-hw+r,hh-r,r,Math.PI,Math.PI*0.5,true);sh.lineTo(hw-r,hh);sh.absarc(hw-r,hh-r,r,Math.PI*0.5,0,true);sh.lineTo(hw,-hh+0.04);sh.lineTo(hw-0.05,-hh);sh.lineTo(-hw+0.05,-hh);sh.closePath();const g=new THREE.ExtrudeGeometry(sh,{depth:l,curveSegments:12,bevelEnabled:true,bevelThickness:0.03,bevelSize:0.025,bevelSegments:2});g.rotateY(Math.PI/2);g.translate(-l,0,0);return g;};
   const showInternals = isAssemblyView || state.xrayMode;
   const _contourRes = buildCalibratedContourParts({
     ...ctx,
@@ -295,7 +296,7 @@ export function buildActionForModel(ctx) {
       underGrp.add(lowBbl);
       const ventRib = new THREE.Mesh(new THREE.BoxGeometry(bblLen * 0.96, 0.14, 0.30), darkSteelMat);
       ventRib.position.set(bblLen * 0.49, bblR * 0.96, 0);
-      underGrp.add(ventRib);
+      underGrp.add(ventRib);for(let vi=1;vi<=12;vi++){const vp=new THREE.Mesh(new THREE.BoxGeometry(0.16,0.14,0.22),darkSteelMat);vp.position.set(vi*(bblLen*0.92/13),bblR*0.86,0);underGrp.add(vp);}const fBead=new THREE.Mesh(new THREE.SphereGeometry(0.06,12,12),brassPillarMat);fBead.position.set(bblLen-0.25,bblR*1.06,0);underGrp.add(fBead);
       // Monoblock hinge trunnions + underlugs + twin automatic ejector hammers
       const mono = new THREE.Mesh(new THREE.BoxGeometry(1.65, bblR * 2.6, recW * 0.82), darkSteelMat);
       mono.position.set(0.62, -bblR * 0.72, 0);
@@ -354,6 +355,7 @@ export function buildActionForModel(ctx) {
       const tangSaf = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.12, 0.26), darkSteelMat);
       tangSaf.position.set(-3.95, -0.18, 0);
       recGrp.add(tangSaf);
+      const ouTangSafe=new THREE.Mesh(new THREE.BoxGeometry(0.45,0.10,0.22),boltSteelMat);ouTangSafe.position.set(-3.55,0.12,0);recGrp.add(ouTangSafe);
       tagPartGroup(recGrp, `${rifle.name} O/U Boxlock & Underbolt`, 'Hollowed boxlock frame, sliding underbolt & top lever spindle');
       rifleGroup.add(recGrp);
     }
@@ -498,19 +500,14 @@ export function buildActionForModel(ctx) {
       tubeFol.position.set(0.65, -0.78, 0);
       tubeGrp.add(tubeFol);
       if (showInternals) addSpring(tubeGrp, 0.28, 0.032, tubeLen * 0.72, 22, [tubeLen * 0.52, -0.78, 0]);
+      const mCap=new THREE.Mesh(new THREE.CylinderGeometry(0.49,0.49,0.75,18),darkSteelMat);mCap.rotation.z=Math.PI/2;mCap.position.set(tubeLen+0.32,-0.78,0);tubeGrp.add(mCap);
       tagPartGroup(tubeGrp, 'Hollow Mag Tube, Follower & Spring', 'Under-barrel tubular magazine with high-vis follower & coil spring');
       rifleGroup.add(tubeGrp);
     }
     if (!isAssemblyView || state.partVis.upperRec) {
       const recGrp = new THREE.Group();
       recGrp.position.y = ex * 0.8;
-      const sgRec = new THREE.Mesh(new THREE.BoxGeometry(recLen, 1.55, recW), metalMat);
-      sgRec.position.set(-recLen * 0.5, -0.18, 0);
-      recGrp.add(sgRec);
-      const topRound = new THREE.Mesh(new THREE.CylinderGeometry(recW * 0.49, recW * 0.49, recLen, 20, 1, false, 0, Math.PI), metalMat);
-      topRound.rotation.z = Math.PI / 2;
-      topRound.position.set(-recLen * 0.5, 0.44, 0);
-      recGrp.add(topRound);
+      const sgRec=new THREE.Mesh(makeChRec(recLen,1.62,recW,recW*0.36),metalMat);sgRec.position.set(0,-0.08,0);recGrp.add(sgRec);
       const ePort = new THREE.Mesh(new THREE.BoxGeometry(2.95, 0.58, 0.12), recessSlotMat);
       ePort.position.set(-recLen * 0.42, 0.10, recW * 0.48);
       recGrp.add(ePort);
@@ -610,23 +607,11 @@ export function buildActionForModel(ctx) {
     if (!isAssemblyView || state.partVis.upperRec) {
       const recGrp = new THREE.Group();
       recGrp.position.y = ex * 0.8;
-      // Twin slab sidewalls framing internal locking bolt & carrier
-      [-recW * 0.36, recW * 0.36].forEach(zW => {
-        const wall = new THREE.Mesh(new THREE.BoxGeometry(recLen, 1.48, 0.14), metalMat);
-        wall.position.set(-recLen * 0.5, -0.14, zW);
-        recGrp.add(wall);
-      });
-      const recFront = new THREE.Mesh(new THREE.BoxGeometry(0.62, 1.48, recW * 0.86), metalMat);
-      recFront.position.set(-0.31, -0.14, 0);
-      recGrp.add(recFront);
-      const recTop = new THREE.Mesh(new THREE.BoxGeometry(recLen, 0.22, recW * 0.86), metalMat);
-      recTop.position.set(-recLen * 0.5, 0.52, 0);
-      recGrp.add(recTop);
+      const lRec=new THREE.Mesh(makeChRec(recLen,1.50,recW*0.86,0.20),metalMat);lRec.position.set(0,-0.12,0);recGrp.add(lRec);const lPort=new THREE.Mesh(new THREE.BoxGeometry(2.15,0.42,0.08),recessSlotMat);lPort.position.set(-recLen*0.42,0.16,recW*0.43);recGrp.add(lPort);
       const recTang = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.16, recW * 0.56), metalMat);
       recTang.position.set(-recLen - 0.52, 0.44, 0);
       recGrp.add(recTang);
-      const gate = new THREE.Mesh(new THREE.BoxGeometry(1.45, 0.42, 0.08), boltSteelMat);
-      gate.position.set(-recLen * 0.36, -0.18, recW * 0.44);
+      const gate=new THREE.Mesh(new THREE.CylinderGeometry(0.20,0.20,0.06,16),boltSteelMat);gate.rotation.x=Math.PI/2;gate.scale.set(2.9,1,1);gate.position.set(-recLen*0.36,-0.22,recW*0.44);
       recGrp.add(gate);
       // Exposed external hammer + internal wrist mainspring & hammer strut
       const hamPivot = new THREE.Group();
@@ -911,19 +896,12 @@ const levPivot = new THREE.Group();
       const recGrp = new THREE.Group();
       recGrp.position.y = ex * 0.8;
       const rW = Math.min(1.08, recW);
-      const r1022 = new THREE.Mesh(new THREE.BoxGeometry(recLen, 0.96, rW), metalMat);
-      r1022.position.set(-recLen * 0.5, -0.06, 0);
-      recGrp.add(r1022);
-      const rTop = new THREE.Mesh(new THREE.CylinderGeometry(rW * 0.5, rW * 0.5, recLen, 16), metalMat);
-      rTop.rotation.z = Math.PI / 2;
-      rTop.scale.set(1, 1, 0.55);
-      rTop.position.set(-recLen * 0.5, 0.40, 0);
-      recGrp.add(rTop);
+      const r1022=new THREE.Mesh(makeChRec(recLen,1.16,rW,rW*0.42),metalMat);r1022.position.set(0,0.04,0);recGrp.add(r1022);
       const vBlock = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.46, 0.96), darkSteelMat);
       vBlock.position.set(0.24, -0.44, 0);
       recGrp.add(vBlock);
       const ePort = new THREE.Mesh(new THREE.BoxGeometry(1.75, 0.48, 0.10), recessSlotMat);
-      ePort.position.set(-recLen * 0.36, 0.08, recW * 0.48);
+      ePort.position.set(-recLen*0.36,0.08,rW*0.50);
       recGrp.add(ePort);
       // Rear receiver bolt buffer pin
       const bufPin = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, recW * 0.92, 12), brassPillarMat);
@@ -947,7 +925,7 @@ const levPivot = new THREE.Group();
       if (showInternals) addSpring(bGrp, 0.095, 0.018, 1.85, 16, [-recLen * 0.60, 0.18, 0.28]);
       const ch = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.10, 0.65, 12), boltSteelMat);
       ch.rotation.x = Math.PI / 2;
-      ch.position.set(-recLen * 0.44, 0.08, recW * 0.5 + 0.28);
+      ch.position.set(-recLen*0.44,0.08,Math.min(1.08,recW)*0.5+0.26);
       bGrp.add(ch);
       rifleGroup.add(bGrp);
     }
