@@ -4,6 +4,7 @@
 //   straight_pull_modern, rimfire_semi, falling_block_muzzle, turn_bolt_detailed
 
 import { buildExtraActionFamily, classifyExtraActionArchitecture } from './action-families-extra.js?v=127';
+import { buildActionDetails } from './action-details.js?v=127';
 
 export function classifyActionArchitecture(rifle) {
   const id = String(rifle.id || '').toLowerCase();
@@ -266,6 +267,7 @@ export function buildActionForModel(ctx) {
   };
 
   const addActionHardware = () => {
+    buildActionDetails(arch,{THREE,rifleGroup,isAssemblyView,state,ex,recLen,recW,bblR,bblLen,metalMat,darkSteelMat,boltSteelMat,brassPillarMat,tagPartGroup});
     if (!((isAssemblyView && state.partVis.hardware) || state.xrayMode)) return;
     const hw = new THREE.Group();
     hw.position.y = -ex * 3.85;
