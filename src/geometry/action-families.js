@@ -763,6 +763,7 @@ const levPivot = new THREE.Group();
       tgGrp.add(trigger);
       rifleGroup.add(tgGrp);
     }
+    addActionHardware();
     return;
   }
 
@@ -817,6 +818,7 @@ const levPivot = new THREE.Group();
       trigger.position.set(-5.82, -1.56 - ex * 1.6, 0);
       rifleGroup.add(trigger);
     }
+    addActionHardware();
     return;
   }
 
@@ -884,6 +886,7 @@ const levPivot = new THREE.Group();
         rifleGroup.add(trigger);
       });
     }
+    addActionHardware();
     return;
   }
 

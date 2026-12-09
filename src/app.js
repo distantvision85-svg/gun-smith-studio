@@ -482,7 +482,7 @@ function bootGunSmithStudio() {
       };
 
       // Render Wood Stock, Caps, Pad, Checkering & Sling Studs ONLY when NOT in Parts Assembly View
-      if (!isAssemblyView) {
+      if (!isAssemblyView && classifyActionArchitecture(rifle) !== 'handgun_revolver') {
         const chassisSkinColors = {
           turkish_walnut: 0x7c6244,   // FDE / Smoked Bronze Anodized
           american_walnut: 0x4f3a2c,  // Burnt Bronze Cerakote
@@ -624,7 +624,7 @@ function bootGunSmithStudio() {
           }
         }
 
-        if (!state.xrayMode) { const _is2P = state.presetId === 'two_piece_lever' || ['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle)); rifleGroup.add(buildStockHardwareGroup(THREE, { rifle, p, preset, presetId: state.presetId, bounds: { xButt, xForend }, evaluateStation, isTwoPiece: _is2P })); }
+        if (!state.xrayMode) { const _is2P = state.presetId === 'two_piece_lever' || ['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle)); rifleGroup.add(buildStockHardwareGroup(THREE, { rifle, p, preset, presetId: state.presetId, bounds: { xButt, xForend }, evaluateStation, isTwoPiece: _is2P, skipGripCap: Boolean(state.showGripCap), tagPartGroup })); }
 
         // Adjustable Cheek Riser + Dual Guide Posts (PRS Crossover, Modern Chassis, Adj-Comb Sporter)
         if (preset.adjCheekRiser && !state.xrayMode) {
