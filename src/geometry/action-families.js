@@ -421,7 +421,7 @@ export function buildActionForModel(ctx) {
       });
       const centerRib = new THREE.Mesh(new THREE.BoxGeometry(bblLen * 0.95, 0.14, 0.28), darkSteelMat);
       centerRib.position.set(bblLen * 0.48, bblR * 0.62, 0);
-      sxsGrp.add(centerRib);
+      sxsGrp.add(centerRib);const sxsBead=new THREE.Mesh(new THREE.SphereGeometry(0.06,12,12),brassPillarMat);sxsBead.position.set(bblLen-0.25,bblR*0.74,0);sxsGrp.add(sxsBead);
       // Twin under-barrel lumps for Purdey double underbolt
       [0.45, 1.55].forEach(lx => {
         const lump = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.68, 0.34), darkSteelMat);
@@ -451,6 +451,7 @@ export function buildActionForModel(ctx) {
       const purdeyBolt = new THREE.Mesh(new THREE.BoxGeometry(1.75, 0.18, 0.36), darkSteelMat);
       purdeyBolt.position.set(-0.65 - cyc * 0.32, -0.68, 0);
       recGrp.add(purdeyBolt);
+      const sxsSafe=new THREE.Mesh(new THREE.BoxGeometry(0.42,0.10,0.20),boltSteelMat);sxsSafe.position.set(-3.35,0.06,0);recGrp.add(sxsSafe);
       const topLev = new THREE.Mesh(new THREE.BoxGeometry(1.42, 0.13, 0.22), darkSteelMat);
       topLev.position.set(-2.75, 0.34, 0);
       topLev.rotation.y = -cyc * 0.40;
@@ -674,15 +675,11 @@ const levPivot = new THREE.Group();
     if (!isAssemblyView || state.partVis.upperRec) {
       const recGrp = new THREE.Group();
       recGrp.position.y = ex * 0.8;
-      const upRec = new THREE.Mesh(new THREE.BoxGeometry(recLen, 1.05, recW), darkSteelMat);
-      upRec.position.set(-recLen * 0.5, 0.12, 0);
-      recGrp.add(upRec);
+      const upRec=new THREE.Mesh(makeChRec(recLen,1.08,recW,0.22),darkSteelMat);upRec.position.set(0,0.12,0);recGrp.add(upRec);const bDef=new THREE.Mesh(new THREE.BoxGeometry(0.55,0.44,0.28),darkSteelMat);bDef.position.set(-recLen*0.66,0.16,recW*0.54);recGrp.add(bDef);const fAsst=new THREE.Mesh(new THREE.CylinderGeometry(0.14,0.12,0.68,12),darkSteelMat);fAsst.rotation.set(0,0.35,Math.PI/2);fAsst.position.set(-recLen*0.80,0.06,recW*0.56);recGrp.add(fAsst);const a2Muz=new THREE.Mesh(makeHollowRingGeometry(0.43,0.24,1.65),darkSteelMat);a2Muz.position.set(bblLen+0.72,0,0);recGrp.add(a2Muz);
       const picRail = new THREE.Mesh(new THREE.BoxGeometry(recLen * 1.15, 0.22, 0.84), darkSteelMat);
       picRail.position.set(-recLen * 0.44, 0.72, 0);
-      recGrp.add(picRail);
-      const lowRec = new THREE.Mesh(new THREE.BoxGeometry(recLen * 0.88, 1.02, recW * 0.94), metalMat);
-      lowRec.position.set(-recLen * 0.52, -0.82, 0);
-      recGrp.add(lowRec);
+      recGrp.add(picRail);for(let pi=0;pi<10;pi++){const sl=new THREE.Mesh(new THREE.BoxGeometry(0.20,0.06,0.86),recessSlotMat);sl.position.set(-0.35-pi*(recLen*0.105),0.83,0);recGrp.add(sl);}
+      const lowRec=new THREE.Mesh(makeChRec(recLen*0.88,1.02,recW*0.94,0.12),metalMat);lowRec.position.set(-recLen*0.08,-0.82,0);recGrp.add(lowRec);
       const ePort = new THREE.Mesh(new THREE.BoxGeometry(2.65, 0.48, 0.12), recessSlotMat);
       ePort.position.set(-recLen * 0.40, 0.16, recW * 0.49);
       recGrp.add(ePort);
@@ -768,9 +765,7 @@ const levPivot = new THREE.Group();
     if (!isAssemblyView || state.partVis.upperRec) {
       const recGrp = new THREE.Group();
       recGrp.position.y = ex * 0.7;
-      const recBox = new THREE.Mesh(new THREE.BoxGeometry(9.2, 1.32, 1.44), metalMat);
-      recBox.position.set(-4.6, 0.05, 0);
-      recGrp.add(recBox);
+      const recBox=new THREE.Mesh(makeChRec(9.2,1.32,1.44,0.22),metalMat);recBox.position.set(0,0.05,0);recGrp.add(recBox);
       const gasTube = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 15.5, 14), boltSteelMat);
       gasTube.rotation.z = Math.PI / 2;
       gasTube.position.set(7.75, 0.68 + ex * 0.4, 0);
@@ -780,9 +775,7 @@ const levPivot = new THREE.Group();
     if (!isAssemblyView || state.partVis.boltGroup) {
       const covGrp = new THREE.Group();
       covGrp.position.set(-(ex * 2.4 + cyc * 3.8), ex * 2.2, 0);
-      const cover = new THREE.Mesh(new THREE.BoxGeometry(6.8, 0.48, 1.50), darkSteelMat);
-      cover.position.set(-4.8, 0.74, 0);
-      covGrp.add(cover);
+      const cover=new THREE.Mesh(makeChRec(6.8,0.50,1.50,0.34),darkSteelMat);cover.position.set(-1.4,0.74,0);covGrp.add(cover);
       // Direct-impingement gas cup + tilting rear-locking bolt + twin nested recoil springs
       const gasCup = new THREE.Mesh(new THREE.CylinderGeometry(0.20, 0.20, 0.55, 14), boltSteelMat);
       gasCup.rotation.z = Math.PI / 2;
@@ -846,12 +839,10 @@ const levPivot = new THREE.Group();
         const ramrod = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, bblLen * 0.92, 12), brassPillarMat);
         ramrod.rotation.z = Math.PI / 2;
         ramrod.position.set(bblLen * 0.48, -0.68, 0);
-        recGrp.add(ramrod);
+        recGrp.add(ramrod);[0.24,0.52,0.78].forEach(tf=>{const th=new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.22,0.65,14),brassPillarMat);th.rotation.z=Math.PI/2;th.position.set(bblLen*tf,-0.68,0);recGrp.add(th);});
       } else {
         const fbW = Math.min(1.22, recW);
-        const fbRec = new THREE.Mesh(new THREE.BoxGeometry(3.45, 1.55, fbW), boltSteelMat);
-        fbRec.position.set(-1.75, -0.22, 0);
-        recGrp.add(fbRec);
+        const fbRec=new THREE.Mesh(makeChRec(3.45,1.55,fbW,0.22),boltSteelMat);fbRec.position.set(-0.02,-0.22,0);recGrp.add(fbRec);const fbTr=new THREE.Mesh(new THREE.BoxGeometry(1.45,0.18,fbW*0.48),recessSlotMat);fbTr.position.set(-1.55,0.52,0);recGrp.add(fbTr);
         const fbTang = new THREE.Mesh(new THREE.BoxGeometry(1.55, 0.14, fbW * 0.56), metalMat);
         fbTang.position.set(-4.15, 0.44, 0);
         recGrp.add(fbTang);
