@@ -293,7 +293,7 @@ export function buildActionForModel(ctx) {
   // =========================================================================
   // 1. OVER/UNDER SHOTGUN & DOUBLE RIFLE (Browning US1578638A / Beretta 686)
   // =========================================================================
-  if (buildExtraActionFamily(arch,{THREE,rifle,rifleGroup,isAssemblyView,state,ex,recLen,recW,bblR,bblLen,metalMat,darkSteelMat,boltSteelMat,brassPillarMat,makeGuardBowGeom,makeSculptedTriggerGeom,addHollowBoxMag,addActionHardware,tagPartGroup})) return;
+  if (buildExtraActionFamily(arch,{THREE,rifle,rifleGroup,isAssemblyView,state,ex,cyc,recLen,recW,bblR,bblLen,metalMat,darkSteelMat,boltSteelMat,brassPillarMat,makeGuardBowGeom,makeSculptedTriggerGeom,addHollowBoxMag,addActionHardware,tagPartGroup})) return;
 
   if (arch === 'break_ou') {
     if (!isAssemblyView || state.partVis.barrel) {

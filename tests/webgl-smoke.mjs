@@ -69,7 +69,7 @@ try {
   await captureAndCheck('m95m_desktop.png');
 
   // 2. Cycle key stock presets to catch curve/loft crashes
-  for (const preset of ['monte_carlo', 'mannlicher', 'mdt_hnt26', 'cadex_dual_strike', 'classic_sporter']) {
+  for (const preset of ['monte_carlo', 'mannlicher', 'mdt_hnt26', 'cadex_dual_strike', 'fclass_benchrest', 'bavarian_hogback', 'mdt_xrs', 'classic_sporter']) {
     const hasOpt = await page.locator(`#preset-select option[value="${preset}"]`).count();
     if (hasOpt > 0) {
       await page.evaluate((v) => { const s = document.getElementById('preset-select'); if (s) { s.value = v; s.dispatchEvent(new Event('change', { bubbles: true })); } }, preset);
@@ -95,7 +95,7 @@ try {
   await captureAndCheck('rem700sa_desktop.png');
 
   // 3C. Multi-action regression sweep
-  for (const actId of ['marlin336', 'ruger1022', 'rem870']) {
+  for (const actId of ['marlin336', 'ruger1022', 'rem870', 'aa_s510', 'm1_garand', 'colt_saa', 'sharps1874']) {
     await page.evaluate((id) => { if (typeof window.__selectRifle === 'function') window.__selectRifle(id); }, actId);
     await page.waitForTimeout(700);
   }

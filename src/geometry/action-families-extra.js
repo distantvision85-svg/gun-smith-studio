@@ -1,5 +1,5 @@
 export function buildExtraActionFamily(arch,ctx){
-  const {THREE,rifle,rifleGroup,isAssemblyView,state,ex,recLen,recW,bblR,bblLen,metalMat,darkSteelMat,boltSteelMat,brassPillarMat,makeGuardBowGeom,makeSculptedTriggerGeom,addHollowBoxMag,addActionHardware,tagPartGroup}=ctx;
+  const {THREE,rifle,rifleGroup,isAssemblyView,state,ex,cyc=0,recLen,recW,bblR,bblLen,metalMat,darkSteelMat,boltSteelMat,brassPillarMat,makeGuardBowGeom,makeSculptedTriggerGeom,addHollowBoxMag,addActionHardware,tagPartGroup}=ctx;
   const g=new THREE.Group();g.name='action_'+arch;
   const mk=(geo,mat,x,y,z,nm,rx=0,ry=0,rz=0)=>{const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);if(rx)m.rotation.x=rx;if(ry)m.rotation.y=ry;if(rz)m.rotation.z=rz;m.name=nm;g.add(m);return m;};
   const id=(rifle.id||'').toLowerCase();
@@ -9,8 +9,8 @@ export function buildExtraActionFamily(arch,ctx){
     if(!isAssemblyView||state.partVis.upperRec){
       mk(new THREE.BoxGeometry(Math.min(recLen,6.2),1.05,Math.min(recW,1.02)),metalMat,-2.9,0.08+ex*0.6,0,'airgun_breech_block');
       mk(new THREE.BoxGeometry(5.2,0.12,0.44),darkSteelMat,-2.9,0.66+ex*0.6,0,'airgun_dovetail_rail');
-      mk(new THREE.CylinderGeometry(0.42,0.42,0.48,18),darkSteelMat,-1.8,0.52+ex*0.8,0,'airgun_rotary_mag',Math.PI/2);
-      mk(new THREE.BoxGeometry(1.45,0.14,0.16),boltSteelMat,-3.8,0.12+ex*0.6,0.56,'airgun_sidelever');
+      mk(new THREE.CylinderGeometry(0.42,0.42,0.48,18),darkSteelMat,-1.8,0.52+ex*0.8,0,'airgun_rotary_mag',Math.PI/2+cyc*0.6);
+      mk(new THREE.BoxGeometry(1.45,0.14,0.16),boltSteelMat,-3.8-cyc*0.35,0.12+ex*0.6,0.56+cyc*0.42,'airgun_sidelever',0,-cyc*0.95,0);
     }
     if(!isAssemblyView||state.partVis.barrel){
       const cylLen=Math.min(bblLen*0.78,15.5), cylR=isSpr?0.52:0.62;
@@ -31,8 +31,8 @@ export function buildExtraActionFamily(arch,ctx){
     const rL=Math.min(Math.max(recLen,6.8),8.2), rW=Math.min(Math.max(recW,1.24),1.48);
     if(!isAssemblyView||state.partVis.upperRec){
       mk(new THREE.BoxGeometry(rL,1.38,rW),metalMat,-rL*0.5+0.2,-0.06+ex*0.6,0,'semi_receiver');
-      mk(new THREE.BoxGeometry(2.6,0.46,0.16),boltSteelMat,-2.4,0.22+ex*0.6,rW*0.5+0.04,'semi_bolt_carrier');
-      mk(new THREE.CylinderGeometry(0.11,0.14,0.78,14),boltSteelMat,-2.0,0.22+ex*0.6,rW*0.5+0.42,'semi_charging_handle',Math.PI/2);
+      mk(new THREE.BoxGeometry(2.6,0.46,0.16),boltSteelMat,-2.4-cyc*2.2,0.22+ex*0.6,rW*0.5+0.04,'semi_bolt_carrier');
+      mk(new THREE.CylinderGeometry(0.11,0.14,0.78,14),boltSteelMat,-2.0-cyc*2.2,0.22+ex*0.6,rW*0.5+0.42,'semi_charging_handle',Math.PI/2);
       mk(new THREE.BoxGeometry(0.85,0.34,0.52),darkSteelMat,-rL+0.7,0.78+ex*0.6,0,'semi_rear_sight');
     }
     if(!isAssemblyView||state.partVis.barrel){
@@ -56,18 +56,18 @@ export function buildExtraActionFamily(arch,ctx){
     if(isRev){
       mk(new THREE.BoxGeometry(3.4,1.25,0.88),metalMat,-1.7,-0.25,0,'rev_frame');
       mk(new THREE.BoxGeometry(2.4,0.24,0.78),metalMat,-1.2,0.68,0,'rev_topstrap');
-      mk(new THREE.CylinderGeometry(0.72,0.72,1.65,24),boltSteelMat,-1.2,-0.12,0,'rev_cylinder',0,0,Math.PI/2);
+      mk(new THREE.CylinderGeometry(0.72,0.72,1.65,24),boltSteelMat,-1.2,-0.12,0,'rev_cylinder',cyc*(Math.PI/3),0,Math.PI/2);
       mk(new THREE.CylinderGeometry(0.18,0.18,Math.min(bblLen*0.75,4.2),14),darkSteelMat,Math.min(bblLen*0.38,2.1),-(bblR+0.22),0,'rev_ejector_housing',0,0,Math.PI/2);
-      mk(new THREE.BoxGeometry(0.55,0.45,0.24),boltSteelMat,-3.1,0.48,0,'rev_hammer',0,0,-0.45);
+      mk(new THREE.BoxGeometry(0.55,0.45,0.24),boltSteelMat,-3.1,0.48,0,'rev_hammer',0,0,-0.45+cyc*0.65);
       g.add(new THREE.Mesh(makeGuardBowGeom(-1.5,-3.1,-0.88,-1.78,0.42,0.09),metalMat));
       mk(makeSculptedTriggerGeom({length:0.68,width:0.13,depth:0.08,bow:0.16}),boltSteelMat,-2.25,-0.92,0,'rev_trigger');
       mk(new THREE.BoxGeometry(1.55,3.4,1.02),darkSteelMat,-3.8,-2.2,0,'rev_grip_frame',0,0,0.34);
     }else{
       const sL=Math.min(Math.max(bblLen+2.2,6.8),8.5);
-      mk(new THREE.BoxGeometry(sL,1.05,1.04),metalMat,sL*0.5-3.4,0.12,0,'pistol_slide');
+      mk(new THREE.BoxGeometry(sL,1.05,1.04),metalMat,sL*0.5-3.4-cyc*1.45,0.12,0,'pistol_slide');
       mk(new THREE.BoxGeometry(sL-0.5,0.78,0.96),darkSteelMat,(sL-0.5)*0.5-3.3,-0.68,0,'pistol_frame');
-      mk(new THREE.BoxGeometry(0.32,0.22,0.52),boltSteelMat,-3.1,0.72,0,'pistol_rear_sight');
-      mk(new THREE.BoxGeometry(0.28,0.22,0.18),boltSteelMat,sL-3.7,0.72,0,'pistol_front_sight');
+      mk(new THREE.BoxGeometry(0.32,0.22,0.52),boltSteelMat,-3.1-cyc*1.45,0.72,0,'pistol_rear_sight');
+      mk(new THREE.BoxGeometry(0.28,0.22,0.18),boltSteelMat,sL-3.7-cyc*1.45,0.72,0,'pistol_front_sight');
       g.add(new THREE.Mesh(makeGuardBowGeom(-0.6,-2.5,-1.05,-1.95,0.46,0.09),darkSteelMat));
       mk(makeSculptedTriggerGeom({length:0.68,width:0.14,depth:0.08,bow:0.12}),boltSteelMat,-1.65,-1.08,0,'pistol_trigger');
       mk(new THREE.BoxGeometry(1.85,3.75,1.12),darkSteelMat,-2.95,-2.75,0,'pistol_grip',0,0,0.28);
