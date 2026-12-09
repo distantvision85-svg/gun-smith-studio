@@ -263,6 +263,16 @@ export function bindStudioUI(ctx) {
         if (state.showErgoOverlay) rebuildRifle3D();
       });
 
+      const _sInp=document.getElementById('rifle-search-input');
+      if(_sInp&&_sInp.parentElement&&!document.getElementById('gss-quick-filters')){
+        const bar=document.createElement('div');bar.id='gss-quick-filters';bar.className='flex flex-wrap gap-1 mt-1.5';
+        [['All',''],['Airguns','airgun'],['Handguns','handgun'],['Single-Shot','single'],['Semi-Auto','semi'],['Shotguns','shotgun']].forEach(([lbl,qv])=>{
+          const b=document.createElement('button');b.type='button';b.textContent=lbl;b.className='px-1.5 py-0.5 rounded bg-slate-800 hover:bg-sky-600/30 border border-slate-700 text-[10px] text-slate-300';
+          b.onclick=()=>{_sInp.value=qv;_sInp.dispatchEvent(new Event('input',{bubbles:true}));};bar.appendChild(b);
+        });
+        _sInp.parentElement.after(bar);
+      }
+
       // Workshop Export: 1:1 Inlet Blueprint (.SVG) & Printable Bedding Sheet
       document.getElementById('btn-exp-inlet-svg')?.addEventListener('click', () => {
         const r = RIFLE_PROFILES[state.rifleId] || { name: state.rifleId, barrelLength: 22, receiverLen: 8, breechOD: 1.25, muzzleOD: 0.65 };
@@ -285,6 +295,7 @@ export function bindStudioUI(ctx) {
     <text x="0.5" y="0.6" font-size="0.28" font-family="monospace" fill="#0f172a">${r.name} — 1:1 CNC Inlet Blueprint (${fp.footprintId || 'CUSTOM'})</text>
     <text x="0.5" y="0.95" font-size="0.18" font-family="monospace" fill="#475569">C2C: ${c2c ? c2c.toFixed(3)+'"' : 'Single Screw'} | Pt A: ${bOd.toFixed(3)}" | Pt B (9"): ${mOd.toFixed(3)}" | Lug: ${(lug.width_in||1.25).toFixed(3)}"W x ${(lug.thickness_in||0.25).toFixed(3)}"T</text>
     <line x1="1" y1="${oy}" x2="26" y2="${oy}" stroke="#94a3b8" stroke-dasharray="0.15 0.1"/>
+    <rect x="29.8" y="0.45" width="1" height="1" stroke="#dc2626" stroke-width="0.03"/><text x="29.8" y="1.72" font-size="0.16" font-family="monospace" fill="#dc2626">1.00" SCALE</text>
     <!-- Receiver & Barrel Channel Top View -->
     <polygon points="${ox},${oy - bOd/2} ${ox + 9},${oy - mOd/2} ${ox + 9},${oy + mOd/2} ${ox},${oy + bOd/2}" stroke="#2563eb"/>
     <rect x="${ox - recLen}" y="${oy - recW/2}" width="${recLen}" height="${recW}" stroke="#0f172a"/>

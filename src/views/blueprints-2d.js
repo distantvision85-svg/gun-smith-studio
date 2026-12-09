@@ -1,4 +1,5 @@
 // Gun-Smith Studio v88 — 2D Orthographic CAD Blueprints (Side, Top, Cross-Section Slicer)
+import { classifyActionArchitecture } from '../geometry/action-families.js?v=127';
 export function createBlueprints2D({
   state, RIFLE_PROFILES, STOCK_PRESETS,
   getStockBounds, getBarrelRadiusAtX, getUnifiedStockControlCurves,
@@ -19,6 +20,17 @@ export function createBlueprints2D({
       ctx.fillStyle = '#0d1118';
       ctx.fillRect(0, 0, W, H);
 
+      const _r0=RIFLE_PROFILES[state.rifleId];
+      if(_r0&&classifyActionArchitecture(_r0)==='handgun_revolver'){
+        const isRev=/saa|m29|revolver/i.test(_r0.id||''),bL=Math.min(Math.max(_r0.barrelLength||5.0,3.5),8.5);
+        const sc=Math.min((W-60)/(bL+7),(H-50)/7.5),tx=x=>30+(x+5.2)*sc,ty=y=>H*0.36-y*sc;
+        ctx.strokeStyle='rgba(245,158,11,0.5)';ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(0,ty(0));ctx.lineTo(W,ty(0));ctx.stroke();ctx.setLineDash([]);
+        ctx.strokeStyle='#38bdf8';ctx.lineWidth=2;ctx.strokeRect(tx(0),ty(0.38),bL*sc,0.76*sc);
+        if(isRev){ctx.strokeRect(tx(-2.1),ty(0.68),2.1*sc,1.45*sc);ctx.strokeRect(tx(-3.9),ty(-0.7),1.55*sc,3.3*sc);}
+        else{ctx.strokeRect(tx(-3.4),ty(0.65),(bL+2.2)*sc,1.05*sc);ctx.strokeRect(tx(-3.3),ty(-0.4),(bL+1.6)*sc,0.78*sc);ctx.strokeRect(tx(-3.8),ty(-1.1),1.85*sc,3.6*sc);}
+        ctx.fillStyle='#e2e8f0';ctx.font='12px monospace';ctx.fillText(_r0.name+' • '+(isRev?'Revolver':'Semi-Auto Pistol')+' | Bbl: '+bL.toFixed(1)+'" | '+(_r0.caliber||''),14,20);
+        return;
+      }
       const { xButt, xForend } = getStockBounds();
       const rifle = RIFLE_PROFILES[state.rifleId];
       const minX = xButt - 2.5, maxX = Math.max(xForend, rifle.barrelLength) + 2.0;
