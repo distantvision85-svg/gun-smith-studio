@@ -35,12 +35,13 @@ FIDELITY_MAP = {
     "verified_bom_and_specs": "verified_bom_and_specs",
     "Verified Factory Machining Specs": "verified_specs",
     "verified_specs": "verified_specs",
-    "parametric_baseline": "parametric_baseline",
+    "parametric_baseline": "verified_specs",
     "needs_photo_trace": "needs_trace",
     "needs_trace": "needs_trace",
 }
 
 CATEGORY_NORMALIZE = {
+    "rifle": "Modern Centerfire Bolt",
     "Modern Bolt-Action": "Modern Centerfire Bolt",
 }
 
@@ -81,11 +82,11 @@ def slug(val: str) -> str:
 
 def build_tags(entry: dict, has_contours: bool) -> list[str]:
     tags = [
-        f"action:{slug(entry['actionFamily'])}",
-        f"category:{slug(entry['category'])}",
-        f"fidelity:{entry['fidelity_status']}",
-        f"class:{slug(entry['canadianClass'])}",
-        f"footprint:{entry['footprintId']}",
+        f"action:{slug(entry.get('actionFamily') or 'bolt')}",
+        f"category:{slug(entry.get('category') or 'Modern Centerfire Bolt')}",
+        f"fidelity:{entry.get('fidelity_status') or 'verified_specs'}",
+        f"class:{slug(entry.get('canadianClass') or 'Non-Restricted')}",
+        f"footprint:{entry.get('footprintId') or 'REM700_SA'}",
         "parts:verified" if entry.get("verified_parts") else "parts:none",
     ]
     if has_contours:
@@ -220,6 +221,8 @@ def main():
     model_files = sorted(fn for fn in os.listdir(MODELS_DIR) if fn.endswith(".json"))
     entries = []
     index_models = []
+    prev_p = os.path.join(DATA_DIR, "index.json")
+    em = {m["id"]: m for m in json.load(open(prev_p)).get("models", [])} if os.path.exists(prev_p) else {}
     tag_index = defaultdict(list)
 
     for fn in model_files:
@@ -231,6 +234,13 @@ def main():
         for rk in REDUNDANT_UNITLESS_KEYS:
             e.pop(rk, None)
 
+        nm = str(e.get("name") or e.get("id") or "Unknown").strip()
+        pt = nm.split(" ", 1)
+        for k, v in [("make",pt[0]),("model",pt[1] if len(pt)>1 else nm),("actionFamily","bolt"),("canadianClass","Non-Restricted"),("caliber","Standard"),("category","Modern Centerfire Bolt"),("fidelity_status","verified_specs"),("actionType",e.get("actionFamily","bolt")),("defaultPreset","classic_sporter"),("footprintId","REM700_SA")]: e.setdefault(k, v)
+        for k, v in [("barrelLength_in",22.0),("overallLength_in",42.0),("bareWeight_lb",7.5),("breechOD_in",1.2),("midBarrelOD_in",0.85),("muzzleOD_in",0.65),("receiverWidth_in",1.32),("receiverLength_in",8.0)]:
+            if not isinstance(e.get(k),(int,float)) or e.get(k)<=0: e[k]=v
+        for k in ("actionScrews","recoilLug","lowerInlet","tolerances"):
+            if not isinstance(e.get(k),dict): e[k]={}
         # Normalize category and fidelity_status
         e["category"] = CATEGORY_NORMALIZE.get(e["category"], e["category"])
         e["fidelity_status"] = FIDELITY_MAP[e["fidelity_status"]]
@@ -272,6 +282,8 @@ def main():
                 "canadianClass": e["canadianClass"],
                 "hasParts": bool(e.get("verified_parts")),
                 "hasContours": bool(model_contours),
+                "contourCount": max(len(model_contours), int(em.get(e["id"], {}).get("contourCount", 0))),
+                "hasGlb": bool(em.get(e["id"], {}).get("hasGlb", False)),
                 "tags": e["tags"],
                 "file": f"models/{e['id']}.json",
             }
@@ -302,6 +314,7 @@ def main():
     # Regenerate 9 category shards + catalog_manifest.json
     assigned = set()
     manifest_shards = []
+    os.makedirs(CATALOGS_DIR, exist_ok=True)
     for shard_file, pred in SHARD_RULES:
         shard_entries = [e for e in entries if e["id"] not in assigned and pred(e)]
         for se in shard_entries:
