@@ -44,7 +44,14 @@ try {
   if (await studioBtn.isVisible().catch(() => false)) {
     await studioBtn.click();
   }
-  await page.waitForSelector('canvas', { state: 'visible', timeout: 35000 });
+  try {
+    await page.waitForSelector('#webgl-host-main canvas', { state: 'visible', timeout: 35000 });
+  } catch (err) {
+    if (pageErrors.length) console.error('PAGE ERRORS:', pageErrors);
+    if (consoleErrors.length) console.error('CONSOLE ERRORS:', consoleErrors);
+    if (localHttpErrors.length) console.error('HTTP ERRORS:', localHttpErrors);
+    throw err;
+  }
   await page.waitForTimeout(1500);
 
   const captureAndCheck = async (name) => {
