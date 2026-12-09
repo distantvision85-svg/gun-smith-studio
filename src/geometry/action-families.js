@@ -166,7 +166,7 @@ export function buildCalibratedContourParts(ctx) {
     if (Array.isArray(c.pivot) && c.pivot.length === 2) {
       let py = c.pivot[1];
       if (isBottom || c.anchorToStockBelly) {
-        py = evaluateStation(c.pivot[0]).yBot - 0.06 - ex * 2.1;
+        py = evaluateStation(c.pivot[0]).yBot + 0.34 - ex * 2.1;
       } else if (isLug) {
         py = c.pivot[1] - ex * 0.45;
       } else {

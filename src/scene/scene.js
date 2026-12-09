@@ -34,8 +34,8 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
     let renderer, scene, camera, rifleGroup, studioEnvTex;
     let hemiLight, keyLight, fillLight, rimLight, studioGrid;
     // Damped spherical orbit & focus targets for silky-smooth CAD handling
-    let targetSpherical = { theta: 0.42, phi: 1.32, radius: 44 };
-    let currentSpherical = { theta: 0.42, phi: 1.32, radius: 44 };
+    let targetSpherical = { theta: 0.42, phi: 1.32, radius: 54 };
+    let currentSpherical = { theta: 0.42, phi: 1.32, radius: 54 };
     let targetFocus = new THREE.Vector3(-1.5, -1.2, 0);
     let currentFocus = new THREE.Vector3(-1.5, -1.2, 0);
     let isDragging = false, isPanning = false, lastMouse = { x: 0, y: 0 };
@@ -369,10 +369,10 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
     function setCameraPreset(preset) {
       needsRender = true;
       targetFocus.set(-1.5, -1.2, 0);
-      if (preset === 'iso') { targetSpherical = { theta: 0.44, phi: 1.30, radius: 44 }; }
-      else if (preset === 'left') { targetSpherical = { theta: Math.PI, phi: Math.PI / 2, radius: 46 }; }
-      else if (preset === 'right') { targetSpherical = { theta: 0, phi: Math.PI / 2, radius: 46 }; }
-      else if (preset === 'top') { targetSpherical = { theta: 0.001, phi: 0.12, radius: 48 }; }
+      if (preset === 'iso') { targetSpherical = { theta: 0.44, phi: 1.30, radius: 54 }; }
+      else if (preset === 'left') { targetSpherical = { theta: Math.PI, phi: Math.PI / 2, radius: 56 }; }
+      else if (preset === 'right') { targetSpherical = { theta: 0, phi: Math.PI / 2, radius: 56 }; }
+      else if (preset === 'top') { targetSpherical = { theta: 0.001, phi: 0.12, radius: 58 }; }
       else if (preset === 'butt') { targetFocus.set(-14, -2.5, 0); targetSpherical = { theta: -Math.PI / 2, phi: 1.44, radius: 17 }; }
       else if (preset === 'inlet') { targetFocus.set(-0.8, -0.5, 0); targetSpherical = { theta: 0.45, phi: 0.85, radius: 13.5 }; }
     }

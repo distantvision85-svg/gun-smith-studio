@@ -460,7 +460,7 @@ function catmullRom2D(pts, u) {
       }
 
       const stride = numRing + 1;
-      const isTwoPieceSplit = Boolean(preset.twoPiece && xShift === 0);
+      const isTwoPieceSplit = false;
       const recSplitRear = -(Math.max(4.4, (RIFLE_PROFILES[state.rifleId]?.receiverLength || 5.8)) - 0.35);
       let splitButtCapRing = -1;
       let splitForeCapRing = -1;
