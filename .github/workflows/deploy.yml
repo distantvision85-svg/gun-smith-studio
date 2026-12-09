@@ -58,7 +58,7 @@ jobs:
           SHA="${GITHUB_SHA::8}"
           mkdir -p _site
           cp index.html _site/ && [ -f sw.js ] && cp sw.js _site/ && touch _site/.nojekyll
-          for d in css src data assets; do [ -d "$d" ] && cp -r "$d" _site/; done
+          for d in css src data assets refs; do [ -d "$d" ] && cp -r "$d" _site/; done
           python3 - "$SHA" << 'EOF'
           import pathlib, re, sys
           sha = sys.argv[1]
