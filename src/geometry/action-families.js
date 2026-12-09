@@ -1109,7 +1109,7 @@ const levPivot = new THREE.Group();
     const shroud = new THREE.Mesh(new THREE.CylinderGeometry(0.37, 0.34, 0.72, 18), darkSteelMat);
     shroud.rotation.z = Math.PI / 2;
     shroud.position.set(-recLen - 0.45, 0.0, 0);
-    bGrp.add(shroud);const cN=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.22,0.28,14),boltSteelMat);cN.rotation.z=Math.PI/2;cN.position.set(-recLen-0.88,0.04,0);bGrp.add(cN);const cN=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.22,0.28,14),boltSteelMat);cN.rotation.z=Math.PI/2;cN.position.set(-recLen-0.88,0.04,0);bGrp.add(cN);
+    bGrp.add(shroud);const cN=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.22,0.28,14),boltSteelMat);cN.rotation.z=Math.PI/2;cN.position.set(-recLen-0.88,0.04,0);bGrp.add(cN);
 
     tagPartGroup(bGrp, `${rifle.name} ${isStraight ? 'Straight-Pull' : 'Turn-Bolt'} Internals`, isBlaser ? 'Radial collet, hollow carrier & firing pin' : (isMauserCRF ? 'CRF claw, hollow bolt, firing pin & shroud' : 'Hollow bolt, firing pin, mainspring & dual lugs'));
     rifleGroup.add(bGrp);
