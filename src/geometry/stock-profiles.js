@@ -79,7 +79,7 @@ function buildClassicSporterCurves(d) {
   const gripCapFrontX = d.trigArchX - 0.62 - Math.cos(angleRad) * gripDrop * 0.68;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
   const gripCapRearX = gripCapFrontX - 1.10 * Math.max(0.6, gripOn);
-  const gripCapRearY = gripCapFrontY + 0.18;
+  const gripCapRearY = gripCapFrontY + 0.24;
   const coveX = gripCapRearX - 1.12;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.72));
   const combNoseY = -(d.p.dropComb || 0.45);
@@ -106,17 +106,17 @@ function buildMonteCarloCurves(d) {
   const gripCapFrontX = d.trigArchX - 0.56 - Math.cos(angleRad) * gripDrop * 0.62;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
   const gripCapRearX = gripCapFrontX - 1.12 * gripOn;
-  const gripCapRearY = gripCapFrontY + 0.20;
+  const gripCapRearY = gripCapFrontY + 0.26;
   const coveX = gripCapRearX - 1.10;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.74));
-  const combNoseY = -(d.p.dropComb || 0.30);
+  const combNoseY = -(d.p.dropComb || 0.24);
   const tangY = -0.22;
   const saddleY = Math.max(-0.70, Math.min(-0.56, combNoseY - 0.24));
-  const combRearX = Math.min(coveX - 2.3, d.xButt + 2.85);
-  const combRearY = combNoseY - 0.03;
+  const combRearX = Math.min(coveX - 2.4, d.xButt + 2.45);
+  const combRearY = combNoseY + 0.10;
   return packCurves(d, {
-    heelStepX: d.xButt + 1.20, heelStepY: lerp(d.heelY, combRearY, 0.18),
-    combRearX, combRearY, combMidY: combNoseY + 0.03,
+    heelStepX: d.xButt + 1.55, heelStepY: d.heelY + 0.06,
+    combRearX, combRearY, combMidY: combNoseY + 0.14,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
     tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,

@@ -104,7 +104,7 @@ function catmullRom2D(pts, u) {
         const cu = (cStart - midX) / (cStart - cEnd);
         if (cu > 0 && cu < 1) {
           // Sharp crisp step-up like modern CS500 / Sako shadowline cheekpiece
-          cheekBulge = Math.pow(Math.sin(cu * Math.PI), 0.55) * p.cheekRelief;
+          const isRoll=p.cheekStyle==="monte_carlo"||p.cheekStyle==="rollover";cheekBulge=Math.pow(Math.sin(cu*Math.PI),isRoll?0.38:0.55)*p.cheekRelief*(isRoll?1.28:1.0);
         }
       }
 
@@ -328,11 +328,9 @@ function catmullRom2D(pts, u) {
 
       // Adaptive curvature-weighted station spacing (clusters ~2x stations across wrist, pistol grip & cheekpiece)
       const warpU = (tRaw) => {
-        if (uStart !== 0 || uEnd < 0.8) return lerp(uStart, uEnd, tRaw);
-        const uLin = lerp(uStart, uEnd, tRaw);
-        // Smooth monotonic compression around u = 0.42 (pistol grip / wrist / cheekpiece shadow-line)
-        const d = (uLin - 0.42) / 0.22;
-        const w = uLin - 0.045 * Math.sin(Math.PI * Math.max(-1, Math.min(1, d)));
+        if(uStart===0&&uEnd<0.8){return lerp(uStart,uEnd,Math.pow(tRaw,0.86));}
+        if(uStart!==0)return lerp(uStart,uEnd,tRaw);
+        const uLin=lerp(uStart,uEnd,tRaw),d=(uLin-0.42)/0.22,w=uLin-0.068*Math.sin(Math.PI*Math.max(-1,Math.min(1,d)));
         return Math.max(uStart, Math.min(uEnd, w));
       };
 
@@ -593,7 +591,7 @@ function catmullRom2D(pts, u) {
             zLocal += palmDir * 0.11 * gEnv * Math.abs(sinT);
           }
           // Subtle +0.010" outward surface offset prevents Z-fighting while hugging exact hull
-          const z = rib.zCenter + zLocal + side * 0.010;
+          const z = rib.zCenter + zLocal + side * 0.005;
           positions.push(x, y, z);
           const uScale = zone === 'forend' ? 3.2 : 1.5;
           const vScale = zone === 'forend' ? 1.1 : 0.9;
