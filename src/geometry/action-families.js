@@ -3,6 +3,8 @@
 //   break_ou, break_sxs, pump_semi_shotgun, lever_tubular, msr_semi, ag42b,
 //   straight_pull_modern, rimfire_semi, falling_block_muzzle, turn_bolt_detailed
 
+import { buildExtraActionFamily, classifyExtraActionArchitecture } from './action-families-extra.js?v=127';
+
 export function classifyActionArchitecture(rifle) {
   const id = String(rifle.id || '').toLowerCase();
   const name = `${rifle.name || ''} ${rifle.make || ''} ${rifle.model || ''}`.toLowerCase();
@@ -13,6 +15,8 @@ export function classifyActionArchitecture(rifle) {
   if (id === 'ag42_hakim' || fid === 'ag42_hakim' || name.includes('ljungman') || name.includes('hakim')) {
     return 'ag42b';
   }
+  const extraArch = classifyExtraActionArchitecture(rifle);
+  if (extraArch) return extraArch;
   if (/citori|cynergy|superposed|686|dt11|perazzi|krieghoff_k80|huglu|condor|orion|redlabel|stevens_555|rizzini|skb_505|franchi_instinct|benelli_828u|cg_summit|o\/u|over.?under/.test(id + ' ' + name)) {
     return 'break_ou';
   }
@@ -287,6 +291,8 @@ export function buildActionForModel(ctx) {
   // =========================================================================
   // 1. OVER/UNDER SHOTGUN & DOUBLE RIFLE (Browning US1578638A / Beretta 686)
   // =========================================================================
+  if (buildExtraActionFamily(arch,{THREE,rifle,rifleGroup,isAssemblyView,state,ex,recLen,recW,bblR,bblLen,metalMat,darkSteelMat,boltSteelMat,brassPillarMat,makeGuardBowGeom,makeSculptedTriggerGeom,addHollowBoxMag,addActionHardware,tagPartGroup})) return;
+
   if (arch === 'break_ou') {
     if (!isAssemblyView || state.partVis.barrel) {
       const underGrp = new THREE.Group();
