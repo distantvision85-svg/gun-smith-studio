@@ -70,7 +70,7 @@
         "magWellWidth_in": 0.94,
         "magWellDepth_in": 1.95,
         "triggerGuardLen_in": 6.8,
-        "bottomMetalType": "Detachable Box + 60\u00b0 Lever Linkage"
+        "bottomMetalType": "Detachable Box + 60° Lever Linkage"
       },
       "tolerances": {
         "freeFloatGap_in": 0.035,
@@ -495,7 +495,7 @@
         "marlin_30as"
       ],
       "barrelChannel": {
-        "pointA_breechOD_in": 1.0,
+        "pointA_breechOD_in": 1,
         "pointB_9inOD_in": 0.75
       },
       "magTubeOD_in": 0.656,
@@ -506,9 +506,9 @@
       "label": "Tikka T3 / T3x / T1x Footprint (7.000\" C2C Lite / 7.031\" CTR)",
       "actionFamily": "turn_bolt",
       "actionScrews": {
-        "centerToCenter_in": 7.0,
+        "centerToCenter_in": 6.968,
         "frontX_in": -0.65,
-        "rearX_in": -7.65,
+        "rearX_in": -7.618,
         "pillarOD_in": 0.394,
         "threadSpec": "M6x1.0",
         "source": "Boyds CNC Inlet & Lumley Arms Bedding Spec",
@@ -660,9 +660,9 @@
       "label": "CZ 457 Rimfire Footprint (5.500\" C2C; CZ 455 = 6.125\")",
       "actionFamily": "turn_bolt",
       "actionScrews": {
-        "centerToCenter_in": 5.5,
+        "centerToCenter_in": 4.78,
         "frontX_in": -0.65,
-        "rearX_in": -6.15,
+        "rearX_in": -5.43,
         "pillarOD_in": 0.375,
         "threadSpec": "M5x0.8",
         "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
@@ -1324,7 +1324,7 @@
       "lowerInlet": {
         "magWellStartX_in": -4.85,
         "magWellEndX_in": -1.1,
-        "magWellWidth_in": 1.0,
+        "magWellWidth_in": 1,
         "magWellDepth_in": 2.1,
         "triggerGuardLen_in": 8.25,
         "bottomMetalType": "Stamped/Milled Fixed Box & Floorplate"
@@ -1475,7 +1475,7 @@
       "label": "SMLE No. 1 Mk III* Two-Piece (5.000\" Stock Bolt, 16.375\" Forend)",
       "actionFamily": "turn_bolt",
       "actionScrews": {
-        "centerToCenter_in": 5.0,
+        "centerToCenter_in": 5,
         "frontX_in": -0.65,
         "rearX_in": -5.65,
         "pillarOD_in": 0.375,
@@ -2389,7 +2389,7 @@
       "actionScrews": {
         "centerToCenter_in": 7.35,
         "frontX_in": -0.65,
-        "rearX_in": -8.0,
+        "rearX_in": -8,
         "pillarOD_in": 0.5,
         "threadSpec": "1/4-28 UNF",
         "source": "Boyds CNC Inlet & WOOX Spec (7.350\" C2C)"
@@ -2451,9 +2451,9 @@
       "label": "Howa 1500 / Weatherby Vanguard Short Action (7.250\" C2C)",
       "actionFamily": "turn_bolt",
       "actionScrews": {
-        "centerToCenter_in": 7.25,
+        "centerToCenter_in": 6.89,
         "frontX_in": -0.65,
-        "rearX_in": -7.9,
+        "rearX_in": -7.54,
         "pillarOD_in": 0.438,
         "threadSpec": "M6x1.0",
         "source": "Boyds CNC Inlet Spec (7 1/4\")"
@@ -2543,7 +2543,7 @@
         "pillarOD_in": 0.438,
         "threadSpec": "M6x1.0",
         "source": "Boyds CNC Inlet Spec (SA 4 1/4\", LA 5\")",
-        "centerToCenter_LA_in": 5.0
+        "centerToCenter_LA_in": 5
       },
       "recoilLug": {
         "width_in": 1.14,
@@ -2941,7 +2941,7 @@
         "pillarOD_in": 0.438,
         "threadSpec": "M6x1.0",
         "source": "Boyds CNC Inlet Spec (SA 7 1/4\", LA 8\")",
-        "centerToCenter_LA_in": 8.0
+        "centerToCenter_LA_in": 8
       },
       "recoilLug": {
         "width_in": 1.162,
@@ -4179,7 +4179,7 @@
       "label": "CZ 550 Safari Magnum (8.000\" C2C)",
       "actionFamily": "turn_bolt",
       "actionScrews": {
-        "centerToCenter_in": 8.0,
+        "centerToCenter_in": 8,
         "frontX_in": -0.65,
         "rearX_in": -8.65,
         "pillarOD_in": 0.438,
@@ -4265,7 +4265,7 @@
       "actionScrews": {
         "centerToCenter_in": 3.35,
         "frontX_in": -0.65,
-        "rearX_in": -4.0,
+        "rearX_in": -4,
         "pillarOD_in": 0.375,
         "threadSpec": "10-32 UNF",
         "source": "Boyds CNC Inlet Spec (3.350\" C2C, Pt A 0.800\", Pt B 0.675\")"
@@ -4282,7 +4282,7 @@
         "magWellEndX_in": -1.1,
         "magWellWidth_in": 0.798,
         "magWellDepth_in": 1.45,
-        "triggerGuardLen_in": 5.0,
+        "triggerGuardLen_in": 5,
         "bottomMetalType": "10-Rd Flush Rotary Magazine"
       },
       "tolerances": {
@@ -4968,7 +4968,7 @@
       "actionScrews": {
         "centerToCenter_in": 6.35,
         "frontX_in": -0.65,
-        "rearX_in": -7.0,
+        "rearX_in": -7,
         "pillarOD_in": 0.375,
         "threadSpec": "Through-Bolt Stock Screw",
         "source": "Verified Factory Spec"
@@ -4985,7 +4985,7 @@
         "magWellEndX_in": -1.1,
         "magWellWidth_in": 1.036,
         "magWellDepth_in": 1.85,
-        "triggerGuardLen_in": 7.0,
+        "triggerGuardLen_in": 7,
         "bottomMetalType": "Two-Piece Inertia-Assisted Pump Stock"
       },
       "tolerances": {
@@ -5859,7 +5859,7 @@
       "actionScrews": {
         "centerToCenter_in": 7.35,
         "frontX_in": -0.65,
-        "rearX_in": -8.0,
+        "rearX_in": -8,
         "pillarOD_in": 0.375,
         "threadSpec": "M6x1.0 (Gew 88)",
         "source": "Verified Factory Spec"
@@ -5876,7 +5876,7 @@
         "magWellEndX_in": -1.1,
         "magWellWidth_in": 0.952,
         "magWellDepth_in": 1.85,
-        "triggerGuardLen_in": 8.0,
+        "triggerGuardLen_in": 8,
         "bottomMetalType": "5-Rd Mannlicher / Stripper Clip Box"
       },
       "tolerances": {
@@ -7117,7 +7117,7 @@
         "width_in": 1.091,
         "thickness_in": 0.275,
         "depthBelowReceiver_in": 0.546,
-        "type": "J\u00e4ger Tilting-Block Monoblock",
+        "type": "Jäger Tilting-Block Monoblock",
         "x_in": -0.55
       },
       "lowerInlet": {
@@ -7155,7 +7155,7 @@
         "width_in": 1.074,
         "thickness_in": 0.275,
         "depthBelowReceiver_in": 0.537,
-        "type": "J\u00e4ger Tilting-Block Receiver",
+        "type": "Jäger Tilting-Block Receiver",
         "x_in": -0.55
       },
       "lowerInlet": {
@@ -9570,7 +9570,7 @@
       "label": "Remington 788 Long Action (7.000\" C2C)",
       "actionFamily": "turn_bolt",
       "actionScrews": {
-        "centerToCenter_in": 7.0,
+        "centerToCenter_in": 7,
         "frontX_in": -0.65,
         "rearX_in": -7.65,
         "pillarOD_in": 0.438,
@@ -9684,7 +9684,7 @@
       "label": "Remington Model 14 / 141 Pump",
       "actionFamily": "turn_bolt",
       "actionScrews": {
-        "centerToCenter_in": 6.0,
+        "centerToCenter_in": 6,
         "frontX_in": -0.65,
         "rearX_in": -6.65,
         "pillarOD_in": 0.375,
@@ -9894,7 +9894,7 @@
         "magWellEndX_in": -1.1,
         "magWellWidth_in": 1.036,
         "magWellDepth_in": 1.85,
-        "triggerGuardLen_in": 7.0,
+        "triggerGuardLen_in": 7,
         "bottomMetalType": "Two-Piece Speed-Pump Stock"
       },
       "tolerances": {
@@ -10075,7 +10075,7 @@
       "actionScrews": {
         "centerToCenter_in": 6.35,
         "frontX_in": -0.65,
-        "rearX_in": -7.0,
+        "rearX_in": -7,
         "pillarOD_in": 0.375,
         "threadSpec": "Through-Bolt Stock Bolt",
         "source": "Verified Factory Spec"
@@ -10092,7 +10092,7 @@
         "magWellEndX_in": -1.1,
         "magWellWidth_in": 1.036,
         "magWellDepth_in": 1.85,
-        "triggerGuardLen_in": 7.0,
+        "triggerGuardLen_in": 7,
         "bottomMetalType": "Two-Piece Polymer Pump Stock"
       },
       "tolerances": {
@@ -10459,7 +10459,7 @@
       "actionScrews": {
         "centerToCenter_in": 6.35,
         "frontX_in": -0.65,
-        "rearX_in": -7.0,
+        "rearX_in": -7,
         "pillarOD_in": 0.375,
         "threadSpec": "Two-Piece Receiver Socket",
         "source": "Verified Factory Spec"
@@ -10476,7 +10476,7 @@
         "magWellEndX_in": -1.1,
         "magWellWidth_in": 0.952,
         "magWellDepth_in": 1.85,
-        "triggerGuardLen_in": 7.0,
+        "triggerGuardLen_in": 7,
         "bottomMetalType": "5-Rd Protruding Box Magazine"
       },
       "tolerances": {
@@ -10875,7 +10875,7 @@
     },
     "ANSCHUTZ_1710": {
       "footprintId": "ANSCHUTZ_1710",
-      "label": "Ansch\u00fctz 1710 / 1761 Match Sporter",
+      "label": "Anschütz 1710 / 1761 Match Sporter",
       "actionFamily": "rimfire",
       "actionScrews": {
         "centerToCenter_in": 5.2,

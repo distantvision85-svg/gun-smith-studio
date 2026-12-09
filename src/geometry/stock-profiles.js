@@ -347,6 +347,7 @@ export function buildStockProfileCurves(ctx) {
     });
     curves.topPts = apply(curves.topPts, 'yTop');
     curves.botPts = apply(curves.botPts, 'yBot');
+    for (let i = 0; i < curves.topPts.length; i++) { const minThickFloor = i === 0 ? 2.8 : (i >= curves.topPts.length - 2 ? 0.62 : 1.15); if (curves.topPts[i][1] - curves.botPts[i][1] < minThickFloor) curves.botPts[i][1] = curves.topPts[i][1] - minThickFloor; }
     if (isCal && photoProf.epistemic && (photoProf.epistemic.z === 'measured_top_photo' || photoProf.epistemic.z === 'calibrated_width_profile')) curves.zHalfAtU = (u) => { const st = samplePhotoStation(silKey, clamp(u, 0, 1), 1.0); return (st && typeof st.zHalf === 'number') ? st.zHalf : null; };
   }
   return curves;

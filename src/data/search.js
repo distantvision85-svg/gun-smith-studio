@@ -48,7 +48,7 @@ export function searchCatalog(indexDoc, tagIndexDoc = null, filters = {}) {
     if (footprintId !== 'all' && m.footprintId !== footprintId) return false;
     if (hasGlbOnly && !m.hasGlb) return false;
     if (q) {
-      const hay = `${m.displayName || m.name || ''} ${m.make || ''} ${m.model || ''} ${m.caliber || ''} ${m.id}`.toLowerCase();
+      const hay = `${m.displayName || m.name || ''} ${m.make || ''} ${m.model || ''} ${m.caliber || ''} ${m.category || ''} ${m.actionFamily || ''} ${m.id}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;

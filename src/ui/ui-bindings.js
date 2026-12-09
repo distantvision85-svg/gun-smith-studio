@@ -263,16 +263,6 @@ export function bindStudioUI(ctx) {
         if (state.showErgoOverlay) rebuildRifle3D();
       });
 
-      const _sInp=document.getElementById('rifle-search-input');
-      if(_sInp&&_sInp.parentElement&&!document.getElementById('gss-quick-filters')){
-        const bar=document.createElement('div');bar.id='gss-quick-filters';bar.className='flex flex-wrap gap-1 mt-1.5';
-        [['All',''],['Airguns','airgun'],['Handguns','handgun'],['Single-Shot','single'],['Semi-Auto','semi'],['Shotguns','shotgun']].forEach(([lbl,qv])=>{
-          const b=document.createElement('button');b.type='button';b.textContent=lbl;b.className='px-1.5 py-0.5 rounded bg-slate-800 hover:bg-sky-600/30 border border-slate-700 text-[10px] text-slate-300';
-          b.onclick=()=>{_sInp.value=qv;_sInp.dispatchEvent(new Event('input',{bubbles:true}));};bar.appendChild(b);
-        });
-        _sInp.parentElement.after(bar);
-      }
-
       // Workshop Export: 1:1 Inlet Blueprint (.SVG) & Printable Bedding Sheet
       document.getElementById('btn-exp-inlet-svg')?.addEventListener('click', () => {
         const r = RIFLE_PROFILES[state.rifleId] || { name: state.rifleId, barrelLength: 22, receiverLen: 8, breechOD: 1.25, muzzleOD: 0.65 };
