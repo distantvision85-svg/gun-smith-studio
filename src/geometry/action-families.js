@@ -1096,7 +1096,7 @@ const levPivot = new THREE.Group();
         new THREE.Vector3(hx - 0.32, -0.46, 1.48)
       ]);
       boltRotGrp.add(new THREE.Mesh(new THREE.TubeGeometry(hCurve, 16, 0.115, 12, false), boltSteelMat));
-      const kP=[[0.01,-0.34],[0.11,-0.3],[0.14,-0.16],[0.26,0.06],[0.28,0.2],[0.18,0.34],[0.01,0.38]].map(([x,y])=>new THREE.Vector2(x,y));const knob=new THREE.Mesh(new THREE.LatheGeometry(kP,20),darkSteelMat);knob.position.set(hx-0.38,-0.62,1.66);knob.rotation.set(1.12,0,-0.28);boltRotGrp.add(knob);for(let i=0;i<6;i++){const a=i*Math.PI/3,fl=new THREE.Mesh(new THREE.BoxGeometry(midLen*0.72,0.036,0.042),darkSteelMat);fl.position.set(-(fRingLen+midLen*0.5),Math.sin(a)*0.322,Math.cos(a)*0.322);fl.rotation.x=-a;boltRotGrp.add(fl);}
+      const kP=[[0.01,-0.34],[0.11,-0.3],[0.14,-0.16],[0.26,0.06],[0.28,0.2],[0.18,0.34],[0.01,0.38]].map(([x,y])=>new THREE.Vector2(x,y));const knob=new THREE.Mesh(new THREE.LatheGeometry(kP,20),darkSteelMat);knob.position.set(hx-0.38,-0.62,1.66);knob.rotation.set(1.12,0,-0.28);boltRotGrp.add(knob);for(let i=0;i<6;i++){const a=i*Math.PI/3,fl=new THREE.Mesh(new THREE.BoxGeometry(recLen*0.42,0.036,0.042),darkSteelMat);fl.position.set(-recLen*0.48,Math.sin(a)*0.322,Math.cos(a)*0.322);fl.rotation.x=-a;boltRotGrp.add(fl);}
     }
     bGrp.add(boltRotGrp);
 
