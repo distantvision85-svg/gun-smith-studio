@@ -303,7 +303,13 @@ const PRESET_TO_SILHOUETTE = {
   mdt_xrs: 'mdt_xrs',
   krg_whiskey3: 'krg_whiskey3',
   cadex_dual_strike: 'cadex_dual_strike',
-  xlr_element4: 'xlr_element4'
+  xlr_element4: 'xlr_element4',
+  grs_bifrost_composite: 'prs_crossover',
+  walnut_rollover_thumbhole: 'thumbhole_sporter',
+  walnut_precision_vertical: 'prs_crossover',
+  mdt_crbn_carbon: 'mdt_hnt26',
+  boyds_at_one_tactical: 'mdt_xrs',
+  sporter_schnabel_euro: 'bavarian_hogback'
 };
 
 const FAMILY_TO_SILHOUETTE = {
