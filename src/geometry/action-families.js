@@ -1109,7 +1109,7 @@ const levPivot = new THREE.Group();
     const shroud = new THREE.Mesh(new THREE.CylinderGeometry(0.37, 0.34, 0.72, 18), darkSteelMat);
     shroud.rotation.z = Math.PI / 2;
     shroud.position.set(-recLen - 0.45, 0.0, 0);
-    bGrp.add(shroud);const cN=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.22,0.28,14),boltSteelMat);cN.rotation.z=Math.PI/2;cN.position.set(-recLen-0.88,0.04,0);bGrp.add(cN);
+    bGrp.add(shroud);const cN=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.22,0.28,14),boltSteelMat);cN.rotation.z=Math.PI/2;cN.position.set(-recLen-0.88,0.04,0);bGrp.add(cN);const cN=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.22,0.28,14),boltSteelMat);cN.rotation.z=Math.PI/2;cN.position.set(-recLen-0.88,0.04,0);bGrp.add(cN);
 
     tagPartGroup(bGrp, `${rifle.name} ${isStraight ? 'Straight-Pull' : 'Turn-Bolt'} Internals`, isBlaser ? 'Radial collet, hollow carrier & firing pin' : (isMauserCRF ? 'CRF claw, hollow bolt, firing pin & shroud' : 'Hollow bolt, firing pin, mainspring & dual lugs'));
     rifleGroup.add(bGrp);
@@ -1135,11 +1135,13 @@ const levPivot = new THREE.Group();
 
     const bellyY = (typeof lowerTangY2 === 'number' && Number.isFinite(lowerTangY2)) ? Math.max(-1.62, Math.min(-1.18, lowerTangY2)) : -1.42;
     if(!_contourRes.hasCalibratedBottomMetal){
+if(!_contourRes.hasCalibratedBottomMetal){
 const strap = new THREE.Mesh(new THREE.BoxGeometry(recLen * 0.92, 0.09, Math.min(0.88, recW * 0.68)), darkSteelMat);
     strap.position.set(-recLen * 0.52, bellyY + 0.02 - ex * 1.8, 0);
     tgGrp.add(strap);
     const tgBow = new THREE.Mesh(makeGuardBowGeom(-recLen * 0.68, -recLen * 0.94, bellyY - ex * 1.8, bellyY - 0.82 - ex * 1.8, 0.40, 0.09), metalMat);
     tgGrp.add(tgBow);
+}
 }
     const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.70, width: 0.13, depth: 0.09, bow: 0.14, serrations: true }), boltSteelMat);
     trigger.position.set(-recLen * 0.81, bellyY + 0.04 - ex * 1.6, 0);
