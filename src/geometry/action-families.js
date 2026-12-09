@@ -618,6 +618,12 @@ export function buildActionForModel(ctx) {
       const recFront = new THREE.Mesh(new THREE.BoxGeometry(0.62, 1.48, recW * 0.86), metalMat);
       recFront.position.set(-0.31, -0.14, 0);
       recGrp.add(recFront);
+      const recTop = new THREE.Mesh(new THREE.BoxGeometry(recLen, 0.22, recW * 0.86), metalMat);
+      recTop.position.set(-recLen * 0.5, 0.52, 0);
+      recGrp.add(recTop);
+      const recTang = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.16, recW * 0.56), metalMat);
+      recTang.position.set(-recLen - 0.52, 0.44, 0);
+      recGrp.add(recTang);
       const gate = new THREE.Mesh(new THREE.BoxGeometry(1.45, 0.42, 0.08), boltSteelMat);
       gate.position.set(-recLen * 0.36, -0.18, recW * 0.44);
       recGrp.add(gate);
@@ -897,9 +903,15 @@ export function buildActionForModel(ctx) {
     if (!isAssemblyView || state.partVis.upperRec) {
       const recGrp = new THREE.Group();
       recGrp.position.y = ex * 0.8;
-      const r1022 = new THREE.Mesh(new THREE.BoxGeometry(recLen, 1.22, recW), metalMat);
-      r1022.position.set(-recLen * 0.5, 0.02, 0);
+      const rW = Math.min(1.08, recW);
+      const r1022 = new THREE.Mesh(new THREE.BoxGeometry(recLen, 0.96, rW), metalMat);
+      r1022.position.set(-recLen * 0.5, -0.06, 0);
       recGrp.add(r1022);
+      const rTop = new THREE.Mesh(new THREE.CylinderGeometry(rW * 0.5, rW * 0.5, recLen, 16), metalMat);
+      rTop.rotation.z = Math.PI / 2;
+      rTop.scale.set(1, 1, 0.55);
+      rTop.position.set(-recLen * 0.5, 0.40, 0);
+      recGrp.add(rTop);
       const vBlock = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.46, 0.96), darkSteelMat);
       vBlock.position.set(0.24, -0.44, 0);
       recGrp.add(vBlock);
@@ -1122,10 +1134,14 @@ export function buildActionForModel(ctx) {
     boltStop.position.set(-recLen * 0.90, -0.18 - ex * 0.8, -(recW * 0.5 + 0.06));
     tgGrp.add(boltStop);
 
-    const tgBow = new THREE.Mesh(makeGuardBowGeom(-recLen * 0.68, -recLen * 0.94, -1.62 - ex * 1.8, -2.46 - ex * 1.8, 0.40, 0.09), metalMat);
+    const bellyY = (typeof lowerTangY2 === 'number' && Number.isFinite(lowerTangY2)) ? Math.max(-1.62, Math.min(-1.18, lowerTangY2)) : -1.42;
+    const strap = new THREE.Mesh(new THREE.BoxGeometry(recLen * 0.92, 0.09, Math.min(0.88, recW * 0.68)), darkSteelMat);
+    strap.position.set(-recLen * 0.52, bellyY + 0.02 - ex * 1.8, 0);
+    tgGrp.add(strap);
+    const tgBow = new THREE.Mesh(makeGuardBowGeom(-recLen * 0.68, -recLen * 0.94, bellyY - ex * 1.8, bellyY - 0.82 - ex * 1.8, 0.40, 0.09), metalMat);
     tgGrp.add(tgBow);
-    const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.72, width: 0.135, depth: 0.095, bow: 0.14, serrations: true }), boltSteelMat);
-    trigger.position.set(-recLen * 0.81, -1.56 - ex * 1.6, 0);
+    const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.70, width: 0.13, depth: 0.09, bow: 0.14, serrations: true }), boltSteelMat);
+    trigger.position.set(-recLen * 0.81, bellyY + 0.04 - ex * 1.6, 0);
     tgGrp.add(trigger);
     tagPartGroup(tgGrp, `${rifle.name} Trigger, Sear & Safety`, 'Twin-plate sear housing, bolt release & sculpted trigger');
     rifleGroup.add(tgGrp);
