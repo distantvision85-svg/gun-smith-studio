@@ -524,7 +524,7 @@ function bootGunSmithStudio() {
           if (preset.chassis) {
             const uChStart = solveCurveAtX(curves.topPts, -8.35).u;
             hullSegments.push(buildUnifiedStockGeometry(uChStart, uCapStart, 110, 0));
-          } else if (state.presetId === 'two_piece_lever' || ['lever_tubular','break_ou','break_sxs','pump_semi_shotgun','falling_block_muzzle'].includes(classifyActionArchitecture(rifle))) {
+          } else if (state.presetId === 'two_piece_lever' || (['lever_tubular','break_ou','break_sxs','pump_semi_shotgun','falling_block_muzzle'].includes(classifyActionArchitecture(rifle)) && !/muzzleloader|hawken|lyman|penn|brown_bess|knight/i.test((rifle.category||'')+' '+rifle.id))) {
             const recLen = rifle.receiverLength || 6.50;
             const uButtEnd = solveCurveAtX(curves.topPts, -(recLen - 0.10)).u;
             const uForendStart = solveCurveAtX(curves.topPts, 0.08).u;

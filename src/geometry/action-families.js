@@ -392,11 +392,15 @@ export function buildActionForModel(ctx) {
       const inertiaBlk = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.42, 0.26), castHousingMat);
       inertiaBlk.position.set(-3.45, -0.95 - ex * 1.4, 0);
       tgGrp.add(inertiaBlk);
-      const tgBow = new THREE.Mesh(makeGuardBowGeom(-3.10, -4.85, -1.32 - ex * 1.6, -2.22 - ex * 1.6, 0.42, 0.09), metalMat);
+      const ouBelly = (typeof lowerTangY2 === 'number' && Number.isFinite(lowerTangY2)) ? Math.max(-1.45, Math.min(-1.05, lowerTangY2)) : -1.24;
+      const tgBow = new THREE.Mesh(makeGuardBowGeom(-3.10, -4.85, ouBelly - ex * 1.6, ouBelly - 0.84 - ex * 1.6, 0.42, 0.09), metalMat);
       tgGrp.add(tgBow);
-      const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.72, width: 0.14, depth: 0.095, bow: 0.14 }), boltSteelMat);
-      trigger.position.set(-3.95, -1.30 - ex * 1.5, 0);
+      const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.70, width: 0.135, depth: 0.09, bow: 0.14 }), boltSteelMat);
+      trigger.position.set(-3.95, ouBelly + 0.02 - ex * 1.5, 0);
       tgGrp.add(trigger);
+      const fIron = new THREE.Mesh(new THREE.BoxGeometry(2.10, 0.14, Math.min(1.05, recW * 0.72)), darkSteelMat);
+      fIron.position.set(1.15, -1.02 - ex * 0.6, 0);
+      tgGrp.add(fIron);
       rifleGroup.add(tgGrp);
     }
     addActionHardware();
@@ -860,9 +864,13 @@ export function buildActionForModel(ctx) {
         ramrod.position.set(bblLen * 0.48, -0.68, 0);
         recGrp.add(ramrod);
       } else {
-        const fbRec = new THREE.Mesh(new THREE.BoxGeometry(3.45, 1.65, recW), boltSteelMat);
+        const fbW = Math.min(1.22, recW);
+        const fbRec = new THREE.Mesh(new THREE.BoxGeometry(3.45, 1.55, fbW), boltSteelMat);
         fbRec.position.set(-1.75, -0.22, 0);
         recGrp.add(fbRec);
+        const fbTang = new THREE.Mesh(new THREE.BoxGeometry(1.55, 0.14, fbW * 0.56), metalMat);
+        fbTang.position.set(-4.15, 0.44, 0);
+        recGrp.add(fbTang);
         const block = new THREE.Mesh(new THREE.BoxGeometry(1.15, 1.25, recW * 0.66), darkSteelMat);
         block.position.set(-1.45, -0.10 - cyc * 0.85, 0);
         recGrp.add(block);

@@ -87,6 +87,11 @@ try {
   await page.waitForTimeout(1200);
   await captureAndCheck('rem700sa_desktop.png');
 
+  // 3C. Multi-action regression sweep
+  for (const actId of ['marlin_336', 'ruger_1022', 'rem_870']) {
+    await page.evaluate((id) => { if (typeof window.__selectRifle === 'function') window.__selectRifle(id); }, actId);
+    await page.waitForTimeout(700);
+  }
   // 4. Mobile viewport check (390x844)
   await page.setViewportSize({ width: 390, height: 844 });
   await page.evaluate(() => document.querySelector('button[data-rifle="m95m"]')?.click());
