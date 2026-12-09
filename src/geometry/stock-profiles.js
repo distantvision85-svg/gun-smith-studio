@@ -326,21 +326,20 @@ export function buildStockProfileCurves(ctx) {
   const silKey = PRESET_TO_SILHOUETTE[ctx.presetId] || FAMILY_TO_SILHOUETTE[family] || ctx.presetId;
   const photoProf = getPhotoProfile(silKey);
   const blend = Math.max(0, Math.min(1, ((ctx.p && ctx.p.photoBlend) || 0) / 100));
-  if (photoProf && photoProf.bareStockValid && blend > 0) {
+  const isCal = photoProf && photoProf.datum === 'bore_centerline_in' && photoProf.bareStockValid;
+  const effBlend = isCal ? (ctx.p && ctx.p.photoBlend != null ? blend : 1.0) : blend;
+  if (photoProf && photoProf.bareStockValid && effBlend > 0) {
     const stockLen = Math.max(12, d.xForend - d.xButt);
-    const midY = (d.heelY + d.toeY) * 0.5;
-    curves.topPts = curves.topPts.map(([x, y]) => {
-      if (x >= -5.8) return [x, y];
-      const u = (x - d.xButt) / stockLen;
-      const s = samplePhotoStation(silKey, u, stockLen);
-      return s ? [x, lerp(y, midY + s.yTop, blend)] : [x, y];
+    const scale = isCal ? 1.0 : stockLen;
+    const baseY = isCal ? 0.0 : (d.heelY + d.toeY) * 0.5;
+    const apply = (pts, key) => pts.map(([x, y]) => {
+      if (!isCal && x >= -5.8) return [x, y];
+      const u = clamp((x - d.xButt) / stockLen, 0, 1);
+      const st = samplePhotoStation(silKey, u, scale);
+      return st ? [x, lerp(y, baseY + st[key], effBlend)] : [x, y];
     });
-    curves.botPts = curves.botPts.map(([x, y]) => {
-      if (x >= -5.8) return [x, y];
-      const u = (x - d.xButt) / stockLen;
-      const s = samplePhotoStation(silKey, u, stockLen);
-      return s ? [x, lerp(y, midY + s.yBot, blend)] : [x, y];
-    });
+    curves.topPts = apply(curves.topPts, 'yTop');
+    curves.botPts = apply(curves.botPts, 'yBot');
   }
   return curves;
 }

@@ -438,23 +438,10 @@ const EXTRA_SLIDER_DEFS_V78 = [
 ];
 
 const DEFAULT_EXTRA_PARAMS_V78 = {
-  steelSeatX: 0.0,
-  steelSeatY: 0.0,
-  steelSeatZ: 0.0,
-  steelSeatPitch: 0.0,
-  freeFloat: 0.040,
-  receiverStockWidth: 1.78,
-  receiverStockDepth: 1.75,
-  forendDepth: 1.45,
-  wristWidth: 1.28,
-  wristHeight: 1.65,
-  buttWidth: 1.68,
-  buttHeight: 4.95,
-  cheekBoxiness: 3.4,
-  sidewallTarget: 0.24,
-  wristPinch: 0.10,
-  palmSwell: 0.08,
-  toeDrop: 0.0
+  steelSeatX: 0.0, steelSeatY: 0.0, steelSeatZ: 0.0, steelSeatPitch: 0.0, freeFloat: 0.040,
+  receiverStockWidth: 1.60, receiverStockDepth: 1.54, forendDepth: 1.20,
+  wristWidth: 1.08, wristHeight: 1.42, buttWidth: 1.46, buttHeight: 4.72,
+  cheekBoxiness: 2.3, sidewallTarget: 0.20, wristPinch: 0.14, palmSwell: 0.06, toeDrop: 0.0
 };
 
 
@@ -466,7 +453,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         combType: 'straight',
         thumbhole: false,
         chassis: false,
-        params: { dropComb: 0.45, dropHeel: 0.95, castOff: 0.125, forendLength: 11.5, forendWidth: 1.48, gripDepth: 1.25, gripAngle: 52, pitch: 3.5, cheekRelief: 0.18, padThick: 0.70, cheekStyle: 'shadowline', forendTip: 'rounded' }
+        params: { dropComb: 0.36, dropHeel: 0.68, castOff: 0.125, forendLength: 11.5, forendWidth: 1.36, gripDepth: 0.98, gripAngle: 48, pitch: 3.5, cheekRelief: 0.18, padThick: 0.70, cheekStyle: 'shadowline', forendTip: 'rounded', forendDepth: 1.2, buttHeight: 4.72, buttWidth: 1.46, wristWidth: 1.08, wristHeight: 1.42, cheekBoxiness: 2.2}
       },
       monte_carlo: {
         name: 'Monte Carlo Sporter',
@@ -475,7 +462,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Raised parallel comb shelf with a distinct rear step-down to the heel. Elevates eye alignment cleanly to telescopic optics while keeping buttplate shoulder seating low.',
         combType: 'monte_carlo',
         thumbhole: false,
-        params: { dropComb: 0.30, dropHeel: 1.65, castOff: 0.125, forendLength: 11.25, forendWidth: 1.46, gripDepth: 1.32, gripAngle: 52, pitch: 3.5, cheekRelief: 0.30, padThick: 0.55, cheekStyle: 'rollover', forendTip: 'ebony' }
+        params: { dropComb: 0.28, dropHeel: 1.08, castOff: 0.125, forendLength: 11.25, forendWidth: 1.36, gripDepth: 1.04, gripAngle: 50, pitch: 3.5, cheekRelief: 0.30, padThick: 0.55, cheekStyle: 'rollover', forendTip: 'ebony', forendDepth: 1.2, buttHeight: 4.75, buttWidth: 1.48, wristWidth: 1.08, wristHeight: 1.42, cheekBoxiness: 2.3}
       },
       bavarian_hogback: {
         name: 'European / Bavarian Hogback',
@@ -484,7 +471,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Distinctive arched "swine-back" comb that drops rapidly toward the heel, paired with a sculpted Bavarian double-rabbet cheekpiece and curved Schnabel forend tip.',
         combType: 'hogback',
         thumbhole: false,
-        params: { dropComb: 0.42, dropHeel: 2.05, castOff: 0.18, wristWidth: 1.16, forendLength: 11.0, forendWidth: 1.40, gripDepth: 1.32, gripAngle: 50, pitch: 4.5, cheekRelief: 0.34, padThick: 0.35, cheekStyle: 'bavarian', forendTip: 'schnabel' }
+        params: { dropComb: 0.38, dropHeel: 1.45, castOff: 0.18, wristWidth: 1.04, forendLength: 11.0, forendWidth: 1.3, gripDepth: 1.04, gripAngle: 48, pitch: 4.5, cheekRelief: 0.34, padThick: 0.35, cheekStyle: 'bavarian', forendTip: 'schnabel', forendDepth: 1.16, wristHeight: 1.38, buttHeight: 4.68, cheekBoxiness: 2.2}
       },
       mannlicher: {
         name: 'Mannlicher Full-Length (Stutzen)',
@@ -493,7 +480,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Continuous full-length forend extending to a steel nose cap near the muzzle, giving classic European balance, barrel protection, and unmistakable silhouette.',
         combType: 'hogback',
         thumbhole: false,
-        params: { dropComb: 0.46, dropHeel: 1.62, castOff: 0.125, wristWidth: 1.18, forendLength: 20.5, forendWidth: 1.32, gripDepth: 1.25, gripAngle: 48, pitch: 3.5, cheekRelief: 0.26, padThick: 0.25, cheekStyle: 'bavarian', forendTip: 'mannlicher_cap' }
+        params: { dropComb: 0.4, dropHeel: 1.15, castOff: 0.125, wristWidth: 1.06, forendLength: 20.5, forendWidth: 1.26, gripDepth: 0.98, gripAngle: 46, pitch: 3.5, cheekRelief: 0.26, padThick: 0.25, cheekStyle: 'bavarian', forendTip: 'mannlicher_cap', forendDepth: 1.15, wristHeight: 1.38, buttHeight: 4.65, cheekBoxiness: 2.2}
       },
       thumbhole: {
         name: 'Thumbhole Sporter / Varmint',
@@ -502,7 +489,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Vertical ergonomic pistol grip with an enclosed thumbhole cutout and lower bridge strut. Reduces wrist torque for crisp trigger break paired with a wider beavertail forend.',
         combType: 'monte_carlo',
         thumbhole: true,
-        params: { dropComb: 0.35, dropHeel: 0.85, castOff: 0.05, forendLength: 12.25, forendWidth: 1.95, gripDepth: 1.65, gripAngle: 70, pitch: 2.0, cheekRelief: 0.24, padThick: 0.75, cheekStyle: 'rollover', forendTip: 'rounded' }
+        params: { dropComb: 0.32, dropHeel: 0.68, castOff: 0.05, forendLength: 12.25, forendWidth: 1.72, gripDepth: 1.48, gripAngle: 70, pitch: 2.0, cheekRelief: 0.24, padThick: 0.75, cheekStyle: 'rollover', forendTip: 'rounded', forendDepth: 1.38, buttHeight: 4.75}
       },
       benchrest: {
         name: 'Precision / Tactical Benchrest',
@@ -511,7 +498,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Wide flat-bottomed forend (2.25"+) for front rest tracking, near-vertical grip, high straight comb for large-objective scopes, and a flat rear bag-rider toe line.',
         combType: 'benchrest',
         thumbhole: false,
-        params: { dropComb: 0.28, dropHeel: 0.38, castOff: 0.0, forendLength: 13.0, forendWidth: 2.25, gripDepth: 1.72, gripAngle: 74, pitch: 1.0, cheekRelief: 0.15, padThick: 0.85, cheekStyle: 'rollover', forendTip: 'rounded' }
+        params: { dropComb: 0.26, dropHeel: 0.34, castOff: 0.0, forendLength: 13.0, forendWidth: 2.1, gripDepth: 1.55, gripAngle: 74, pitch: 1.0, cheekRelief: 0.15, padThick: 0.85, cheekStyle: 'rollover', forendTip: 'rounded', forendDepth: 1.36, buttHeight: 4.72}
       },
       english_straight: {
         name: 'English Straight Grip (Express)',
@@ -520,7 +507,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Trim straight wrist with no pistol grip projection, slender splinter forend, and brisk pointability for quick snap-shooting in heavy timber.',
         combType: 'straight',
         thumbhole: false,
-        params: { dropComb: 0.58, dropHeel: 1.48, castOff: 0.15, wristWidth: 1.14, forendLength: 10.0, forendWidth: 1.24, gripDepth: 0.00, gripAngle: 34, pitch: 4.0, cheekRelief: 0.0, padThick: 0.25, cheekStyle: 'none', forendTip: 'rounded' }
+        params: { dropComb: 0.46, dropHeel: 1.05, castOff: 0.15, wristWidth: 1.02, forendLength: 10.0, forendWidth: 1.18, gripDepth: 0, gripAngle: 34, pitch: 4.0, cheekRelief: 0.0, padThick: 0.25, cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.1, wristHeight: 1.32, buttHeight: 4.6, cheekBoxiness: 2}
       },
       prs_crossover: {
         name: 'Precision Rifle / PRS Crossover',
@@ -532,7 +519,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         adjCheekRiser: true,
         flatForendBelly: true,
         bagRiderHook: true,
-        params: { dropComb: 0.22, dropHeel: 0.30, castOff: 0.0, forendLength: 13.25, forendWidth: 2.18, gripDepth: 1.72, gripAngle: 78, pitch: 0.8, cheekRelief: 0.20, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+        params: { dropComb: 0.22, dropHeel: 0.28, castOff: 0.0, forendLength: 13.25, forendWidth: 1.98, gripDepth: 1.55, gripAngle: 78, pitch: 0.8, cheekRelief: 0.20, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.38, buttHeight: 4.75}
       },
       modern_chassis: {
         name: 'Modern Modular Chassis (Billet + AR Grip)',
@@ -553,7 +540,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         combType: 'straight',
         thumbhole: false,
         adjCheekRiser: true,
-        params: { dropComb: 0.40, dropHeel: 0.88, castOff: 0.125, forendLength: 11.5, forendWidth: 1.50, gripDepth: 1.30, gripAngle: 54, pitch: 3.5, cheekRelief: 0.18, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony' }
+        params: { dropComb: 0.34, dropHeel: 0.66, castOff: 0.125, forendLength: 11.5, forendWidth: 1.4, gripDepth: 1.05, gripAngle: 52, pitch: 3.5, cheekRelief: 0.18, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony', forendDepth: 1.24, buttHeight: 4.75, cheekBoxiness: 2.5}
       },
       military_m95: {
         name: 'Original Military M95 / M95M Full Stock',
@@ -563,7 +550,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         combType: 'straight',
         thumbhole: false,
         militaryFull: true,
-        params: { dropComb: 0.55, dropHeel: 1.45, castOff: 0.0, forendLength: 19.5, forendWidth: 1.46, gripDepth: 0.30, gripAngle: 42, pitch: 3.0, cheekRelief: 0.0, padThick: 0.15, cheekStyle: 'none', forendTip: 'mannlicher_cap' }
+        params: { dropComb: 0.48, dropHeel: 1.1, castOff: 0.0, forendLength: 19.5, forendWidth: 1.34, gripDepth: 0.25, gripAngle: 40, pitch: 3.0, cheekRelief: 0.0, padThick: 0.15, cheekStyle: 'none', forendTip: 'mannlicher_cap', forendDepth: 1.24, wristWidth: 1.1, wristHeight: 1.42, buttHeight: 4.68, cheekBoxiness: 2.4}
       },
       folding_chassis: {
         name: 'Folding Tactical Chassis (CADEX / AI AX)',
@@ -585,7 +572,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Engineered straight negative-comb recoil line (0.30" comb / 0.38" heel) to eliminate muzzle jump, paired with a steep 76° vertical palm-swell grip and slender fluted forend.',
         combType: 'straight',
         thumbhole: false,
-        params: { dropComb: 0.30, dropHeel: 0.38, castOff: 0.08, forendLength: 11.2, forendWidth: 1.44, gripDepth: 1.55, gripAngle: 76, pitch: 2.0, cheekRelief: 0.14, padThick: 0.80, cheekStyle: 'shadowline', forendTip: 'rounded' }
+        params: { dropComb: 0.28, dropHeel: 0.36, castOff: 0.08, forendLength: 11.2, forendWidth: 1.32, gripDepth: 1.22, gripAngle: 68, pitch: 2.0, cheekRelief: 0.14, padThick: 0.80, cheekStyle: 'shadowline', forendTip: 'rounded', forendDepth: 1.14, buttHeight: 4.62, buttWidth: 1.42, cheekBoxiness: 2.3}
       },
       skeleton_thumbhole: {
         name: 'Skeletonized Adjustable Thumbhole (At-One / GRS)',
@@ -618,7 +605,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         combType: 'straight',
         thumbhole: false,
         twoPiece: true,
-        params: { dropComb: 0.50, dropHeel: 1.42, castOff: 0.10, wristWidth: 1.20, forendLength: 10.25, forendWidth: 1.36, gripDepth: 1.12, gripAngle: 48, pitch: 3.5, cheekRelief: 0.12, padThick: 0.55, cheekStyle: 'none', forendTip: 'rounded' }
+        params: { dropComb: 0.44, dropHeel: 1.05, castOff: 0.10, wristWidth: 1.06, forendLength: 10.25, forendWidth: 1.28, gripDepth: 0.92, gripAngle: 46, pitch: 3.5, cheekRelief: 0.12, padThick: 0.55, cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.16, buttHeight: 4.62, cheekBoxiness: 2.2}
       },
 
 
@@ -637,11 +624,10 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'oil',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      lop: 13.75, dropComb: 0.45, dropHeel: 0.95, castOff: 0.125,
-      forendLength: 11.5, forendWidth: 1.48, gripDepth: 1.22, gripAngle: 52,
+      lop: 13.75, dropComb: 0.36, dropHeel: 0.68, castOff: 0.125,
+      forendLength: 11.5, forendWidth: 1.36, gripDepth: 0.96, gripAngle: 48,
       pitch: 3.5, cheekRelief: 0.20, padThick: 0.75,
-      cheekStyle: 'shadowline', forendTip: 'ebony'
-    }
+      cheekStyle: 'shadowline', forendTip: 'ebony', forendDepth: 1.18, buttHeight: 4.72, buttWidth: 1.46, wristWidth: 1.08, wristHeight: 1.4, cheekBoxiness: 2.3}
   },
 
   barracuda_thumbhole: {
@@ -656,9 +642,9 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'gloss',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.050, cheekBoxiness: 3.6, forendDepth: 1.65, buttHeight: 4.85,
-      lop: 13.75, dropComb: 0.32, dropHeel: 0.80, castOff: 0.05,
-      forendLength: 12.25, forendWidth: 1.92, gripDepth: 1.75, gripAngle: 76,
+      freeFloat: 0.050, cheekBoxiness: 3.6, forendDepth: 1.38, buttHeight: 4.75,
+      lop: 13.75, dropComb: 0.3, dropHeel: 0.66, castOff: 0.05,
+      forendLength: 12.25, forendWidth: 1.72, gripDepth: 1.52, gripAngle: 74,
       pitch: 2.0, cheekRelief: 0.26, padThick: 0.70,
       cheekStyle: 'rollover', forendTip: 'rounded'
     }
@@ -679,12 +665,11 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'satin',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.045, cheekBoxiness: 4.8, sidewallTarget: 0.26, forendDepth: 1.72, toeDrop: -0.35,
-      lop: 13.75, dropComb: 0.30, dropHeel: 0.42, castOff: 0.0,
-      forendLength: 12.8, forendWidth: 1.88, gripDepth: 1.70, gripAngle: 82,
+      freeFloat: 0.045, cheekBoxiness: 4.8, sidewallTarget: 0.26, forendDepth: 1.42, toeDrop: -0.35,
+      lop: 13.75, dropComb: 0.28, dropHeel: 0.38, castOff: 0.0,
+      forendLength: 12.8, forendWidth: 1.78, gripDepth: 1.52, gripAngle: 80,
       pitch: 1.5, cheekRelief: 0.16, padThick: 0.85,
-      cheekStyle: 'none', forendTip: 'rounded'
-    }
+      cheekStyle: 'none', forendTip: 'rounded', buttHeight: 4.75}
   },
 
   grs_bifrost_composite: {
@@ -704,11 +689,10 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
       freeFloat: 0.050, cheekBoxiness: 2.1, sidewallTarget: 0.22, wristWidth: 1.12, palmSwell: 0.04, toeDrop: -0.20,
-      lop: 13.85, dropComb: 0.24, dropHeel: 0.36, castOff: 0.08,
-      forendLength: 13.0, forendWidth: 1.95, gripDepth: 1.78, gripAngle: 84,
+      lop: 13.85, dropComb: 0.24, dropHeel: 0.34, castOff: 0.08,
+      forendLength: 13.0, forendWidth: 1.82, gripDepth: 1.58, gripAngle: 82,
       pitch: 1.0, cheekRelief: 0.10, padThick: 0.90,
-      cheekStyle: 'none', forendTip: 'rounded'
-    }
+      cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.38, buttHeight: 4.75}
   },
 
   walnut_rollover_thumbhole: {
@@ -723,12 +707,11 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'oil',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      cheekBoxiness: 3.2, palmSwell: 0.12, buttHeight: 4.90,
-      lop: 13.75, dropComb: 0.38, dropHeel: 1.10, castOff: 0.125,
-      forendLength: 11.75, forendWidth: 1.65, gripDepth: 1.68, gripAngle: 78,
+      cheekBoxiness: 3.2, palmSwell: 0.12, buttHeight: 4.78,
+      lop: 13.75, dropComb: 0.34, dropHeel: 0.88, castOff: 0.125,
+      forendLength: 11.75, forendWidth: 1.54, gripDepth: 1.48, gripAngle: 74,
       pitch: 2.5, cheekRelief: 0.28, padThick: 0.80,
-      cheekStyle: 'rollover', forendTip: 'rounded'
-    }
+      cheekStyle: 'rollover', forendTip: 'rounded', forendDepth: 1.32}
   },
 
   mdt_crbn_carbon: {
@@ -747,12 +730,11 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'satin',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.050, cheekBoxiness: 4.6, sidewallTarget: 0.22, forendDepth: 1.55, toeDrop: -0.40,
-      lop: 13.50, dropComb: 0.26, dropHeel: 0.34, castOff: 0.0,
-      forendLength: 13.2, forendWidth: 2.05, gripDepth: 1.72, gripAngle: 86,
+      freeFloat: 0.050, cheekBoxiness: 4.6, sidewallTarget: 0.22, forendDepth: 1.34, toeDrop: -0.40,
+      lop: 13.50, dropComb: 0.24, dropHeel: 0.32, castOff: 0.0,
+      forendLength: 13.2, forendWidth: 1.88, gripDepth: 1.52, gripAngle: 84,
       pitch: 1.0, cheekRelief: 0.08, padThick: 0.75,
-      cheekStyle: 'none', forendTip: 'rounded'
-    }
+      cheekStyle: 'none', forendTip: 'rounded', buttHeight: 4.72}
   },
 
   aics_ax_billet: {
@@ -918,12 +900,11 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'oil',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.045, cheekBoxiness: 2.8, sidewallTarget: 0.34, forendDepth: 1.75, wristPinch: 0.06, buttHeight: 5.25,
-      lop: 14.00, dropComb: 0.38, dropHeel: 0.62, castOff: 0.15,
-      forendLength: 11.75, forendWidth: 1.72, gripDepth: 1.35, gripAngle: 50,
+      freeFloat: 0.045, cheekBoxiness: 2.5, sidewallTarget: 0.34, forendDepth: 1.42, wristPinch: 0.06, buttHeight: 4.95,
+      lop: 14.00, dropComb: 0.34, dropHeel: 0.58, castOff: 0.15,
+      forendLength: 11.75, forendWidth: 1.56, gripDepth: 1.12, gripAngle: 48,
       pitch: 2.5, cheekRelief: 0.22, padThick: 1.00,
-      cheekStyle: 'shadowline', forendTip: 'ebony'
-    }
+      cheekStyle: 'shadowline', forendTip: 'ebony', buttWidth: 1.56}
   },
 
   fclass_open_benchrest: {
@@ -941,9 +922,9 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'gloss',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.060, cheekBoxiness: 5.4, sidewallTarget: 0.32, forendDepth: 1.35, toeDrop: -0.50, buttHeight: 4.60,
+      freeFloat: 0.060, cheekBoxiness: 5.4, sidewallTarget: 0.32, forendDepth: 1.28, toeDrop: -0.50, buttHeight: 4.6,
       lop: 13.75, dropComb: 0.22, dropHeel: 0.24, castOff: 0.0,
-      forendLength: 14.0, forendWidth: 2.40, gripDepth: 1.75, gripAngle: 82,
+      forendLength: 14.0, forendWidth: 2.35, gripDepth: 1.55, gripAngle: 80,
       pitch: 0.5, cheekRelief: 0.0, padThick: 0.55,
       cheekStyle: 'none', forendTip: 'rounded'
     }
@@ -963,12 +944,11 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'matte',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.050, cheekBoxiness: 2.4, sidewallTarget: 0.20, forendDepth: 1.15, wristPinch: 0.22, buttHeight: 4.55,
-      lop: 13.50, dropComb: 0.55, dropHeel: 0.42, castOff: 0.08,
-      forendLength: 10.75, forendWidth: 1.28, gripDepth: 1.15, gripAngle: 56,
+      freeFloat: 0.050, cheekBoxiness: 2.1, sidewallTarget: 0.20, forendDepth: 1.1, wristPinch: 0.22, buttHeight: 4.55,
+      lop: 13.50, dropComb: 0.38, dropHeel: 0.42, castOff: 0.08,
+      forendLength: 10.75, forendWidth: 1.24, gripDepth: 0.94, gripAngle: 52,
       pitch: 2.0, cheekRelief: 0.12, padThick: 0.85,
-      cheekStyle: 'none', forendTip: 'rounded'
-    }
+      cheekStyle: 'none', forendTip: 'rounded', buttWidth: 1.38, wristWidth: 1.02}
   },
 
   boyds_at_one_tactical: {
@@ -986,12 +966,11 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'satin',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.045, cheekBoxiness: 4.2, sidewallTarget: 0.26, forendDepth: 1.60, palmSwell: 0.14,
-      lop: 13.75, dropComb: 0.28, dropHeel: 0.40, castOff: 0.05,
-      forendLength: 12.5, forendWidth: 1.85, gripDepth: 1.68, gripAngle: 78,
+      freeFloat: 0.045, cheekBoxiness: 4.2, sidewallTarget: 0.26, forendDepth: 1.36, palmSwell: 0.14,
+      lop: 13.75, dropComb: 0.26, dropHeel: 0.38, castOff: 0.05,
+      forendLength: 12.5, forendWidth: 1.72, gripDepth: 1.5, gripAngle: 76,
       pitch: 1.5, cheekRelief: 0.12, padThick: 0.80,
-      cheekStyle: 'none', forendTip: 'rounded'
-    }
+      cheekStyle: 'none', forendTip: 'rounded', buttHeight: 4.75}
   },
 
   sporter_schnabel_euro: {
@@ -1008,12 +987,11 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'oil',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.040, cheekBoxiness: 2.6, sidewallTarget: 0.22, forendDepth: 1.25, wristPinch: 0.20, buttHeight: 4.75,
-      lop: 13.625, dropComb: 0.45, dropHeel: 1.65, castOff: 0.18,
-      forendLength: 11.0, forendWidth: 1.36, gripDepth: 1.28, gripAngle: 50,
+      freeFloat: 0.040, cheekBoxiness: 2.2, sidewallTarget: 0.22, forendDepth: 1.16, wristPinch: 0.20, buttHeight: 4.65,
+      lop: 13.625, dropComb: 0.38, dropHeel: 1.32, castOff: 0.18,
+      forendLength: 11.0, forendWidth: 1.3, gripDepth: 1.02, gripAngle: 48,
       pitch: 4.0, cheekRelief: 0.28, padThick: 0.40,
-      cheekStyle: 'bavarian', forendTip: 'schnabel'
-    }
+      cheekStyle: 'bavarian', forendTip: 'schnabel', wristWidth: 1.04, wristHeight: 1.38}
   }
     };
 
