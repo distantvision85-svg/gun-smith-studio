@@ -88,7 +88,7 @@ try {
   await captureAndCheck('rem700sa_desktop.png');
 
   // 3C. Multi-action regression sweep
-  for (const actId of ['marlin_336', 'ruger_1022', 'rem_870']) {
+  for (const actId of ['marlin336', 'ruger1022', 'rem870']) {
     await page.evaluate((id) => { if (typeof window.__selectRifle === 'function') window.__selectRifle(id); }, actId);
     await page.waitForTimeout(700);
   }

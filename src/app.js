@@ -2133,9 +2133,9 @@ function bootGunSmithStudio() {
 
     window.__selectRifle = selectRifle;
     function selectRifle(rifleId) {
-      state.rifleId = rifleId;
       const r = RIFLE_PROFILES[rifleId];
       if (!r) return;
+      state.rifleId = rifleId;
       // Lazy-hydrate full per-firearm CAD specs from data/models/<id>.json (single source of truth)
       if (!r._fullModelLoaded && window.location.protocol !== 'file:') {
         r._fullModelLoaded = true;
