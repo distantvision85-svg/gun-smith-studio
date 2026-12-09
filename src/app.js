@@ -884,10 +884,10 @@ function bootGunSmithStudio() {
       };
 
       // Tag group children for interactive assembly raycast tooltips
-      const tagPartGroup = (grp, title, sub) => {
+      function tagPartGroup(grp, title, sub) {
         grp.userData.partInfo = { title, sub };
         grp.traverse(obj => { if (obj.isMesh) obj.userData.partInfo = { title, sub }; });
-      };
+      }
 
       // Dynamic paired-spline anchors for front/rear pillars and lower tang strap at every slider update
       const frontScrewX = rifle.frontScrewX !== undefined ? rifle.frontScrewX : -0.65;
