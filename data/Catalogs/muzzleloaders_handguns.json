@@ -1,0 +1,1436 @@
+{
+  "version": "5.2",
+  "updated": "2026-12-09",
+  "shard": "muzzleloaders_handguns.json",
+  "count": 18,
+  "entries": [
+    {
+      "id": "colt_1911",
+      "category": "Handgun & Revolver",
+      "make": "Colt (USA)",
+      "model": "M1911A1 Government",
+      "caliber": ".45 ACP",
+      "actionFamily": "ag42b",
+      "actionType": "Short-Recoil Browning Tilting Barrel",
+      "barrelLength_in": 5.0,
+      "overallLength_in": 8.5,
+      "canadianClass": "Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "Restricted in Canada (handgun freeze Oct 2022); grip panels, mainspring housing, and single-stack frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/M1911_pistol",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 2.44,
+      "breechOD_in": 0.9,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.2,
+      "actionScrews": {
+        "centerToCenter_in": 5.084,
+        "frontX_in": 0.682,
+        "rearX_in": -4.402,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Grip Escutcheon Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "1911 Forged Frame + Grip Panels"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.267,
+        "magWellEndX_in": 0.382,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.734,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Colt M1911A1 Government OEM Factory Stock",
+        "basePreset": "modern_chassis",
+        "material": "Reinforced Polymer / Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.25,
+        "dropHeel_in": 0.35,
+        "forendLength_in": 2.6,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "M1911A1 Government Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "COLT_1911",
+      "tags": [
+        "action:ag42b",
+        "category:handgun_revolver",
+        "class:restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:COLT_1911",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "colt_1911:#frame_rail",
+        "colt_1911:#grip_guard",
+        "colt_1911:action_hardware",
+        "colt_1911:lower_inlet",
+        "colt_1911:receiver_assembly"
+      ]
+    },
+    {
+      "id": "colt_saa",
+      "category": "Handgun & Revolver",
+      "make": "Colt (USA)",
+      "model": "Single Action Army (1873)",
+      "caliber": ".45 Colt",
+      "actionFamily": "lever",
+      "actionType": "Single-Action Peacemaker Revolver",
+      "barrelLength_in": 4.75,
+      "overallLength_in": 10.25,
+      "canadianClass": "Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "Restricted in Canada (barrels <=105mm Prohibited); one-piece walnut plow-handle grips.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Colt_Single_Action_Army",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 2.3,
+      "breechOD_in": 0.78,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.74,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 4.9,
+      "actionScrews": {
+        "centerToCenter_in": 4.018,
+        "frontX_in": 0.539,
+        "rearX_in": -3.479,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Backstrap & Trigger Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.187,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Single-Action Brass/Steel Grip Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.791,
+        "magWellEndX_in": 0.239,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.668,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Colt Single Action Army (1873) OEM Factory Stock",
+        "basePreset": "english_straight",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 2.47,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Single Action Army (1873) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "COLT_SAA",
+      "tags": [
+        "action:lever",
+        "category:handgun_revolver",
+        "class:restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:COLT_SAA",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "colt_saa:#frame_rail",
+        "colt_saa:#grip_guard",
+        "colt_saa:action_hardware",
+        "colt_saa:lower_inlet",
+        "colt_saa:receiver_assembly"
+      ]
+    },
+    {
+      "id": "cva_accura_mrx",
+      "category": "Muzzleloader",
+      "make": "CVA / Bergara (Spain)",
+      "model": "Accura MR-X / LR-X Inline",
+      "caliber": ".45 / .50 Cal Inline",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 45.5,
+      "bareWeight_lb": 6.35,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.967,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 4.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "adj_comb_sporter",
+      "notes": "OEM CVA SoftTouch Adjustable-Cheek Polymer (Reinforced Polymer); inherits CVA SCOUT (3.85\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.85,
+        "frontX_in": 0.4,
+        "rearX_in": -3.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Stock Through-Bolt + Forend Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.109,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Break-Action Hinge Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.756,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.882,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.5,
+        "bottomMetalType": "Two-Piece Break-Action Frame"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CVA_SCOUT",
+      "oemStock": {
+        "name": "CVA SoftTouch Adjustable-Cheek Polymer",
+        "basePreset": "adj_comb_sporter",
+        "material": "Reinforced Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CVA SCOUT (3.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CVA_SCOUT",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cva_optima",
+      "category": "Muzzleloader",
+      "make": "CVA / Bergara (Spain)",
+      "model": "Optima V2 / Accura MR-X Inline",
+      "caliber": ".50 Cal Inline",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 41.0,
+      "bareWeight_lb": 6.65,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 4.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM CVA SoftTouch Composite Thumbhole (Reinforced Polymer); 3.95\" action screw spacing (Stock Through-Bolt + Forend Screws), Break-Action Inline Hinge Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.85,
+        "frontX_in": 0.4,
+        "rearX_in": -3.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Stock Through-Bolt + Forend Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.109,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Break-Action Hinge Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.756,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.882,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.5,
+        "bottomMetalType": "Two-Piece Break-Action Frame"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CVA_SCOUT",
+      "oemStock": {
+        "name": "CVA SoftTouch Composite Thumbhole",
+        "basePreset": "thumbhole",
+        "material": "Reinforced Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CVA SCOUT (3.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CVA_SCOUT",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "glock17",
+      "category": "Handgun & Revolver",
+      "make": "Glock (Austria)",
+      "model": "Glock 17 / 19",
+      "caliber": "9x19mm Parabellum",
+      "actionFamily": "ag42b",
+      "actionType": "Safe-Action Striker Polymer Frame",
+      "barrelLength_in": 4.49,
+      "overallLength_in": 8.03,
+      "canadianClass": "Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "Restricted in Canada (Glock 19 <105mm factory bbl is Prohibited unless 106mm Canadian barrel).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Glock",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 1.56,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.98,
+      "muzzleOD_in": 0.98,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 5.8,
+      "actionScrews": {
+        "centerToCenter_in": 4.756,
+        "frontX_in": 0.638,
+        "rearX_in": -4.118,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Trigger Housing Pins",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.084,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Polymer Frame + Steel Locking Block"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.857,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Glock Glock 17 / 19 OEM Factory Stock",
+        "basePreset": "modern_chassis",
+        "material": "Reinforced Polymer / Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.25,
+        "dropHeel_in": 0.35,
+        "forendLength_in": 2.33,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Glock 17 / 19 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "GLOCK17",
+      "tags": [
+        "action:ag42b",
+        "category:handgun_revolver",
+        "class:restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:GLOCK17",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "glock17:#frame_rail",
+        "glock17:#grip_guard",
+        "glock17:action_hardware",
+        "glock17:lower_inlet",
+        "glock17:receiver_assembly"
+      ]
+    },
+    {
+      "id": "knight_disc",
+      "category": "Muzzleloader",
+      "make": "Knight Rifles (USA)",
+      "model": "DISC Extreme / Mountaineer",
+      "caliber": ".50 / .45 Cal Bolt Inline",
+      "actionFamily": "turn_bolt",
+      "actionType": "Muzzleloader (turn_bolt)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 45.0,
+      "bareWeight_lb": 7.6,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.84,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 7.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Knight Laminated Thumbhole / Composite (Birch Laminate / Composite); 6.1\" action screw spacing (1/4-28 Recoil Lug Screw), Integral Cylindrical Inline Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.1,
+        "frontX_in": 0.7,
+        "rearX_in": -5.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 Recoil Lug Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.126,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Integral Cylindrical Inline Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.716,
+        "magWellEndX_in": 0.4,
+        "magWellWidth_in": 0.896,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.75,
+        "bottomMetalType": "One-Piece Bolt-Action Inline Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "KNIGHT_DISC",
+      "oemStock": {
+        "name": "Knight Laminated Thumbhole / Composite",
+        "basePreset": "thumbhole",
+        "material": "Birch Laminate / Composite",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "KNIGHT DISC (6.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:KNIGHT_DISC",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "knight_disc:action_hardware",
+        "knight_disc:lower_inlet",
+        "knight_disc:receiver_assembly"
+      ]
+    },
+    {
+      "id": "luger_p08",
+      "category": "Handgun & Revolver",
+      "make": "DWM / Mauser (Germany)",
+      "model": "Luger P08 Parabellum",
+      "caliber": "9x19mm Parabellum",
+      "actionFamily": "ag42b",
+      "actionType": "Toggle-Lock Short-Recoil Pistol",
+      "barrelLength_in": 4.0,
+      "overallLength_in": 8.75,
+      "canadianClass": "Prohibited",
+      "defaultPreset": "classic_sporter",
+      "notes": "Prohibited in Canada (standard 100mm/4\" barrel <105mm threshold; 12(6) class).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Luger_pistol",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 1.9,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.7,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 5.6,
+      "actionScrews": {
+        "centerToCenter_in": 4.592,
+        "frontX_in": 0.616,
+        "rearX_in": -3.976,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Grip Panel Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.152,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Forged P08 Frame + Walnut Grips"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.047,
+        "magWellEndX_in": 0.316,
+        "magWellWidth_in": 0.911,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.242,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "DWM / Mauser Luger P08 Parabellum OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 2.08,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Luger P08 Parabellum Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "LUGER_P08",
+      "tags": [
+        "action:ag42b",
+        "category:handgun_revolver",
+        "class:prohibited",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:LUGER_P08",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "luger_p08:#frame_rail",
+        "luger_p08:#grip_guard",
+        "luger_p08:action_hardware",
+        "luger_p08:lower_inlet",
+        "luger_p08:receiver_assembly"
+      ]
+    },
+    {
+      "id": "lyman_gpr",
+      "category": "Muzzleloader",
+      "make": "Lyman / Investarms (Italy)",
+      "model": "Great Plains Rifle",
+      "caliber": ".50 / .54 Cal Black Powder",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 32.0,
+      "overallLength_in": 49.0,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.94,
+      "muzzleOD_in": 0.94,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Lyman Great Plains European Walnut (European Walnut); 5.4\" action screw spacing (Tang Screw + Dual Wedge Keys), Hooked Breech Tang + Dual Keys.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.4,
+        "frontX_in": 0.85,
+        "rearX_in": -4.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Dual Wedge Keys",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.003,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Hooked Breech Tang + Dual Keys"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.174,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.798,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.05,
+        "bottomMetalType": "Half-Stock Hawken Steel Hardware"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "LYMAN_GPR",
+      "oemStock": {
+        "name": "Lyman Great Plains European Walnut",
+        "basePreset": "classic_sporter",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "LYMAN GPR (5.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:LYMAN_GPR",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "lyman_gpr:action_hardware",
+        "lyman_gpr:lower_inlet",
+        "lyman_gpr:receiver_assembly"
+      ]
+    },
+    {
+      "id": "pedersoli_1859",
+      "category": "Muzzleloader",
+      "make": "Pedersoli (Italy)",
+      "model": "1859 Sharps Percussion Carbine",
+      "caliber": ".54 Cal Percussion",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 8.2,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 1.04,
+      "muzzleOD_in": 0.84,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 5.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Pedersoli 1859 Saddle-Ring Walnut (American Walnut); inherits Model 1874 Buffalo Rifle Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.69,
+        "frontX_in": 0.495,
+        "rearX_in": -3.195,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.247,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.638,
+        "type": "Falling-Block Heavy Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.645,
+        "magWellEndX_in": 0.195,
+        "magWellWidth_in": 0.986,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.34,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SHARPS1874",
+      "oemStock": {
+        "name": "Pedersoli 1859 Saddle-Ring Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1874 Buffalo Rifle Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SHARPS1874",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "pedersoli_bess",
+      "category": "Muzzleloader",
+      "make": "Pedersoli (Italy)",
+      "model": "Brown Bess Land Pattern Musket",
+      "caliber": ".75 Cal Smoothbore Flintlock",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 42.0,
+      "overallLength_in": 58.25,
+      "bareWeight_lb": 9.5,
+      "breechOD_in": 1.24,
+      "midBarrelOD_in": 0.96,
+      "muzzleOD_in": 0.88,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 6.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "mannlicher",
+      "notes": "OEM Brown Bess Full-Length European Walnut (European Walnut); 5.6\" action screw spacing (Tang Screw + 4 Barrel Pins), Full-Stock Pinned Smoothbore.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.6,
+        "frontX_in": 0.85,
+        "rearX_in": -4.75,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + 4 Barrel Pins",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Full-Stock Pinned Smoothbore"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.286,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.25,
+        "bottomMetalType": "Brass Buttplate, Sideplate & Trigger Guard"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BROWN_BESS",
+      "oemStock": {
+        "name": "Brown Bess Full-Length European Walnut",
+        "basePreset": "mannlicher",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BROWN BESS (5.6\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:BROWN_BESS",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_700ml",
+      "category": "Muzzleloader",
+      "make": "Remington (USA)",
+      "model": "Model 700 Ultimate / ML Inline",
+      "caliber": ".50 Cal Bolt Inline",
+      "actionFamily": "turn_bolt",
+      "actionType": "Muzzleloader (turn_bolt)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 46.25,
+      "bareWeight_lb": 8.75,
+      "breechOD_in": 1.24,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.35,
+      "receiverLength_in": 8.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 700 ML Laminate / Composite (Laminate / Bell & Carlson); 7.35\" action screw spacing (1/4-28 UNF (Rem 700 LA)), Sandwiched Plate Lug (Rem 700).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.35,
+        "frontX_in": 0.85,
+        "rearX_in": -6.5,
+        "pillarOD_in": 0.5,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet & WOOX Spec (7.350\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.32,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Sandwiched Plate Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.55,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.98,
+        "magWellDepth_in": 1.95,
+        "triggerGuardLen_in": 7.95,
+        "bottomMetalType": "BDL Long Action / AICS LA DBM"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM700_LA",
+      "oemStock": {
+        "name": "Remington 700 ML Laminate / Composite",
+        "basePreset": "classic_sporter",
+        "material": "Laminate / Bell & Carlson",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.51
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Remington 700 Long Action (7.350\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 22 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM700_LA",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "savage_10ml2",
+      "category": "Muzzleloader",
+      "make": "Savage Arms (USA)",
+      "model": "10ML-II Smokeless Muzzleloader",
+      "caliber": ".50 Cal Smokeless Inline",
+      "actionFamily": "turn_bolt",
+      "actionType": "Muzzleloader (turn_bolt)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 44.0,
+      "bareWeight_lb": 7.75,
+      "breechOD_in": 1.22,
+      "midBarrelOD_in": 0.84,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.35,
+      "receiverLength_in": 8.05,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Savage 10ML-II Laminate / Synthetic (Birch Laminate / Polymer); 4.4\" action screw spacing (1/4-28 UNF (Savage SA)), Sandwiched Barrel-Nut Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.4,
+        "frontX_in": 0.55,
+        "rearX_in": -3.85,
+        "pillarOD_in": 0.5,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.188,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.594,
+        "type": "Sandwiched Barrel-Nut Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.914,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.945,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.05,
+        "bottomMetalType": "Centerfeed DBM / AICS"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_110_SA",
+      "oemStock": {
+        "name": "Savage 10ML-II Laminate / Synthetic",
+        "basePreset": "classic_sporter",
+        "material": "Birch Laminate / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.51
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Savage 10/110 Short Action (4.400\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_110_SA",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "sig_p226",
+      "category": "Handgun & Revolver",
+      "make": "SIG Sauer (Germany/USA)",
+      "model": "P226",
+      "caliber": "9x19mm Parabellum",
+      "actionFamily": "ag42b",
+      "actionType": "DA/SA Aluminum-Frame Pistol",
+      "barrelLength_in": 4.4,
+      "overallLength_in": 7.7,
+      "canadianClass": "Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "Restricted in Canada; alloy frame with wrap-around polymer/G10/walnut grip panels.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SIG_Sauer_P226",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 2.1,
+      "breechOD_in": 0.95,
+      "midBarrelOD_in": 0.95,
+      "muzzleOD_in": 0.95,
+      "receiverWidth_in": 1.48,
+      "receiverLength_in": 5.9,
+      "actionScrews": {
+        "centerToCenter_in": 4.838,
+        "frontX_in": 0.649,
+        "rearX_in": -4.189,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Grip Panel Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.273,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.651,
+        "type": "Alloy Frame + Wrap-Around Grips"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.157,
+        "magWellEndX_in": 0.349,
+        "magWellWidth_in": 1.006,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.488,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "SIG Sauer P226 OEM Factory Stock",
+        "basePreset": "modern_chassis",
+        "material": "Reinforced Polymer / Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.25,
+        "dropHeel_in": 0.35,
+        "forendLength_in": 2.29,
+        "forendWidth_in": 1.64
+      },
+      "crossCompatibility": {
+        "footprintLabel": "P226 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "SIG_P226",
+      "tags": [
+        "action:ag42b",
+        "category:handgun_revolver",
+        "class:restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:SIG_P226",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "sig_p226:#frame_rail",
+        "sig_p226:#grip_guard",
+        "sig_p226:action_hardware",
+        "sig_p226:lower_inlet",
+        "sig_p226:receiver_assembly"
+      ]
+    },
+    {
+      "id": "sw_m29",
+      "category": "Handgun & Revolver",
+      "make": "Smith & Wesson (USA)",
+      "model": "Model 29 (.44 Magnum)",
+      "caliber": ".44 Remington Magnum",
+      "actionFamily": "lever",
+      "actionType": "Double-Action N-Frame Revolver",
+      "barrelLength_in": 6.5,
+      "overallLength_in": 11.9,
+      "canadianClass": "Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Restricted in Canada (4-inch barrel variant Prohibited <105mm); N-frame walnut target stocks.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Smith_%26_Wesson_Model_29",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 3.0,
+      "breechOD_in": 0.85,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.8,
+      "receiverWidth_in": 1.48,
+      "receiverLength_in": 5.4,
+      "actionScrews": {
+        "centerToCenter_in": 4.428,
+        "frontX_in": 0.594,
+        "rearX_in": -3.834,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Grip Frame Screw",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.273,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.651,
+        "type": "N-Frame Square/Round Butt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.974,
+        "magWellEndX_in": 0.294,
+        "magWellWidth_in": 1.006,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.078,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Smith & Wesson Model 29 (.44 Magnum) OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 3.38,
+        "forendWidth_in": 1.64
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 29 (.44 Magnum) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "SW_M29",
+      "tags": [
+        "action:lever",
+        "category:handgun_revolver",
+        "class:restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:SW_M29",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "sw_m29:#frame_rail",
+        "sw_m29:#grip_guard",
+        "sw_m29:action_hardware",
+        "sw_m29:lower_inlet",
+        "sw_m29:receiver_assembly"
+      ]
+    },
+    {
+      "id": "tc_hawken",
+      "category": "Muzzleloader",
+      "make": "Thompson/Center (USA)",
+      "model": "Hawken Percussion / Flintlock",
+      "caliber": ".50 / .54 Cal Black Powder",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 28.0,
+      "overallLength_in": 44.0,
+      "bareWeight_lb": 8.5,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.94,
+      "muzzleOD_in": 0.94,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 6.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM T/C Hawken Half-Stock American Walnut (American Black Walnut); 5.2\" action screw spacing (Tang Screw + Barrel Wedge Key), Hooked Breech Tang + Wedge Key.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.8,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Barrel Wedge Key",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Hooked Breech Tang + Wedge Key"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.112,
+        "magWellEndX_in": 0.5,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "Half-Stock Brass Patchbox & Double Set Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "TC_HAWKEN",
+      "oemStock": {
+        "name": "T/C Hawken Half-Stock American Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "TC HAWKEN (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:TC_HAWKEN",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "tc_hawken:action_hardware",
+        "tc_hawken:lower_inlet",
+        "tc_hawken:receiver_assembly"
+      ]
+    },
+    {
+      "id": "tc_triumph",
+      "category": "Muzzleloader",
+      "make": "Thompson/Center (USA)",
+      "model": "Triumph / Impact Inline",
+      "caliber": ".50 Cal Inline",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 28.0,
+      "overallLength_in": 42.5,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 5.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM T/C FlexTech Composite Thumbhole/Sporter (Composite Polymer); 4.1\" action screw spacing (Stock Through-Bolt + Forend Screw), Toggle-Lock Break-Action Inline Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.1,
+        "frontX_in": 0.45,
+        "rearX_in": -3.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Stock Through-Bolt + Forend Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.109,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Toggle-Lock Break-Action Inline Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.846,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.882,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.75,
+        "bottomMetalType": "Two-Piece Inline Polymer Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "TC_TRIUMPH",
+      "oemStock": {
+        "name": "T/C FlexTech Composite Thumbhole/Sporter",
+        "basePreset": "thumbhole",
+        "material": "Composite Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "TC TRIUMPH (4.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:TC_TRIUMPH",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "tc_triumph:action_hardware",
+        "tc_triumph:lower_inlet",
+        "tc_triumph:receiver_assembly"
+      ]
+    },
+    {
+      "id": "trad_penn",
+      "category": "Muzzleloader",
+      "make": "Traditions / Ardesa (Spain)",
+      "model": "Pennsylvania Longrifle",
+      "caliber": ".50 Cal Flintlock / Percussion",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 40.25,
+      "overallLength_in": 56.5,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.88,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "mannlicher",
+      "notes": "OEM Full-Length Roman-Nose Maple/Walnut (Select Hardwood / Maple); 5.1\" action screw spacing (Tang Screw + Barrel Pins), Full-Stock Pinned Octagon Channel.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.1,
+        "frontX_in": 0.8,
+        "rearX_in": -4.3,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Barrel Pins",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Full-Stock Pinned Octagon Channel"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.056,
+        "magWellEndX_in": 0.5,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.75,
+        "bottomMetalType": "Full-Length Brass Patchbox & Double Set Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "TRAD_PENN",
+      "oemStock": {
+        "name": "Full-Length Roman-Nose Maple/Walnut",
+        "basePreset": "mannlicher",
+        "material": "Select Hardwood / Maple",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "TRAD PENN (5.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:TRAD_PENN",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "trad_penn:action_hardware",
+        "trad_penn:lower_inlet",
+        "trad_penn:receiver_assembly"
+      ]
+    },
+    {
+      "id": "trad_pursuit",
+      "category": "Muzzleloader",
+      "make": "Traditions / Ardesa (Spain)",
+      "model": "Pursuit G4 Ultralight Inline",
+      "caliber": ".50 Cal Inline",
+      "actionFamily": "lever",
+      "actionType": "Muzzleloader (lever)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 45.5,
+      "bareWeight_lb": 5.75,
+      "breechOD_in": 1.02,
+      "midBarrelOD_in": 0.946,
+      "muzzleOD_in": 0.8,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 4.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Traditions Soft-Touch Camo Composite (Composite Polymer); inherits CVA SCOUT (3.85\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.85,
+        "frontX_in": 0.4,
+        "rearX_in": -3.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Stock Through-Bolt + Forend Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.109,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Break-Action Hinge Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.756,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.882,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.5,
+        "bottomMetalType": "Two-Piece Break-Action Frame"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CVA_SCOUT",
+      "oemStock": {
+        "name": "Traditions Soft-Touch Camo Composite",
+        "basePreset": "thumbhole",
+        "material": "Composite Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CVA SCOUT (3.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:muzzleloader",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CVA_SCOUT",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    }
+  ]
+}

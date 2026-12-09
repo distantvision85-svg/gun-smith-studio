@@ -1,8 +1,116 @@
 {
-  "version": "3.1",
-  "updatedAt": "2026-12-06T10:50:34.677Z",
-  "total_tags": 303,
+  "version": "1.0",
+  "updated": "2026-12-09",
+  "totalTags": 300,
   "tags": {
+    "action:ag42b": [
+      "ag42b",
+      "ar10_dpms",
+      "ar15_milspec",
+      "bar_shorttrac",
+      "bar_zenith",
+      "barrett_m82",
+      "benelli_cordoba",
+      "benelli_ethos",
+      "benelli_m2",
+      "benelli_m4",
+      "benelli_monte",
+      "benelli_r1",
+      "benelli_sbe3",
+      "benelli_supersport",
+      "benelli_ultralight",
+      "benelli_vinci",
+      "beretta_1301",
+      "beretta_a300",
+      "beretta_a390",
+      "beretta_a391",
+      "beretta_a400",
+      "beretta_cx4",
+      "browning_a5",
+      "browning_a5_s16",
+      "browning_auto5_new",
+      "browning_bar",
+      "browning_bar2",
+      "browning_gold",
+      "browning_maral",
+      "browning_maxus2",
+      "browning_maxus_ww",
+      "browning_silver",
+      "browning_sweet16",
+      "chiappa_m19",
+      "colt_1911",
+      "cz_scorpion",
+      "fn49",
+      "fn_fal",
+      "franchi_affinity",
+      "franchi_intensity",
+      "gewehr_43",
+      "glock17",
+      "hakim",
+      "hk_g3",
+      "keltec_su16",
+      "luger_p08",
+      "m14_m1a",
+      "m1_carbine",
+      "m1_garand",
+      "marlin_camp9",
+      "mas_4956",
+      "mossberg_940",
+      "rem1100_comp",
+      "rem_1100",
+      "rem_1187",
+      "rem_740",
+      "rem_7400",
+      "rem_742_carb",
+      "rem_878",
+      "rem_model8",
+      "rem_v3",
+      "rem_versamax",
+      "ruger_mini14",
+      "ruger_mini30",
+      "ruger_sfa_r",
+      "sig_p226",
+      "sks",
+      "steyr_aug",
+      "stoeger_m3000",
+      "svt40",
+      "wby_element",
+      "wby_sa08",
+      "win_100",
+      "win_1907",
+      "win_sx2",
+      "win_sx3",
+      "win_sx4"
+    ],
+    "action:bolt": [
+      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
+      "blaser_r8_professional",
+      "carl_gustafs_ag_m_42b",
+      "cz_457",
+      "henry_golden_boy",
+      "lee_enfield_no_4_mk_i",
+      "marlin_model_1895",
+      "marlin_model_336",
+      "mauser_karabiner_98k",
+      "mosin_nagant_m91_30",
+      "remington_model_700_short_action",
+      "ross_mk_iii_model_1910",
+      "ruger_10_22_carbine",
+      "ruger_10_22_carbine_22_lr",
+      "sako_vl63_finnwolf",
+      "sako_vl63_finnwolf_243_win",
+      "savage_model_110",
+      "schmidt_rubin_k31",
+      "schmidt_rubin_model_1911_k11",
+      "steyr_m95m",
+      "steyr_mannlicher_m95m",
+      "steyr_mannlicher_m95m_7_92x57mm",
+      "tikka_t3x_lite",
+      "winchester_model_1873",
+      "winchester_model_1894",
+      "winchester_model_70",
+      "winchester_model_94_carbine"
+    ],
     "action:lever": [
       "aa_prosport",
       "aa_tx200",
@@ -131,6 +239,464 @@
       "win_m71",
       "win_model37"
     ],
+    "action:rimfire": [
+      "anschutz_1710",
+      "anschutz_1761",
+      "anschutz_54",
+      "anschutz_64",
+      "bergara_b14r",
+      "browning_sa22",
+      "cooper_57m",
+      "cz_452",
+      "cz_455",
+      "henry_ar7",
+      "kimber_82g",
+      "marlin60",
+      "marlin_795",
+      "marlin_xt22",
+      "rem_510",
+      "rem_511",
+      "rem_512",
+      "rem_513t",
+      "rem_521t",
+      "rem_541",
+      "rem_552",
+      "rem_572",
+      "rem_581",
+      "rem_591",
+      "rem_597",
+      "rem_nylon66",
+      "ruger1022",
+      "ruger_1022_comp",
+      "ruger_1022_compact",
+      "ruger_1022_mann",
+      "ruger_1022_sporter",
+      "ruger_1022_target",
+      "ruger_1022_td",
+      "ruger_7717",
+      "ruger_7722",
+      "ruger_7744",
+      "ruger_9644",
+      "ruger_pcc",
+      "ruger_rpr_rf",
+      "sako_quad",
+      "sav93_22wmr",
+      "sav93r17",
+      "sav_a17",
+      "sav_a22",
+      "sav_b17",
+      "sav_rascal",
+      "savage_b22",
+      "savage_mk2",
+      "steyr_zephyr2",
+      "tikka_t1x",
+      "vudoo_v22",
+      "wby_mk22",
+      "win_1890",
+      "win_69a",
+      "win_m06",
+      "win_m190",
+      "win_m61",
+      "win_m62a",
+      "win_m63",
+      "win_m67",
+      "win_m72",
+      "win_m74",
+      "win_m75",
+      "win_m77",
+      "win_wildcat",
+      "zermatt_rimx"
+    ],
+    "action:straight_pull": [
+      "aa_s510",
+      "anschutz_1827f",
+      "blaser_r8",
+      "blaser_r8_succ",
+      "blaser_r8_ult",
+      "blaser_r93",
+      "browning_tbolt",
+      "daystate_huntsman",
+      "fx_crown",
+      "fx_impact",
+      "heym_sr30",
+      "hw100",
+      "k31",
+      "m95m",
+      "mannlicher_m88",
+      "merkel_helix",
+      "ross_m1905",
+      "savage_impulse",
+      "steyr_challenge",
+      "steyr_m90",
+      "steyr_m95_carb",
+      "steyr_m95_orig",
+      "swiss_g11",
+      "swiss_k31_sniper",
+      "swiss_m1889",
+      "walther_lg500"
+    ],
+    "action:turn_bolt": [
+      "abolt_hunter",
+      "abolt_micro",
+      "abolt_stalker",
+      "ai_at",
+      "arc_archimedes",
+      "arc_cdg",
+      "arg_m1891",
+      "arg_m1909",
+      "arisaka_t30",
+      "arisaka_t38",
+      "arisaka_t44",
+      "bat_bumblebee",
+      "bat_igniter",
+      "bat_m_action",
+      "bat_vr",
+      "beaumont_m71",
+      "belgian_m1889",
+      "benelli_nova",
+      "benjamin_marauder",
+      "beretta_brx1",
+      "bergara_approach",
+      "bergara_b14",
+      "bergara_bmr",
+      "bergara_comp",
+      "bergara_hunter",
+      "bergara_ridge",
+      "bergara_timber",
+      "berthier_0715",
+      "berthier_m16",
+      "bleiker_challenger",
+      "brazil_m1908",
+      "brno_zg47",
+      "browning_ab3",
+      "browning_ab3_comp",
+      "browning_abolt2",
+      "browning_bps",
+      "browning_xbolt",
+      "browning_xbolt_max",
+      "browning_xbolt_pro",
+      "bsa_monarch",
+      "cadex_cdx30",
+      "carcano91",
+      "carcano_m38",
+      "carcano_m9141",
+      "carcano_m91ts",
+      "chile_m1895",
+      "chile_m1912",
+      "christensen_fft",
+      "christensen_mesa",
+      "christensen_mpr",
+      "col_m1950",
+      "cooper_m52",
+      "curtis_valor",
+      "curtis_vector",
+      "cz457",
+      "cz457_atone",
+      "cz457_jaguar",
+      "cz457_lrp",
+      "cz457_mtr",
+      "cz457_provarm",
+      "cz457_royal",
+      "cz457_scout",
+      "cz527",
+      "cz527_fs",
+      "cz527_varmint",
+      "cz557",
+      "cz557_range",
+      "cz600_ergo",
+      "cz600_lux",
+      "cz600_range",
+      "cz600_trail",
+      "cz_550_amer",
+      "cz_550_mag",
+      "cz_600_alpha",
+      "czech_vz24",
+      "defiance_anti_la",
+      "defiance_antix",
+      "defiance_dev_la",
+      "defiance_dev_sa",
+      "defiance_tenacity",
+      "desert_tech_srs",
+      "dutch_m1895",
+      "enfield_no1_mk3",
+      "enfield_no4",
+      "enfield_no5",
+      "enfield_p14",
+      "falkor_lw7",
+      "falkor_seven",
+      "finnish_m2830",
+      "finnish_m39",
+      "franchi_momentum",
+      "fwb_2800",
+      "fwb_800x",
+      "gewehr_88",
+      "gewehr_98",
+      "heym_sr21",
+      "howa1500la",
+      "howa1500sa",
+      "howa_mini",
+      "hung_35m",
+      "hung_43m",
+      "husqvarna_1640",
+      "husqvarna_1900",
+      "impact_737r",
+      "impact_787r",
+      "interarms_mkx",
+      "ishapore_2a1",
+      "israeli_k98k",
+      "ithaca_37",
+      "k11",
+      "k98k",
+      "kar98a",
+      "kelbly_atlas",
+      "kelbly_nanook",
+      "kelbly_prom",
+      "kimber_84m",
+      "knight_disc",
+      "krag_1898",
+      "krag_1899",
+      "lebel_1886",
+      "lee_metford",
+      "lonepeak_fuz_la",
+      "lonepeak_fuzion",
+      "m1903a3",
+      "m1917",
+      "mannlicher_schon",
+      "mas36",
+      "mauser_1893",
+      "mauser_m03",
+      "mauser_m12",
+      "mauser_m18",
+      "mauser_m25",
+      "mauser_m48",
+      "mauser_m96",
+      "mex_m1910",
+      "mosin9130",
+      "mosin_dragoon",
+      "mosin_m38",
+      "mosin_m44",
+      "mosin_m91_inf",
+      "mossberg500",
+      "mossberg500_20ga",
+      "mossberg_500_field",
+      "mossberg_535",
+      "mossberg_590a1",
+      "mossberg_835",
+      "mossberg_patriot",
+      "nor_k98k",
+      "norwegian_krag",
+      "nosler_m48",
+      "parker_hale_1200",
+      "persian_m9829",
+      "polish_wz29",
+      "rem700_adl_la",
+      "rem700_adl_sa",
+      "rem700_bdl_la",
+      "rem700_cdl_la",
+      "rem700_classic",
+      "rem700_magpul",
+      "rem700_mtn",
+      "rem700_police",
+      "rem700_sendero",
+      "rem700_sps_tac",
+      "rem700_sps_varmint",
+      "rem700_ti",
+      "rem700_xcr",
+      "rem700la",
+      "rem700sa",
+      "rem870",
+      "rem870_20ga",
+      "rem870_marine",
+      "rem870_supermag",
+      "rem870_tac",
+      "rem870_trap",
+      "rem_141",
+      "rem_600",
+      "rem_700ml",
+      "rem_721",
+      "rem_722",
+      "rem_725",
+      "rem_7600",
+      "rem_760_carb",
+      "rem_770",
+      "rem_783_la",
+      "rem_783_sa",
+      "rem_788_la",
+      "rem_788_sa",
+      "rem_798",
+      "rem_m30",
+      "rem_model7",
+      "romanian_m1893",
+      "ross_mk3",
+      "ruger_amer",
+      "ruger_amer_g2",
+      "ruger_amer_gowild",
+      "ruger_amer_hunter",
+      "ruger_amer_pred",
+      "ruger_amer_ranch",
+      "ruger_amer_rf",
+      "ruger_gsr",
+      "ruger_hawkeye_alask",
+      "ruger_hawkeye_guide",
+      "ruger_hawkeye_lrt",
+      "ruger_hawkeye_pred",
+      "ruger_m77",
+      "ruger_m77_aw",
+      "ruger_m77_compact",
+      "ruger_m77_mk2",
+      "ruger_m77_ts",
+      "ruger_m77_vt",
+      "ruger_rpr_gen3",
+      "sako75",
+      "sako85",
+      "sako85_bavarian",
+      "sako85_carbon",
+      "sako85_finnlight",
+      "sako85_grizzly",
+      "sako85_kodiak",
+      "sako85_lr",
+      "sako85_varmint",
+      "sako90_bavarian",
+      "sako90_peak",
+      "sako90_quest",
+      "sako_90",
+      "sako_a7",
+      "sako_l46",
+      "sako_l461",
+      "sako_l579",
+      "sako_l61r",
+      "sako_s20_hunter",
+      "sako_s20_prec",
+      "sako_trg22",
+      "sako_trg42",
+      "sauer_100",
+      "sauer_101",
+      "sauer_202",
+      "sauer_404",
+      "sauer_505",
+      "sav110",
+      "sav110_apex",
+      "sav110_bear",
+      "sav110_brush",
+      "sav110_classic",
+      "sav110_elite",
+      "sav110_highctry",
+      "sav110_lrh",
+      "sav110_magpul",
+      "sav110_prec",
+      "sav110_ridge",
+      "sav110_sa",
+      "sav110_scout",
+      "sav110_sf",
+      "sav110_storm",
+      "sav110_tac",
+      "sav110_timber",
+      "sav110_ultralite",
+      "sav112_mag",
+      "sav12_bvss",
+      "sav12_ftr",
+      "sav12_palma",
+      "sav16_ww",
+      "sav25_varminter",
+      "sav_axis2_prec",
+      "savage_10ml2",
+      "savage_110_la_sf",
+      "savage_axis",
+      "schultz_larsen",
+      "seekins_hit",
+      "seekins_ph2",
+      "sig_cross",
+      "smle_no1",
+      "stevens_200_la",
+      "stevens_200_sa",
+      "stevens_320",
+      "steyr_carbon",
+      "steyr_luxus",
+      "steyr_monobloc",
+      "steyr_sbs",
+      "steyr_scout",
+      "steyr_sm12",
+      "steyr_ssg08",
+      "steyr_ssg69",
+      "stiller_predator",
+      "stiller_tac30",
+      "surgeon_1086",
+      "surgeon_591",
+      "swiss_vetterli",
+      "tc_compass",
+      "tc_venture",
+      "terminus_apollo",
+      "terminus_kratos",
+      "terminus_zeus",
+      "tikka_arctic",
+      "tikka_battue",
+      "tikka_compact",
+      "tikka_ctr",
+      "tikka_forest",
+      "tikka_lite_ss",
+      "tikka_m55",
+      "tikka_m595",
+      "tikka_m695",
+      "tikka_roughtech",
+      "tikka_t3_gen1",
+      "tikka_t3x",
+      "tikka_t3x_ace",
+      "tikka_taca1",
+      "tikka_upr",
+      "tikka_varm_ss",
+      "tikka_varmint",
+      "tikka_veil",
+      "turkish_m38",
+      "type99",
+      "type_i_italy",
+      "us_m1903_mk1",
+      "us_m1903a4",
+      "vetterli_1870",
+      "voere_2165",
+      "walther_kk500",
+      "wby_accumark",
+      "weatherby_mkv",
+      "weatherby_vg_la",
+      "weatherby_vg_sa",
+      "win70",
+      "win70_alaskan",
+      "win70_coyote",
+      "win70_ew",
+      "win70_laredo",
+      "win70_sa",
+      "win70_safari",
+      "win70_shadow",
+      "win70_sporter",
+      "win70_stealth",
+      "win_1200",
+      "win_1300",
+      "win_1400",
+      "win_1897_riot",
+      "win_670",
+      "win_m42",
+      "win_m52",
+      "win_m54",
+      "win_m70",
+      "win_m97",
+      "win_model12",
+      "win_sxp",
+      "win_xpr",
+      "win_xpr_hunter",
+      "xbolt_hc_speed",
+      "xbolt_medallion",
+      "xbolt_micro",
+      "xbolt_stalker",
+      "xbolt_target",
+      "xbolt_western",
+      "xbolt_whitegold",
+      "yugo_m9848",
+      "zastava_m70_cf",
+      "zermatt_orig_la",
+      "zermatt_origin",
+      "zermatt_sr3",
+      "zermatt_sr3_la",
+      "zermatt_tl3_la"
+    ],
     "category:airgun_target": [
       "aa_prosport",
       "aa_s510",
@@ -152,6 +718,686 @@
       "steyr_challenge",
       "walther_kk500",
       "walther_lg500"
+    ],
+    "category:handgun_revolver": [
+      "colt_1911",
+      "colt_saa",
+      "glock17",
+      "luger_p08",
+      "sig_p226",
+      "sw_m29"
+    ],
+    "category:lever_action": [
+      "browning_bl22",
+      "browning_blr",
+      "browning_blr_td",
+      "chiappa_1892",
+      "henry_aw_4570",
+      "henry_bigboy",
+      "henry_frontier",
+      "henry_gb",
+      "henry_h001",
+      "henry_longranger",
+      "henry_model_x",
+      "henry_sg_3030",
+      "marlin1895",
+      "marlin336",
+      "marlin_1894",
+      "marlin_1894_sbl",
+      "marlin_1895_dark",
+      "marlin_1895_trap",
+      "marlin_30as",
+      "marlin_336_classic",
+      "marlin_336_dark",
+      "marlin_39a",
+      "marlin_444",
+      "rossi_r92",
+      "rossi_riobravo",
+      "ruger_9644",
+      "savage_99",
+      "uberti_1860",
+      "uberti_1873_carb",
+      "vl63",
+      "win1873",
+      "win1886",
+      "win1894",
+      "win94",
+      "win94_bigbore",
+      "win94_legacy",
+      "win94_trapper",
+      "win_1866",
+      "win_1876",
+      "win_1892",
+      "win_1895",
+      "win_88",
+      "win_m53",
+      "win_m55",
+      "win_m64",
+      "win_m65",
+      "win_m71"
+    ],
+    "category:military_bolt_rimfire": [
+      "anschutz_1710",
+      "anschutz_1761",
+      "anschutz_54",
+      "arg_m1891",
+      "arg_m1909",
+      "arisaka_t30",
+      "arisaka_t38",
+      "arisaka_t44",
+      "beaumont_m71",
+      "belgian_m1889",
+      "bergara_b14r",
+      "bergara_bmr",
+      "berthier_0715",
+      "berthier_m16",
+      "brazil_m1908",
+      "browning_sa22",
+      "carcano91",
+      "carcano_m38",
+      "carcano_m9141",
+      "carcano_m91ts",
+      "chile_m1895",
+      "chile_m1912",
+      "col_m1950",
+      "cooper_57m",
+      "cz457",
+      "cz457_atone",
+      "cz457_jaguar",
+      "cz457_lrp",
+      "cz457_mtr",
+      "cz457_provarm",
+      "cz457_royal",
+      "cz457_scout",
+      "cz_452",
+      "cz_455",
+      "czech_vz24",
+      "dutch_m1895",
+      "enfield_no1_mk3",
+      "enfield_no4",
+      "enfield_no5",
+      "enfield_p14",
+      "finnish_m2830",
+      "finnish_m39",
+      "gewehr_88",
+      "gewehr_98",
+      "henry_ar7",
+      "hung_35m",
+      "hung_43m",
+      "ishapore_2a1",
+      "israeli_k98k",
+      "k98k",
+      "kar98a",
+      "kimber_82g",
+      "krag_1898",
+      "krag_1899",
+      "lebel_1886",
+      "lee_metford",
+      "m1903a3",
+      "m1917",
+      "marlin60",
+      "marlin_795",
+      "marlin_xt22",
+      "mas36",
+      "mauser_1893",
+      "mauser_m48",
+      "mauser_m96",
+      "mex_m1910",
+      "mosin9130",
+      "mosin_dragoon",
+      "mosin_m38",
+      "mosin_m44",
+      "mosin_m91_inf",
+      "nor_k98k",
+      "norwegian_krag",
+      "persian_m9829",
+      "polish_wz29",
+      "rem_510",
+      "rem_511",
+      "rem_512",
+      "rem_513t",
+      "rem_521t",
+      "rem_541",
+      "rem_552",
+      "rem_572",
+      "rem_581",
+      "rem_591",
+      "rem_597",
+      "rem_nylon66",
+      "romanian_m1893",
+      "ruger1022",
+      "ruger_1022_comp",
+      "ruger_1022_compact",
+      "ruger_1022_mann",
+      "ruger_1022_sporter",
+      "ruger_1022_target",
+      "ruger_1022_td",
+      "ruger_7717",
+      "ruger_7722",
+      "ruger_amer_rf",
+      "ruger_rpr_rf",
+      "sako_quad",
+      "sav93_22wmr",
+      "sav93r17",
+      "sav_a17",
+      "sav_a22",
+      "sav_b17",
+      "sav_rascal",
+      "savage_b22",
+      "savage_mk2",
+      "smle_no1",
+      "steyr_zephyr2",
+      "swiss_vetterli",
+      "tikka_t1x",
+      "turkish_m38",
+      "type99",
+      "type_i_italy",
+      "us_m1903_mk1",
+      "us_m1903a4",
+      "vetterli_1870",
+      "vudoo_v22",
+      "wby_mk22",
+      "win_1890",
+      "win_69a",
+      "win_m06",
+      "win_m190",
+      "win_m52",
+      "win_m61",
+      "win_m62a",
+      "win_m63",
+      "win_m67",
+      "win_m72",
+      "win_m74",
+      "win_m75",
+      "win_m77",
+      "win_wildcat",
+      "yugo_m9848",
+      "zermatt_rimx"
+    ],
+    "category:modern_centerfire_bolt": [
+      "abolt_hunter",
+      "abolt_micro",
+      "abolt_stalker",
+      "ai_at",
+      "arc_archimedes",
+      "arc_cdg",
+      "barrett_m82",
+      "bat_bumblebee",
+      "bat_igniter",
+      "bat_m_action",
+      "bat_vr",
+      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
+      "bergara_approach",
+      "bergara_b14",
+      "bergara_comp",
+      "bergara_hunter",
+      "bergara_ridge",
+      "bergara_timber",
+      "blaser_r8_professional",
+      "brno_zg47",
+      "browning_ab3",
+      "browning_ab3_comp",
+      "browning_abolt2",
+      "browning_xbolt",
+      "browning_xbolt_max",
+      "browning_xbolt_pro",
+      "bsa_monarch",
+      "cadex_cdx30",
+      "carl_gustafs_ag_m_42b",
+      "christensen_fft",
+      "christensen_mesa",
+      "christensen_mpr",
+      "cooper_m52",
+      "curtis_valor",
+      "curtis_vector",
+      "cz527",
+      "cz527_fs",
+      "cz527_varmint",
+      "cz557",
+      "cz557_range",
+      "cz600_ergo",
+      "cz600_lux",
+      "cz600_range",
+      "cz600_trail",
+      "cz_457",
+      "cz_550_amer",
+      "cz_550_mag",
+      "cz_600_alpha",
+      "defiance_anti_la",
+      "defiance_antix",
+      "defiance_dev_la",
+      "defiance_dev_sa",
+      "defiance_tenacity",
+      "desert_tech_srs",
+      "falkor_lw7",
+      "falkor_seven",
+      "franchi_momentum",
+      "henry_golden_boy",
+      "heym_sr21",
+      "howa1500la",
+      "howa1500sa",
+      "howa_mini",
+      "husqvarna_1640",
+      "husqvarna_1900",
+      "impact_737r",
+      "impact_787r",
+      "interarms_mkx",
+      "kelbly_atlas",
+      "kelbly_nanook",
+      "kelbly_prom",
+      "kimber_84m",
+      "lee_enfield_no_4_mk_i",
+      "lonepeak_fuz_la",
+      "lonepeak_fuzion",
+      "mannlicher_schon",
+      "marlin_model_1895",
+      "marlin_model_336",
+      "mauser_karabiner_98k",
+      "mauser_m03",
+      "mauser_m12",
+      "mauser_m18",
+      "mosin_nagant_m91_30",
+      "mossberg_patriot",
+      "nosler_m48",
+      "parker_hale_1200",
+      "rem700_adl_la",
+      "rem700_adl_sa",
+      "rem700_bdl_la",
+      "rem700_cdl_la",
+      "rem700_classic",
+      "rem700_magpul",
+      "rem700_mtn",
+      "rem700_police",
+      "rem700_sendero",
+      "rem700_sps_tac",
+      "rem700_sps_varmint",
+      "rem700_ti",
+      "rem700_xcr",
+      "rem700la",
+      "rem700sa",
+      "rem_141",
+      "rem_600",
+      "rem_721",
+      "rem_722",
+      "rem_725",
+      "rem_7600",
+      "rem_760_carb",
+      "rem_770",
+      "rem_783_la",
+      "rem_783_sa",
+      "rem_788_la",
+      "rem_788_sa",
+      "rem_798",
+      "rem_m30",
+      "rem_model7",
+      "remington_model_700_short_action",
+      "ross_mk_iii_model_1910",
+      "ruger_10_22_carbine",
+      "ruger_10_22_carbine_22_lr",
+      "ruger_7744",
+      "ruger_amer",
+      "ruger_amer_g2",
+      "ruger_amer_gowild",
+      "ruger_amer_hunter",
+      "ruger_amer_pred",
+      "ruger_amer_ranch",
+      "ruger_gsr",
+      "ruger_hawkeye_alask",
+      "ruger_hawkeye_guide",
+      "ruger_hawkeye_lrt",
+      "ruger_hawkeye_pred",
+      "ruger_m77",
+      "ruger_m77_aw",
+      "ruger_m77_compact",
+      "ruger_m77_mk2",
+      "ruger_m77_ts",
+      "ruger_m77_vt",
+      "ruger_rpr_gen3",
+      "sako75",
+      "sako85",
+      "sako85_bavarian",
+      "sako85_carbon",
+      "sako85_finnlight",
+      "sako85_grizzly",
+      "sako85_kodiak",
+      "sako85_lr",
+      "sako85_varmint",
+      "sako90_bavarian",
+      "sako90_peak",
+      "sako90_quest",
+      "sako_90",
+      "sako_a7",
+      "sako_l46",
+      "sako_l461",
+      "sako_l579",
+      "sako_l61r",
+      "sako_s20_hunter",
+      "sako_s20_prec",
+      "sako_trg22",
+      "sako_trg42",
+      "sako_vl63_finnwolf",
+      "sako_vl63_finnwolf_243_win",
+      "sauer_100",
+      "sauer_101",
+      "sauer_202",
+      "sauer_404",
+      "sauer_505",
+      "sav110",
+      "sav110_apex",
+      "sav110_bear",
+      "sav110_brush",
+      "sav110_classic",
+      "sav110_elite",
+      "sav110_highctry",
+      "sav110_lrh",
+      "sav110_magpul",
+      "sav110_prec",
+      "sav110_ridge",
+      "sav110_sa",
+      "sav110_scout",
+      "sav110_sf",
+      "sav110_storm",
+      "sav110_tac",
+      "sav110_timber",
+      "sav110_ultralite",
+      "sav112_mag",
+      "sav12_bvss",
+      "sav12_ftr",
+      "sav12_palma",
+      "sav16_ww",
+      "sav25_varminter",
+      "sav_axis2_prec",
+      "savage_110_la_sf",
+      "savage_axis",
+      "savage_model_110",
+      "schmidt_rubin_k31",
+      "schmidt_rubin_model_1911_k11",
+      "schultz_larsen",
+      "seekins_hit",
+      "seekins_ph2",
+      "sig_cross",
+      "stevens_200_la",
+      "stevens_200_sa",
+      "steyr_carbon",
+      "steyr_luxus",
+      "steyr_m95m",
+      "steyr_mannlicher_m95m",
+      "steyr_mannlicher_m95m_7_92x57mm",
+      "steyr_monobloc",
+      "steyr_sbs",
+      "steyr_scout",
+      "steyr_sm12",
+      "steyr_ssg08",
+      "steyr_ssg69",
+      "stiller_predator",
+      "stiller_tac30",
+      "surgeon_1086",
+      "surgeon_591",
+      "tc_compass",
+      "tc_venture",
+      "terminus_apollo",
+      "terminus_kratos",
+      "terminus_zeus",
+      "tikka_arctic",
+      "tikka_battue",
+      "tikka_compact",
+      "tikka_ctr",
+      "tikka_forest",
+      "tikka_lite_ss",
+      "tikka_m55",
+      "tikka_m595",
+      "tikka_m695",
+      "tikka_roughtech",
+      "tikka_t3_gen1",
+      "tikka_t3x",
+      "tikka_t3x_ace",
+      "tikka_t3x_lite",
+      "tikka_taca1",
+      "tikka_upr",
+      "tikka_varm_ss",
+      "tikka_varmint",
+      "tikka_veil",
+      "voere_2165",
+      "wby_accumark",
+      "weatherby_mkv",
+      "weatherby_vg_la",
+      "weatherby_vg_sa",
+      "win70",
+      "win70_alaskan",
+      "win70_coyote",
+      "win70_ew",
+      "win70_laredo",
+      "win70_sa",
+      "win70_safari",
+      "win70_shadow",
+      "win70_sporter",
+      "win70_stealth",
+      "win_670",
+      "win_m54",
+      "win_m70",
+      "win_xpr",
+      "win_xpr_hunter",
+      "winchester_model_1873",
+      "winchester_model_1894",
+      "winchester_model_70",
+      "winchester_model_94_carbine",
+      "xbolt_hc_speed",
+      "xbolt_medallion",
+      "xbolt_micro",
+      "xbolt_stalker",
+      "xbolt_target",
+      "xbolt_western",
+      "xbolt_whitegold",
+      "zastava_m70_cf",
+      "zermatt_orig_la",
+      "zermatt_origin",
+      "zermatt_sr3",
+      "zermatt_sr3_la",
+      "zermatt_tl3_la"
+    ],
+    "category:muzzleloader": [
+      "cva_accura_mrx",
+      "cva_optima",
+      "knight_disc",
+      "lyman_gpr",
+      "pedersoli_1859",
+      "pedersoli_bess",
+      "rem_700ml",
+      "savage_10ml2",
+      "tc_hawken",
+      "tc_triumph",
+      "trad_penn",
+      "trad_pursuit"
+    ],
+    "category:semi_auto_msr": [
+      "ag42b",
+      "ar10_dpms",
+      "ar15_milspec",
+      "bar_shorttrac",
+      "bar_zenith",
+      "benelli_r1",
+      "beretta_cx4",
+      "browning_bar",
+      "browning_bar2",
+      "chiappa_m19",
+      "cz_scorpion",
+      "fn49",
+      "fn_fal",
+      "gewehr_43",
+      "hakim",
+      "hk_g3",
+      "keltec_su16",
+      "m14_m1a",
+      "m1_carbine",
+      "m1_garand",
+      "marlin_camp9",
+      "mas_4956",
+      "rem_740",
+      "rem_7400",
+      "rem_742_carb",
+      "rem_model8",
+      "ruger_mini14",
+      "ruger_mini30",
+      "ruger_pcc",
+      "ruger_sfa_r",
+      "sks",
+      "steyr_aug",
+      "svt40",
+      "win_100",
+      "win_1907"
+    ],
+    "category:shotgun": [
+      "benelli_828u",
+      "benelli_cordoba",
+      "benelli_ethos",
+      "benelli_m2",
+      "benelli_m4",
+      "benelli_monte",
+      "benelli_nova",
+      "benelli_sbe3",
+      "benelli_supersport",
+      "benelli_ultralight",
+      "benelli_vinci",
+      "beretta_1301",
+      "beretta_682",
+      "beretta_686",
+      "beretta_687",
+      "beretta_690",
+      "beretta_692",
+      "beretta_694",
+      "beretta_a300",
+      "beretta_a390",
+      "beretta_a391",
+      "beretta_a400",
+      "beretta_dt11",
+      "beretta_hawk",
+      "beretta_so5",
+      "browning_a5",
+      "browning_a5_s16",
+      "browning_auto5_new",
+      "browning_b525",
+      "browning_b725_trap",
+      "browning_bps",
+      "browning_citori",
+      "browning_cynergy",
+      "browning_gold",
+      "browning_maxus2",
+      "browning_maxus_ww",
+      "browning_silver",
+      "browning_superposed",
+      "browning_sweet16",
+      "cg_summit",
+      "citori_cx",
+      "citori_feather",
+      "citori_wl",
+      "cz_drake",
+      "fabarm_elos",
+      "fox_model_b",
+      "fox_sterling",
+      "franchi_affinity",
+      "franchi_instinct",
+      "franchi_intensity",
+      "hr_topper",
+      "ithaca_37",
+      "krieghoff_k80",
+      "lc_smith",
+      "mossberg500",
+      "mossberg500_20ga",
+      "mossberg_500_field",
+      "mossberg_535",
+      "mossberg_590a1",
+      "mossberg_835",
+      "mossberg_940",
+      "mossberg_sr",
+      "parker_sxs",
+      "perazzi_mx8",
+      "rem1100_comp",
+      "rem870",
+      "rem870_20ga",
+      "rem870_marine",
+      "rem870_supermag",
+      "rem870_tac",
+      "rem870_trap",
+      "rem_1100",
+      "rem_1187",
+      "rem_878",
+      "rem_v3",
+      "rem_versamax",
+      "rizzini_br110",
+      "ruger_goldlabel",
+      "ruger_redlabel",
+      "skb_505",
+      "stevens_311",
+      "stevens_320",
+      "stevens_555",
+      "stoeger_coach",
+      "stoeger_condor",
+      "stoeger_m3000",
+      "wby_element",
+      "wby_orion",
+      "wby_sa08",
+      "win_101",
+      "win_1200",
+      "win_1300",
+      "win_1400",
+      "win_1897_riot",
+      "win_m21",
+      "win_m23",
+      "win_m42",
+      "win_m97",
+      "win_model12",
+      "win_model37",
+      "win_sx2",
+      "win_sx3",
+      "win_sx4",
+      "win_sxp"
+    ],
+    "category:single_shot_historical": [
+      "blaser_k95",
+      "browning_1885_hw",
+      "browning_1885_lw",
+      "chiappa_badger",
+      "cva_scout_v2",
+      "hr_handirifle",
+      "krieghoff_trumpf",
+      "martini_enf",
+      "martini_henry",
+      "merkel_96k",
+      "merkel_k5",
+      "pedersoli_1874",
+      "pedersoli_rb",
+      "ruger_no1",
+      "ruger_no3",
+      "savage_24",
+      "sharps1874",
+      "tc_encore",
+      "trapdoor_1873",
+      "trapdoor_1884"
+    ],
+    "category:straight_pull": [
+      "beretta_brx1",
+      "blaser_r8",
+      "blaser_r8_succ",
+      "blaser_r8_ult",
+      "blaser_r93",
+      "browning_maral",
+      "browning_tbolt",
+      "heym_sr30",
+      "k11",
+      "k31",
+      "m95m",
+      "mannlicher_m88",
+      "mauser_m25",
+      "merkel_helix",
+      "ross_m1905",
+      "ross_mk3",
+      "savage_impulse",
+      "steyr_m90",
+      "steyr_m95_carb",
+      "steyr_m95_orig",
+      "swiss_g11",
+      "swiss_k31_sniper",
+      "swiss_m1889"
     ],
     "class:non_restricted": [
       "aa_prosport",
@@ -208,6 +1454,7 @@
       "beretta_a390",
       "beretta_a391",
       "beretta_a400",
+      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
       "beretta_brx1",
       "beretta_cx4",
       "beretta_dt11",
@@ -225,6 +1472,7 @@
       "berthier_m16",
       "blaser_k95",
       "blaser_r8",
+      "blaser_r8_professional",
       "blaser_r8_succ",
       "blaser_r8_ult",
       "blaser_r93",
@@ -267,6 +1515,7 @@
       "carcano_m38",
       "carcano_m9141",
       "carcano_m91ts",
+      "carl_gustafs_ag_m_42b",
       "cg_summit",
       "chiappa_1892",
       "chiappa_badger",
@@ -306,6 +1555,7 @@
       "cz600_trail",
       "cz_452",
       "cz_455",
+      "cz_457",
       "cz_550_amer",
       "cz_550_mag",
       "cz_600_alpha",
@@ -350,6 +1600,7 @@
       "henry_bigboy",
       "henry_frontier",
       "henry_gb",
+      "henry_golden_boy",
       "henry_h001",
       "henry_longranger",
       "henry_model_x",
@@ -392,6 +1643,7 @@
       "krieghoff_trumpf",
       "lc_smith",
       "lebel_1886",
+      "lee_enfield_no_4_mk_i",
       "lee_metford",
       "lonepeak_fuz_la",
       "lonepeak_fuzion",
@@ -418,12 +1670,15 @@
       "marlin_444",
       "marlin_795",
       "marlin_camp9",
+      "marlin_model_1895",
+      "marlin_model_336",
       "marlin_xt22",
       "martini_enf",
       "martini_henry",
       "mas36",
       "mas_4956",
       "mauser_1893",
+      "mauser_karabiner_98k",
       "mauser_m03",
       "mauser_m12",
       "mauser_m18",
@@ -439,6 +1694,7 @@
       "mosin_m38",
       "mosin_m44",
       "mosin_m91_inf",
+      "mosin_nagant_m91_30",
       "mossberg500",
       "mossberg500_20ga",
       "mossberg_500_field",
@@ -519,10 +1775,12 @@
       "rem_nylon66",
       "rem_v3",
       "rem_versamax",
+      "remington_model_700_short_action",
       "rizzini_br110",
       "romanian_m1893",
       "ross_m1905",
       "ross_mk3",
+      "ross_mk_iii_model_1910",
       "rossi_r92",
       "rossi_riobravo",
       "ruger1022",
@@ -532,6 +1790,8 @@
       "ruger_1022_sporter",
       "ruger_1022_target",
       "ruger_1022_td",
+      "ruger_10_22_carbine",
+      "ruger_10_22_carbine_22_lr",
       "ruger_7717",
       "ruger_7722",
       "ruger_7744",
@@ -587,6 +1847,8 @@
       "sako_s20_prec",
       "sako_trg22",
       "sako_trg42",
+      "sako_vl63_finnwolf",
+      "sako_vl63_finnwolf_243_win",
       "sauer_100",
       "sauer_101",
       "sauer_202",
@@ -631,6 +1893,9 @@
       "savage_b22",
       "savage_impulse",
       "savage_mk2",
+      "savage_model_110",
+      "schmidt_rubin_k31",
+      "schmidt_rubin_model_1911_k11",
       "schultz_larsen",
       "seekins_hit",
       "seekins_ph2",
@@ -651,6 +1916,9 @@
       "steyr_m90",
       "steyr_m95_carb",
       "steyr_m95_orig",
+      "steyr_m95m",
+      "steyr_mannlicher_m95m",
+      "steyr_mannlicher_m95m_7_92x57mm",
       "steyr_monobloc",
       "steyr_sbs",
       "steyr_scout",
@@ -692,6 +1960,7 @@
       "tikka_t3_gen1",
       "tikka_t3x",
       "tikka_t3x_ace",
+      "tikka_t3x_lite",
       "tikka_taca1",
       "tikka_upr",
       "tikka_varm_ss",
@@ -785,6 +2054,10 @@
       "win_wildcat",
       "win_xpr",
       "win_xpr_hunter",
+      "winchester_model_1873",
+      "winchester_model_1894",
+      "winchester_model_70",
+      "winchester_model_94_carbine",
       "xbolt_hc_speed",
       "xbolt_medallion",
       "xbolt_micro",
@@ -799,34 +2072,269 @@
       "zermatt_rimx",
       "zermatt_sr3",
       "zermatt_sr3_la",
-      "zermatt_tl3_la",
-      "steyr_m95m",
-      "sako_vl63_finnwolf_243_win",
-      "steyr_mannlicher_m95m_7_92x57mm",
-      "ruger_10_22_carbine_22_lr",
-      "sako_vl63_finnwolf",
-      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "henry_golden_boy",
-      "marlin_model_1895",
-      "winchester_model_1894",
-      "winchester_model_1873",
-      "schmidt_rubin_model_1911_k11",
-      "ross_mk_iii_model_1910",
-      "blaser_r8_professional",
-      "carl_gustafs_ag_m_42b",
+      "zermatt_tl3_la"
+    ],
+    "class:prohibited": [
+      "barrett_m82",
+      "fn_fal",
+      "hk_g3",
+      "luger_p08"
+    ],
+    "class:restricted": [
+      "colt_1911",
+      "colt_saa",
+      "glock17",
+      "sig_p226",
+      "sw_m29"
+    ],
+    "contours:traced": [
+      "aa_s510",
+      "aa_tx200",
+      "ag42b",
+      "ai_at",
+      "anschutz_1710",
+      "anschutz_54",
+      "anschutz_64",
+      "ar10_dpms",
+      "ar15_milspec",
+      "arisaka_t38",
+      "barrett_m82",
+      "beaumont_m71",
+      "belgian_m1889",
+      "benelli_828u",
+      "benelli_m2",
+      "benelli_m4",
+      "benelli_nova",
+      "benelli_r1",
+      "benelli_sbe3",
+      "benelli_vinci",
+      "benjamin_marauder",
+      "beretta_686",
+      "beretta_a300",
+      "beretta_a391",
+      "beretta_a400",
+      "beretta_brx1",
+      "beretta_cx4",
+      "beretta_dt11",
+      "berthier_m16",
+      "blaser_k95",
+      "blaser_r8",
+      "blaser_r93",
+      "bleiker_challenger",
+      "browning_a5",
+      "browning_ab3",
+      "browning_abolt2",
+      "browning_bar",
+      "browning_bl22",
+      "browning_blr",
+      "browning_bps",
+      "browning_citori",
+      "browning_cynergy",
+      "browning_sa22",
+      "browning_silver",
+      "browning_superposed",
+      "browning_tbolt",
+      "browning_xbolt",
+      "bsa_monarch",
+      "carcano91",
+      "cg_summit",
+      "chiappa_badger",
+      "colt_1911",
+      "colt_saa",
+      "cooper_m52",
+      "cz457_mtr",
+      "cz_452",
       "cz_457",
-      "winchester_model_70",
-      "savage_model_110",
-      "tikka_t3x_lite",
-      "marlin_model_336",
-      "winchester_model_94_carbine",
-      "ruger_10_22_carbine",
-      "lee_enfield_no_4_mk_i",
-      "mosin_nagant_m91_30",
-      "schmidt_rubin_k31",
-      "mauser_karabiner_98k",
-      "remington_model_700_short_action",
-      "steyr_mannlicher_m95m"
+      "cz_550_mag",
+      "cz_scorpion",
+      "daystate_huntsman",
+      "desert_tech_srs",
+      "diana_54",
+      "dutch_m1895",
+      "enfield_no4",
+      "fn_fal",
+      "franchi_affinity",
+      "franchi_instinct",
+      "franchi_momentum",
+      "fwb_2800",
+      "fx_crown",
+      "fx_impact",
+      "gewehr_88",
+      "glock17",
+      "henry_bigboy",
+      "henry_gb",
+      "henry_h001",
+      "henry_longranger",
+      "heym_sr30",
+      "hk_g3",
+      "howa1500sa",
+      "howa_mini",
+      "husqvarna_1640",
+      "husqvarna_1900",
+      "ithaca_37",
+      "k11",
+      "k98k",
+      "keltec_su16",
+      "kimber_82g",
+      "kimber_84m",
+      "knight_disc",
+      "krag_1898",
+      "krieghoff_k80",
+      "lebel_1886",
+      "luger_p08",
+      "lyman_gpr",
+      "m14_m1a",
+      "m1903a3",
+      "m1917",
+      "m1_carbine",
+      "m1_garand",
+      "m95m",
+      "mannlicher_m88",
+      "mannlicher_schon",
+      "marlin1895",
+      "marlin336",
+      "marlin60",
+      "marlin_1894",
+      "marlin_39a",
+      "marlin_795",
+      "marlin_xt22",
+      "martini_henry",
+      "mauser_m03",
+      "mauser_m12",
+      "merkel_helix",
+      "merkel_k5",
+      "mosin9130",
+      "mossberg_835",
+      "mossberg_patriot",
+      "nosler_m48",
+      "parker_sxs",
+      "perazzi_mx8",
+      "rem700sa",
+      "rem_1100",
+      "rem_141",
+      "rem_513t",
+      "rem_541",
+      "rem_597",
+      "rem_7400",
+      "rem_7600",
+      "rem_770",
+      "rem_783_la",
+      "rem_783_sa",
+      "rem_788_la",
+      "rem_788_sa",
+      "rem_model7",
+      "rem_model8",
+      "rem_nylon66",
+      "rem_v3",
+      "rem_versamax",
+      "rizzini_br110",
+      "ross_mk3",
+      "ruger1022",
+      "ruger_1022_td",
+      "ruger_7722",
+      "ruger_amer",
+      "ruger_m77",
+      "ruger_mini14",
+      "ruger_no1",
+      "ruger_pcc",
+      "ruger_redlabel",
+      "ruger_rpr_rf",
+      "sako_a7",
+      "sako_l461",
+      "sako_l579",
+      "sako_l61r",
+      "sako_quad",
+      "sako_trg22",
+      "sako_trg42",
+      "sauer_101",
+      "sauer_202",
+      "sauer_404",
+      "sav110",
+      "savage_24",
+      "savage_99",
+      "savage_axis",
+      "savage_b22",
+      "savage_impulse",
+      "savage_mk2",
+      "schultz_larsen",
+      "sharps1874",
+      "sig_cross",
+      "sig_p226",
+      "skb_505",
+      "sks",
+      "smle_no1",
+      "stevens_311",
+      "stevens_320",
+      "stevens_555",
+      "steyr_aug",
+      "steyr_challenge",
+      "steyr_sbs",
+      "steyr_scout",
+      "steyr_ssg08",
+      "steyr_zephyr2",
+      "stoeger_condor",
+      "stoeger_m3000",
+      "sw_m29",
+      "swiss_vetterli",
+      "tc_compass",
+      "tc_encore",
+      "tc_hawken",
+      "tc_triumph",
+      "tc_venture",
+      "tikka_t3x",
+      "trad_penn",
+      "trapdoor_1873",
+      "type99",
+      "vetterli_1870",
+      "vl63",
+      "walther_kk500",
+      "walther_lg500",
+      "weatherby_mkv",
+      "win1873",
+      "win1886",
+      "win1894",
+      "win70_sa",
+      "win94",
+      "win_100",
+      "win_101",
+      "win_1876",
+      "win_1892",
+      "win_1895",
+      "win_69a",
+      "win_88",
+      "win_m21",
+      "win_m52",
+      "win_m61",
+      "win_m62a",
+      "win_m70",
+      "win_model12",
+      "win_model37",
+      "win_sxp",
+      "win_wildcat",
+      "win_xpr"
+    ],
+    "fidelity:verified_bom_and_specs": [
+      "ar15_milspec",
+      "beretta_686",
+      "bergara_b14",
+      "browning_xbolt",
+      "cz457",
+      "enfield_no4",
+      "hw97k",
+      "k31",
+      "k98k",
+      "m1_garand",
+      "mossberg500",
+      "rem700la",
+      "rem700sa",
+      "rem870",
+      "ruger1022",
+      "ruger_m77",
+      "sako85",
+      "sako_trg22",
+      "sks",
+      "tikka_t3x",
+      "win70"
     ],
     "fidelity:verified_specs": [
       "aa_prosport",
@@ -878,6 +2386,7 @@
       "beretta_a390",
       "beretta_a391",
       "beretta_a400",
+      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
       "beretta_cx4",
       "beretta_dt11",
       "beretta_hawk",
@@ -892,6 +2401,7 @@
       "berthier_0715",
       "berthier_m16",
       "blaser_k95",
+      "blaser_r8_professional",
       "blaser_r8_succ",
       "blaser_r8_ult",
       "blaser_r93",
@@ -930,6 +2440,7 @@
       "carcano_m38",
       "carcano_m9141",
       "carcano_m91ts",
+      "carl_gustafs_ag_m_42b",
       "cg_summit",
       "chiappa_1892",
       "chiappa_badger",
@@ -967,6 +2478,7 @@
       "cz600_trail",
       "cz_452",
       "cz_455",
+      "cz_457",
       "cz_550_amer",
       "cz_550_mag",
       "cz_600_alpha",
@@ -1009,6 +2521,7 @@
       "henry_aw_4570",
       "henry_bigboy",
       "henry_frontier",
+      "henry_golden_boy",
       "henry_h001",
       "henry_longranger",
       "henry_model_x",
@@ -1046,6 +2559,7 @@
       "krieghoff_trumpf",
       "lc_smith",
       "lebel_1886",
+      "lee_enfield_no_4_mk_i",
       "lee_metford",
       "lonepeak_fuz_la",
       "lonepeak_fuzion",
@@ -1065,11 +2579,14 @@
       "marlin_444",
       "marlin_795",
       "marlin_camp9",
+      "marlin_model_1895",
+      "marlin_model_336",
       "marlin_xt22",
       "martini_enf",
       "mas36",
       "mas_4956",
       "mauser_1893",
+      "mauser_karabiner_98k",
       "mauser_m03",
       "mauser_m12",
       "mauser_m18",
@@ -1084,6 +2601,7 @@
       "mosin_m38",
       "mosin_m44",
       "mosin_m91_inf",
+      "mosin_nagant_m91_30",
       "mossberg500_20ga",
       "mossberg_500_field",
       "mossberg_535",
@@ -1160,9 +2678,11 @@
       "rem_nylon66",
       "rem_v3",
       "rem_versamax",
+      "remington_model_700_short_action",
       "rizzini_br110",
       "romanian_m1893",
       "ross_m1905",
+      "ross_mk_iii_model_1910",
       "rossi_r92",
       "rossi_riobravo",
       "ruger_1022_comp",
@@ -1171,6 +2691,8 @@
       "ruger_1022_sporter",
       "ruger_1022_target",
       "ruger_1022_td",
+      "ruger_10_22_carbine",
+      "ruger_10_22_carbine_22_lr",
       "ruger_7717",
       "ruger_7722",
       "ruger_7744",
@@ -1221,6 +2743,8 @@
       "sako_s20_hunter",
       "sako_s20_prec",
       "sako_trg42",
+      "sako_vl63_finnwolf",
+      "sako_vl63_finnwolf_243_win",
       "sauer_100",
       "sauer_101",
       "sauer_202",
@@ -1264,6 +2788,9 @@
       "savage_b22",
       "savage_impulse",
       "savage_mk2",
+      "savage_model_110",
+      "schmidt_rubin_k31",
+      "schmidt_rubin_model_1911_k11",
       "schultz_larsen",
       "seekins_hit",
       "seekins_ph2",
@@ -1281,6 +2808,9 @@
       "steyr_m90",
       "steyr_m95_carb",
       "steyr_m95_orig",
+      "steyr_m95m",
+      "steyr_mannlicher_m95m",
+      "steyr_mannlicher_m95m_7_92x57mm",
       "steyr_monobloc",
       "steyr_sbs",
       "steyr_scout",
@@ -1321,6 +2851,7 @@
       "tikka_t1x",
       "tikka_t3_gen1",
       "tikka_t3x_ace",
+      "tikka_t3x_lite",
       "tikka_taca1",
       "tikka_upr",
       "tikka_varm_ss",
@@ -1405,6 +2936,10 @@
       "win_wildcat",
       "win_xpr",
       "win_xpr_hunter",
+      "winchester_model_1873",
+      "winchester_model_1894",
+      "winchester_model_70",
+      "winchester_model_94_carbine",
       "xbolt_hc_speed",
       "xbolt_medallion",
       "xbolt_micro",
@@ -1421,9 +2956,1280 @@
       "zermatt_sr3_la",
       "zermatt_tl3_la"
     ],
+    "fidelity:verified_traced": [
+      "ag42b",
+      "ai_at",
+      "barrett_m82",
+      "benelli_m4",
+      "beretta_brx1",
+      "blaser_r8",
+      "browning_a5",
+      "browning_bar",
+      "carcano91",
+      "colt_1911",
+      "colt_saa",
+      "cz457_mtr",
+      "fn_fal",
+      "glock17",
+      "henry_gb",
+      "hk_g3",
+      "howa1500sa",
+      "k11",
+      "luger_p08",
+      "m1903a3",
+      "m1917",
+      "m95m",
+      "marlin1895",
+      "marlin336",
+      "marlin60",
+      "martini_henry",
+      "mosin9130",
+      "ross_mk3",
+      "ruger_no1",
+      "ruger_pcc",
+      "sav110",
+      "sharps1874",
+      "sig_p226",
+      "smle_no1",
+      "sw_m29",
+      "type99",
+      "vl63",
+      "weatherby_mkv",
+      "win1873",
+      "win1894",
+      "win94",
+      "win_m52",
+      "win_m70"
+    ],
+    "footprint:AA_S510": [
+      "aa_s510"
+    ],
     "footprint:AA_TX200": [
       "aa_prosport",
       "aa_tx200"
+    ],
+    "footprint:AG42_HAKIM": [
+      "ag42b",
+      "carl_gustafs_ag_m_42b",
+      "hakim"
+    ],
+    "footprint:AI_AT": [
+      "ai_at"
+    ],
+    "footprint:ANSCHUTZ_1710": [
+      "anschutz_1710",
+      "anschutz_1761",
+      "cooper_57m"
+    ],
+    "footprint:ANSCHUTZ_54": [
+      "anschutz_1827f",
+      "anschutz_54"
+    ],
+    "footprint:ANSCHUTZ_64": [
+      "anschutz_64",
+      "wby_mk22"
+    ],
+    "footprint:AR10_DPMS": [
+      "ar10_dpms"
+    ],
+    "footprint:AR15_MILSPEC": [
+      "ar15_milspec",
+      "ruger_sfa_r"
+    ],
+    "footprint:ARISAKA_T38": [
+      "arisaka_t30",
+      "arisaka_t38",
+      "arisaka_t44"
+    ],
+    "footprint:BARRETT_M82": [
+      "barrett_m82"
+    ],
+    "footprint:BEAUMONT_M71": [
+      "beaumont_m71"
+    ],
+    "footprint:BELGIAN_M1889": [
+      "belgian_m1889"
+    ],
+    "footprint:BENELLI_828U": [
+      "benelli_828u"
+    ],
+    "footprint:BENELLI_M2": [
+      "benelli_cordoba",
+      "benelli_ethos",
+      "benelli_m2",
+      "benelli_monte",
+      "benelli_supersport",
+      "benelli_ultralight"
+    ],
+    "footprint:BENELLI_M4": [
+      "benelli_m4"
+    ],
+    "footprint:BENELLI_NOVA": [
+      "benelli_nova"
+    ],
+    "footprint:BENELLI_R1": [
+      "benelli_r1"
+    ],
+    "footprint:BENELLI_SBE3": [
+      "benelli_sbe3"
+    ],
+    "footprint:BENELLI_VINCI": [
+      "benelli_vinci"
+    ],
+    "footprint:BENJAMIN_MARAUDER": [
+      "benjamin_marauder"
+    ],
+    "footprint:BERETTA_486": [
+      "beretta_hawk"
+    ],
+    "footprint:BERETTA_686": [
+      "beretta_682",
+      "beretta_686",
+      "beretta_687",
+      "beretta_690",
+      "beretta_692",
+      "beretta_694"
+    ],
+    "footprint:BERETTA_A300": [
+      "beretta_a300"
+    ],
+    "footprint:BERETTA_A391": [
+      "beretta_a390",
+      "beretta_a391"
+    ],
+    "footprint:BERETTA_A400": [
+      "beretta_1301",
+      "beretta_a400"
+    ],
+    "footprint:BERETTA_BRX1": [
+      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
+      "beretta_brx1"
+    ],
+    "footprint:BERETTA_CX4": [
+      "beretta_cx4"
+    ],
+    "footprint:BERETTA_DT11": [
+      "beretta_dt11",
+      "beretta_so5"
+    ],
+    "footprint:BERTHIER_M16": [
+      "berthier_0715",
+      "berthier_m16"
+    ],
+    "footprint:BLASER_K95": [
+      "blaser_k95"
+    ],
+    "footprint:BLASER_R8": [
+      "blaser_r8",
+      "blaser_r8_professional",
+      "blaser_r8_succ",
+      "blaser_r8_ult"
+    ],
+    "footprint:BLASER_R93": [
+      "blaser_r93"
+    ],
+    "footprint:BLEIKER_CHALLENGER": [
+      "bleiker_challenger"
+    ],
+    "footprint:BROWNING_A5": [
+      "browning_a5",
+      "browning_sweet16"
+    ],
+    "footprint:BROWNING_A5_NEW": [
+      "browning_a5_s16",
+      "browning_auto5_new"
+    ],
+    "footprint:BROWNING_AB3": [
+      "browning_ab3",
+      "browning_ab3_comp"
+    ],
+    "footprint:BROWNING_ABOLT2": [
+      "abolt_hunter",
+      "abolt_micro",
+      "abolt_stalker",
+      "browning_abolt2"
+    ],
+    "footprint:BROWNING_BAR": [
+      "bar_shorttrac",
+      "bar_zenith",
+      "browning_bar",
+      "browning_bar2",
+      "browning_maral"
+    ],
+    "footprint:BROWNING_BL22": [
+      "browning_bl22"
+    ],
+    "footprint:BROWNING_BLR": [
+      "browning_blr",
+      "browning_blr_td"
+    ],
+    "footprint:BROWNING_BPS": [
+      "browning_bps"
+    ],
+    "footprint:BROWNING_CITORI": [
+      "browning_b525",
+      "browning_b725_trap",
+      "browning_citori",
+      "citori_cx",
+      "citori_feather",
+      "citori_wl"
+    ],
+    "footprint:BROWNING_CYNERGY": [
+      "browning_cynergy"
+    ],
+    "footprint:BROWNING_MAXUS": [
+      "browning_maxus2",
+      "browning_maxus_ww"
+    ],
+    "footprint:BROWNING_SA22": [
+      "browning_sa22"
+    ],
+    "footprint:BROWNING_SILVER": [
+      "browning_gold",
+      "browning_silver"
+    ],
+    "footprint:BROWNING_SUPERPOSED": [
+      "browning_superposed"
+    ],
+    "footprint:BROWNING_TBOLT": [
+      "browning_tbolt"
+    ],
+    "footprint:BROWNING_XBOLT": [
+      "browning_xbolt",
+      "browning_xbolt_max",
+      "browning_xbolt_pro",
+      "xbolt_hc_speed",
+      "xbolt_medallion",
+      "xbolt_micro",
+      "xbolt_stalker",
+      "xbolt_target",
+      "xbolt_western",
+      "xbolt_whitegold"
+    ],
+    "footprint:BROWN_BESS": [
+      "pedersoli_bess"
+    ],
+    "footprint:BSA_MONARCH": [
+      "bsa_monarch"
+    ],
+    "footprint:CARCANO91": [
+      "carcano91",
+      "carcano_m38",
+      "carcano_m9141",
+      "carcano_m91ts",
+      "type_i_italy"
+    ],
+    "footprint:CG_SUMMIT": [
+      "cg_summit",
+      "fabarm_elos"
+    ],
+    "footprint:CHIAPPA_BADGER": [
+      "chiappa_badger"
+    ],
+    "footprint:COLT_1911": [
+      "colt_1911"
+    ],
+    "footprint:COLT_SAA": [
+      "colt_saa",
+      "uberti_1873_carb"
+    ],
+    "footprint:COOPER_M52": [
+      "cooper_m52"
+    ],
+    "footprint:CVA_SCOUT": [
+      "cva_accura_mrx",
+      "cva_optima",
+      "cva_scout_v2",
+      "trad_pursuit"
+    ],
+    "footprint:CZ_452": [
+      "cz_452"
+    ],
+    "footprint:CZ_457": [
+      "bergara_bmr",
+      "cz457",
+      "cz457_atone",
+      "cz457_jaguar",
+      "cz457_lrp",
+      "cz457_mtr",
+      "cz457_provarm",
+      "cz457_royal",
+      "cz457_scout",
+      "cz_455",
+      "cz_457"
+    ],
+    "footprint:CZ_527": [
+      "cz527",
+      "cz527_fs",
+      "cz527_varmint"
+    ],
+    "footprint:CZ_550_MAG": [
+      "cz_550_mag"
+    ],
+    "footprint:CZ_550_STD": [
+      "cz_550_amer"
+    ],
+    "footprint:CZ_557": [
+      "cz557",
+      "cz557_range",
+      "cz600_ergo",
+      "cz600_lux",
+      "cz600_range",
+      "cz600_trail",
+      "cz_600_alpha"
+    ],
+    "footprint:CZ_HUGLU_OU": [
+      "cz_drake",
+      "mossberg_sr"
+    ],
+    "footprint:CZ_SCORPION": [
+      "cz_scorpion"
+    ],
+    "footprint:DAYSTATE_HUNTSMAN": [
+      "daystate_huntsman"
+    ],
+    "footprint:DESERT_TECH_SRS": [
+      "desert_tech_srs"
+    ],
+    "footprint:DIANA_54": [
+      "diana_54"
+    ],
+    "footprint:DUTCH_M1895": [
+      "dutch_m1895",
+      "romanian_m1893"
+    ],
+    "footprint:ENFIELD_NO4": [
+      "enfield_no4",
+      "enfield_no5",
+      "lee_enfield_no_4_mk_i"
+    ],
+    "footprint:ENFIELD_P14_M1917": [
+      "enfield_p14",
+      "m1917",
+      "rem_m30"
+    ],
+    "footprint:FN_49": [
+      "fn49",
+      "gewehr_43"
+    ],
+    "footprint:FN_FAL": [
+      "fn_fal"
+    ],
+    "footprint:FOX_STERLINGWORTH": [
+      "fox_sterling"
+    ],
+    "footprint:FRANCHI_AFFINITY": [
+      "franchi_affinity",
+      "franchi_intensity"
+    ],
+    "footprint:FRANCHI_INSTINCT": [
+      "franchi_instinct"
+    ],
+    "footprint:FRANCHI_MOMENTUM": [
+      "franchi_momentum"
+    ],
+    "footprint:FWB_2800": [
+      "fwb_2800",
+      "fwb_800x"
+    ],
+    "footprint:FX_CROWN": [
+      "fx_crown"
+    ],
+    "footprint:FX_IMPACT": [
+      "fx_impact"
+    ],
+    "footprint:GEWEHR_88": [
+      "gewehr_88"
+    ],
+    "footprint:GLOCK17": [
+      "glock17"
+    ],
+    "footprint:HENRY_BIGBOY": [
+      "henry_aw_4570",
+      "henry_bigboy",
+      "henry_model_x",
+      "henry_sg_3030"
+    ],
+    "footprint:HENRY_H001": [
+      "henry_frontier",
+      "henry_gb",
+      "henry_golden_boy",
+      "henry_h001",
+      "rossi_riobravo"
+    ],
+    "footprint:HENRY_LONGRANGER": [
+      "henry_longranger"
+    ],
+    "footprint:HEYM_SR30": [
+      "heym_sr21",
+      "heym_sr30"
+    ],
+    "footprint:HK_G3": [
+      "hk_g3"
+    ],
+    "footprint:HOWA_1500_LA": [
+      "howa1500la",
+      "weatherby_vg_la"
+    ],
+    "footprint:HOWA_1500_SA": [
+      "howa1500sa",
+      "weatherby_vg_sa"
+    ],
+    "footprint:HOWA_MINI": [
+      "howa_mini"
+    ],
+    "footprint:HR_HANDI_TOPPER": [
+      "hr_handirifle",
+      "hr_topper"
+    ],
+    "footprint:HUNGARIAN_35M": [
+      "hung_35m",
+      "hung_43m"
+    ],
+    "footprint:HUSQVARNA_1640": [
+      "husqvarna_1640"
+    ],
+    "footprint:HUSQVARNA_1900": [
+      "husqvarna_1900"
+    ],
+    "footprint:ITHACA_37": [
+      "ithaca_37"
+    ],
+    "footprint:KELTEC_SU16": [
+      "keltec_su16"
+    ],
+    "footprint:KIMBER_82G": [
+      "kimber_82g"
+    ],
+    "footprint:KIMBER_84M": [
+      "kimber_84m"
+    ],
+    "footprint:KNIGHT_DISC": [
+      "knight_disc"
+    ],
+    "footprint:KRAG_1898": [
+      "krag_1898",
+      "krag_1899",
+      "norwegian_krag"
+    ],
+    "footprint:KRIEGHOFF_DRILLING": [
+      "krieghoff_trumpf"
+    ],
+    "footprint:KRIEGHOFF_K80": [
+      "krieghoff_k80"
+    ],
+    "footprint:LC_SMITH_SXS": [
+      "lc_smith"
+    ],
+    "footprint:LEBEL_1886": [
+      "lebel_1886"
+    ],
+    "footprint:LUGER_P08": [
+      "luger_p08"
+    ],
+    "footprint:LYMAN_GPR": [
+      "lyman_gpr"
+    ],
+    "footprint:M14_M1A": [
+      "m14_m1a"
+    ],
+    "footprint:M1_CARBINE": [
+      "chiappa_m19",
+      "m1_carbine"
+    ],
+    "footprint:M1_GARAND": [
+      "m1_garand"
+    ],
+    "footprint:MANNLICHER_M88": [
+      "mannlicher_m88",
+      "steyr_m90"
+    ],
+    "footprint:MANNLICHER_SCHON": [
+      "mannlicher_schon"
+    ],
+    "footprint:MARLIN60": [
+      "marlin60"
+    ],
+    "footprint:MARLIN_1894": [
+      "marlin_1894",
+      "marlin_1894_sbl"
+    ],
+    "footprint:MARLIN_336": [
+      "marlin1895",
+      "marlin336",
+      "marlin_1895_dark",
+      "marlin_1895_trap",
+      "marlin_30as",
+      "marlin_336_classic",
+      "marlin_336_dark",
+      "marlin_444",
+      "marlin_model_1895",
+      "marlin_model_336"
+    ],
+    "footprint:MARLIN_39A": [
+      "marlin_39a"
+    ],
+    "footprint:MARLIN_795": [
+      "marlin_795"
+    ],
+    "footprint:MARLIN_CAMP": [
+      "marlin_camp9"
+    ],
+    "footprint:MARLIN_XT22": [
+      "marlin_xt22"
+    ],
+    "footprint:MARTINI_HENRY": [
+      "martini_enf",
+      "martini_henry"
+    ],
+    "footprint:MAS_36": [
+      "mas36"
+    ],
+    "footprint:MAS_49_56": [
+      "mas_4956"
+    ],
+    "footprint:MAUSER_96_SR": [
+      "arg_m1891",
+      "chile_m1895",
+      "kar98a",
+      "mauser_1893",
+      "mauser_m96"
+    ],
+    "footprint:MAUSER_98_LR": [
+      "arg_m1909",
+      "brazil_m1908",
+      "brno_zg47",
+      "chile_m1912",
+      "col_m1950",
+      "czech_vz24",
+      "gewehr_98",
+      "interarms_mkx",
+      "israeli_k98k",
+      "k98k",
+      "mauser_karabiner_98k",
+      "nor_k98k",
+      "parker_hale_1200",
+      "persian_m9829",
+      "polish_wz29",
+      "rem_798",
+      "turkish_m38",
+      "voere_2165",
+      "yugo_m9848",
+      "zastava_m70_cf"
+    ],
+    "footprint:MAUSER_M03": [
+      "mauser_m03"
+    ],
+    "footprint:MAUSER_M12": [
+      "mauser_m12",
+      "mauser_m25"
+    ],
+    "footprint:MAUSER_M18_SAUER100": [
+      "mauser_m18",
+      "sauer_100"
+    ],
+    "footprint:MAUSER_M48_INT": [
+      "mauser_m48",
+      "mex_m1910"
+    ],
+    "footprint:MERKEL_DRILLING": [
+      "merkel_96k"
+    ],
+    "footprint:MERKEL_HELIX": [
+      "merkel_helix"
+    ],
+    "footprint:MERKEL_K5": [
+      "merkel_k5"
+    ],
+    "footprint:MOSIN_9130": [
+      "finnish_m2830",
+      "finnish_m39",
+      "mosin9130",
+      "mosin_dragoon",
+      "mosin_m38",
+      "mosin_m44",
+      "mosin_m91_inf",
+      "mosin_nagant_m91_30"
+    ],
+    "footprint:MOSSBERG_500": [
+      "mossberg500",
+      "mossberg_500_field",
+      "mossberg_535",
+      "mossberg_590a1"
+    ],
+    "footprint:MOSSBERG_500_20GA": [
+      "mossberg500_20ga"
+    ],
+    "footprint:MOSSBERG_835": [
+      "mossberg_835"
+    ],
+    "footprint:MOSSBERG_930_940": [
+      "mossberg_940"
+    ],
+    "footprint:MOSSBERG_PATRIOT": [
+      "mossberg_patriot"
+    ],
+    "footprint:NOSLER_M48": [
+      "nosler_m48"
+    ],
+    "footprint:PARKER_SXS": [
+      "parker_sxs"
+    ],
+    "footprint:PERAZZI_MX8": [
+      "perazzi_mx8"
+    ],
+    "footprint:REM700_LA": [
+      "bat_m_action",
+      "bergara_approach",
+      "defiance_anti_la",
+      "defiance_dev_la",
+      "impact_787r",
+      "kelbly_prom",
+      "lonepeak_fuz_la",
+      "rem700_adl_la",
+      "rem700_bdl_la",
+      "rem700_cdl_la",
+      "rem700_classic",
+      "rem700_mtn",
+      "rem700_sendero",
+      "rem700_xcr",
+      "rem700la",
+      "rem_700ml",
+      "rem_721",
+      "rem_725",
+      "surgeon_1086",
+      "terminus_kratos",
+      "zermatt_orig_la",
+      "zermatt_sr3_la",
+      "zermatt_tl3_la"
+    ],
+    "footprint:REM700_SA": [
+      "arc_archimedes",
+      "arc_cdg",
+      "bat_bumblebee",
+      "bat_igniter",
+      "bat_vr",
+      "bergara_b14",
+      "bergara_b14r",
+      "bergara_comp",
+      "bergara_hunter",
+      "bergara_ridge",
+      "bergara_timber",
+      "cadex_cdx30",
+      "christensen_fft",
+      "christensen_mesa",
+      "christensen_mpr",
+      "curtis_valor",
+      "curtis_vector",
+      "defiance_antix",
+      "defiance_dev_sa",
+      "defiance_tenacity",
+      "falkor_lw7",
+      "falkor_seven",
+      "impact_737r",
+      "kelbly_atlas",
+      "kelbly_nanook",
+      "lonepeak_fuzion",
+      "rem700_adl_sa",
+      "rem700_magpul",
+      "rem700_police",
+      "rem700_sps_tac",
+      "rem700_sps_varmint",
+      "rem700_ti",
+      "rem700sa",
+      "rem_722",
+      "remington_model_700_short_action",
+      "stiller_predator",
+      "stiller_tac30",
+      "surgeon_591",
+      "terminus_apollo",
+      "terminus_zeus",
+      "vudoo_v22",
+      "zermatt_origin",
+      "zermatt_rimx",
+      "zermatt_sr3"
+    ],
+    "footprint:REM_1100": [
+      "rem1100_comp",
+      "rem_1100",
+      "rem_1187"
+    ],
+    "footprint:REM_141": [
+      "rem_141"
+    ],
+    "footprint:REM_513T": [
+      "rem_510",
+      "rem_511",
+      "rem_512",
+      "rem_513t",
+      "rem_521t"
+    ],
+    "footprint:REM_541": [
+      "rem_541",
+      "rem_581",
+      "rem_591"
+    ],
+    "footprint:REM_552_572": [
+      "rem_552",
+      "rem_572"
+    ],
+    "footprint:REM_597": [
+      "rem_597"
+    ],
+    "footprint:REM_7400": [
+      "rem_740",
+      "rem_7400",
+      "rem_742_carb"
+    ],
+    "footprint:REM_7600": [
+      "rem_7600",
+      "rem_760_carb"
+    ],
+    "footprint:REM_770": [
+      "rem_770"
+    ],
+    "footprint:REM_783_LA": [
+      "rem_783_la"
+    ],
+    "footprint:REM_783_SA": [
+      "rem_783_sa"
+    ],
+    "footprint:REM_788_LA": [
+      "rem_788_la"
+    ],
+    "footprint:REM_788_SA": [
+      "rem_788_sa"
+    ],
+    "footprint:REM_870": [
+      "rem870",
+      "rem870_marine",
+      "rem870_supermag",
+      "rem870_tac",
+      "rem870_trap",
+      "rem_878"
+    ],
+    "footprint:REM_870_20GA": [
+      "rem870_20ga"
+    ],
+    "footprint:REM_MODEL7": [
+      "rem_600",
+      "rem_model7"
+    ],
+    "footprint:REM_MODEL8": [
+      "rem_model8"
+    ],
+    "footprint:REM_NYLON66": [
+      "rem_nylon66"
+    ],
+    "footprint:REM_ROLLING_BLOCK": [
+      "pedersoli_rb"
+    ],
+    "footprint:REM_V3": [
+      "rem_v3"
+    ],
+    "footprint:REM_VERSAMAX": [
+      "rem_versamax"
+    ],
+    "footprint:RIZZINI_BR110": [
+      "rizzini_br110"
+    ],
+    "footprint:ROSS_MK3": [
+      "ross_m1905",
+      "ross_mk3",
+      "ross_mk_iii_model_1910"
+    ],
+    "footprint:RUGER_1022": [
+      "henry_ar7",
+      "ruger1022",
+      "ruger_1022_comp",
+      "ruger_1022_compact",
+      "ruger_1022_mann",
+      "ruger_1022_sporter",
+      "ruger_1022_target",
+      "ruger_10_22_carbine",
+      "ruger_10_22_carbine_22_lr",
+      "ruger_9644"
+    ],
+    "footprint:RUGER_1022_TD": [
+      "ruger_1022_td"
+    ],
+    "footprint:RUGER_7722": [
+      "ruger_7717",
+      "ruger_7722",
+      "ruger_7744"
+    ],
+    "footprint:RUGER_AMER": [
+      "ruger_amer",
+      "ruger_amer_g2",
+      "ruger_amer_gowild",
+      "ruger_amer_hunter",
+      "ruger_amer_pred",
+      "ruger_amer_ranch",
+      "ruger_amer_rf"
+    ],
+    "footprint:RUGER_M77": [
+      "ruger_gsr",
+      "ruger_hawkeye_alask",
+      "ruger_hawkeye_guide",
+      "ruger_hawkeye_lrt",
+      "ruger_hawkeye_pred",
+      "ruger_m77",
+      "ruger_m77_aw",
+      "ruger_m77_compact",
+      "ruger_m77_mk2",
+      "ruger_m77_ts",
+      "ruger_m77_vt"
+    ],
+    "footprint:RUGER_MINI14": [
+      "ruger_mini14",
+      "ruger_mini30"
+    ],
+    "footprint:RUGER_NO1": [
+      "ruger_no1",
+      "ruger_no3"
+    ],
+    "footprint:RUGER_PCC": [
+      "ruger_pcc"
+    ],
+    "footprint:RUGER_REDLABEL": [
+      "ruger_goldlabel",
+      "ruger_redlabel"
+    ],
+    "footprint:RUGER_RPR": [
+      "ruger_rpr_gen3"
+    ],
+    "footprint:RUGER_RPR_RF": [
+      "ruger_rpr_rf"
+    ],
+    "footprint:SAKO_75": [
+      "sako75"
+    ],
+    "footprint:SAKO_85": [
+      "sako85",
+      "sako85_bavarian",
+      "sako85_carbon",
+      "sako85_finnlight",
+      "sako85_grizzly",
+      "sako85_kodiak",
+      "sako85_lr",
+      "sako85_varmint",
+      "sako90_bavarian",
+      "sako90_peak",
+      "sako90_quest",
+      "sako_90"
+    ],
+    "footprint:SAKO_A7": [
+      "sako_a7"
+    ],
+    "footprint:SAKO_L461": [
+      "sako_l46",
+      "sako_l461"
+    ],
+    "footprint:SAKO_L579": [
+      "sako_l579"
+    ],
+    "footprint:SAKO_L61R": [
+      "sako_l61r"
+    ],
+    "footprint:SAKO_QUAD": [
+      "sako_quad"
+    ],
+    "footprint:SAKO_S20": [
+      "sako_s20_hunter",
+      "sako_s20_prec"
+    ],
+    "footprint:SAKO_TRG22": [
+      "sako_trg22"
+    ],
+    "footprint:SAKO_TRG42": [
+      "sako_trg42"
+    ],
+    "footprint:SAKO_VL63": [
+      "sako_vl63_finnwolf",
+      "sako_vl63_finnwolf_243_win",
+      "vl63"
+    ],
+    "footprint:SAUER_101": [
+      "sauer_101"
+    ],
+    "footprint:SAUER_202": [
+      "sauer_202"
+    ],
+    "footprint:SAUER_404": [
+      "sauer_404",
+      "sauer_505"
+    ],
+    "footprint:SAVAGE_110_LA": [
+      "sav110",
+      "sav110_bear",
+      "sav110_brush",
+      "sav110_lrh",
+      "sav110_timber",
+      "sav112_mag",
+      "savage_110_la_sf",
+      "savage_model_110",
+      "stevens_200_la"
+    ],
+    "footprint:SAVAGE_110_SA": [
+      "sav110_apex",
+      "sav110_classic",
+      "sav110_elite",
+      "sav110_highctry",
+      "sav110_magpul",
+      "sav110_prec",
+      "sav110_ridge",
+      "sav110_sa",
+      "sav110_scout",
+      "sav110_storm",
+      "sav110_tac",
+      "sav110_ultralite",
+      "sav12_bvss",
+      "sav12_ftr",
+      "sav12_palma",
+      "sav16_ww",
+      "sav25_varminter",
+      "savage_10ml2",
+      "stevens_200_sa"
+    ],
+    "footprint:SAVAGE_110_SF": [
+      "sav110_sf"
+    ],
+    "footprint:SAVAGE_24": [
+      "savage_24"
+    ],
+    "footprint:SAVAGE_93": [
+      "sav93_22wmr",
+      "sav93r17"
+    ],
+    "footprint:SAVAGE_99": [
+      "savage_99"
+    ],
+    "footprint:SAVAGE_A17_A22": [
+      "sav_a17",
+      "sav_a22"
+    ],
+    "footprint:SAVAGE_AXIS": [
+      "sav_axis2_prec",
+      "savage_axis"
+    ],
+    "footprint:SAVAGE_B22": [
+      "sav_b17",
+      "savage_b22"
+    ],
+    "footprint:SAVAGE_IMPULSE": [
+      "savage_impulse"
+    ],
+    "footprint:SAVAGE_MK2": [
+      "sav_rascal",
+      "savage_mk2"
+    ],
+    "footprint:SCHULTZ_LARSEN": [
+      "schultz_larsen"
+    ],
+    "footprint:SEEKINS_HAVAK": [
+      "seekins_hit",
+      "seekins_ph2"
+    ],
+    "footprint:SHARPS1874": [
+      "pedersoli_1859",
+      "pedersoli_1874",
+      "sharps1874"
+    ],
+    "footprint:SIG_CROSS": [
+      "sig_cross"
+    ],
+    "footprint:SIG_P226": [
+      "sig_p226"
+    ],
+    "footprint:SKB_505": [
+      "skb_505"
+    ],
+    "footprint:SKS": [
+      "sks"
+    ],
+    "footprint:SMLE_NO1": [
+      "enfield_no1_mk3",
+      "ishapore_2a1",
+      "lee_metford",
+      "smle_no1"
+    ],
+    "footprint:SPRINGFIELD_1903": [
+      "m1903a3",
+      "us_m1903_mk1",
+      "us_m1903a4"
+    ],
+    "footprint:STEVENS_311": [
+      "fox_model_b",
+      "stevens_311",
+      "stoeger_coach"
+    ],
+    "footprint:STEVENS_320": [
+      "stevens_320"
+    ],
+    "footprint:STEVENS_555": [
+      "stevens_555"
+    ],
+    "footprint:STEYR_AUG": [
+      "steyr_aug"
+    ],
+    "footprint:STEYR_CHALLENGE": [
+      "steyr_challenge"
+    ],
+    "footprint:STEYR_M95": [
+      "m95m",
+      "steyr_m95_carb",
+      "steyr_m95_orig",
+      "steyr_m95m",
+      "steyr_mannlicher_m95m",
+      "steyr_mannlicher_m95m_7_92x57mm"
+    ],
+    "footprint:STEYR_MODEL_M": [
+      "steyr_luxus",
+      "steyr_ssg69"
+    ],
+    "footprint:STEYR_SBS": [
+      "steyr_carbon",
+      "steyr_monobloc",
+      "steyr_sbs",
+      "steyr_sm12"
+    ],
+    "footprint:STEYR_SCOUT": [
+      "steyr_scout"
+    ],
+    "footprint:STEYR_SSG08": [
+      "steyr_ssg08"
+    ],
+    "footprint:STEYR_ZEPHYR2": [
+      "steyr_zephyr2"
+    ],
+    "footprint:STOEGER_CONDOR": [
+      "stoeger_condor"
+    ],
+    "footprint:STOEGER_M3000": [
+      "stoeger_m3000",
+      "wby_element",
+      "wby_sa08"
+    ],
+    "footprint:SVT_40": [
+      "svt40"
+    ],
+    "footprint:SWISS_1911": [
+      "k11",
+      "schmidt_rubin_model_1911_k11",
+      "swiss_g11",
+      "swiss_m1889"
+    ],
+    "footprint:SWISS_K31": [
+      "k31",
+      "schmidt_rubin_k31",
+      "swiss_k31_sniper"
+    ],
+    "footprint:SWISS_VETTERLI": [
+      "swiss_vetterli"
+    ],
+    "footprint:SW_M29": [
+      "sw_m29"
+    ],
+    "footprint:TC_COMPASS": [
+      "tc_compass"
+    ],
+    "footprint:TC_ENCORE": [
+      "tc_encore"
+    ],
+    "footprint:TC_HAWKEN": [
+      "tc_hawken"
+    ],
+    "footprint:TC_TRIUMPH": [
+      "tc_triumph"
+    ],
+    "footprint:TC_VENTURE": [
+      "tc_venture"
+    ],
+    "footprint:TIKKA_M55_M65": [
+      "tikka_m55",
+      "tikka_m595",
+      "tikka_m695"
+    ],
+    "footprint:TIKKA_T3X": [
+      "tikka_arctic",
+      "tikka_battue",
+      "tikka_compact",
+      "tikka_ctr",
+      "tikka_forest",
+      "tikka_lite_ss",
+      "tikka_roughtech",
+      "tikka_t1x",
+      "tikka_t3_gen1",
+      "tikka_t3x",
+      "tikka_t3x_ace",
+      "tikka_t3x_lite",
+      "tikka_taca1",
+      "tikka_upr",
+      "tikka_varm_ss",
+      "tikka_varmint",
+      "tikka_veil"
+    ],
+    "footprint:TRAD_PENN": [
+      "trad_penn"
+    ],
+    "footprint:TRAPDOOR_1873": [
+      "trapdoor_1873",
+      "trapdoor_1884"
+    ],
+    "footprint:TYPE99": [
+      "type99"
+    ],
+    "footprint:VETTERLI_1870": [
+      "vetterli_1870"
+    ],
+    "footprint:WALTHER_KK500": [
+      "walther_kk500"
+    ],
+    "footprint:WALTHER_LG500": [
+      "walther_lg500"
+    ],
+    "footprint:WEATHERBY_MKV": [
+      "wby_accumark",
+      "weatherby_mkv"
+    ],
+    "footprint:WEATHERBY_ORION": [
+      "wby_orion"
+    ],
+    "footprint:WEIHRAUCH_HW100": [
+      "hw100"
+    ],
+    "footprint:WEIHRAUCH_HW50": [
+      "hw50s"
+    ],
+    "footprint:WEIHRAUCH_HW97": [
+      "hw77",
+      "hw97k"
+    ],
+    "footprint:WIN1886": [
+      "win1886"
+    ],
+    "footprint:WIN70_LA": [
+      "win70",
+      "win70_alaskan",
+      "win70_ew",
+      "win70_laredo",
+      "win70_safari",
+      "win70_sporter",
+      "win_670",
+      "win_m54",
+      "win_m70",
+      "winchester_model_70"
+    ],
+    "footprint:WIN70_SA": [
+      "win70_coyote",
+      "win70_sa",
+      "win70_shadow",
+      "win70_stealth"
+    ],
+    "footprint:WIN_100": [
+      "win_100",
+      "win_1907"
+    ],
+    "footprint:WIN_101": [
+      "win_101"
+    ],
+    "footprint:WIN_1200_1300": [
+      "win_1200",
+      "win_1300",
+      "win_1400"
+    ],
+    "footprint:WIN_1873": [
+      "uberti_1860",
+      "win1873",
+      "win_1866",
+      "winchester_model_1873"
+    ],
+    "footprint:WIN_1876": [
+      "win_1876"
+    ],
+    "footprint:WIN_1885": [
+      "browning_1885_hw",
+      "browning_1885_lw"
+    ],
+    "footprint:WIN_1892": [
+      "chiappa_1892",
+      "rossi_r92",
+      "win_1892",
+      "win_m53",
+      "win_m65"
+    ],
+    "footprint:WIN_1895": [
+      "win_1895"
+    ],
+    "footprint:WIN_63": [
+      "win_m190",
+      "win_m63",
+      "win_m74"
+    ],
+    "footprint:WIN_69A": [
+      "win_69a",
+      "win_m67",
+      "win_m72",
+      "win_m75",
+      "win_m77"
+    ],
+    "footprint:WIN_71": [
+      "win_m71"
+    ],
+    "footprint:WIN_88": [
+      "win_88"
+    ],
+    "footprint:WIN_94": [
+      "win1894",
+      "win94",
+      "win94_bigbore",
+      "win94_legacy",
+      "win94_trapper",
+      "win_m55",
+      "win_m64",
+      "winchester_model_1894",
+      "winchester_model_94_carbine"
+    ],
+    "footprint:WIN_97": [
+      "win_1897_riot",
+      "win_m97"
+    ],
+    "footprint:WIN_M21": [
+      "win_m21",
+      "win_m23"
+    ],
+    "footprint:WIN_M52": [
+      "win_m52"
+    ],
+    "footprint:WIN_M61": [
+      "win_m61"
+    ],
+    "footprint:WIN_M62A": [
+      "win_1890",
+      "win_m06",
+      "win_m62a"
+    ],
+    "footprint:WIN_MODEL12": [
+      "win_m42",
+      "win_model12"
+    ],
+    "footprint:WIN_MODEL37": [
+      "win_model37"
+    ],
+    "footprint:WIN_SX2_SX4": [
+      "win_sx2",
+      "win_sx3",
+      "win_sx4"
+    ],
+    "footprint:WIN_SXP": [
+      "win_sxp"
+    ],
+    "footprint:WIN_WILDCAT": [
+      "win_wildcat"
+    ],
+    "footprint:WIN_XPR": [
+      "win_xpr",
+      "win_xpr_hunter"
     ],
     "oem_stock:present": [
       "aa_prosport",
@@ -1481,6 +4287,7 @@
       "beretta_a390",
       "beretta_a391",
       "beretta_a400",
+      "beretta_brx1",
       "beretta_cx4",
       "beretta_dt11",
       "beretta_hawk",
@@ -2135,6 +4942,7 @@
       "beretta_a390",
       "beretta_a391",
       "beretta_a400",
+      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
       "beretta_brx1",
       "beretta_cx4",
       "beretta_dt11",
@@ -2151,6 +4959,7 @@
       "berthier_m16",
       "blaser_k95",
       "blaser_r8",
+      "blaser_r8_professional",
       "blaser_r8_succ",
       "blaser_r8_ult",
       "blaser_r93",
@@ -2192,6 +5001,7 @@
       "carcano_m38",
       "carcano_m9141",
       "carcano_m91ts",
+      "carl_gustafs_ag_m_42b",
       "cg_summit",
       "chiappa_1892",
       "chiappa_badger",
@@ -2232,6 +5042,7 @@
       "cz600_trail",
       "cz_452",
       "cz_455",
+      "cz_457",
       "cz_550_amer",
       "cz_550_mag",
       "cz_600_alpha",
@@ -2277,6 +5088,7 @@
       "henry_bigboy",
       "henry_frontier",
       "henry_gb",
+      "henry_golden_boy",
       "henry_h001",
       "henry_longranger",
       "henry_model_x",
@@ -2316,6 +5128,7 @@
       "krieghoff_trumpf",
       "lc_smith",
       "lebel_1886",
+      "lee_enfield_no_4_mk_i",
       "lee_metford",
       "lonepeak_fuz_la",
       "lonepeak_fuzion",
@@ -2339,12 +5152,15 @@
       "marlin_444",
       "marlin_795",
       "marlin_camp9",
+      "marlin_model_1895",
+      "marlin_model_336",
       "marlin_xt22",
       "martini_enf",
       "martini_henry",
       "mas36",
       "mas_4956",
       "mauser_1893",
+      "mauser_karabiner_98k",
       "mauser_m03",
       "mauser_m12",
       "mauser_m18",
@@ -2359,6 +5175,7 @@
       "mosin_m38",
       "mosin_m44",
       "mosin_m91_inf",
+      "mosin_nagant_m91_30",
       "mossberg500_20ga",
       "mossberg_500_field",
       "mossberg_535",
@@ -2435,10 +5252,12 @@
       "rem_nylon66",
       "rem_v3",
       "rem_versamax",
+      "remington_model_700_short_action",
       "rizzini_br110",
       "romanian_m1893",
       "ross_m1905",
       "ross_mk3",
+      "ross_mk_iii_model_1910",
       "rossi_r92",
       "rossi_riobravo",
       "ruger_1022_comp",
@@ -2447,6 +5266,8 @@
       "ruger_1022_sporter",
       "ruger_1022_target",
       "ruger_1022_td",
+      "ruger_10_22_carbine",
+      "ruger_10_22_carbine_22_lr",
       "ruger_7717",
       "ruger_7722",
       "ruger_7744",
@@ -2499,6 +5320,8 @@
       "sako_s20_hunter",
       "sako_s20_prec",
       "sako_trg42",
+      "sako_vl63_finnwolf",
+      "sako_vl63_finnwolf_243_win",
       "sauer_100",
       "sauer_101",
       "sauer_202",
@@ -2542,6 +5365,9 @@
       "savage_b22",
       "savage_impulse",
       "savage_mk2",
+      "savage_model_110",
+      "schmidt_rubin_k31",
+      "schmidt_rubin_model_1911_k11",
       "schultz_larsen",
       "seekins_hit",
       "seekins_ph2",
@@ -2562,6 +5388,9 @@
       "steyr_m90",
       "steyr_m95_carb",
       "steyr_m95_orig",
+      "steyr_m95m",
+      "steyr_mannlicher_m95m",
+      "steyr_mannlicher_m95m_7_92x57mm",
       "steyr_monobloc",
       "steyr_sbs",
       "steyr_scout",
@@ -2603,6 +5432,7 @@
       "tikka_t1x",
       "tikka_t3_gen1",
       "tikka_t3x_ace",
+      "tikka_t3x_lite",
       "tikka_taca1",
       "tikka_upr",
       "tikka_varm_ss",
@@ -2693,6 +5523,10 @@
       "win_wildcat",
       "win_xpr",
       "win_xpr_hunter",
+      "winchester_model_1873",
+      "winchester_model_1894",
+      "winchester_model_70",
+      "winchester_model_94_carbine",
       "xbolt_hc_speed",
       "xbolt_medallion",
       "xbolt_micro",
@@ -2707,1130 +5541,7 @@
       "zermatt_rimx",
       "zermatt_sr3",
       "zermatt_sr3_la",
-      "zermatt_tl3_la",
-      "steyr_m95m",
-      "sako_vl63_finnwolf_243_win",
-      "steyr_mannlicher_m95m_7_92x57mm",
-      "ruger_10_22_carbine_22_lr",
-      "sako_vl63_finnwolf",
-      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "henry_golden_boy",
-      "marlin_model_1895",
-      "winchester_model_1894",
-      "winchester_model_1873",
-      "schmidt_rubin_model_1911_k11",
-      "ross_mk_iii_model_1910",
-      "blaser_r8_professional",
-      "carl_gustafs_ag_m_42b",
-      "cz_457",
-      "winchester_model_70",
-      "savage_model_110",
-      "tikka_t3x_lite",
-      "marlin_model_336",
-      "winchester_model_94_carbine",
-      "ruger_10_22_carbine",
-      "lee_enfield_no_4_mk_i",
-      "mosin_nagant_m91_30",
-      "schmidt_rubin_k31",
-      "mauser_karabiner_98k",
-      "remington_model_700_short_action",
-      "steyr_mannlicher_m95m"
-    ],
-    "action:straight_pull": [
-      "aa_s510",
-      "anschutz_1827f",
-      "blaser_r8",
-      "blaser_r8_succ",
-      "blaser_r8_ult",
-      "blaser_r93",
-      "browning_tbolt",
-      "daystate_huntsman",
-      "fx_crown",
-      "fx_impact",
-      "heym_sr30",
-      "hw100",
-      "k31",
-      "m95m",
-      "mannlicher_m88",
-      "merkel_helix",
-      "ross_m1905",
-      "savage_impulse",
-      "steyr_challenge",
-      "steyr_m90",
-      "steyr_m95_carb",
-      "steyr_m95_orig",
-      "swiss_g11",
-      "swiss_k31_sniper",
-      "swiss_m1889",
-      "walther_lg500"
-    ],
-    "footprint:AA_S510": [
-      "aa_s510"
-    ],
-    "action:turn_bolt": [
-      "abolt_hunter",
-      "abolt_micro",
-      "abolt_stalker",
-      "ai_at",
-      "arc_archimedes",
-      "arc_cdg",
-      "arg_m1891",
-      "arg_m1909",
-      "arisaka_t30",
-      "arisaka_t38",
-      "arisaka_t44",
-      "bat_bumblebee",
-      "bat_igniter",
-      "bat_m_action",
-      "bat_vr",
-      "beaumont_m71",
-      "belgian_m1889",
-      "benelli_nova",
-      "benjamin_marauder",
-      "bergara_approach",
-      "bergara_b14",
-      "bergara_bmr",
-      "bergara_comp",
-      "bergara_hunter",
-      "bergara_ridge",
-      "bergara_timber",
-      "berthier_0715",
-      "berthier_m16",
-      "bleiker_challenger",
-      "brazil_m1908",
-      "brno_zg47",
-      "browning_ab3",
-      "browning_ab3_comp",
-      "browning_abolt2",
-      "browning_bps",
-      "browning_xbolt",
-      "browning_xbolt_max",
-      "browning_xbolt_pro",
-      "bsa_monarch",
-      "cadex_cdx30",
-      "carcano91",
-      "carcano_m38",
-      "carcano_m9141",
-      "carcano_m91ts",
-      "chile_m1895",
-      "chile_m1912",
-      "christensen_fft",
-      "christensen_mesa",
-      "christensen_mpr",
-      "col_m1950",
-      "cooper_m52",
-      "curtis_valor",
-      "curtis_vector",
-      "cz457",
-      "cz457_atone",
-      "cz457_jaguar",
-      "cz457_lrp",
-      "cz457_mtr",
-      "cz457_provarm",
-      "cz457_royal",
-      "cz457_scout",
-      "cz527",
-      "cz527_fs",
-      "cz527_varmint",
-      "cz557",
-      "cz557_range",
-      "cz600_ergo",
-      "cz600_lux",
-      "cz600_range",
-      "cz600_trail",
-      "cz_550_amer",
-      "cz_550_mag",
-      "cz_600_alpha",
-      "czech_vz24",
-      "defiance_anti_la",
-      "defiance_antix",
-      "defiance_dev_la",
-      "defiance_dev_sa",
-      "defiance_tenacity",
-      "desert_tech_srs",
-      "dutch_m1895",
-      "enfield_no1_mk3",
-      "enfield_no4",
-      "enfield_no5",
-      "enfield_p14",
-      "falkor_lw7",
-      "falkor_seven",
-      "finnish_m2830",
-      "finnish_m39",
-      "franchi_momentum",
-      "fwb_2800",
-      "fwb_800x",
-      "gewehr_88",
-      "gewehr_98",
-      "heym_sr21",
-      "howa1500la",
-      "howa1500sa",
-      "howa_mini",
-      "hung_35m",
-      "hung_43m",
-      "husqvarna_1640",
-      "husqvarna_1900",
-      "impact_737r",
-      "impact_787r",
-      "interarms_mkx",
-      "ishapore_2a1",
-      "israeli_k98k",
-      "ithaca_37",
-      "k11",
-      "k98k",
-      "kar98a",
-      "kelbly_atlas",
-      "kelbly_nanook",
-      "kelbly_prom",
-      "kimber_84m",
-      "knight_disc",
-      "krag_1898",
-      "krag_1899",
-      "lebel_1886",
-      "lee_metford",
-      "lonepeak_fuz_la",
-      "lonepeak_fuzion",
-      "m1903a3",
-      "m1917",
-      "mannlicher_schon",
-      "mas36",
-      "mauser_1893",
-      "mauser_m03",
-      "mauser_m12",
-      "mauser_m18",
-      "mauser_m25",
-      "mauser_m48",
-      "mauser_m96",
-      "mex_m1910",
-      "mosin9130",
-      "mosin_dragoon",
-      "mosin_m38",
-      "mosin_m44",
-      "mosin_m91_inf",
-      "mossberg500",
-      "mossberg500_20ga",
-      "mossberg_500_field",
-      "mossberg_535",
-      "mossberg_590a1",
-      "mossberg_835",
-      "mossberg_patriot",
-      "nor_k98k",
-      "norwegian_krag",
-      "nosler_m48",
-      "parker_hale_1200",
-      "persian_m9829",
-      "polish_wz29",
-      "rem700_adl_la",
-      "rem700_adl_sa",
-      "rem700_bdl_la",
-      "rem700_cdl_la",
-      "rem700_classic",
-      "rem700_magpul",
-      "rem700_mtn",
-      "rem700_police",
-      "rem700_sendero",
-      "rem700_sps_tac",
-      "rem700_sps_varmint",
-      "rem700_ti",
-      "rem700_xcr",
-      "rem700la",
-      "rem700sa",
-      "rem870",
-      "rem870_20ga",
-      "rem870_marine",
-      "rem870_supermag",
-      "rem870_tac",
-      "rem870_trap",
-      "rem_141",
-      "rem_600",
-      "rem_700ml",
-      "rem_721",
-      "rem_722",
-      "rem_725",
-      "rem_7600",
-      "rem_760_carb",
-      "rem_770",
-      "rem_783_la",
-      "rem_783_sa",
-      "rem_788_la",
-      "rem_788_sa",
-      "rem_798",
-      "rem_m30",
-      "rem_model7",
-      "romanian_m1893",
-      "ross_mk3",
-      "ruger_amer",
-      "ruger_amer_g2",
-      "ruger_amer_gowild",
-      "ruger_amer_hunter",
-      "ruger_amer_pred",
-      "ruger_amer_ranch",
-      "ruger_amer_rf",
-      "ruger_gsr",
-      "ruger_hawkeye_alask",
-      "ruger_hawkeye_guide",
-      "ruger_hawkeye_lrt",
-      "ruger_hawkeye_pred",
-      "ruger_m77",
-      "ruger_m77_aw",
-      "ruger_m77_compact",
-      "ruger_m77_mk2",
-      "ruger_m77_ts",
-      "ruger_m77_vt",
-      "ruger_rpr_gen3",
-      "sako75",
-      "sako85",
-      "sako85_bavarian",
-      "sako85_carbon",
-      "sako85_finnlight",
-      "sako85_grizzly",
-      "sako85_kodiak",
-      "sako85_lr",
-      "sako85_varmint",
-      "sako90_bavarian",
-      "sako90_peak",
-      "sako90_quest",
-      "sako_90",
-      "sako_a7",
-      "sako_l46",
-      "sako_l461",
-      "sako_l579",
-      "sako_l61r",
-      "sako_s20_hunter",
-      "sako_s20_prec",
-      "sako_trg22",
-      "sako_trg42",
-      "sauer_100",
-      "sauer_101",
-      "sauer_202",
-      "sauer_404",
-      "sauer_505",
-      "sav110",
-      "sav110_apex",
-      "sav110_bear",
-      "sav110_brush",
-      "sav110_classic",
-      "sav110_elite",
-      "sav110_highctry",
-      "sav110_lrh",
-      "sav110_magpul",
-      "sav110_prec",
-      "sav110_ridge",
-      "sav110_sa",
-      "sav110_scout",
-      "sav110_sf",
-      "sav110_storm",
-      "sav110_tac",
-      "sav110_timber",
-      "sav110_ultralite",
-      "sav112_mag",
-      "sav12_bvss",
-      "sav12_ftr",
-      "sav12_palma",
-      "sav16_ww",
-      "sav25_varminter",
-      "sav_axis2_prec",
-      "savage_10ml2",
-      "savage_110_la_sf",
-      "savage_axis",
-      "schultz_larsen",
-      "seekins_hit",
-      "seekins_ph2",
-      "sig_cross",
-      "smle_no1",
-      "stevens_200_la",
-      "stevens_200_sa",
-      "stevens_320",
-      "steyr_carbon",
-      "steyr_luxus",
-      "steyr_monobloc",
-      "steyr_sbs",
-      "steyr_scout",
-      "steyr_sm12",
-      "steyr_ssg08",
-      "steyr_ssg69",
-      "stiller_predator",
-      "stiller_tac30",
-      "surgeon_1086",
-      "surgeon_591",
-      "swiss_vetterli",
-      "tc_compass",
-      "tc_venture",
-      "terminus_apollo",
-      "terminus_kratos",
-      "terminus_zeus",
-      "tikka_arctic",
-      "tikka_battue",
-      "tikka_compact",
-      "tikka_ctr",
-      "tikka_forest",
-      "tikka_lite_ss",
-      "tikka_m55",
-      "tikka_m595",
-      "tikka_m695",
-      "tikka_roughtech",
-      "tikka_t3_gen1",
-      "tikka_t3x",
-      "tikka_t3x_ace",
-      "tikka_taca1",
-      "tikka_upr",
-      "tikka_varm_ss",
-      "tikka_varmint",
-      "tikka_veil",
-      "turkish_m38",
-      "type99",
-      "type_i_italy",
-      "us_m1903_mk1",
-      "us_m1903a4",
-      "vetterli_1870",
-      "voere_2165",
-      "walther_kk500",
-      "wby_accumark",
-      "weatherby_mkv",
-      "weatherby_vg_la",
-      "weatherby_vg_sa",
-      "win70",
-      "win70_alaskan",
-      "win70_coyote",
-      "win70_ew",
-      "win70_laredo",
-      "win70_sa",
-      "win70_safari",
-      "win70_shadow",
-      "win70_sporter",
-      "win70_stealth",
-      "win_1200",
-      "win_1300",
-      "win_1400",
-      "win_1897_riot",
-      "win_670",
-      "win_m42",
-      "win_m52",
-      "win_m54",
-      "win_m70",
-      "win_m97",
-      "win_model12",
-      "win_sxp",
-      "win_xpr",
-      "win_xpr_hunter",
-      "xbolt_hc_speed",
-      "xbolt_medallion",
-      "xbolt_micro",
-      "xbolt_stalker",
-      "xbolt_target",
-      "xbolt_western",
-      "xbolt_whitegold",
-      "yugo_m9848",
-      "zastava_m70_cf",
-      "zermatt_orig_la",
-      "zermatt_origin",
-      "zermatt_sr3",
-      "zermatt_sr3_la",
       "zermatt_tl3_la"
-    ],
-    "category:modern_centerfire_bolt": [
-      "abolt_hunter",
-      "abolt_micro",
-      "abolt_stalker",
-      "ai_at",
-      "arc_archimedes",
-      "arc_cdg",
-      "barrett_m82",
-      "bat_bumblebee",
-      "bat_igniter",
-      "bat_m_action",
-      "bat_vr",
-      "bergara_approach",
-      "bergara_b14",
-      "bergara_comp",
-      "bergara_hunter",
-      "bergara_ridge",
-      "bergara_timber",
-      "brno_zg47",
-      "browning_ab3",
-      "browning_ab3_comp",
-      "browning_abolt2",
-      "browning_xbolt",
-      "browning_xbolt_max",
-      "browning_xbolt_pro",
-      "bsa_monarch",
-      "cadex_cdx30",
-      "christensen_fft",
-      "christensen_mesa",
-      "christensen_mpr",
-      "cooper_m52",
-      "curtis_valor",
-      "curtis_vector",
-      "cz527",
-      "cz527_fs",
-      "cz527_varmint",
-      "cz557",
-      "cz557_range",
-      "cz600_ergo",
-      "cz600_lux",
-      "cz600_range",
-      "cz600_trail",
-      "cz_550_amer",
-      "cz_550_mag",
-      "cz_600_alpha",
-      "defiance_anti_la",
-      "defiance_antix",
-      "defiance_dev_la",
-      "defiance_dev_sa",
-      "defiance_tenacity",
-      "desert_tech_srs",
-      "falkor_lw7",
-      "falkor_seven",
-      "franchi_momentum",
-      "heym_sr21",
-      "howa1500la",
-      "howa1500sa",
-      "howa_mini",
-      "husqvarna_1640",
-      "husqvarna_1900",
-      "impact_737r",
-      "impact_787r",
-      "interarms_mkx",
-      "kelbly_atlas",
-      "kelbly_nanook",
-      "kelbly_prom",
-      "kimber_84m",
-      "lonepeak_fuz_la",
-      "lonepeak_fuzion",
-      "mannlicher_schon",
-      "mauser_m03",
-      "mauser_m12",
-      "mauser_m18",
-      "mossberg_patriot",
-      "nosler_m48",
-      "parker_hale_1200",
-      "rem700_adl_la",
-      "rem700_adl_sa",
-      "rem700_bdl_la",
-      "rem700_cdl_la",
-      "rem700_classic",
-      "rem700_magpul",
-      "rem700_mtn",
-      "rem700_police",
-      "rem700_sendero",
-      "rem700_sps_tac",
-      "rem700_sps_varmint",
-      "rem700_ti",
-      "rem700_xcr",
-      "rem700la",
-      "rem700sa",
-      "rem_141",
-      "rem_600",
-      "rem_721",
-      "rem_722",
-      "rem_725",
-      "rem_7600",
-      "rem_760_carb",
-      "rem_770",
-      "rem_783_la",
-      "rem_783_sa",
-      "rem_788_la",
-      "rem_788_sa",
-      "rem_798",
-      "rem_m30",
-      "rem_model7",
-      "ruger_7744",
-      "ruger_amer",
-      "ruger_amer_g2",
-      "ruger_amer_gowild",
-      "ruger_amer_hunter",
-      "ruger_amer_pred",
-      "ruger_amer_ranch",
-      "ruger_gsr",
-      "ruger_hawkeye_alask",
-      "ruger_hawkeye_guide",
-      "ruger_hawkeye_lrt",
-      "ruger_hawkeye_pred",
-      "ruger_m77",
-      "ruger_m77_aw",
-      "ruger_m77_compact",
-      "ruger_m77_mk2",
-      "ruger_m77_ts",
-      "ruger_m77_vt",
-      "ruger_rpr_gen3",
-      "sako75",
-      "sako85",
-      "sako85_bavarian",
-      "sako85_carbon",
-      "sako85_finnlight",
-      "sako85_grizzly",
-      "sako85_kodiak",
-      "sako85_lr",
-      "sako85_varmint",
-      "sako90_bavarian",
-      "sako90_peak",
-      "sako90_quest",
-      "sako_90",
-      "sako_a7",
-      "sako_l46",
-      "sako_l461",
-      "sako_l579",
-      "sako_l61r",
-      "sako_s20_hunter",
-      "sako_s20_prec",
-      "sako_trg22",
-      "sako_trg42",
-      "sauer_100",
-      "sauer_101",
-      "sauer_202",
-      "sauer_404",
-      "sauer_505",
-      "sav110",
-      "sav110_apex",
-      "sav110_bear",
-      "sav110_brush",
-      "sav110_classic",
-      "sav110_elite",
-      "sav110_highctry",
-      "sav110_lrh",
-      "sav110_magpul",
-      "sav110_prec",
-      "sav110_ridge",
-      "sav110_sa",
-      "sav110_scout",
-      "sav110_sf",
-      "sav110_storm",
-      "sav110_tac",
-      "sav110_timber",
-      "sav110_ultralite",
-      "sav112_mag",
-      "sav12_bvss",
-      "sav12_ftr",
-      "sav12_palma",
-      "sav16_ww",
-      "sav25_varminter",
-      "sav_axis2_prec",
-      "savage_110_la_sf",
-      "savage_axis",
-      "schultz_larsen",
-      "seekins_hit",
-      "seekins_ph2",
-      "sig_cross",
-      "stevens_200_la",
-      "stevens_200_sa",
-      "steyr_carbon",
-      "steyr_luxus",
-      "steyr_monobloc",
-      "steyr_sbs",
-      "steyr_scout",
-      "steyr_sm12",
-      "steyr_ssg08",
-      "steyr_ssg69",
-      "stiller_predator",
-      "stiller_tac30",
-      "surgeon_1086",
-      "surgeon_591",
-      "tc_compass",
-      "tc_venture",
-      "terminus_apollo",
-      "terminus_kratos",
-      "terminus_zeus",
-      "tikka_arctic",
-      "tikka_battue",
-      "tikka_compact",
-      "tikka_ctr",
-      "tikka_forest",
-      "tikka_lite_ss",
-      "tikka_m55",
-      "tikka_m595",
-      "tikka_m695",
-      "tikka_roughtech",
-      "tikka_t3_gen1",
-      "tikka_t3x",
-      "tikka_t3x_ace",
-      "tikka_taca1",
-      "tikka_upr",
-      "tikka_varm_ss",
-      "tikka_varmint",
-      "tikka_veil",
-      "voere_2165",
-      "wby_accumark",
-      "weatherby_mkv",
-      "weatherby_vg_la",
-      "weatherby_vg_sa",
-      "win70",
-      "win70_alaskan",
-      "win70_coyote",
-      "win70_ew",
-      "win70_laredo",
-      "win70_sa",
-      "win70_safari",
-      "win70_shadow",
-      "win70_sporter",
-      "win70_stealth",
-      "win_670",
-      "win_m54",
-      "win_m70",
-      "win_xpr",
-      "win_xpr_hunter",
-      "xbolt_hc_speed",
-      "xbolt_medallion",
-      "xbolt_micro",
-      "xbolt_stalker",
-      "xbolt_target",
-      "xbolt_western",
-      "xbolt_whitegold",
-      "zastava_m70_cf",
-      "zermatt_orig_la",
-      "zermatt_origin",
-      "zermatt_sr3",
-      "zermatt_sr3_la",
-      "zermatt_tl3_la"
-    ],
-    "footprint:BROWNING_ABOLT2": [
-      "abolt_hunter",
-      "abolt_micro",
-      "abolt_stalker",
-      "browning_abolt2"
-    ],
-    "action:ag42b": [
-      "ag42b",
-      "ar10_dpms",
-      "ar15_milspec",
-      "bar_shorttrac",
-      "bar_zenith",
-      "barrett_m82",
-      "benelli_cordoba",
-      "benelli_ethos",
-      "benelli_m2",
-      "benelli_m4",
-      "benelli_monte",
-      "benelli_r1",
-      "benelli_sbe3",
-      "benelli_supersport",
-      "benelli_ultralight",
-      "benelli_vinci",
-      "beretta_1301",
-      "beretta_a300",
-      "beretta_a390",
-      "beretta_a391",
-      "beretta_a400",
-      "beretta_cx4",
-      "browning_a5",
-      "browning_a5_s16",
-      "browning_auto5_new",
-      "browning_bar",
-      "browning_bar2",
-      "browning_gold",
-      "browning_maral",
-      "browning_maxus2",
-      "browning_maxus_ww",
-      "browning_silver",
-      "browning_sweet16",
-      "chiappa_m19",
-      "colt_1911",
-      "cz_scorpion",
-      "fn49",
-      "fn_fal",
-      "franchi_affinity",
-      "franchi_intensity",
-      "gewehr_43",
-      "glock17",
-      "hakim",
-      "hk_g3",
-      "keltec_su16",
-      "luger_p08",
-      "m14_m1a",
-      "m1_carbine",
-      "m1_garand",
-      "marlin_camp9",
-      "mas_4956",
-      "mossberg_940",
-      "rem1100_comp",
-      "rem_1100",
-      "rem_1187",
-      "rem_740",
-      "rem_7400",
-      "rem_742_carb",
-      "rem_878",
-      "rem_model8",
-      "rem_v3",
-      "rem_versamax",
-      "ruger_mini14",
-      "ruger_mini30",
-      "ruger_sfa_r",
-      "sig_p226",
-      "sks",
-      "steyr_aug",
-      "stoeger_m3000",
-      "svt40",
-      "wby_element",
-      "wby_sa08",
-      "win_100",
-      "win_1907",
-      "win_sx2",
-      "win_sx3",
-      "win_sx4"
-    ],
-    "category:semi_auto_msr": [
-      "ag42b",
-      "ar10_dpms",
-      "ar15_milspec",
-      "bar_shorttrac",
-      "bar_zenith",
-      "benelli_r1",
-      "beretta_cx4",
-      "browning_bar",
-      "browning_bar2",
-      "chiappa_m19",
-      "cz_scorpion",
-      "fn49",
-      "fn_fal",
-      "gewehr_43",
-      "hakim",
-      "hk_g3",
-      "keltec_su16",
-      "m14_m1a",
-      "m1_carbine",
-      "m1_garand",
-      "marlin_camp9",
-      "mas_4956",
-      "rem_740",
-      "rem_7400",
-      "rem_742_carb",
-      "rem_model8",
-      "ruger_mini14",
-      "ruger_mini30",
-      "ruger_pcc",
-      "ruger_sfa_r",
-      "sks",
-      "steyr_aug",
-      "svt40",
-      "win_100",
-      "win_1907"
-    ],
-    "fidelity:parametric_baseline": [
-      "ag42b",
-      "beretta_brx1",
-      "blaser_r8",
-      "cz457_mtr",
-      "steyr_m95m",
-      "sako_vl63_finnwolf_243_win",
-      "steyr_mannlicher_m95m_7_92x57mm",
-      "ruger_10_22_carbine_22_lr",
-      "sako_vl63_finnwolf",
-      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "henry_golden_boy",
-      "marlin_model_1895",
-      "winchester_model_1894",
-      "winchester_model_1873",
-      "schmidt_rubin_model_1911_k11",
-      "ross_mk_iii_model_1910",
-      "blaser_r8_professional",
-      "carl_gustafs_ag_m_42b",
-      "cz_457",
-      "winchester_model_70",
-      "savage_model_110",
-      "tikka_t3x_lite",
-      "marlin_model_336",
-      "winchester_model_94_carbine",
-      "ruger_10_22_carbine",
-      "lee_enfield_no_4_mk_i",
-      "mosin_nagant_m91_30",
-      "schmidt_rubin_k31",
-      "mauser_karabiner_98k",
-      "remington_model_700_short_action",
-      "steyr_mannlicher_m95m"
-    ],
-    "footprint:AG42_HAKIM": [
-      "ag42b",
-      "hakim"
-    ],
-    "fidelity:needs_trace": [
-      "ai_at",
-      "barrett_m82",
-      "benelli_m4",
-      "browning_a5",
-      "browning_bar",
-      "carcano91",
-      "colt_1911",
-      "colt_saa",
-      "fn_fal",
-      "glock17",
-      "henry_gb",
-      "hk_g3",
-      "k11",
-      "luger_p08",
-      "m1917",
-      "marlin1895",
-      "marlin60",
-      "martini_henry",
-      "ross_mk3",
-      "ruger_no1",
-      "ruger_pcc",
-      "sharps1874",
-      "sig_p226",
-      "smle_no1",
-      "sw_m29",
-      "type99",
-      "weatherby_mkv",
-      "win1873",
-      "win1894",
-      "win_m52",
-      "win_m70"
-    ],
-    "footprint:AI_AT": [
-      "ai_at"
-    ],
-    "action:rimfire": [
-      "anschutz_1710",
-      "anschutz_1761",
-      "anschutz_54",
-      "anschutz_64",
-      "bergara_b14r",
-      "browning_sa22",
-      "cooper_57m",
-      "cz_452",
-      "cz_455",
-      "henry_ar7",
-      "kimber_82g",
-      "marlin60",
-      "marlin_795",
-      "marlin_xt22",
-      "rem_510",
-      "rem_511",
-      "rem_512",
-      "rem_513t",
-      "rem_521t",
-      "rem_541",
-      "rem_552",
-      "rem_572",
-      "rem_581",
-      "rem_591",
-      "rem_597",
-      "rem_nylon66",
-      "ruger1022",
-      "ruger_1022_comp",
-      "ruger_1022_compact",
-      "ruger_1022_mann",
-      "ruger_1022_sporter",
-      "ruger_1022_target",
-      "ruger_1022_td",
-      "ruger_7717",
-      "ruger_7722",
-      "ruger_7744",
-      "ruger_9644",
-      "ruger_pcc",
-      "ruger_rpr_rf",
-      "sako_quad",
-      "sav93_22wmr",
-      "sav93r17",
-      "sav_a17",
-      "sav_a22",
-      "sav_b17",
-      "sav_rascal",
-      "savage_b22",
-      "savage_mk2",
-      "steyr_zephyr2",
-      "tikka_t1x",
-      "vudoo_v22",
-      "wby_mk22",
-      "win_1890",
-      "win_69a",
-      "win_m06",
-      "win_m190",
-      "win_m61",
-      "win_m62a",
-      "win_m63",
-      "win_m67",
-      "win_m72",
-      "win_m74",
-      "win_m75",
-      "win_m77",
-      "win_wildcat",
-      "zermatt_rimx"
-    ],
-    "category:military_bolt_rimfire": [
-      "anschutz_1710",
-      "anschutz_1761",
-      "anschutz_54",
-      "arg_m1891",
-      "arg_m1909",
-      "arisaka_t30",
-      "arisaka_t38",
-      "arisaka_t44",
-      "beaumont_m71",
-      "belgian_m1889",
-      "bergara_b14r",
-      "bergara_bmr",
-      "berthier_0715",
-      "berthier_m16",
-      "brazil_m1908",
-      "browning_sa22",
-      "carcano91",
-      "carcano_m38",
-      "carcano_m9141",
-      "carcano_m91ts",
-      "chile_m1895",
-      "chile_m1912",
-      "col_m1950",
-      "cooper_57m",
-      "cz457",
-      "cz457_atone",
-      "cz457_jaguar",
-      "cz457_lrp",
-      "cz457_mtr",
-      "cz457_provarm",
-      "cz457_royal",
-      "cz457_scout",
-      "cz_452",
-      "cz_455",
-      "czech_vz24",
-      "dutch_m1895",
-      "enfield_no1_mk3",
-      "enfield_no4",
-      "enfield_no5",
-      "enfield_p14",
-      "finnish_m2830",
-      "finnish_m39",
-      "gewehr_88",
-      "gewehr_98",
-      "henry_ar7",
-      "hung_35m",
-      "hung_43m",
-      "ishapore_2a1",
-      "israeli_k98k",
-      "k98k",
-      "kar98a",
-      "kimber_82g",
-      "krag_1898",
-      "krag_1899",
-      "lebel_1886",
-      "lee_metford",
-      "m1903a3",
-      "m1917",
-      "marlin60",
-      "marlin_795",
-      "marlin_xt22",
-      "mas36",
-      "mauser_1893",
-      "mauser_m48",
-      "mauser_m96",
-      "mex_m1910",
-      "mosin9130",
-      "mosin_dragoon",
-      "mosin_m38",
-      "mosin_m44",
-      "mosin_m91_inf",
-      "nor_k98k",
-      "norwegian_krag",
-      "persian_m9829",
-      "polish_wz29",
-      "rem_510",
-      "rem_511",
-      "rem_512",
-      "rem_513t",
-      "rem_521t",
-      "rem_541",
-      "rem_552",
-      "rem_572",
-      "rem_581",
-      "rem_591",
-      "rem_597",
-      "rem_nylon66",
-      "romanian_m1893",
-      "ruger1022",
-      "ruger_1022_comp",
-      "ruger_1022_compact",
-      "ruger_1022_mann",
-      "ruger_1022_sporter",
-      "ruger_1022_target",
-      "ruger_1022_td",
-      "ruger_7717",
-      "ruger_7722",
-      "ruger_amer_rf",
-      "ruger_rpr_rf",
-      "sako_quad",
-      "sav93_22wmr",
-      "sav93r17",
-      "sav_a17",
-      "sav_a22",
-      "sav_b17",
-      "sav_rascal",
-      "savage_b22",
-      "savage_mk2",
-      "smle_no1",
-      "steyr_zephyr2",
-      "swiss_vetterli",
-      "tikka_t1x",
-      "turkish_m38",
-      "type99",
-      "type_i_italy",
-      "us_m1903_mk1",
-      "us_m1903a4",
-      "vetterli_1870",
-      "vudoo_v22",
-      "wby_mk22",
-      "win_1890",
-      "win_69a",
-      "win_m06",
-      "win_m190",
-      "win_m52",
-      "win_m61",
-      "win_m62a",
-      "win_m63",
-      "win_m67",
-      "win_m72",
-      "win_m74",
-      "win_m75",
-      "win_m77",
-      "win_wildcat",
-      "yugo_m9848",
-      "zermatt_rimx"
-    ],
-    "footprint:ANSCHUTZ_1710": [
-      "anschutz_1710",
-      "anschutz_1761",
-      "cooper_57m"
-    ],
-    "footprint:ANSCHUTZ_54": [
-      "anschutz_1827f",
-      "anschutz_54"
-    ],
-    "footprint:ANSCHUTZ_64": [
-      "anschutz_64",
-      "wby_mk22"
-    ],
-    "footprint:AR10_DPMS": [
-      "ar10_dpms"
-    ],
-    "fidelity:verified_bom_and_specs": [
-      "ar15_milspec",
-      "beretta_686",
-      "bergara_b14",
-      "browning_xbolt",
-      "cz457",
-      "enfield_no4",
-      "howa1500sa",
-      "hw97k",
-      "k31",
-      "k98k",
-      "m1903a3",
-      "m1_garand",
-      "marlin336",
-      "mosin9130",
-      "mossberg500",
-      "rem700la",
-      "rem700sa",
-      "rem870",
-      "ruger1022",
-      "ruger_m77",
-      "sako85",
-      "sako_trg22",
-      "sav110",
-      "sks",
-      "tikka_t3x",
-      "win70",
-      "win94"
-    ],
-    "footprint:AR15_MILSPEC": [
-      "ar15_milspec",
-      "ruger_sfa_r"
     ],
     "parts:verified": [
       "ar15_milspec",
@@ -3862,1504 +5573,6 @@
       "vl63",
       "win70",
       "win94"
-    ],
-    "footprint:REM700_SA": [
-      "arc_archimedes",
-      "arc_cdg",
-      "bat_bumblebee",
-      "bat_igniter",
-      "bat_vr",
-      "bergara_b14",
-      "bergara_b14r",
-      "bergara_comp",
-      "bergara_hunter",
-      "bergara_ridge",
-      "bergara_timber",
-      "cadex_cdx30",
-      "christensen_fft",
-      "christensen_mesa",
-      "christensen_mpr",
-      "curtis_valor",
-      "curtis_vector",
-      "defiance_antix",
-      "defiance_dev_sa",
-      "defiance_tenacity",
-      "falkor_lw7",
-      "falkor_seven",
-      "impact_737r",
-      "kelbly_atlas",
-      "kelbly_nanook",
-      "lonepeak_fuzion",
-      "rem700_adl_sa",
-      "rem700_magpul",
-      "rem700_police",
-      "rem700_sps_tac",
-      "rem700_sps_varmint",
-      "rem700_ti",
-      "rem700sa",
-      "rem_722",
-      "stiller_predator",
-      "stiller_tac30",
-      "surgeon_591",
-      "terminus_apollo",
-      "terminus_zeus",
-      "vudoo_v22",
-      "zermatt_origin",
-      "zermatt_rimx",
-      "zermatt_sr3"
-    ],
-    "footprint:MAUSER_96_SR": [
-      "arg_m1891",
-      "chile_m1895",
-      "kar98a",
-      "mauser_1893",
-      "mauser_m96"
-    ],
-    "footprint:MAUSER_98_LR": [
-      "arg_m1909",
-      "brazil_m1908",
-      "brno_zg47",
-      "chile_m1912",
-      "col_m1950",
-      "czech_vz24",
-      "gewehr_98",
-      "interarms_mkx",
-      "israeli_k98k",
-      "k98k",
-      "nor_k98k",
-      "parker_hale_1200",
-      "persian_m9829",
-      "polish_wz29",
-      "rem_798",
-      "turkish_m38",
-      "voere_2165",
-      "yugo_m9848",
-      "zastava_m70_cf"
-    ],
-    "footprint:ARISAKA_T38": [
-      "arisaka_t30",
-      "arisaka_t38",
-      "arisaka_t44"
-    ],
-    "footprint:BROWNING_BAR": [
-      "bar_shorttrac",
-      "bar_zenith",
-      "browning_bar",
-      "browning_bar2",
-      "browning_maral"
-    ],
-    "class:prohibited": [
-      "barrett_m82",
-      "fn_fal",
-      "hk_g3",
-      "luger_p08"
-    ],
-    "footprint:BARRETT_M82": [
-      "barrett_m82"
-    ],
-    "footprint:REM700_LA": [
-      "bat_m_action",
-      "bergara_approach",
-      "defiance_anti_la",
-      "defiance_dev_la",
-      "impact_787r",
-      "kelbly_prom",
-      "lonepeak_fuz_la",
-      "rem700_adl_la",
-      "rem700_bdl_la",
-      "rem700_cdl_la",
-      "rem700_classic",
-      "rem700_mtn",
-      "rem700_sendero",
-      "rem700_xcr",
-      "rem700la",
-      "rem_700ml",
-      "rem_721",
-      "rem_725",
-      "surgeon_1086",
-      "terminus_kratos",
-      "zermatt_orig_la",
-      "zermatt_sr3_la",
-      "zermatt_tl3_la"
-    ],
-    "footprint:BEAUMONT_M71": [
-      "beaumont_m71"
-    ],
-    "footprint:BELGIAN_M1889": [
-      "belgian_m1889"
-    ],
-    "category:shotgun": [
-      "benelli_828u",
-      "benelli_cordoba",
-      "benelli_ethos",
-      "benelli_m2",
-      "benelli_m4",
-      "benelli_monte",
-      "benelli_nova",
-      "benelli_sbe3",
-      "benelli_supersport",
-      "benelli_ultralight",
-      "benelli_vinci",
-      "beretta_1301",
-      "beretta_682",
-      "beretta_686",
-      "beretta_687",
-      "beretta_690",
-      "beretta_692",
-      "beretta_694",
-      "beretta_a300",
-      "beretta_a390",
-      "beretta_a391",
-      "beretta_a400",
-      "beretta_dt11",
-      "beretta_hawk",
-      "beretta_so5",
-      "browning_a5",
-      "browning_a5_s16",
-      "browning_auto5_new",
-      "browning_b525",
-      "browning_b725_trap",
-      "browning_bps",
-      "browning_citori",
-      "browning_cynergy",
-      "browning_gold",
-      "browning_maxus2",
-      "browning_maxus_ww",
-      "browning_silver",
-      "browning_superposed",
-      "browning_sweet16",
-      "cg_summit",
-      "citori_cx",
-      "citori_feather",
-      "citori_wl",
-      "cz_drake",
-      "fabarm_elos",
-      "fox_model_b",
-      "fox_sterling",
-      "franchi_affinity",
-      "franchi_instinct",
-      "franchi_intensity",
-      "hr_topper",
-      "ithaca_37",
-      "krieghoff_k80",
-      "lc_smith",
-      "mossberg500",
-      "mossberg500_20ga",
-      "mossberg_500_field",
-      "mossberg_535",
-      "mossberg_590a1",
-      "mossberg_835",
-      "mossberg_940",
-      "mossberg_sr",
-      "parker_sxs",
-      "perazzi_mx8",
-      "rem1100_comp",
-      "rem870",
-      "rem870_20ga",
-      "rem870_marine",
-      "rem870_supermag",
-      "rem870_tac",
-      "rem870_trap",
-      "rem_1100",
-      "rem_1187",
-      "rem_878",
-      "rem_v3",
-      "rem_versamax",
-      "rizzini_br110",
-      "ruger_goldlabel",
-      "ruger_redlabel",
-      "skb_505",
-      "stevens_311",
-      "stevens_320",
-      "stevens_555",
-      "stoeger_coach",
-      "stoeger_condor",
-      "stoeger_m3000",
-      "wby_element",
-      "wby_orion",
-      "wby_sa08",
-      "win_101",
-      "win_1200",
-      "win_1300",
-      "win_1400",
-      "win_1897_riot",
-      "win_m21",
-      "win_m23",
-      "win_m42",
-      "win_m97",
-      "win_model12",
-      "win_model37",
-      "win_sx2",
-      "win_sx3",
-      "win_sx4",
-      "win_sxp"
-    ],
-    "footprint:BENELLI_828U": [
-      "benelli_828u"
-    ],
-    "footprint:BENELLI_M2": [
-      "benelli_cordoba",
-      "benelli_ethos",
-      "benelli_m2",
-      "benelli_monte",
-      "benelli_supersport",
-      "benelli_ultralight"
-    ],
-    "footprint:BENELLI_M4": [
-      "benelli_m4"
-    ],
-    "footprint:BENELLI_NOVA": [
-      "benelli_nova"
-    ],
-    "footprint:BENELLI_R1": [
-      "benelli_r1"
-    ],
-    "footprint:BENELLI_SBE3": [
-      "benelli_sbe3"
-    ],
-    "footprint:BENELLI_VINCI": [
-      "benelli_vinci"
-    ],
-    "footprint:BENJAMIN_MARAUDER": [
-      "benjamin_marauder"
-    ],
-    "footprint:BERETTA_A400": [
-      "beretta_1301",
-      "beretta_a400"
-    ],
-    "footprint:BERETTA_686": [
-      "beretta_682",
-      "beretta_686",
-      "beretta_687",
-      "beretta_690",
-      "beretta_692",
-      "beretta_694"
-    ],
-    "footprint:BERETTA_A300": [
-      "beretta_a300"
-    ],
-    "footprint:BERETTA_A391": [
-      "beretta_a390",
-      "beretta_a391"
-    ],
-    "action:unknown": [
-      "beretta_brx1",
-      "steyr_m95m",
-      "sako_vl63_finnwolf_243_win",
-      "steyr_mannlicher_m95m_7_92x57mm",
-      "ruger_10_22_carbine_22_lr",
-      "sako_vl63_finnwolf",
-      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "henry_golden_boy",
-      "marlin_model_1895",
-      "winchester_model_1894",
-      "winchester_model_1873",
-      "schmidt_rubin_model_1911_k11",
-      "ross_mk_iii_model_1910",
-      "blaser_r8_professional",
-      "carl_gustafs_ag_m_42b",
-      "cz_457",
-      "winchester_model_70",
-      "savage_model_110",
-      "tikka_t3x_lite",
-      "marlin_model_336",
-      "winchester_model_94_carbine",
-      "ruger_10_22_carbine",
-      "lee_enfield_no_4_mk_i",
-      "mosin_nagant_m91_30",
-      "schmidt_rubin_k31",
-      "mauser_karabiner_98k",
-      "remington_model_700_short_action",
-      "steyr_mannlicher_m95m"
-    ],
-    "category:rifle": [
-      "beretta_brx1",
-      "steyr_m95m",
-      "sako_vl63_finnwolf_243_win",
-      "steyr_mannlicher_m95m_7_92x57mm",
-      "ruger_10_22_carbine_22_lr",
-      "sako_vl63_finnwolf",
-      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "henry_golden_boy",
-      "marlin_model_1895",
-      "winchester_model_1894",
-      "winchester_model_1873",
-      "schmidt_rubin_model_1911_k11",
-      "ross_mk_iii_model_1910",
-      "blaser_r8_professional",
-      "carl_gustafs_ag_m_42b",
-      "cz_457",
-      "winchester_model_70",
-      "savage_model_110",
-      "tikka_t3x_lite",
-      "marlin_model_336",
-      "winchester_model_94_carbine",
-      "ruger_10_22_carbine",
-      "lee_enfield_no_4_mk_i",
-      "mosin_nagant_m91_30",
-      "schmidt_rubin_k31",
-      "mauser_karabiner_98k",
-      "remington_model_700_short_action",
-      "steyr_mannlicher_m95m"
-    ],
-    "footprint:CUSTOM": [
-      "beretta_brx1",
-      "steyr_m95m",
-      "sako_vl63_finnwolf_243_win",
-      "steyr_mannlicher_m95m_7_92x57mm",
-      "ruger_10_22_carbine_22_lr",
-      "sako_vl63_finnwolf",
-      "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "henry_golden_boy",
-      "marlin_model_1895",
-      "winchester_model_1894",
-      "winchester_model_1873",
-      "schmidt_rubin_model_1911_k11",
-      "ross_mk_iii_model_1910",
-      "blaser_r8_professional",
-      "carl_gustafs_ag_m_42b",
-      "cz_457",
-      "winchester_model_70",
-      "savage_model_110",
-      "tikka_t3x_lite",
-      "marlin_model_336",
-      "winchester_model_94_carbine",
-      "ruger_10_22_carbine",
-      "lee_enfield_no_4_mk_i",
-      "mosin_nagant_m91_30",
-      "schmidt_rubin_k31",
-      "mauser_karabiner_98k",
-      "remington_model_700_short_action",
-      "steyr_mannlicher_m95m"
-    ],
-    "footprint:BERETTA_CX4": [
-      "beretta_cx4"
-    ],
-    "footprint:BERETTA_DT11": [
-      "beretta_dt11",
-      "beretta_so5"
-    ],
-    "footprint:BERETTA_486": [
-      "beretta_hawk"
-    ],
-    "footprint:CZ_457": [
-      "bergara_bmr",
-      "cz457",
-      "cz457_atone",
-      "cz457_jaguar",
-      "cz457_lrp",
-      "cz457_mtr",
-      "cz457_provarm",
-      "cz457_royal",
-      "cz457_scout",
-      "cz_455"
-    ],
-    "footprint:BERTHIER_M16": [
-      "berthier_0715",
-      "berthier_m16"
-    ],
-    "category:single_shot_historical": [
-      "blaser_k95",
-      "browning_1885_hw",
-      "browning_1885_lw",
-      "chiappa_badger",
-      "cva_scout_v2",
-      "hr_handirifle",
-      "krieghoff_trumpf",
-      "martini_enf",
-      "martini_henry",
-      "merkel_96k",
-      "merkel_k5",
-      "pedersoli_1874",
-      "pedersoli_rb",
-      "ruger_no1",
-      "ruger_no3",
-      "savage_24",
-      "sharps1874",
-      "tc_encore",
-      "trapdoor_1873",
-      "trapdoor_1884"
-    ],
-    "footprint:BLASER_K95": [
-      "blaser_k95"
-    ],
-    "category:straight_pull": [
-      "blaser_r8",
-      "blaser_r8_succ",
-      "blaser_r8_ult",
-      "blaser_r93",
-      "browning_maral",
-      "browning_tbolt",
-      "heym_sr30",
-      "k11",
-      "k31",
-      "m95m",
-      "mannlicher_m88",
-      "mauser_m25",
-      "merkel_helix",
-      "ross_m1905",
-      "ross_mk3",
-      "savage_impulse",
-      "steyr_m90",
-      "steyr_m95_carb",
-      "steyr_m95_orig",
-      "swiss_g11",
-      "swiss_k31_sniper",
-      "swiss_m1889"
-    ],
-    "footprint:BLASER_R8": [
-      "blaser_r8",
-      "blaser_r8_succ",
-      "blaser_r8_ult"
-    ],
-    "footprint:BLASER_R93": [
-      "blaser_r93"
-    ],
-    "footprint:BLEIKER_CHALLENGER": [
-      "bleiker_challenger"
-    ],
-    "footprint:WIN_1885": [
-      "browning_1885_hw",
-      "browning_1885_lw"
-    ],
-    "footprint:BROWNING_A5": [
-      "browning_a5",
-      "browning_sweet16"
-    ],
-    "footprint:BROWNING_A5_NEW": [
-      "browning_a5_s16",
-      "browning_auto5_new"
-    ],
-    "footprint:BROWNING_AB3": [
-      "browning_ab3",
-      "browning_ab3_comp"
-    ],
-    "footprint:BROWNING_CITORI": [
-      "browning_b525",
-      "browning_b725_trap",
-      "browning_citori",
-      "citori_cx",
-      "citori_feather",
-      "citori_wl"
-    ],
-    "category:lever_action": [
-      "browning_bl22",
-      "browning_blr",
-      "browning_blr_td",
-      "chiappa_1892",
-      "henry_aw_4570",
-      "henry_bigboy",
-      "henry_frontier",
-      "henry_gb",
-      "henry_h001",
-      "henry_longranger",
-      "henry_model_x",
-      "henry_sg_3030",
-      "marlin1895",
-      "marlin336",
-      "marlin_1894",
-      "marlin_1894_sbl",
-      "marlin_1895_dark",
-      "marlin_1895_trap",
-      "marlin_30as",
-      "marlin_336_classic",
-      "marlin_336_dark",
-      "marlin_39a",
-      "marlin_444",
-      "rossi_r92",
-      "rossi_riobravo",
-      "ruger_9644",
-      "savage_99",
-      "uberti_1860",
-      "uberti_1873_carb",
-      "vl63",
-      "win1873",
-      "win1886",
-      "win1894",
-      "win94",
-      "win94_bigbore",
-      "win94_legacy",
-      "win94_trapper",
-      "win_1866",
-      "win_1876",
-      "win_1892",
-      "win_1895",
-      "win_88",
-      "win_m53",
-      "win_m55",
-      "win_m64",
-      "win_m65",
-      "win_m71"
-    ],
-    "footprint:BROWNING_BL22": [
-      "browning_bl22"
-    ],
-    "footprint:BROWNING_BLR": [
-      "browning_blr",
-      "browning_blr_td"
-    ],
-    "footprint:BROWNING_BPS": [
-      "browning_bps"
-    ],
-    "footprint:BROWNING_CYNERGY": [
-      "browning_cynergy"
-    ],
-    "footprint:BROWNING_SILVER": [
-      "browning_gold",
-      "browning_silver"
-    ],
-    "footprint:BROWNING_MAXUS": [
-      "browning_maxus2",
-      "browning_maxus_ww"
-    ],
-    "footprint:BROWNING_SA22": [
-      "browning_sa22"
-    ],
-    "footprint:BROWNING_SUPERPOSED": [
-      "browning_superposed"
-    ],
-    "footprint:BROWNING_TBOLT": [
-      "browning_tbolt"
-    ],
-    "footprint:BROWNING_XBOLT": [
-      "browning_xbolt",
-      "browning_xbolt_max",
-      "browning_xbolt_pro",
-      "xbolt_hc_speed",
-      "xbolt_medallion",
-      "xbolt_micro",
-      "xbolt_stalker",
-      "xbolt_target",
-      "xbolt_western",
-      "xbolt_whitegold"
-    ],
-    "footprint:BSA_MONARCH": [
-      "bsa_monarch"
-    ],
-    "footprint:CARCANO91": [
-      "carcano91",
-      "carcano_m38",
-      "carcano_m9141",
-      "carcano_m91ts",
-      "type_i_italy"
-    ],
-    "footprint:CG_SUMMIT": [
-      "cg_summit",
-      "fabarm_elos"
-    ],
-    "footprint:WIN_1892": [
-      "chiappa_1892",
-      "rossi_r92",
-      "win_1892",
-      "win_m53",
-      "win_m65"
-    ],
-    "footprint:CHIAPPA_BADGER": [
-      "chiappa_badger"
-    ],
-    "footprint:M1_CARBINE": [
-      "chiappa_m19",
-      "m1_carbine"
-    ],
-    "category:handgun_revolver": [
-      "colt_1911",
-      "colt_saa",
-      "glock17",
-      "luger_p08",
-      "sig_p226",
-      "sw_m29"
-    ],
-    "class:restricted": [
-      "colt_1911",
-      "colt_saa",
-      "glock17",
-      "sig_p226",
-      "sw_m29"
-    ],
-    "footprint:COLT_1911": [
-      "colt_1911"
-    ],
-    "footprint:COLT_SAA": [
-      "colt_saa",
-      "uberti_1873_carb"
-    ],
-    "footprint:COOPER_M52": [
-      "cooper_m52"
-    ],
-    "category:muzzleloader": [
-      "cva_accura_mrx",
-      "cva_optima",
-      "knight_disc",
-      "lyman_gpr",
-      "pedersoli_1859",
-      "pedersoli_bess",
-      "rem_700ml",
-      "savage_10ml2",
-      "tc_hawken",
-      "tc_triumph",
-      "trad_penn",
-      "trad_pursuit"
-    ],
-    "footprint:CVA_SCOUT": [
-      "cva_accura_mrx",
-      "cva_optima",
-      "cva_scout_v2",
-      "trad_pursuit"
-    ],
-    "footprint:CZ_527": [
-      "cz527",
-      "cz527_fs",
-      "cz527_varmint"
-    ],
-    "footprint:CZ_557": [
-      "cz557",
-      "cz557_range",
-      "cz600_ergo",
-      "cz600_lux",
-      "cz600_range",
-      "cz600_trail",
-      "cz_600_alpha"
-    ],
-    "footprint:CZ_452": [
-      "cz_452"
-    ],
-    "footprint:CZ_550_STD": [
-      "cz_550_amer"
-    ],
-    "footprint:CZ_550_MAG": [
-      "cz_550_mag"
-    ],
-    "footprint:CZ_HUGLU_OU": [
-      "cz_drake",
-      "mossberg_sr"
-    ],
-    "footprint:CZ_SCORPION": [
-      "cz_scorpion"
-    ],
-    "footprint:DAYSTATE_HUNTSMAN": [
-      "daystate_huntsman"
-    ],
-    "footprint:DESERT_TECH_SRS": [
-      "desert_tech_srs"
-    ],
-    "footprint:DIANA_54": [
-      "diana_54"
-    ],
-    "footprint:DUTCH_M1895": [
-      "dutch_m1895",
-      "romanian_m1893"
-    ],
-    "footprint:SMLE_NO1": [
-      "enfield_no1_mk3",
-      "ishapore_2a1",
-      "lee_metford",
-      "smle_no1"
-    ],
-    "footprint:ENFIELD_NO4": [
-      "enfield_no4",
-      "enfield_no5"
-    ],
-    "footprint:ENFIELD_P14_M1917": [
-      "enfield_p14",
-      "m1917",
-      "rem_m30"
-    ],
-    "footprint:MOSIN_9130": [
-      "finnish_m2830",
-      "finnish_m39",
-      "mosin9130",
-      "mosin_dragoon",
-      "mosin_m38",
-      "mosin_m44",
-      "mosin_m91_inf"
-    ],
-    "footprint:FN_49": [
-      "fn49",
-      "gewehr_43"
-    ],
-    "footprint:FN_FAL": [
-      "fn_fal"
-    ],
-    "footprint:STEVENS_311": [
-      "fox_model_b",
-      "stevens_311",
-      "stoeger_coach"
-    ],
-    "footprint:FOX_STERLINGWORTH": [
-      "fox_sterling"
-    ],
-    "footprint:FRANCHI_AFFINITY": [
-      "franchi_affinity",
-      "franchi_intensity"
-    ],
-    "footprint:FRANCHI_INSTINCT": [
-      "franchi_instinct"
-    ],
-    "footprint:FRANCHI_MOMENTUM": [
-      "franchi_momentum"
-    ],
-    "footprint:FWB_2800": [
-      "fwb_2800",
-      "fwb_800x"
-    ],
-    "footprint:FX_CROWN": [
-      "fx_crown"
-    ],
-    "footprint:FX_IMPACT": [
-      "fx_impact"
-    ],
-    "footprint:GEWEHR_88": [
-      "gewehr_88"
-    ],
-    "footprint:GLOCK17": [
-      "glock17"
-    ],
-    "footprint:RUGER_1022": [
-      "henry_ar7",
-      "ruger1022",
-      "ruger_1022_comp",
-      "ruger_1022_compact",
-      "ruger_1022_mann",
-      "ruger_1022_sporter",
-      "ruger_1022_target",
-      "ruger_9644"
-    ],
-    "footprint:HENRY_BIGBOY": [
-      "henry_aw_4570",
-      "henry_bigboy",
-      "henry_model_x",
-      "henry_sg_3030"
-    ],
-    "footprint:HENRY_H001": [
-      "henry_frontier",
-      "henry_gb",
-      "henry_h001",
-      "rossi_riobravo"
-    ],
-    "footprint:HENRY_LONGRANGER": [
-      "henry_longranger"
-    ],
-    "footprint:HEYM_SR30": [
-      "heym_sr21",
-      "heym_sr30"
-    ],
-    "footprint:HK_G3": [
-      "hk_g3"
-    ],
-    "footprint:HOWA_1500_LA": [
-      "howa1500la",
-      "weatherby_vg_la"
-    ],
-    "footprint:HOWA_1500_SA": [
-      "howa1500sa",
-      "weatherby_vg_sa"
-    ],
-    "footprint:HOWA_MINI": [
-      "howa_mini"
-    ],
-    "footprint:HR_HANDI_TOPPER": [
-      "hr_handirifle",
-      "hr_topper"
-    ],
-    "footprint:HUNGARIAN_35M": [
-      "hung_35m",
-      "hung_43m"
-    ],
-    "footprint:HUSQVARNA_1640": [
-      "husqvarna_1640"
-    ],
-    "footprint:HUSQVARNA_1900": [
-      "husqvarna_1900"
-    ],
-    "footprint:WEIHRAUCH_HW100": [
-      "hw100"
-    ],
-    "footprint:WEIHRAUCH_HW50": [
-      "hw50s"
-    ],
-    "footprint:WEIHRAUCH_HW97": [
-      "hw77",
-      "hw97k"
-    ],
-    "footprint:ITHACA_37": [
-      "ithaca_37"
-    ],
-    "footprint:SWISS_1911": [
-      "k11",
-      "swiss_g11",
-      "swiss_m1889"
-    ],
-    "footprint:SWISS_K31": [
-      "k31",
-      "swiss_k31_sniper"
-    ],
-    "contours:traced": [
-      "k98k",
-      "m95m",
-      "rem700sa",
-      "ruger1022",
-      "tikka_t3x",
-      "vl63"
-    ],
-    "footprint:KELTEC_SU16": [
-      "keltec_su16"
-    ],
-    "footprint:KIMBER_82G": [
-      "kimber_82g"
-    ],
-    "footprint:KIMBER_84M": [
-      "kimber_84m"
-    ],
-    "footprint:KNIGHT_DISC": [
-      "knight_disc"
-    ],
-    "footprint:KRAG_1898": [
-      "krag_1898",
-      "krag_1899",
-      "norwegian_krag"
-    ],
-    "footprint:KRIEGHOFF_K80": [
-      "krieghoff_k80"
-    ],
-    "footprint:KRIEGHOFF_DRILLING": [
-      "krieghoff_trumpf"
-    ],
-    "footprint:LC_SMITH_SXS": [
-      "lc_smith"
-    ],
-    "footprint:LEBEL_1886": [
-      "lebel_1886"
-    ],
-    "footprint:LUGER_P08": [
-      "luger_p08"
-    ],
-    "footprint:LYMAN_GPR": [
-      "lyman_gpr"
-    ],
-    "footprint:M14_M1A": [
-      "m14_m1a"
-    ],
-    "footprint:SPRINGFIELD_1903": [
-      "m1903a3",
-      "us_m1903_mk1",
-      "us_m1903a4"
-    ],
-    "footprint:M1_GARAND": [
-      "m1_garand"
-    ],
-    "fidelity:verified_traced": [
-      "m95m",
-      "vl63"
-    ],
-    "footprint:STEYR_M95": [
-      "m95m",
-      "steyr_m95_carb",
-      "steyr_m95_orig"
-    ],
-    "footprint:MANNLICHER_M88": [
-      "mannlicher_m88",
-      "steyr_m90"
-    ],
-    "footprint:MANNLICHER_SCHON": [
-      "mannlicher_schon"
-    ],
-    "footprint:MARLIN_336": [
-      "marlin1895",
-      "marlin336",
-      "marlin_1895_dark",
-      "marlin_1895_trap",
-      "marlin_30as",
-      "marlin_336_classic",
-      "marlin_336_dark",
-      "marlin_444"
-    ],
-    "footprint:MARLIN60": [
-      "marlin60"
-    ],
-    "footprint:MARLIN_1894": [
-      "marlin_1894",
-      "marlin_1894_sbl"
-    ],
-    "footprint:MARLIN_39A": [
-      "marlin_39a"
-    ],
-    "footprint:MARLIN_795": [
-      "marlin_795"
-    ],
-    "footprint:MARLIN_CAMP": [
-      "marlin_camp9"
-    ],
-    "footprint:MARLIN_XT22": [
-      "marlin_xt22"
-    ],
-    "footprint:MARTINI_HENRY": [
-      "martini_enf",
-      "martini_henry"
-    ],
-    "footprint:MAS_36": [
-      "mas36"
-    ],
-    "footprint:MAS_49_56": [
-      "mas_4956"
-    ],
-    "footprint:MAUSER_M03": [
-      "mauser_m03"
-    ],
-    "footprint:MAUSER_M12": [
-      "mauser_m12",
-      "mauser_m25"
-    ],
-    "footprint:MAUSER_M18_SAUER100": [
-      "mauser_m18",
-      "sauer_100"
-    ],
-    "footprint:MAUSER_M48_INT": [
-      "mauser_m48",
-      "mex_m1910"
-    ],
-    "footprint:MERKEL_DRILLING": [
-      "merkel_96k"
-    ],
-    "footprint:MERKEL_HELIX": [
-      "merkel_helix"
-    ],
-    "footprint:MERKEL_K5": [
-      "merkel_k5"
-    ],
-    "footprint:MOSSBERG_500": [
-      "mossberg500",
-      "mossberg_500_field",
-      "mossberg_535",
-      "mossberg_590a1"
-    ],
-    "footprint:MOSSBERG_500_20GA": [
-      "mossberg500_20ga"
-    ],
-    "footprint:MOSSBERG_835": [
-      "mossberg_835"
-    ],
-    "footprint:MOSSBERG_930_940": [
-      "mossberg_940"
-    ],
-    "footprint:MOSSBERG_PATRIOT": [
-      "mossberg_patriot"
-    ],
-    "footprint:NOSLER_M48": [
-      "nosler_m48"
-    ],
-    "footprint:PARKER_SXS": [
-      "parker_sxs"
-    ],
-    "footprint:SHARPS1874": [
-      "pedersoli_1859",
-      "pedersoli_1874",
-      "sharps1874"
-    ],
-    "footprint:BROWN_BESS": [
-      "pedersoli_bess"
-    ],
-    "footprint:REM_ROLLING_BLOCK": [
-      "pedersoli_rb"
-    ],
-    "footprint:PERAZZI_MX8": [
-      "perazzi_mx8"
-    ],
-    "footprint:REM_1100": [
-      "rem1100_comp",
-      "rem_1100",
-      "rem_1187"
-    ],
-    "footprint:REM_870": [
-      "rem870",
-      "rem870_marine",
-      "rem870_supermag",
-      "rem870_tac",
-      "rem870_trap",
-      "rem_878"
-    ],
-    "footprint:REM_870_20GA": [
-      "rem870_20ga"
-    ],
-    "footprint:REM_141": [
-      "rem_141"
-    ],
-    "footprint:REM_513T": [
-      "rem_510",
-      "rem_511",
-      "rem_512",
-      "rem_513t",
-      "rem_521t"
-    ],
-    "footprint:REM_541": [
-      "rem_541",
-      "rem_581",
-      "rem_591"
-    ],
-    "footprint:REM_552_572": [
-      "rem_552",
-      "rem_572"
-    ],
-    "footprint:REM_597": [
-      "rem_597"
-    ],
-    "footprint:REM_MODEL7": [
-      "rem_600",
-      "rem_model7"
-    ],
-    "footprint:REM_7400": [
-      "rem_740",
-      "rem_7400",
-      "rem_742_carb"
-    ],
-    "footprint:REM_7600": [
-      "rem_7600",
-      "rem_760_carb"
-    ],
-    "footprint:REM_770": [
-      "rem_770"
-    ],
-    "footprint:REM_783_LA": [
-      "rem_783_la"
-    ],
-    "footprint:REM_783_SA": [
-      "rem_783_sa"
-    ],
-    "footprint:REM_788_LA": [
-      "rem_788_la"
-    ],
-    "footprint:REM_788_SA": [
-      "rem_788_sa"
-    ],
-    "footprint:REM_MODEL8": [
-      "rem_model8"
-    ],
-    "footprint:REM_NYLON66": [
-      "rem_nylon66"
-    ],
-    "footprint:REM_V3": [
-      "rem_v3"
-    ],
-    "footprint:REM_VERSAMAX": [
-      "rem_versamax"
-    ],
-    "footprint:RIZZINI_BR110": [
-      "rizzini_br110"
-    ],
-    "footprint:ROSS_MK3": [
-      "ross_m1905",
-      "ross_mk3"
-    ],
-    "footprint:RUGER_1022_TD": [
-      "ruger_1022_td"
-    ],
-    "footprint:RUGER_7722": [
-      "ruger_7717",
-      "ruger_7722",
-      "ruger_7744"
-    ],
-    "footprint:RUGER_AMER": [
-      "ruger_amer",
-      "ruger_amer_g2",
-      "ruger_amer_gowild",
-      "ruger_amer_hunter",
-      "ruger_amer_pred",
-      "ruger_amer_ranch",
-      "ruger_amer_rf"
-    ],
-    "footprint:RUGER_REDLABEL": [
-      "ruger_goldlabel",
-      "ruger_redlabel"
-    ],
-    "footprint:RUGER_M77": [
-      "ruger_gsr",
-      "ruger_hawkeye_alask",
-      "ruger_hawkeye_guide",
-      "ruger_hawkeye_lrt",
-      "ruger_hawkeye_pred",
-      "ruger_m77",
-      "ruger_m77_aw",
-      "ruger_m77_compact",
-      "ruger_m77_mk2",
-      "ruger_m77_ts",
-      "ruger_m77_vt"
-    ],
-    "footprint:RUGER_MINI14": [
-      "ruger_mini14",
-      "ruger_mini30"
-    ],
-    "footprint:RUGER_NO1": [
-      "ruger_no1",
-      "ruger_no3"
-    ],
-    "footprint:RUGER_PCC": [
-      "ruger_pcc"
-    ],
-    "footprint:RUGER_RPR": [
-      "ruger_rpr_gen3"
-    ],
-    "footprint:RUGER_RPR_RF": [
-      "ruger_rpr_rf"
-    ],
-    "footprint:SAKO_75": [
-      "sako75"
-    ],
-    "footprint:SAKO_85": [
-      "sako85",
-      "sako85_bavarian",
-      "sako85_carbon",
-      "sako85_finnlight",
-      "sako85_grizzly",
-      "sako85_kodiak",
-      "sako85_lr",
-      "sako85_varmint",
-      "sako90_bavarian",
-      "sako90_peak",
-      "sako90_quest",
-      "sako_90"
-    ],
-    "footprint:SAKO_A7": [
-      "sako_a7"
-    ],
-    "footprint:SAKO_L461": [
-      "sako_l46",
-      "sako_l461"
-    ],
-    "footprint:SAKO_L579": [
-      "sako_l579"
-    ],
-    "footprint:SAKO_L61R": [
-      "sako_l61r"
-    ],
-    "footprint:SAKO_QUAD": [
-      "sako_quad"
-    ],
-    "footprint:SAKO_S20": [
-      "sako_s20_hunter",
-      "sako_s20_prec"
-    ],
-    "footprint:SAKO_TRG22": [
-      "sako_trg22"
-    ],
-    "footprint:SAKO_TRG42": [
-      "sako_trg42"
-    ],
-    "footprint:SAUER_101": [
-      "sauer_101"
-    ],
-    "footprint:SAUER_202": [
-      "sauer_202"
-    ],
-    "footprint:SAUER_404": [
-      "sauer_404",
-      "sauer_505"
-    ],
-    "footprint:SAVAGE_110_LA": [
-      "sav110",
-      "sav110_bear",
-      "sav110_brush",
-      "sav110_lrh",
-      "sav110_timber",
-      "sav112_mag",
-      "savage_110_la_sf",
-      "stevens_200_la"
-    ],
-    "footprint:SAVAGE_110_SA": [
-      "sav110_apex",
-      "sav110_classic",
-      "sav110_elite",
-      "sav110_highctry",
-      "sav110_magpul",
-      "sav110_prec",
-      "sav110_ridge",
-      "sav110_sa",
-      "sav110_scout",
-      "sav110_storm",
-      "sav110_tac",
-      "sav110_ultralite",
-      "sav12_bvss",
-      "sav12_ftr",
-      "sav12_palma",
-      "sav16_ww",
-      "sav25_varminter",
-      "savage_10ml2",
-      "stevens_200_sa"
-    ],
-    "footprint:SAVAGE_110_SF": [
-      "sav110_sf"
-    ],
-    "footprint:SAVAGE_93": [
-      "sav93_22wmr",
-      "sav93r17"
-    ],
-    "footprint:SAVAGE_A17_A22": [
-      "sav_a17",
-      "sav_a22"
-    ],
-    "footprint:SAVAGE_AXIS": [
-      "sav_axis2_prec",
-      "savage_axis"
-    ],
-    "footprint:SAVAGE_B22": [
-      "sav_b17",
-      "savage_b22"
-    ],
-    "footprint:SAVAGE_MK2": [
-      "sav_rascal",
-      "savage_mk2"
-    ],
-    "footprint:SAVAGE_24": [
-      "savage_24"
-    ],
-    "footprint:SAVAGE_99": [
-      "savage_99"
-    ],
-    "footprint:SAVAGE_IMPULSE": [
-      "savage_impulse"
-    ],
-    "footprint:SCHULTZ_LARSEN": [
-      "schultz_larsen"
-    ],
-    "footprint:SEEKINS_HAVAK": [
-      "seekins_hit",
-      "seekins_ph2"
-    ],
-    "footprint:SIG_CROSS": [
-      "sig_cross"
-    ],
-    "footprint:SIG_P226": [
-      "sig_p226"
-    ],
-    "footprint:SKB_505": [
-      "skb_505"
-    ],
-    "footprint:SKS": [
-      "sks"
-    ],
-    "footprint:STEVENS_320": [
-      "stevens_320"
-    ],
-    "footprint:STEVENS_555": [
-      "stevens_555"
-    ],
-    "footprint:STEYR_AUG": [
-      "steyr_aug"
-    ],
-    "footprint:STEYR_SBS": [
-      "steyr_carbon",
-      "steyr_monobloc",
-      "steyr_sbs",
-      "steyr_sm12"
-    ],
-    "footprint:STEYR_CHALLENGE": [
-      "steyr_challenge"
-    ],
-    "footprint:STEYR_MODEL_M": [
-      "steyr_luxus",
-      "steyr_ssg69"
-    ],
-    "footprint:STEYR_SCOUT": [
-      "steyr_scout"
-    ],
-    "footprint:STEYR_SSG08": [
-      "steyr_ssg08"
-    ],
-    "footprint:STEYR_ZEPHYR2": [
-      "steyr_zephyr2"
-    ],
-    "footprint:STOEGER_CONDOR": [
-      "stoeger_condor"
-    ],
-    "footprint:STOEGER_M3000": [
-      "stoeger_m3000",
-      "wby_element",
-      "wby_sa08"
-    ],
-    "footprint:SVT_40": [
-      "svt40"
-    ],
-    "footprint:SW_M29": [
-      "sw_m29"
-    ],
-    "footprint:SWISS_VETTERLI": [
-      "swiss_vetterli"
-    ],
-    "footprint:TC_COMPASS": [
-      "tc_compass"
-    ],
-    "footprint:TC_ENCORE": [
-      "tc_encore"
-    ],
-    "footprint:TC_HAWKEN": [
-      "tc_hawken"
-    ],
-    "footprint:TC_TRIUMPH": [
-      "tc_triumph"
-    ],
-    "footprint:TC_VENTURE": [
-      "tc_venture"
-    ],
-    "footprint:TIKKA_T3X": [
-      "tikka_arctic",
-      "tikka_battue",
-      "tikka_compact",
-      "tikka_ctr",
-      "tikka_forest",
-      "tikka_lite_ss",
-      "tikka_roughtech",
-      "tikka_t1x",
-      "tikka_t3_gen1",
-      "tikka_t3x",
-      "tikka_t3x_ace",
-      "tikka_taca1",
-      "tikka_upr",
-      "tikka_varm_ss",
-      "tikka_varmint",
-      "tikka_veil"
-    ],
-    "footprint:TIKKA_M55_M65": [
-      "tikka_m55",
-      "tikka_m595",
-      "tikka_m695"
-    ],
-    "footprint:TRAD_PENN": [
-      "trad_penn"
-    ],
-    "footprint:TRAPDOOR_1873": [
-      "trapdoor_1873",
-      "trapdoor_1884"
-    ],
-    "footprint:TYPE99": [
-      "type99"
-    ],
-    "footprint:WIN_1873": [
-      "uberti_1860",
-      "win1873",
-      "win_1866"
-    ],
-    "footprint:VETTERLI_1870": [
-      "vetterli_1870"
-    ],
-    "footprint:SAKO_VL63": [
-      "vl63"
-    ],
-    "footprint:WALTHER_KK500": [
-      "walther_kk500"
-    ],
-    "footprint:WALTHER_LG500": [
-      "walther_lg500"
-    ],
-    "footprint:WEATHERBY_MKV": [
-      "wby_accumark",
-      "weatherby_mkv"
-    ],
-    "footprint:WEATHERBY_ORION": [
-      "wby_orion"
-    ],
-    "footprint:WIN1886": [
-      "win1886"
-    ],
-    "footprint:WIN_94": [
-      "win1894",
-      "win94",
-      "win94_bigbore",
-      "win94_legacy",
-      "win94_trapper",
-      "win_m55",
-      "win_m64"
-    ],
-    "footprint:WIN70_LA": [
-      "win70",
-      "win70_alaskan",
-      "win70_ew",
-      "win70_laredo",
-      "win70_safari",
-      "win70_sporter",
-      "win_670",
-      "win_m54",
-      "win_m70"
-    ],
-    "footprint:WIN70_SA": [
-      "win70_coyote",
-      "win70_sa",
-      "win70_shadow",
-      "win70_stealth"
-    ],
-    "footprint:WIN_100": [
-      "win_100",
-      "win_1907"
-    ],
-    "footprint:WIN_101": [
-      "win_101"
-    ],
-    "footprint:WIN_1200_1300": [
-      "win_1200",
-      "win_1300",
-      "win_1400"
-    ],
-    "footprint:WIN_1876": [
-      "win_1876"
-    ],
-    "footprint:WIN_M62A": [
-      "win_1890",
-      "win_m06",
-      "win_m62a"
-    ],
-    "footprint:WIN_1895": [
-      "win_1895"
-    ],
-    "footprint:WIN_97": [
-      "win_1897_riot",
-      "win_m97"
-    ],
-    "footprint:WIN_69A": [
-      "win_69a",
-      "win_m67",
-      "win_m72",
-      "win_m75",
-      "win_m77"
-    ],
-    "footprint:WIN_88": [
-      "win_88"
-    ],
-    "footprint:WIN_63": [
-      "win_m190",
-      "win_m63",
-      "win_m74"
-    ],
-    "footprint:WIN_M21": [
-      "win_m21",
-      "win_m23"
-    ],
-    "footprint:WIN_MODEL12": [
-      "win_m42",
-      "win_model12"
-    ],
-    "footprint:WIN_M52": [
-      "win_m52"
-    ],
-    "footprint:WIN_M61": [
-      "win_m61"
-    ],
-    "footprint:WIN_71": [
-      "win_m71"
-    ],
-    "footprint:WIN_MODEL37": [
-      "win_model37"
-    ],
-    "footprint:WIN_SX2_SX4": [
-      "win_sx2",
-      "win_sx3",
-      "win_sx4"
-    ],
-    "footprint:WIN_SXP": [
-      "win_sxp"
-    ],
-    "footprint:WIN_WILDCAT": [
-      "win_wildcat"
-    ],
-    "footprint:WIN_XPR": [
-      "win_xpr",
-      "win_xpr_hunter"
     ]
   }
 }

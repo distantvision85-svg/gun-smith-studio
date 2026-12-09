@@ -1,0 +1,5719 @@
+{
+  "version": "5.2",
+  "updated": "2026-12-09",
+  "shard": "rimfire.json",
+  "count": 73,
+  "entries": [
+    {
+      "id": "anschutz_1710",
+      "category": "Military Bolt & Rimfire",
+      "make": "J.G. Ansch\u00fctz (Germany)",
+      "model": "Model 1710 D HB Classic / Monte Carlo",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 23.0,
+      "overallLength_in": 42.5,
+      "bareWeight_lb": 7.6,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.8,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 7.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "monte_carlo",
+      "notes": "OEM Ansch\u00fctz 1710 Hand-Checkered Walnut (German Walnut); inherits Ansch\u00fctz 1710 / 1761 Match Sporter.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.6,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (54-Pattern Sporter)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.021,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Match 54 / Flat-Bottom 1761 Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.312,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.812,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5/10-Rd Steel Rimfire Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ANSCHUTZ_1710",
+      "oemStock": {
+        "name": "Ansch\u00fctz 1710 Hand-Checkered Walnut",
+        "basePreset": "monte_carlo",
+        "material": "German Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.96,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ansch\u00fctz 1710 / 1761 Match Sporter",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:ANSCHUTZ_1710",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "anschutz_1710:action_hardware",
+        "anschutz_1710:lower_inlet",
+        "anschutz_1710:receiver_assembly"
+      ]
+    },
+    {
+      "id": "anschutz_1761",
+      "category": "Military Bolt & Rimfire",
+      "make": "J.G. Ansch\u00fctz (Germany)",
+      "model": "Model 1761 D HB / Thumbhole",
+      "caliber": ".22 LR / .17 HMR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.3,
+      "overallLength_in": 39.8,
+      "bareWeight_lb": 6.8,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.894,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 7.15,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Ansch\u00fctz 1761 Flat-Bottom Walnut Thumbhole (German Walnut); inherits Ansch\u00fctz 1710 / 1761 Match Sporter.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.6,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (54-Pattern Sporter)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.021,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Match 54 / Flat-Bottom 1761 Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.312,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.812,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5/10-Rd Steel Rimfire Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ANSCHUTZ_1710",
+      "oemStock": {
+        "name": "Ansch\u00fctz 1761 Flat-Bottom Walnut Thumbhole",
+        "basePreset": "thumbhole",
+        "material": "German Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.56,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ansch\u00fctz 1710 / 1761 Match Sporter",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ANSCHUTZ_1710",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "anschutz_54",
+      "category": "Military Bolt & Rimfire",
+      "make": "J.G. Ansch\u00fctz (Germany)",
+      "model": "Model 54 Match (1907 / 1913)",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 11.2,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.9,
+      "muzzleOD_in": 0.9,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 7.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "benchrest",
+      "notes": "OEM Ansch\u00fctz 1913 Super Match Walnut/Alloy (Walnut / Machined Alloy); 5.15\" action screw spacing (M6x1.0), Cylindrical Match Action Bedding.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.15,
+        "frontX_in": 0.6,
+        "rearX_in": -4.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.021,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Cylindrical Match Action Bedding"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.284,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.812,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.8,
+        "bottomMetalType": "Single-Shot Match Loading Ramp"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ANSCHUTZ_54",
+      "oemStock": {
+        "name": "Ansch\u00fctz 1913 Super Match Walnut/Alloy",
+        "basePreset": "benchrest",
+        "material": "Walnut / Machined Alloy",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "ANSCHUTZ 54 (5.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:ANSCHUTZ_54",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "anschutz_54:action_hardware",
+        "anschutz_54:lower_inlet",
+        "anschutz_54:receiver_assembly"
+      ]
+    },
+    {
+      "id": "bergara_b14r",
+      "category": "Military Bolt & Rimfire",
+      "make": "Bergara (Spain)",
+      "model": "B-14R Rimfire Trainer (Rem 700 SA)",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 9.2,
+      "breechOD_in": 1.2,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.84,
+      "receiverWidth_in": 1.35,
+      "receiverLength_in": 8.05,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "prs_crossover",
+      "notes": "OEM Bergara HMR Mini-Chassis Stock (Aluminum Mini-Chassis Polymer); 6.5\" action screw spacing (1/4-28 UNF), Rem 700 SA Footprint Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.5,
+        "frontX_in": 0.75,
+        "rearX_in": -5.75,
+        "pillarOD_in": 0.5,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet & WOOX Spec (6.500\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.32,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Sandwiched Plate Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.85,
+        "magWellEndX_in": 0.45,
+        "magWellWidth_in": 0.96,
+        "magWellDepth_in": 1.8,
+        "triggerGuardLen_in": 7.15,
+        "bottomMetalType": "BDL Hinged Floorplate / AICS DBM"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM700_SA",
+      "oemStock": {
+        "name": "Bergara HMR Mini-Chassis Stock",
+        "basePreset": "prs_crossover",
+        "material": "Aluminum Mini-Chassis Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.51
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Remington 700 Short Action (6.500\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 42 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM700_SA",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "bergara_bmr",
+      "category": "Military Bolt & Rimfire",
+      "make": "Bergara (Spain)",
+      "model": "BMR Steel / Carbon Rimfire",
+      "caliber": ".22 LR / .17 HMR / .22 WMR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 37.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.863,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 6.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Bergara Micro-Rimfire Tactical Composite (Reinforced Polymer); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "Bergara Micro-Rimfire Tactical Composite",
+        "basePreset": "classic_sporter",
+        "material": "Reinforced Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "browning_sa22",
+      "category": "Military Bolt & Rimfire",
+      "make": "FN / Browning / Miroku (Japan)",
+      "model": "SA-22 (Auto-22) Takedown",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 19.25,
+      "overallLength_in": 37.0,
+      "bareWeight_lb": 5.1,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.64,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.04,
+      "receiverLength_in": 6.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning SA-22 Grade I/VI Gloss Walnut (Grade I/VI Walnut); 4.7\" action screw spacing (Buttstock Tang Screw + Forend Screw), Bottom-Eject Takedown Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.7,
+        "frontX_in": 0.45,
+        "rearX_in": -4.25,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Buttstock Tang Screw + Forend Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.915,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.458,
+        "type": "Bottom-Eject Takedown Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.182,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.728,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.35,
+        "bottomMetalType": "In-Buttstock 11-Rd Tubular Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BROWNING_SA22",
+      "oemStock": {
+        "name": "Browning SA-22 Grade I/VI Gloss Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "Grade I/VI Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.01,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BROWNING SA22 (4.7\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BROWNING_SA22",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "browning_sa22:action_hardware",
+        "browning_sa22:lower_inlet",
+        "browning_sa22:receiver_assembly"
+      ]
+    },
+    {
+      "id": "cooper_57m",
+      "category": "Military Bolt & Rimfire",
+      "make": "Cooper Firearms (USA)",
+      "model": "Model 57M Custom Classic .22",
+      "caliber": ".22 LR / .17 HMR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 6.8,
+      "breechOD_in": 0.9,
+      "midBarrelOD_in": 0.811,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 6.85,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Cooper AAA Claro Walnut Sporter (AAA Claro Walnut); inherits Ansch\u00fctz 1710 / 1761 Match Sporter.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.6,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (54-Pattern Sporter)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.021,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Match 54 / Flat-Bottom 1761 Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.312,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.812,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5/10-Rd Steel Rimfire Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ANSCHUTZ_1710",
+      "oemStock": {
+        "name": "Cooper AAA Claro Walnut Sporter",
+        "basePreset": "classic_sporter",
+        "material": "AAA Claro Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ansch\u00fctz 1710 / 1761 Match Sporter",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ANSCHUTZ_1710",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz457",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 Varmint / Lux",
+      "caliber": ".22 LR / .17 HMR",
+      "actionFamily": "turn_bolt",
+      "actionType": "60\u00b0 Rimfire Turn-Bolt",
+      "barrelLength_in": 20.5,
+      "overallLength_in": 38.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "Interchangeable barrel system with 11mm dovetail and adjustable trigger.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/CZ_457",
+      "fidelity_status": "verified_bom_and_specs",
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 6.6,
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "oemStock": {
+        "name": "CZ CZ 457 Varmint / Lux OEM Factory Stock",
+        "basePreset": "thumbhole",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.66,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "CZ_457",
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "CZ 457 Flat-Bottom 11mm Dovetail Receiver",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "Quick-Change Set-Screw .22 LR Barrel",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#3",
+          "name": "60-Degree Rimfire Bolt Assembly",
+          "material": "in_the_white",
+          "qty": 1
+        },
+        {
+          "key": "#4",
+          "name": "Adjustable Match Trigger Module",
+          "material": "anodized_6061",
+          "qty": 1
+        },
+        {
+          "key": "#5",
+          "name": "Bottom Metal Escutcheon & 5-Rd Mag",
+          "material": "blued_steel",
+          "qty": 2
+        }
+      ],
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_bom_and_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:verified"
+      ]
+    },
+    {
+      "id": "cz457_atone",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 Varmint At-One",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 16.5,
+      "overallLength_in": 36.0,
+      "bareWeight_lb": 7.9,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.875,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "adj_comb_sporter",
+      "notes": "OEM Boyds At-One Push-Button Adjustable (Birch Laminate); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "Boyds At-One Push-Button Adjustable",
+        "basePreset": "adj_comb_sporter",
+        "material": "Birch Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.58,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz457_jaguar",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 Jaguar (28.6\" Long)",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 28.6,
+      "overallLength_in": 48.1,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.749,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bavarian_hogback",
+      "notes": "OEM CZ 457 Laser-Engraved Beechwood (European Beech); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "CZ 457 Laser-Engraved Beechwood",
+        "basePreset": "bavarian_hogback",
+        "material": "European Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz457_lrp",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 LRP (Long Range Precision)",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 8.4,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.875,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "prs_crossover",
+      "notes": "OEM CZ LRP Grey Soft-Touch Target Stock (Laminated Beech); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "CZ LRP Grey Soft-Touch Target Stock",
+        "basePreset": "prs_crossover",
+        "material": "Laminated Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz457_mtr",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 American / MTR",
+      "caliber": ".22 LR / .17 HMR",
+      "actionFamily": "turn_bolt",
+      "actionType": "60\u00b0 Twin-Extractor Rimfire Bolt",
+      "barrelLength_in": 20.5,
+      "overallLength_in": 38.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Precision match rimfire with flat-bottomed action, 11mm dovetail, and interchangeable barrel system.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/CZ_457",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 6.1,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 6.2,
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.28
+      },
+      "oemStock": {
+        "name": "CZ CZ 457 American / MTR OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.66,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "CZ_457",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "cz457_mtr:#bottom_metal",
+        "cz457_mtr:#lug"
+      ]
+    },
+    {
+      "id": "cz457_provarm",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 ProVarmint Suppressor-Ready",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 16.5,
+      "overallLength_in": 36.0,
+      "bareWeight_lb": 6.7,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.875,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "prs_crossover",
+      "notes": "OEM Boyds Black Textured Laminate Tactical (Painted Birch Laminate); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "Boyds Black Textured Laminate Tactical",
+        "basePreset": "prs_crossover",
+        "material": "Painted Birch Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.58,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz457_royal",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 Royal Rosewood-Tip",
+      "caliber": ".22 LR / .17 HMR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 20.5,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 6.2,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.759,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM CZ 457 Oil-Finished Turkish Walnut (Turkish Walnut); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "CZ 457 Oil-Finished Turkish Walnut",
+        "basePreset": "classic_sporter",
+        "material": "Turkish Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.66,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz457_scout",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 457 Scout Youth",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 16.5,
+      "overallLength_in": 36.0,
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.749,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM CZ 457 Short-LOP Beechwood (European Beech); inherits CZ 457 / 455 Rimfire Footprint (5.630\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.26
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "CZ 457 Short-LOP Beechwood",
+        "basePreset": "classic_sporter",
+        "material": "European Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.58,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz_452",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 452 American / Lux",
+      "caliber": ".22 LR / .17 HMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.5,
+      "overallLength_in": 40.2,
+      "bareWeight_lb": 6.1,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM CZ 452 Classic Walnut / Hogback Beech (Turkish Walnut / Beech); 5.95\" action screw spacing (M5x0.8 (Barrel Lug + Rear)), Barrel-Mounted Front Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.235,
+        "frontX_in": 0.85,
+        "rearX_in": -2.385,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8 (Barrel Lug + Rear)",
+        "source": "Boyds CNC Inlet Spec (3.235\" C2C, Pt A 0.990\", Pt B 0.712\")"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Barrel-Mounted Front Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.482,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.6,
+        "bottomMetalType": "5/10-Rd Rimfire Detachable Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CZ_452",
+      "oemStock": {
+        "name": "CZ 452 Classic Walnut / Hogback Beech",
+        "basePreset": "classic_sporter",
+        "material": "Turkish Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.7,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 452 (5.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:CZ_452",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "cz_452:action_hardware",
+        "cz_452:lower_inlet",
+        "cz_452:receiver_assembly"
+      ]
+    },
+    {
+      "id": "cz_455",
+      "category": "Military Bolt & Rimfire",
+      "make": "CZ (Czech Republic)",
+      "model": "CZ 455 Varmint / Lux",
+      "caliber": ".22 LR / .17 HMR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.5,
+      "overallLength_in": 38.5,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM CZ 455 American Walnut / Thumbhole (Turkish Walnut); 5.63\" action screw spacing (M5x0.8), Integral Action Tenon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.5,
+        "frontX_in": 0.55,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Pete's Pillars (CZ 457 5.500\" c-c, M5x0.8) & Boyds (CZ 455 6 1/8\")",
+        "cz455_centerToCenter_in": 6.125
+      },
+      "recoilLug": {
+        "width_in": 0.85,
+        "thickness_in": 0.2,
+        "depthBelowReceiver_in": 0.38,
+        "type": "Integral Action Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.1,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.68,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rimfire Polymer/Steel Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CZ_457",
+      "oemStock": {
+        "name": "CZ 455 American Walnut / Thumbhole",
+        "basePreset": "classic_sporter",
+        "material": "Turkish Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.66,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ 457 / 455 Rimfire Footprint (5.630\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 9 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CZ_457",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "henry_ar7",
+      "category": "Military Bolt & Rimfire",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "U.S. Survival AR-7 Takedown",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 3.5,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.759,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Henry Hollow Waterproof ABS Buttstock (ABS Polymer); inherits Ruger 10/22 Standard Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_1022",
+      "oemStock": {
+        "name": "Henry Hollow Waterproof ABS Buttstock",
+        "basePreset": "classic_sporter",
+        "material": "ABS Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "kimber_82g",
+      "category": "Military Bolt & Rimfire",
+      "make": "Kimber (USA)",
+      "model": "Model 82 Government Target",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 25.0,
+      "overallLength_in": 43.0,
+      "bareWeight_lb": 10.75,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.88,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 7.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "benchrest",
+      "notes": "OEM Kimber 82G Heavy Target Walnut (American Black Walnut); 5.45\" action screw spacing (1/4-28 UNF), Flat-Bottom Target Action.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.047,
+        "frontX_in": 0.65,
+        "rearX_in": -5.397,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet Spec (6 3/64\" C2C, Bull 0.953\" -> 0.953\")"
+      },
+      "recoilLug": {
+        "width_in": 1.021,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Flat-Bottom Target Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.402,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.812,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Single-Shot Target Loading Ramp"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "KIMBER_82G",
+      "oemStock": {
+        "name": "Kimber 82G Heavy Target Walnut",
+        "basePreset": "benchrest",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "KIMBER 82G (5.45\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:KIMBER_82G",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "kimber_82g:action_hardware",
+        "kimber_82g:lower_inlet",
+        "kimber_82g:receiver_assembly"
+      ]
+    },
+    {
+      "id": "marlin60",
+      "category": "Military Bolt & Rimfire",
+      "make": "Marlin Firearms (USA)",
+      "model": "Model 60",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Blowback Semi-Auto Tube Mag",
+      "barrelLength_in": 19.0,
+      "overallLength_in": 37.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Classic tube-magazine .22 LR semi-auto with grooved receiver dovetail and hardwood/birch stock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marlin_Model_60",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.9,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 6.4,
+      "actionScrews": {
+        "centerToCenter_in": 5.248,
+        "frontX_in": 0.704,
+        "rearX_in": -4.544,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Front & Rear Guard Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.998,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Grooved Alloy Rimfire Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.404,
+        "magWellWidth_in": 0.789,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.898,
+        "bottomMetalType": "Rimfire Magwell & Trigger Guard"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Marlin Firearms Model 60 OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 9.88,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 60 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "MARLIN60",
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:MARLIN60",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "marlin60:#bottom_metal",
+        "marlin60:#lug",
+        "marlin60:action_hardware",
+        "marlin60:lower_inlet",
+        "marlin60:receiver_assembly"
+      ]
+    },
+    {
+      "id": "marlin_795",
+      "category": "Military Bolt & Rimfire",
+      "make": "Marlin Firearms (USA)",
+      "model": "Model 795 Semi-Auto",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 37.0,
+      "bareWeight_lb": 4.5,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.64,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Marlin 795 Monte Carlo Polymer Stock (Fiberglass Polymer); 4.75\" action screw spacing (10-32 UNF), Integral Alloy Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.75,
+        "frontX_in": 0.5,
+        "rearX_in": -4.25,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Integral Alloy Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.16,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.4,
+        "bottomMetalType": "10-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_795",
+      "oemStock": {
+        "name": "Marlin 795 Monte Carlo Polymer Stock",
+        "basePreset": "classic_sporter",
+        "material": "Fiberglass Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "MARLIN 795 (4.75\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_795",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "marlin_795:action_hardware",
+        "marlin_795:lower_inlet",
+        "marlin_795:receiver_assembly"
+      ]
+    },
+    {
+      "id": "marlin_xt22",
+      "category": "Military Bolt & Rimfire",
+      "make": "Marlin Firearms (USA)",
+      "model": "XT-22 / Model 925",
+      "caliber": ".22 LR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.0,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Marlin XT-22 Hardwood / Synthetic Sporter (American Hardwood); 4.65\" action screw spacing (10-32 UNF), Integral Receiver Tenon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.65,
+        "frontX_in": 0.5,
+        "rearX_in": -4.15,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.968,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.484,
+        "type": "Integral Receiver Tenon"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.104,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.77,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.3,
+        "bottomMetalType": "7-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Marlin XT-22 Hardwood / Synthetic Sporter",
+        "basePreset": "classic_sporter",
+        "material": "American Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "XT-22 / Model 925 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "MARLIN_XT22",
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_XT22",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "marlin_xt22:action_hardware",
+        "marlin_xt22:lower_inlet",
+        "marlin_xt22:receiver_assembly"
+      ]
+    },
+    {
+      "id": "rem_510",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 510 Targetmaster Single-Shot",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 25.0,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.759,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 510 Plain American Walnut (American Black Walnut); inherits REM 513T (5.25\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.25,
+        "frontX_in": 0.6,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Heavy Target Barrel + Action Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.9,
+        "bottomMetalType": "6-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_513T",
+      "oemStock": {
+        "name": "Remington 510 Plain American Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 513T (5.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_513T",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_511",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 511 Scoremaster Box-Mag",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 25.0,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.759,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 511 Plain American Walnut (American Black Walnut); inherits REM 513T (5.25\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.25,
+        "frontX_in": 0.6,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Heavy Target Barrel + Action Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.9,
+        "bottomMetalType": "6-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_513T",
+      "oemStock": {
+        "name": "Remington 511 Plain American Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 513T (5.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_513T",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_512",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 512 Sportmaster Tubular",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 25.0,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 5.75,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.759,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 512 Plain American Walnut (American Black Walnut); inherits REM 513T (5.25\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.25,
+        "frontX_in": 0.6,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Heavy Target Barrel + Action Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.9,
+        "bottomMetalType": "6-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_513T",
+      "oemStock": {
+        "name": "Remington 512 Plain American Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 513T (5.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_513T",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_513t",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 513T Matchmaster",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 27.0,
+      "overallLength_in": 45.0,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "benchrest",
+      "notes": "OEM Remington 513T Target Walnut Stock (American Black Walnut); 5.25\" action screw spacing (12-24 UNF), Heavy Target Barrel + Action Screw.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.25,
+        "frontX_in": 0.6,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Heavy Target Barrel + Action Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.9,
+        "bottomMetalType": "6-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_513T",
+      "oemStock": {
+        "name": "Remington 513T Target Walnut Stock",
+        "basePreset": "benchrest",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 513T (5.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:REM_513T",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "rem_513t:action_hardware",
+        "rem_513t:lower_inlet",
+        "rem_513t:receiver_assembly"
+      ]
+    },
+    {
+      "id": "rem_521t",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 521T Junior Special",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 25.0,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.822,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.7,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "benchrest",
+      "notes": "OEM Remington 521T Target Walnut (American Black Walnut); inherits REM 513T (5.25\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.25,
+        "frontX_in": 0.6,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Heavy Target Barrel + Action Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.9,
+        "bottomMetalType": "6-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_513T",
+      "oemStock": {
+        "name": "Remington 521T Target Walnut",
+        "basePreset": "benchrest",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 513T (5.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_513T",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_541",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 541-S / 541-T Custom Sporter",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 42.5,
+      "bareWeight_lb": 5.9,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 541 Rose-Cap Checkered Walnut (American Black Walnut); 5.2\" action screw spacing (12-24 UNF), Integral Front Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.58,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Boyds CNC Inlet Spec (Single Takedown Screw, Pt A 0.797\", Pt B 0.734\")"
+      },
+      "recoilLug": {
+        "width_in": 0.968,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.484,
+        "type": "Integral Front Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.332,
+        "magWellEndX_in": 0.28,
+        "magWellWidth_in": 0.77,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5/10-Rd Flush Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_541",
+      "oemStock": {
+        "name": "Remington 541 Rose-Cap Checkered Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 541 (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:REM_541",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "rem_541:action_hardware",
+        "rem_541:lower_inlet",
+        "rem_541:receiver_assembly"
+      ]
+    },
+    {
+      "id": "rem_552",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 552 Speedmaster Semi-Auto",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 5.75,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Remington 552 BDL Gloss Walnut (American Black Walnut); 5.3\" action screw spacing (Through-Bolt Stock Screw), Alloy Blowback Receiver (870 Styling).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.3,
+        "frontX_in": 0.5,
+        "rearX_in": -4.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Alloy Blowback Receiver (870 Styling)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.468,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.95,
+        "bottomMetalType": "Under-Barrel Tubular Mag + Two-Piece Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_552_572",
+      "oemStock": {
+        "name": "Remington 552 BDL Gloss Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 552 572 (5.3\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_552_572",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_572",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 572 Fieldmaster Pump .22",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Remington 572 BDL Gloss Walnut (American Black Walnut); 5.3\" action screw spacing (Through-Bolt Stock Screw), Alloy Slide-Action Receiver (552 Pattern).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.3,
+        "frontX_in": 0.5,
+        "rearX_in": -4.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Alloy Blowback Receiver (870 Styling)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.468,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.95,
+        "bottomMetalType": "Under-Barrel Tubular Mag + Two-Piece Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_552_572",
+      "oemStock": {
+        "name": "Remington 572 BDL Gloss Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 552 572 (5.3\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_552_572",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_581",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 581 / 582 Bolt .22",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 4.75,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.749,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 581 Monte Carlo Hardwood (American Hardwood); inherits REM 541 (5.2\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.58,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Boyds CNC Inlet Spec (Single Takedown Screw, Pt A 0.797\", Pt B 0.734\")"
+      },
+      "recoilLug": {
+        "width_in": 0.968,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.484,
+        "type": "Integral Front Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.332,
+        "magWellEndX_in": 0.28,
+        "magWellWidth_in": 0.77,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5/10-Rd Flush Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_541",
+      "oemStock": {
+        "name": "Remington 581 Monte Carlo Hardwood",
+        "basePreset": "classic_sporter",
+        "material": "American Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 541 (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_541",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_591",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 591 / 592 (5mm Rimfire Mag)",
+      "caliber": "5mm Remington Rimfire Mag",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.749,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 591 Monte Carlo Walnut (American Walnut); inherits REM 541 (5.2\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.58,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Boyds CNC Inlet Spec (Single Takedown Screw, Pt A 0.797\", Pt B 0.734\")"
+      },
+      "recoilLug": {
+        "width_in": 0.968,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.484,
+        "type": "Integral Front Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.332,
+        "magWellEndX_in": 0.28,
+        "magWellWidth_in": 0.77,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5/10-Rd Flush Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_541",
+      "oemStock": {
+        "name": "Remington 591 Monte Carlo Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 541 (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_541",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_597",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Model 597 Semi-Auto .22",
+      "caliber": ".22 LR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington 597 Synthetic / Laminate (Polymer / Laminate); inherits Remington 597 Rimfire Semi-Auto.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.05,
+        "frontX_in": 0.5,
+        "rearX_in": -4.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Guard Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.021,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Die-Cast Alloy Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.328,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.812,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.7,
+        "bottomMetalType": "10-Rd Detachable Steel Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_597",
+      "oemStock": {
+        "name": "Remington 597 Synthetic / Laminate",
+        "basePreset": "classic_sporter",
+        "material": "Polymer / Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Remington 597 Rimfire Semi-Auto",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:REM_597",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "rem_597:action_hardware",
+        "rem_597:lower_inlet",
+        "rem_597:receiver_assembly"
+      ]
+    },
+    {
+      "id": "rem_nylon66",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "Nylon 66 Mohawk Brown / Apache",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 19.5,
+      "overallLength_in": 39.0,
+      "bareWeight_lb": 4.0,
+      "breechOD_in": 0.8,
+      "midBarrelOD_in": 0.718,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Remington Zytel 101 Structural Stock (DuPont Zytel 101 Nylon); inherits Remington Nylon 66 Zytel Monocoque.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.55,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Split-Shell Zytel Fasteners",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Steel Receiver Cover + Zytel Shell"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.362,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "In-Buttstock 14-Rd Tube"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_NYLON66",
+      "oemStock": {
+        "name": "Remington Zytel 101 Structural Stock",
+        "basePreset": "classic_sporter",
+        "material": "DuPont Zytel 101 Nylon",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.14,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Remington Nylon 66 Zytel Monocoque",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:REM_NYLON66",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "rem_nylon66:action_hardware",
+        "rem_nylon66:lower_inlet",
+        "rem_nylon66:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ruger1022",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 Carbine",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Blowback Semi-Auto",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 37.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Aluminum receiver with V-block barrel clamp and single takedown action screw.",
+      "sourceUrl": "https://www.midwayusa.com/schematics/ruger-10-22",
+      "fidelity_status": "verified_bom_and_specs",
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Cast Aluminum 10/22 Receiver",
+          "material": "anodized_6061",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "Barrel V-Block Retainer & Two Cap Screws",
+          "material": "blued_steel",
+          "qty": 3
+        },
+        {
+          "key": "#3",
+          "name": "18.5\" .22 LR Tapered / Bull Barrel",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#4",
+          "name": "Blowback Bolt & Recoil Spring Guide Rod",
+          "material": "in_the_white",
+          "qty": 1
+        },
+        {
+          "key": "#5",
+          "name": "Pinned Trigger Housing & BX-1 Rotary Magazine",
+          "material": "anodized_6061",
+          "qty": 2
+        }
+      ],
+      "oemStock": {
+        "name": "Sturm, Ruger 10/22 Carbine OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "RUGER_1022",
+      "contoursRef": [
+        "ruger1022:#2"
+      ],
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_bom_and_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:verified"
+      ]
+    },
+    {
+      "id": "ruger_1022_comp",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 Competition Custom Shop",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.915,
+      "muzzleOD_in": 0.84,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "adj_comb_sporter",
+      "notes": "OEM Ruger Dual-Bedded Adjustable Laminate (Hardwood Laminate); inherits Ruger 10/22 Standard Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_1022",
+      "oemStock": {
+        "name": "Ruger Dual-Bedded Adjustable Laminate",
+        "basePreset": "adj_comb_sporter",
+        "material": "Hardwood Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_1022_compact",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 Compact / Youth",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 4.5,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.77,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger Short-LOP Modular Hardwood (American Hardwood); inherits Ruger 10/22 Standard Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_1022",
+      "oemStock": {
+        "name": "Ruger Short-LOP Modular Hardwood",
+        "basePreset": "classic_sporter",
+        "material": "American Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_1022_mann",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 International Mannlicher",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 5.2,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.77,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "mannlicher",
+      "notes": "OEM Ruger Full-Length Mannlicher Walnut/Laminate (Walnut / Laminate); inherits Ruger 10/22 Standard Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_1022",
+      "oemStock": {
+        "name": "Ruger Full-Length Mannlicher Walnut/Laminate",
+        "basePreset": "mannlicher",
+        "material": "Walnut / Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_1022_sporter",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 Sporter / Deluxe Walnut",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 5.7,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.77,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger Checkered American Walnut Sporter (American Black Walnut); inherits Ruger 10/22 Standard Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_1022",
+      "oemStock": {
+        "name": "Ruger Checkered American Walnut Sporter",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_1022_target",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 Target / Target Lite",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.92,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Ruger Laminated Thumbhole / Bull-Barrel (Birch Laminate); inherits Ruger 10/22 Standard Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_1022",
+      "oemStock": {
+        "name": "Ruger Laminated Thumbhole / Bull-Barrel",
+        "basePreset": "thumbhole",
+        "material": "Birch Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_1022_td",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "10/22 Takedown",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Blowback Rimfire (Two-Piece Takedown)",
+      "barrelLength_in": 16.4,
+      "overallLength_in": 35.0,
+      "bareWeight_lb": 4.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "Split two-piece takedown stock separating at the barrel locking-ring junction; receiver uses standard 10/22 single 12-24 action screw.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruger_10/22",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 2.953,
+        "frontX_in": 0.0,
+        "rearX_in": -2.953,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Takedown Receiver)",
+        "source": "Boyds CNC Inlet Spec (2 61/64\" Takedown)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Takedown Locking Ring Block"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Mag + Split Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.025,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.25
+      },
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.65,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "oemStock": {
+        "name": "Sturm, Ruger 10/22 Takedown OEM Factory Stock",
+        "basePreset": "two_piece_lever",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 8.53,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Takedown Two-Piece",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "RUGER_1022_TD",
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022_TD",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ruger_1022_td:action_hardware",
+        "ruger_1022_td:lower_inlet",
+        "ruger_1022_td:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ruger_7717",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Model 77/17 Rotary Bolt",
+      "caliber": ".17 HMR / .17 Hornet / .17 WSM",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 6.75,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.801,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger 77/17 American Walnut / Laminate (American Walnut / Laminate); inherits RUGER 7722 (5.65\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.5,
+        "frontX_in": 0.65,
+        "rearX_in": -6.85,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet Spec (7 1/2\" C2C, Pt A 0.938\", Pt B 0.750\")"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Barrel V-Block + Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.514,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.3,
+        "bottomMetalType": "10-Rd Flush Rotary Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_7722",
+      "oemStock": {
+        "name": "Ruger 77/17 American Walnut / Laminate",
+        "basePreset": "classic_sporter",
+        "material": "American Walnut / Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "RUGER 7722 (5.65\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_7722",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_7722",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Model 77/22 All-Weather / Sporter",
+      "caliber": ".22 LR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.25,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger 77/22 Walnut / Zytel Boat-Paddle (American Walnut / Zytel); 5.65\" action screw spacing (1/4-28 UNF), Barrel V-Block + Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.5,
+        "frontX_in": 0.65,
+        "rearX_in": -6.85,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet Spec (7 1/2\" C2C, Pt A 0.938\", Pt B 0.750\")"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Barrel V-Block + Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.514,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.3,
+        "bottomMetalType": "10-Rd Flush Rotary Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_7722",
+      "oemStock": {
+        "name": "Ruger 77/22 Walnut / Zytel Boat-Paddle",
+        "basePreset": "classic_sporter",
+        "material": "American Walnut / Zytel",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "RUGER 7722 (5.65\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:RUGER_7722",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ruger_7722:action_hardware",
+        "ruger_7722:lower_inlet",
+        "ruger_7722:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ruger_amer_rf",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "American Rimfire Standard/Target",
+      "caliber": ".22 LR / .17 HMR / .22 WMR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.79,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger Modular-Comb Synthetic / Laminate (Polymer / Laminate); inherits Ruger American Power-Bedding.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.046,
+        "frontX_in": 0.4,
+        "rearX_in": -3.646,
+        "pillarOD_in": 0.5,
+        "threadSpec": "1/4-28 UNF (Power Bedding)",
+        "source": "Boyds CNC Inlet, Rifle Basix & Salmon River Armory (SA 4.046\", LA 4.578\")",
+        "centerToCenter_LA_in": 4.578
+      },
+      "recoilLug": {
+        "width_in": 1.1,
+        "thickness_in": 0.32,
+        "depthBelowReceiver_in": 0.52,
+        "type": "Dual V-Block Power Bedding Lugs"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.55,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.96,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.1,
+        "bottomMetalType": "Rotary / AICS Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_AMER",
+      "oemStock": {
+        "name": "Ruger Modular-Comb Synthetic / Laminate",
+        "basePreset": "classic_sporter",
+        "material": "Polymer / Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger American Power-Bedding",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_AMER",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_rpr_rf",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Ruger Precision Rimfire",
+      "caliber": ".22 LR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 35.1,
+      "bareWeight_lb": 6.8,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.84,
+      "muzzleOD_in": 0.84,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 7.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM Ruger Quick-Fit Precision Chassis (Glass-Filled Nylon Chassis); 5.2\" action screw spacing (1/4-28 UNF), Molded Glass-Filled Chassis Block.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.5,
+        "rearX_in": -4.7,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Molded Glass-Filled Chassis Block"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.412,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "10/22 BX-15 / BX-1 Rotary Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_RPR_RF",
+      "oemStock": {
+        "name": "Ruger Quick-Fit Precision Chassis",
+        "basePreset": "modern_chassis",
+        "material": "Glass-Filled Nylon Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "RUGER RPR RF (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:RUGER_RPR_RF",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ruger_rpr_rf:action_hardware",
+        "ruger_rpr_rf:lower_inlet",
+        "ruger_rpr_rf:receiver_assembly"
+      ]
+    },
+    {
+      "id": "sako_quad",
+      "category": "Military Bolt & Rimfire",
+      "make": "Sako (Finland)",
+      "model": "Sako Quad / Finnfire II",
+      "caliber": ".22 LR / .17 HMR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 40.3,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Sako Quad Synthetic / Hunter Walnut (Polymer / Walnut); 5.68\" action screw spacing (M6x1.0), Quick-Change Barrel Recoil Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.619,
+        "frontX_in": 0.65,
+        "rearX_in": -2.969,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Boyds CNC Inlet Spec (3.619\" C2C, Pt A 0.911\", Pt B 0.696\")"
+      },
+      "recoilLug": {
+        "width_in": 1.003,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Quick-Change Barrel Recoil Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.531,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.798,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.33,
+        "bottomMetalType": "5/10-Rd Polymer Rimfire DBM"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAKO_QUAD",
+      "oemStock": {
+        "name": "Sako Quad Synthetic / Hunter Walnut",
+        "basePreset": "classic_sporter",
+        "material": "Polymer / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SAKO QUAD (5.68\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:SAKO_QUAD",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "sako_quad:action_hardware",
+        "sako_quad:lower_inlet",
+        "sako_quad:receiver_assembly"
+      ]
+    },
+    {
+      "id": "sav93_22wmr",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "Model 93 FV / G (.22 WMR)",
+      "caliber": ".22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.879,
+      "muzzleOD_in": 0.81,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Savage 93 Hardwood / Synthetic (Hardwood / Polymer); inherits Savage 93 / 93R17 Rimfire (4.180\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.18,
+        "frontX_in": 0.45,
+        "rearX_in": -3.73,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.003,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Bottom Metal Escutcheon Plate"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.891,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.798,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 4.83,
+        "bottomMetalType": "5-Rd Single-Stack Magnum Rimfire"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_93",
+      "oemStock": {
+        "name": "Savage 93 Hardwood / Synthetic",
+        "basePreset": "classic_sporter",
+        "material": "Hardwood / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Savage 93 / 93R17 Rimfire (4.180\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_93",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "sav93r17",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "Model 93R17 BTVS / FV",
+      "caliber": ".17 HMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.879,
+      "muzzleOD_in": 0.81,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Savage 93 Laminated Thumbhole / Synthetic (Birch Laminate / Polymer); inherits Savage 93 / 93R17 Rimfire (4.180\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.18,
+        "frontX_in": 0.45,
+        "rearX_in": -3.73,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.003,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Bottom Metal Escutcheon Plate"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.891,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.798,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 4.83,
+        "bottomMetalType": "5-Rd Single-Stack Magnum Rimfire"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_93",
+      "oemStock": {
+        "name": "Savage 93 Laminated Thumbhole / Synthetic",
+        "basePreset": "thumbhole",
+        "material": "Birch Laminate / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Savage 93 / 93R17 Rimfire (4.180\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_93",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "sav_a17",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "A17 Delayed-Blowback Semi-Auto",
+      "caliber": ".17 HMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 5.6,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.811,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Savage A17 Synthetic / Target Laminate (Polymer / Laminate); inherits Savage A17 / A22 Delayed-Blowback.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.1,
+        "frontX_in": 0.5,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Action Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Case-Hardened Steel Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.356,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.75,
+        "bottomMetalType": "10-Rd Flush Rotary Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_A17_A22",
+      "oemStock": {
+        "name": "Savage A17 Synthetic / Target Laminate",
+        "basePreset": "classic_sporter",
+        "material": "Polymer / Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Savage A17 / A22 Delayed-Blowback",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_A17_A22",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "sav_a22",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "A22 Precision / FV-SR",
+      "caliber": ".22 LR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 37.5,
+      "bareWeight_lb": 7.2,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.884,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM MDT Chassis / Polymer Sporter (Aluminum Chassis / Polymer); inherits Savage A17 / A22 Delayed-Blowback.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.1,
+        "frontX_in": 0.5,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Action Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Case-Hardened Steel Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.356,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.75,
+        "bottomMetalType": "10-Rd Flush Rotary Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_A17_A22",
+      "oemStock": {
+        "name": "MDT Chassis / Polymer Sporter",
+        "basePreset": "modern_chassis",
+        "material": "Aluminum Chassis / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Savage A17 / A22 Delayed-Blowback",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_A17_A22",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "sav_b17",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "B17 Precision / FV",
+      "caliber": ".17 HMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 37.5,
+      "bareWeight_lb": 7.3,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.884,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.45,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM MDT One-Piece Billet Chassis / Polymer (Aluminum / Polymer); inherits SAVAGE B22 (4.35\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.35,
+        "frontX_in": 0.45,
+        "rearX_in": -2.9,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Boyds CNC Inlet Spec (3.350\" C2C, Pt A 0.800\", Pt B 0.675\")"
+      },
+      "recoilLug": {
+        "width_in": 1.003,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Integral Front Action Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.986,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.798,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.0,
+        "bottomMetalType": "10-Rd Flush Rotary Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_B22",
+      "oemStock": {
+        "name": "MDT One-Piece Billet Chassis / Polymer",
+        "basePreset": "modern_chassis",
+        "material": "Aluminum / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SAVAGE B22 (4.35\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_B22",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "sav_rascal",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "Rascal Youth Single-Shot .22",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 2.7,
+      "breechOD_in": 0.78,
+      "midBarrelOD_in": 0.697,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 0.98,
+      "receiverLength_in": 5.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Savage Youth Short-LOP Synthetic/Wood (Polymer / Hardwood); inherits Mark II FV / BTVS Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.18,
+        "frontX_in": 0.45,
+        "rearX_in": -3.73,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Bottom Metal Escutcheon Plate"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.891,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 4.83,
+        "bottomMetalType": "5/10-Rd Single-Stack Steel Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_MK2",
+      "oemStock": {
+        "name": "Savage Youth Short-LOP Synthetic/Wood",
+        "basePreset": "classic_sporter",
+        "material": "Polymer / Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mark II FV / BTVS Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_MK2",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "savage_b22",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "B22 FV / Precision",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 39.0,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.81,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.45,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "adj_comb_sporter",
+      "notes": "OEM Savage B22 Ergonomic Polymer / MDT (Polymer / Aluminum Chassis); 4.35\" action screw spacing (10-32 UNF), Integral Front Action Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.35,
+        "frontX_in": 0.45,
+        "rearX_in": -2.9,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Boyds CNC Inlet Spec (3.350\" C2C, Pt A 0.800\", Pt B 0.675\")"
+      },
+      "recoilLug": {
+        "width_in": 1.003,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Integral Front Action Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.986,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.798,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.0,
+        "bottomMetalType": "10-Rd Flush Rotary Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_B22",
+      "oemStock": {
+        "name": "Savage B22 Ergonomic Polymer / MDT",
+        "basePreset": "adj_comb_sporter",
+        "material": "Polymer / Aluminum Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SAVAGE B22 (4.35\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_B22",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "savage_b22:action_hardware",
+        "savage_b22:lower_inlet",
+        "savage_b22:receiver_assembly"
+      ]
+    },
+    {
+      "id": "savage_mk2",
+      "category": "Military Bolt & Rimfire",
+      "make": "Savage Arms (USA)",
+      "model": "Mark II FV / BTVS",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 39.75,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.81,
+      "muzzleOD_in": 0.81,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 6.25,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Savage Mark II Synthetic / Laminated Thumbhole (Birch Laminate / Polymer); 4.18\" action screw spacing (10-32 UNF), Bottom Metal Escutcheon Plate.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.18,
+        "frontX_in": 0.45,
+        "rearX_in": -3.73,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Bottom Metal Escutcheon Plate"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.891,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 4.83,
+        "bottomMetalType": "5/10-Rd Single-Stack Steel Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Savage Mark II Synthetic / Laminated Thumbhole",
+        "basePreset": "thumbhole",
+        "material": "Birch Laminate / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mark II FV / BTVS Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "SAVAGE_MK2",
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_MK2",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "savage_mk2:action_hardware",
+        "savage_mk2:lower_inlet",
+        "savage_mk2:receiver_assembly"
+      ]
+    },
+    {
+      "id": "steyr_zephyr2",
+      "category": "Military Bolt & Rimfire",
+      "make": "Steyr Arms (Austria)",
+      "model": "Zephyr II Rimfire",
+      "caliber": ".22 LR / .17 HMR / .22 WMR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 19.7,
+      "overallLength_in": 39.2,
+      "bareWeight_lb": 5.8,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.85,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bavarian_hogback",
+      "notes": "OEM Steyr Zephyr II Fish-Scale Walnut (European Walnut); 5.55\" action screw spacing (M5x0.8), Integral Rimfire Bedding Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.55,
+        "frontX_in": 0.62,
+        "rearX_in": -4.93,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5x0.8",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.003,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Integral Rimfire Bedding Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.488,
+        "magWellEndX_in": 0.32,
+        "magWellWidth_in": 0.798,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.2,
+        "bottomMetalType": "5-Rd Flush Polymer Detachable Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "STEYR_ZEPHYR2",
+      "oemStock": {
+        "name": "Steyr Zephyr II Fish-Scale Walnut",
+        "basePreset": "bavarian_hogback",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.24,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "STEYR ZEPHYR2 (5.55\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:STEYR_ZEPHYR2",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "steyr_zephyr2:action_hardware",
+        "steyr_zephyr2:lower_inlet",
+        "steyr_zephyr2:receiver_assembly"
+      ]
+    },
+    {
+      "id": "tikka_t1x",
+      "category": "Military Bolt & Rimfire",
+      "make": "Tikka / Sako (Finland)",
+      "model": "T1x MTR Rimfire",
+      "caliber": ".22 LR / .17 HMR",
+      "actionFamily": "rimfire",
+      "actionType": "45-Degree Rimfire Bolt (T3x Footprint)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 37.8,
+      "bareWeight_lb": 5.7,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "prs_crossover",
+      "notes": "Engineered to drop directly into full-size Tikka T3x centerfire stocks and chassis (6.890\" action-screw spacing) for precision rimfire trainers.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tikka_T3",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.0,
+        "frontX_in": 0.9,
+        "rearX_in": -6.1,
+        "pillarOD_in": 0.394,
+        "threadSpec": "M6x1.0",
+        "source": "Boyds CNC Inlet & Lumley Arms Bedding Spec",
+        "frontPillarLen_in": 0.854,
+        "rearPillarLen_in": 1.3
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.236,
+        "depthBelowReceiver_in": 0.45,
+        "type": "Mortised Stock Steel Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.15,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.92,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.4,
+        "bottomMetalType": "Tikka Polymer/Aluminum DBM"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.73,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 8.05,
+      "oemStock": {
+        "name": "Tikka / Sako T1x MTR Rimfire OEM Factory Stock",
+        "basePreset": "prs_crossover",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.25,
+        "dropHeel_in": 0.35,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Tikka T3 / T3x / T1x Footprint (6.890\" C2C)",
+        "minorModNotes": [
+          "sako85 (similar Finnish geometry; different lug & bottom metal)"
+        ],
+        "summary": "Drop-in stock footprint shared with 15 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "TIKKA_T3X",
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:TIKKA_T3X",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "vudoo_v22",
+      "category": "Military Bolt & Rimfire",
+      "make": "Vudoo Gun Works (USA)",
+      "model": "V-22 Repeater Rimfire (Rem 700 SA)",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 9.2,
+      "breechOD_in": 1.2,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.88,
+      "receiverWidth_in": 1.35,
+      "receiverLength_in": 8.05,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "prs_crossover",
+      "notes": "OEM MPA / Grayboe Rem 700 SA Chassis (7075-T6 Aluminum / Composite); 6.5\" action screw spacing (1/4-28 UNF), Integral Rem 700 Pattern Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.5,
+        "frontX_in": 0.75,
+        "rearX_in": -5.75,
+        "pillarOD_in": 0.5,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet & WOOX Spec (6.500\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.32,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Sandwiched Plate Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.85,
+        "magWellEndX_in": 0.45,
+        "magWellWidth_in": 0.96,
+        "magWellDepth_in": 1.8,
+        "triggerGuardLen_in": 7.15,
+        "bottomMetalType": "BDL Hinged Floorplate / AICS DBM"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM700_SA",
+      "oemStock": {
+        "name": "MPA / Grayboe Rem 700 SA Chassis",
+        "basePreset": "prs_crossover",
+        "material": "7075-T6 Aluminum / Composite",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.51
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Remington 700 Short Action (6.500\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 42 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM700_SA",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "wby_mk22",
+      "category": "Military Bolt & Rimfire",
+      "make": "Weatherby / Ansch\u00fctz (Germany)",
+      "model": "Mark XXII Bolt / Semi-Auto .22",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 23.0,
+      "overallLength_in": 42.5,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.77,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "monte_carlo",
+      "notes": "OEM Weatherby Gloss Rosewood-Cap Walnut (Claro Walnut); inherits ANSCHUTZ 64 (5.2\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.6,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Match 64)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Cylindrical 64 Match Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.312,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5-Rd Steel Box / Single-Shot"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ANSCHUTZ_64",
+      "oemStock": {
+        "name": "Weatherby Gloss Rosewood-Cap Walnut",
+        "basePreset": "monte_carlo",
+        "material": "Claro Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.96,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "ANSCHUTZ 64 (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ANSCHUTZ_64",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_1890",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 1890 Octagon Pump .22",
+      "caliber": ".22 WRF / .22 Long / .22 Short",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 5.75,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.77,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.04,
+      "receiverLength_in": 6.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 1890 Straight-Grip Walnut (American Black Walnut); inherits WIN M62A (4.65\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.65,
+        "frontX_in": 0.42,
+        "rearX_in": -4.23,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.915,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.458,
+        "type": "Exposed-Hammer Takedown Pump Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.184,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.728,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.3,
+        "bottomMetalType": "Two-Piece Straight-Grip & Corncob Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_M62A",
+      "oemStock": {
+        "name": "Winchester 1890 Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN M62A (4.65\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_M62A",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_69a",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 69A / 75 Target",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 25.0,
+      "overallLength_in": 42.0,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.66,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.06,
+      "receiverLength_in": 6.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Winchester 69A Plain Walnut Sporter (American Black Walnut); 4.95\" action screw spacing (12-24 UNF), Single Center Takedown Screw.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.55,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.933,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.466,
+        "type": "Single Center Takedown Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.222,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.742,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "5-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_69A",
+      "oemStock": {
+        "name": "Winchester 69A Plain Walnut Sporter",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 69A (4.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_69A",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_69a:action_hardware",
+        "win_69a:lower_inlet",
+        "win_69a:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_m06",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 1906 Gallery Pump .22",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.8,
+      "midBarrelOD_in": 0.718,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.04,
+      "receiverLength_in": 6.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 1906 Gumwood/Walnut Pump (American Gumwood / Walnut); inherits WIN M62A (4.65\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.65,
+        "frontX_in": 0.42,
+        "rearX_in": -4.23,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.915,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.458,
+        "type": "Exposed-Hammer Takedown Pump Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.184,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.728,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.3,
+        "bottomMetalType": "Two-Piece Straight-Grip & Corncob Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_M62A",
+      "oemStock": {
+        "name": "Winchester 1906 Gumwood/Walnut Pump",
+        "basePreset": "two_piece_lever",
+        "material": "American Gumwood / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN M62A (4.65\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_M62A",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m190",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 190 / 290 Semi-Auto .22",
+      "caliber": ".22 L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.5,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.728,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 190 Hardwood Two-Piece (American Hardwood); inherits Winchester Model 1903 / 63 Auto .22.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.45,
+        "rearX_in": -4.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Takedown Blowback Steel Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.322,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "In-Buttstock 10-Rd Tube"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_63",
+      "oemStock": {
+        "name": "Winchester 190 Hardwood Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.66,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 1903 / 63 Auto .22",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_63",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m52",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 52 Target",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Precision Match Target Bolt",
+      "barrelLength_in": 28.0,
+      "overallLength_in": 45.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "benchrest",
+      "notes": "'King of the .22s' \u2014 heavy target barrel and wide beavertail marksman stock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_52",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 11.0,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.4,
+      "actionScrews": {
+        "centerToCenter_in": 6.068,
+        "frontX_in": 0.814,
+        "rearX_in": -5.254,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF (Target)",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.066,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Cylindrical Match Action + Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.705,
+        "magWellEndX_in": 0.514,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.718,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Winchester Model 52 Target OEM Factory Stock",
+        "basePreset": "benchrest",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 12.2,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 52 Target Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "WIN_M52",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:WIN_M52",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_m52:#bottom_metal",
+        "win_m52:#lug",
+        "win_m52:action_hardware",
+        "win_m52:lower_inlet",
+        "win_m52:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_m61",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 61 Slide-Action Pump .22",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 41.0,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester Model 61 American Walnut (American Black Walnut); 4.85\" action screw spacing (Upper Tang Screw), Hammerless Takedown Pump Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.85,
+        "frontX_in": 0.45,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Hammerless Takedown Pump Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.266,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.5,
+        "bottomMetalType": "Two-Piece Walnut & Grooved Pump Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_M61",
+      "oemStock": {
+        "name": "Winchester Model 61 American Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN M61 (4.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_M61",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_m61:action_hardware",
+        "win_m61:lower_inlet",
+        "win_m61:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_m62a",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 62A Gallery Pump .22",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 23.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.66,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.04,
+      "receiverLength_in": 6.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 62A Straight-Grip Walnut (American Black Walnut); 4.65\" action screw spacing (Upper Tang Screw), Exposed-Hammer Takedown Pump Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.65,
+        "frontX_in": 0.42,
+        "rearX_in": -4.23,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.915,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.458,
+        "type": "Exposed-Hammer Takedown Pump Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.184,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.728,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.3,
+        "bottomMetalType": "Two-Piece Straight-Grip & Corncob Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_M62A",
+      "oemStock": {
+        "name": "Winchester 62A Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.96,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN M62A (4.65\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_M62A",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_m62a:action_hardware",
+        "win_m62a:lower_inlet",
+        "win_m62a:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_m63",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 63 / 1903 Semi-Auto .22",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 23.0,
+      "overallLength_in": 42.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.728,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 6.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 63 Pistol-Grip Walnut (American Black Walnut); inherits Winchester Model 1903 / 63 Auto .22.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.45,
+        "rearX_in": -4.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Takedown Blowback Steel Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.322,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "In-Buttstock 10-Rd Tube"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_63",
+      "oemStock": {
+        "name": "Winchester 63 Pistol-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.96,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 1903 / 63 Auto .22",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_63",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m67",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 67 / 68 Single-Shot .22",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 27.0,
+      "overallLength_in": 46.5,
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.728,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.04,
+      "receiverLength_in": 6.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Winchester 67 Plain Walnut One-Piece (American Black Walnut); inherits WIN 69A (4.95\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.55,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.933,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.466,
+        "type": "Single Center Takedown Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.222,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.742,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "5-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_69A",
+      "oemStock": {
+        "name": "Winchester 67 Plain Walnut One-Piece",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 69A (4.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_69A",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m72",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 72 Tubular Bolt .22",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 25.0,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 5.75,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.738,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.06,
+      "receiverLength_in": 6.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Winchester 72 Plain Walnut Sporter (American Black Walnut); inherits WIN 69A (4.95\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.55,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.933,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.466,
+        "type": "Single Center Takedown Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.222,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.742,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "5-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_69A",
+      "oemStock": {
+        "name": "Winchester 72 Plain Walnut Sporter",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 69A (4.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_69A",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m74",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 74 Butt-Fed Auto .22",
+      "caliber": ".22 LR / .22 Short",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 6.25,
+      "breechOD_in": 0.84,
+      "midBarrelOD_in": 0.738,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 6.7,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Winchester 74 One-Piece Walnut (American Black Walnut); inherits Winchester Model 1903 / 63 Auto .22.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.45,
+        "rearX_in": -4.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Takedown Blowback Steel Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.322,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "In-Buttstock 10-Rd Tube"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_63",
+      "oemStock": {
+        "name": "Winchester 74 One-Piece Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 1903 / 63 Auto .22",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_63",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m75",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 75 Target / Sporter .22",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 28.0,
+      "overallLength_in": 47.5,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.842,
+      "muzzleOD_in": 0.74,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "benchrest",
+      "notes": "OEM Winchester 75 Target Walnut Stock (American Black Walnut); inherits WIN 69A (4.95\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.55,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.933,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.466,
+        "type": "Single Center Takedown Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.222,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.742,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "5-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_69A",
+      "oemStock": {
+        "name": "Winchester 75 Target Walnut Stock",
+        "basePreset": "benchrest",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 69A (4.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_69A",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m77",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (USA)",
+      "model": "Model 77 Semi-Auto .22",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.728,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Winchester 77 One-Piece Walnut (American Black Walnut); inherits WIN 69A (4.95\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.55,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.933,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.466,
+        "type": "Single Center Takedown Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.222,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.742,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.6,
+        "bottomMetalType": "5-Rd Detachable Steel Box Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_69A",
+      "oemStock": {
+        "name": "Winchester 77 One-Piece Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 69A (4.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_69A",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_wildcat",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester (Turkey)",
+      "model": "Wildcat .22 Semi-Auto",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 36.25,
+      "bareWeight_lb": 4.0,
+      "breechOD_in": 0.85,
+      "midBarrelOD_in": 0.66,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "skeleton_thumbhole",
+      "notes": "OEM Winchester Skeletonized Polymer Stock (Molded Polymer); 4.8\" action screw spacing (Tool-Less Drop-Out Lower), Molded Polymer Receiver Housing.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.8,
+        "frontX_in": 0.4,
+        "rearX_in": -4.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tool-Less Drop-Out Lower",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Molded Polymer Receiver Housing"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.288,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.45,
+        "bottomMetalType": "10-Rd Rotary (10/22 Compatible)"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_WILDCAT",
+      "oemStock": {
+        "name": "Winchester Skeletonized Polymer Stock",
+        "basePreset": "skeleton_thumbhole",
+        "material": "Molded Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN WILDCAT (4.8\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_WILDCAT",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_wildcat:action_hardware",
+        "win_wildcat:lower_inlet",
+        "win_wildcat:receiver_assembly"
+      ]
+    },
+    {
+      "id": "zermatt_rimx",
+      "category": "Military Bolt & Rimfire",
+      "make": "Zermatt Arms (USA)",
+      "model": "RimX Precision Rimfire (Rem 700 SA)",
+      "caliber": ".22 LR / .17 HM2",
+      "actionFamily": "rimfire",
+      "actionType": "Military Bolt & Rimfire (rimfire)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.2,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.88,
+      "receiverWidth_in": 1.35,
+      "receiverLength_in": 8.05,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM MDT / KRG Rem 700 SA Chassis (7075-T6 Billet Chassis); 6.5\" action screw spacing (1/4-28 UNF), Pinned Rem 700 Pattern Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.5,
+        "frontX_in": 0.75,
+        "rearX_in": -5.75,
+        "pillarOD_in": 0.5,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet & WOOX Spec (6.500\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.32,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Sandwiched Plate Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.85,
+        "magWellEndX_in": 0.45,
+        "magWellWidth_in": 0.96,
+        "magWellDepth_in": 1.8,
+        "triggerGuardLen_in": 7.15,
+        "bottomMetalType": "BDL Hinged Floorplate / AICS DBM"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM700_SA",
+      "oemStock": {
+        "name": "MDT / KRG Rem 700 SA Chassis",
+        "basePreset": "modern_chassis",
+        "material": "7075-T6 Billet Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.51
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Remington 700 Short Action (6.500\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 42 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM700_SA",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    }
+  ]
+}

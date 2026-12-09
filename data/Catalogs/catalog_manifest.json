@@ -1,0 +1,48 @@
+{
+  "version": "5.2",
+  "updated": "2026-12-09",
+  "total_firearms": 682,
+  "total_footprints": 274,
+  "footprints_file": "../footprints.json",
+  "index_file": "../index.json",
+  "tag_index_file": "../tag_index.json",
+  "schema_file": "../schema.json",
+  "shards": [
+    {
+      "file": "bolt_modern.json",
+      "count": 279
+    },
+    {
+      "file": "bolt_military.json",
+      "count": 63
+    },
+    {
+      "file": "rimfire.json",
+      "count": 73
+    },
+    {
+      "file": "straight_pull.json",
+      "count": 23
+    },
+    {
+      "file": "lever_single_shot.json",
+      "count": 67
+    },
+    {
+      "file": "semi_auto_msr.json",
+      "count": 35
+    },
+    {
+      "file": "shotguns.json",
+      "count": 104
+    },
+    {
+      "file": "airguns_target.json",
+      "count": 20
+    },
+    {
+      "file": "muzzleloaders_handguns.json",
+      "count": 18
+    }
+  ]
+}

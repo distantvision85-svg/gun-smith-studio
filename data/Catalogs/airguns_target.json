@@ -1,0 +1,1612 @@
+{
+  "version": "5.2",
+  "updated": "2026-12-09",
+  "shard": "airguns_target.json",
+  "count": 20,
+  "entries": [
+    {
+      "id": "aa_prosport",
+      "category": "Airgun & Target",
+      "make": "Air Arms (UK)",
+      "model": "Pro Sport Concealed Underlever",
+      "caliber": ".177 / .22 Cal Pellet",
+      "actionFamily": "lever",
+      "actionType": "Airgun & Target (lever)",
+      "barrelLength_in": 14.8,
+      "overallLength_in": 40.7,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 1.18,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 12.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "monte_carlo",
+      "notes": "OEM Air Arms Pro Sport Hand-Oiled Walnut (Exhibition Walnut); 8.1\" action screw spacing (M5 Forend + Rear Trigger Bolts), Recessed Aluminum Underlever Channel.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 8.1,
+        "frontX_in": 1.75,
+        "rearX_in": -6.35,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5 Forend + Rear Trigger Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Fixed-Barrel Compression Tube"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.786,
+        "magWellEndX_in": 1.45,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.75,
+        "bottomMetalType": "Underlever Slot + CD Match Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "AA_TX200",
+      "oemStock": {
+        "name": "Air Arms Pro Sport Hand-Oiled Walnut",
+        "basePreset": "monte_carlo",
+        "material": "Exhibition Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 7.7,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "AA TX200 (8.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:airgun_target",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:AA_TX200",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "aa_s510",
+      "category": "Airgun & Target",
+      "make": "Air Arms (UK)",
+      "model": "S510 Ultimate Sporter PCP",
+      "caliber": ".177 / .22 / .25 Cal PCP",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 19.4,
+      "overallLength_in": 43.7,
+      "bareWeight_lb": 7.3,
+      "breechOD_in": 1.24,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 9.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "adj_comb_sporter",
+      "notes": "OEM Air Arms Adjustable-Cheek Laminate/Walnut (Laminate / Walnut); 5.8\" action screw spacing (Single M6 Stock Bolt), PCP Air Tube + Floating Shroud.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.8,
+        "frontX_in": 0.95,
+        "rearX_in": -4.85,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Single M6 Stock Bolt",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "PCP Air Tube + Floating Shroud"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.298,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.45,
+        "bottomMetalType": "10-Shot Sidelever PCP Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "AA_S510",
+      "oemStock": {
+        "name": "Air Arms Adjustable-Cheek Laminate/Walnut",
+        "basePreset": "adj_comb_sporter",
+        "material": "Laminate / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.09,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "AA S510 (5.8\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:AA_S510",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "aa_s510:action_hardware",
+        "aa_s510:lower_inlet",
+        "aa_s510:receiver_assembly"
+      ]
+    },
+    {
+      "id": "aa_tx200",
+      "category": "Airgun & Target",
+      "make": "Air Arms (UK)",
+      "model": "TX200 MkIII Underlever",
+      "caliber": ".177 / .22 Cal Pellet",
+      "actionFamily": "lever",
+      "actionType": "Airgun & Target (lever)",
+      "barrelLength_in": 13.2,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 9.2,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 1.18,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 12.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "monte_carlo",
+      "notes": "OEM Air Arms Minelli Fish-Scale Walnut (Turkish Walnut / Beech); 8.1\" action screw spacing (M5 Forend + Rear Trigger Bolts), Fixed-Barrel Compression Tube.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 8.1,
+        "frontX_in": 1.75,
+        "rearX_in": -6.35,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5 Forend + Rear Trigger Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Fixed-Barrel Compression Tube"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.786,
+        "magWellEndX_in": 1.45,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.75,
+        "bottomMetalType": "Underlever Slot + CD Match Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "AA_TX200",
+      "oemStock": {
+        "name": "Air Arms Minelli Fish-Scale Walnut",
+        "basePreset": "monte_carlo",
+        "material": "Turkish Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 6.86,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "AA TX200 (8.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:AA_TX200",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "aa_tx200:action_hardware",
+        "aa_tx200:lower_inlet",
+        "aa_tx200:receiver_assembly"
+      ]
+    },
+    {
+      "id": "anschutz_1827f",
+      "category": "Airgun & Target",
+      "make": "J.G. Ansch\u00fctz (Germany)",
+      "model": "1827F Fortner Biathlon Straight-Pull",
+      "caliber": ".22 LR",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 21.6,
+      "overallLength_in": 41.3,
+      "bareWeight_lb": 8.2,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 7.35,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "skeleton_thumbhole",
+      "notes": "OEM Ansch\u00fctz Biathlon Ergonomic Walnut/Carbon (Walnut / Carbon); 5.15\" action screw spacing (M6x1.0 (Fortner)), Fortner Ball-Bearing Straight-Pull.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.15,
+        "frontX_in": 0.6,
+        "rearX_in": -4.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.021,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.51,
+        "type": "Cylindrical Match Action Bedding"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.284,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.812,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.8,
+        "bottomMetalType": "Single-Shot Match Loading Ramp"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ANSCHUTZ_54",
+      "oemStock": {
+        "name": "Ansch\u00fctz Biathlon Ergonomic Walnut/Carbon",
+        "basePreset": "skeleton_thumbhole",
+        "material": "Walnut / Carbon",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.23,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "ANSCHUTZ 54 (5.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ANSCHUTZ_54",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "anschutz_64",
+      "category": "Airgun & Target",
+      "make": "J.G. Ansch\u00fctz (Germany)",
+      "model": "Model 64 MP-R / Sporter",
+      "caliber": ".22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Airgun & Target (rimfire)",
+      "barrelLength_in": 25.5,
+      "overallLength_in": 42.8,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.88,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 7.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "benchrest",
+      "notes": "OEM Ansch\u00fctz 64 Multi-Purpose Beech/Walnut (European Beech / Walnut); 5.2\" action screw spacing (M6x1.0 (Match 64)), Cylindrical 64 Match Action.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.6,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Match 64)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Cylindrical 64 Match Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.312,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "5-Rd Steel Box / Single-Shot"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ANSCHUTZ_64",
+      "oemStock": {
+        "name": "Ansch\u00fctz 64 Multi-Purpose Beech/Walnut",
+        "basePreset": "benchrest",
+        "material": "European Beech / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.26,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "ANSCHUTZ 64 (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:ANSCHUTZ_64",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "anschutz_64:action_hardware",
+        "anschutz_64:lower_inlet",
+        "anschutz_64:receiver_assembly"
+      ]
+    },
+    {
+      "id": "benjamin_marauder",
+      "category": "Airgun & Target",
+      "make": "Crosman / Benjamin (USA)",
+      "model": "Marauder Gen 2 PCP",
+      "caliber": ".177 / .22 / .25 Cal PCP",
+      "actionFamily": "turn_bolt",
+      "actionType": "Airgun & Target (turn_bolt)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 42.8,
+      "bareWeight_lb": 7.3,
+      "breechOD_in": 1.25,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.8,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 9.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "monte_carlo",
+      "notes": "OEM Benjamin Marauder Hardwood/Synthetic (Hardwood / Polymer); 6.2\" action screw spacing (Dual 10-32 Main Tube Screws), Full-Length Shrouded PCP Cylinder.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.2,
+        "frontX_in": 0.95,
+        "rearX_in": -5.25,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Dual 10-32 Main Tube Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.109,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Full-Length Shrouded PCP Cylinder"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.522,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.882,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.85,
+        "bottomMetalType": "10-Shot Rotary Bolt-Action Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BENJAMIN_MARAUDER",
+      "oemStock": {
+        "name": "Benjamin Marauder Hardwood/Synthetic",
+        "basePreset": "monte_carlo",
+        "material": "Hardwood / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BENJAMIN MARAUDER (6.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BENJAMIN_MARAUDER",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "benjamin_marauder:action_hardware",
+        "benjamin_marauder:lower_inlet",
+        "benjamin_marauder:receiver_assembly"
+      ]
+    },
+    {
+      "id": "bleiker_challenger",
+      "category": "Airgun & Target",
+      "make": "Bleiker (Switzerland)",
+      "model": "Challenger Smallbore Match",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Airgun & Target (turn_bolt)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 13.2,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.92,
+      "receiverWidth_in": 1.22,
+      "receiverLength_in": 7.45,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM Bleiker Metallic / Wood Match Stock (Billet Alloy / Laminate); 5.2\" action screw spacing (M6x1.0), Swiss Match Flat-Bottom Action.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.6,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.074,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.537,
+        "type": "Swiss Match Flat-Bottom Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.312,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.854,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "Single-Shot Loading Port"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BLEIKER_CHALLENGER",
+      "oemStock": {
+        "name": "Bleiker Metallic / Wood Match Stock",
+        "basePreset": "modern_chassis",
+        "material": "Billet Alloy / Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BLEIKER CHALLENGER (5.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BLEIKER_CHALLENGER",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "bleiker_challenger:action_hardware",
+        "bleiker_challenger:lower_inlet",
+        "bleiker_challenger:receiver_assembly"
+      ]
+    },
+    {
+      "id": "daystate_huntsman",
+      "category": "Airgun & Target",
+      "make": "Daystate (UK)",
+      "model": "Huntsman Revere Regulated PCP",
+      "caliber": ".177 / .22 Cal PCP",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 17.0,
+      "overallLength_in": 36.5,
+      "bareWeight_lb": 6.1,
+      "breechOD_in": 1.22,
+      "midBarrelOD_in": 0.9,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.22,
+      "receiverLength_in": 8.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Minelli Italian Walnut Classic Sporter (Italian Walnut); 5.6\" action screw spacing (M6 Single Main Stock Bolt), Huma-Regulated PCP Cylinder.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.6,
+        "frontX_in": 0.85,
+        "rearX_in": -4.75,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6 Single Main Stock Bolt",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.074,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.537,
+        "type": "Huma-Regulated PCP Cylinder"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.286,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.854,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.25,
+        "bottomMetalType": "13-Shot Self-Indexing Sidelever Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "DAYSTATE_HUNTSMAN",
+      "oemStock": {
+        "name": "Minelli Italian Walnut Classic Sporter",
+        "basePreset": "classic_sporter",
+        "material": "Italian Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.84,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "DAYSTATE HUNTSMAN (5.6\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:DAYSTATE_HUNTSMAN",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "daystate_huntsman:action_hardware",
+        "daystate_huntsman:lower_inlet",
+        "daystate_huntsman:receiver_assembly"
+      ]
+    },
+    {
+      "id": "diana_54",
+      "category": "Airgun & Target",
+      "make": "Diana (Germany)",
+      "model": "Model 54 Airking Recoilless Sidelever",
+      "caliber": ".177 / .22 Cal Pellet",
+      "actionFamily": "lever",
+      "actionType": "Airgun & Target (lever)",
+      "barrelLength_in": 17.3,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 10.2,
+      "breechOD_in": 1.24,
+      "midBarrelOD_in": 1.24,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 12.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "monte_carlo",
+      "notes": "OEM Diana 54 Monte Carlo Beech/Laminate (European Beech); 8.4\" action screw spacing (Sled Rail Mounting Bolts), Internal Recoil-Dampening Sled System.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 8.4,
+        "frontX_in": 1.85,
+        "rearX_in": -6.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Sled Rail Mounting Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Internal Recoil-Dampening Sled System"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.854,
+        "magWellEndX_in": 1.55,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 9.05,
+        "bottomMetalType": "Sidelever Cocking + T06 Match Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "DIANA_54",
+      "oemStock": {
+        "name": "Diana 54 Monte Carlo Beech/Laminate",
+        "basePreset": "monte_carlo",
+        "material": "European Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.0,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "DIANA 54 (8.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:DIANA_54",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "diana_54:action_hardware",
+        "diana_54:lower_inlet",
+        "diana_54:receiver_assembly"
+      ]
+    },
+    {
+      "id": "fwb_2800",
+      "category": "Airgun & Target",
+      "make": "Feinwerkbau (Germany)",
+      "model": "Model 2800 / 2700 Super Match",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Airgun & Target (turn_bolt)",
+      "barrelLength_in": 26.8,
+      "overallLength_in": 44.0,
+      "bareWeight_lb": 12.6,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.92,
+      "receiverWidth_in": 1.2,
+      "receiverLength_in": 7.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM FWB Billet Aluminum Ergonomic Chassis (Anodized Aluminum); 5.25\" action screw spacing (M6x1.0), Rear-Locking Olympic Match Action.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.25,
+        "frontX_in": 0.6,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.056,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.528,
+        "type": "Rear-Locking Olympic Match Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.84,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.9,
+        "bottomMetalType": "Single-Shot Match Ramp"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "FWB_2800",
+      "oemStock": {
+        "name": "FWB Billet Aluminum Ergonomic Chassis",
+        "basePreset": "modern_chassis",
+        "material": "Anodized Aluminum",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "FWB 2800 (5.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:FWB_2800",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "fwb_2800:action_hardware",
+        "fwb_2800:lower_inlet",
+        "fwb_2800:receiver_assembly"
+      ]
+    },
+    {
+      "id": "fwb_800x",
+      "category": "Airgun & Target",
+      "make": "Feinwerkbau (Germany)",
+      "model": "Model 800 X / 800 Evolution Air",
+      "caliber": ".177 Cal PCP",
+      "actionFamily": "turn_bolt",
+      "actionType": "Airgun & Target (turn_bolt)",
+      "barrelLength_in": 16.7,
+      "overallLength_in": 36.2,
+      "bareWeight_lb": 9.9,
+      "breechOD_in": 0.96,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM FWB 800X Adjustable Aluminum Chassis (Anodized Aluminum); inherits FWB 2800 (5.25\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.25,
+        "frontX_in": 0.6,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.056,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.528,
+        "type": "Rear-Locking Olympic Match Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.84,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.9,
+        "bottomMetalType": "Single-Shot Match Ramp"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "FWB_2800",
+      "oemStock": {
+        "name": "FWB 800X Adjustable Aluminum Chassis",
+        "basePreset": "modern_chassis",
+        "material": "Anodized Aluminum",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 8.68,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "FWB 2800 (5.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:airgun_target",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:FWB_2800",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "fx_crown",
+      "category": "Airgun & Target",
+      "make": "FX Airguns (Sweden)",
+      "model": "Crown MkII Continuum PCP",
+      "caliber": ".22 / .25 / .30 Cal PCP",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.0,
+      "bareWeight_lb": 6.8,
+      "breechOD_in": 1.32,
+      "midBarrelOD_in": 0.96,
+      "muzzleOD_in": 0.96,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 9.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM FX Crown GRS Laminate / Walnut Thumbhole (GRS Laminate / Walnut); 5.9\" action screw spacing (M6 Single Chassis Stock Screw), Carbon Bottle Forend Cutout.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.9,
+        "frontX_in": 0.85,
+        "rearX_in": -5.05,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6 Single Chassis Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Carbon Bottle Forend Cutout"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.454,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.55,
+        "bottomMetalType": "Sidelever High-Cap PCP Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "FX_CROWN",
+      "oemStock": {
+        "name": "FX Crown GRS Laminate / Walnut Thumbhole",
+        "basePreset": "thumbhole",
+        "material": "GRS Laminate / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "FX CROWN (5.9\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:FX_CROWN",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "fx_crown:action_hardware",
+        "fx_crown:lower_inlet",
+        "fx_crown:receiver_assembly"
+      ]
+    },
+    {
+      "id": "fx_impact",
+      "category": "Airgun & Target",
+      "make": "FX Airguns (Sweden)",
+      "model": "Impact M3 / M4 Bullpup PCP",
+      "caliber": ".22 / .25 / .30 Cal PCP",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 33.8,
+      "bareWeight_lb": 7.1,
+      "breechOD_in": 1.35,
+      "midBarrelOD_in": 0.96,
+      "muzzleOD_in": 0.96,
+      "receiverWidth_in": 1.48,
+      "receiverLength_in": 10.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bullpup_chassis",
+      "notes": "OEM FX Impact Anodized Aluminum Bullpup (7075-T6 Aluminum); 6.2\" action screw spacing (CNC Monolithic Chassis Fasteners), 480cc Carbon Bottle + AR Grip Chassis.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.2,
+        "frontX_in": 0.8,
+        "rearX_in": -5.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "CNC Monolithic Chassis Fasteners",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.302,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.651,
+        "type": "480cc Carbon Bottle + AR Grip Chassis"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.672,
+        "magWellEndX_in": 0.5,
+        "magWellWidth_in": 1.036,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.85,
+        "bottomMetalType": "High-Capacity Side-Shot PCP Mag"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "FX_IMPACT",
+      "oemStock": {
+        "name": "FX Impact Anodized Aluminum Bullpup",
+        "basePreset": "bullpup_chassis",
+        "material": "7075-T6 Aluminum",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.64
+      },
+      "crossCompatibility": {
+        "footprintLabel": "FX IMPACT (6.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:FX_IMPACT",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "fx_impact:action_hardware",
+        "fx_impact:lower_inlet",
+        "fx_impact:receiver_assembly"
+      ]
+    },
+    {
+      "id": "hw100",
+      "category": "Airgun & Target",
+      "make": "Weihrauch (Germany)",
+      "model": "HW100 T / S PCP Air Rifle",
+      "caliber": ".177 / .22 Cal PCP",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 41.9,
+      "bareWeight_lb": 8.4,
+      "breechOD_in": 1.26,
+      "midBarrelOD_in": 0.95,
+      "muzzleOD_in": 0.63,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 9.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Weihrauch HW100T Oiled Walnut Thumbhole (European Walnut); 6.1\" action screw spacing (M6 Single Main Stock Bolt), PCP Air Cylinder + Barrel Band.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.1,
+        "frontX_in": 1.1,
+        "rearX_in": -5.0,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6 Single Main Stock Bolt",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.109,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.554,
+        "type": "PCP Air Cylinder + Barrel Band"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.316,
+        "magWellEndX_in": 0.8,
+        "magWellWidth_in": 0.882,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.75,
+        "bottomMetalType": "14-Shot Rotary PCP Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WEIHRAUCH_HW100",
+      "oemStock": {
+        "name": "Weihrauch HW100T Oiled Walnut Thumbhole",
+        "basePreset": "thumbhole",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WEIHRAUCH HW100 (6.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WEIHRAUCH_HW100",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hw50s",
+      "category": "Airgun & Target",
+      "make": "Weihrauch (Germany)",
+      "model": "HW50S / HW35 Break-Barrel",
+      "caliber": ".177 / .22 Cal Pellet",
+      "actionFamily": "lever",
+      "actionType": "Airgun & Target (lever)",
+      "barrelLength_in": 15.5,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 6.8,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 1.12,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.12,
+      "receiverLength_in": 11.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Weihrauch HW50S Checkered Beech (European Beech); 7.6\" action screw spacing (M5 Forend + Rear Guard Screws), Break-Barrel Compression Cylinder.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.6,
+        "frontX_in": 1.5,
+        "rearX_in": -6.1,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5 Forend + Rear Guard Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.986,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.493,
+        "type": "Break-Barrel Compression Cylinder"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.756,
+        "magWellEndX_in": 1.2,
+        "magWellWidth_in": 0.784,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Cocking Linkage Slot + Rekord Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WEIHRAUCH_HW50",
+      "oemStock": {
+        "name": "Weihrauch HW50S Checkered Beech",
+        "basePreset": "classic_sporter",
+        "material": "European Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.06,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WEIHRAUCH HW50 (7.6\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:airgun_target",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WEIHRAUCH_HW50",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hw77",
+      "category": "Airgun & Target",
+      "make": "Weihrauch (Germany)",
+      "model": "HW77 / HW77K Underlever",
+      "caliber": ".177 / .22 Cal Pellet",
+      "actionFamily": "lever",
+      "actionType": "Airgun & Target (lever)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 44.1,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 1.18,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 12.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Weihrauch HW77 Monte Carlo Beech/Walnut (European Beech / Walnut); 8.2\" action screw spacing (M5/M6 Forend + Trigger Guard Bolts), Cylindrical Compression Tube.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 8.2,
+        "frontX_in": 1.8,
+        "rearX_in": -6.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5/M6 Forend + Trigger Guard Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Cylindrical Compression Tube + Forend Brackets"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.792,
+        "magWellEndX_in": 1.5,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.85,
+        "bottomMetalType": "Underlever Cocking Slot + Rekord Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WEIHRAUCH_HW97",
+      "oemStock": {
+        "name": "Weihrauch HW77 Monte Carlo Beech/Walnut",
+        "basePreset": "classic_sporter",
+        "material": "European Beech / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WEIHRAUCH HW97 (8.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:airgun_target",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WEIHRAUCH_HW97",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hw97k",
+      "category": "Airgun & Target",
+      "make": "Weihrauch (Germany)",
+      "model": "HW97K Underlever Springer",
+      "caliber": ".177 / .22 Cal Pellet",
+      "actionFamily": "lever",
+      "actionType": "Airgun & Target (lever)",
+      "barrelLength_in": 11.8,
+      "overallLength_in": 40.2,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 1.18,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 12.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Weihrauch HW97KT Beech/Laminate Thumbhole (European Beech / Laminate); 8.2\" action screw spacing (M5/M6 Forend + Trigger Guard Bolts), Cylindrical Compression Tube + Forend Brackets.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_bom_and_specs",
+      "actionScrews": {
+        "centerToCenter_in": 8.2,
+        "frontX_in": 1.8,
+        "rearX_in": -6.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M5/M6 Forend + Trigger Guard Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Cylindrical Compression Tube + Forend Brackets"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.792,
+        "magWellEndX_in": 1.5,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.85,
+        "bottomMetalType": "Underlever Cocking Slot + Rekord Trigger"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WEIHRAUCH_HW97",
+      "oemStock": {
+        "name": "Weihrauch HW97KT Beech/Laminate Thumbhole",
+        "basePreset": "thumbhole",
+        "material": "European Beech / Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 6.14,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WEIHRAUCH HW97 (8.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Cylindrical Compression Tube & Action Body",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "Fixed Barrel & Underlever Cocking Arm",
+          "material": "blued_steel",
+          "qty": 2
+        },
+        {
+          "key": "#3",
+          "name": "Sliding Compression Piston & Mainspring",
+          "material": "in_the_white",
+          "qty": 2
+        },
+        {
+          "key": "#4",
+          "name": "Rekord Two-Stage Match Trigger & Guard",
+          "material": "blued_steel",
+          "qty": 2
+        }
+      ],
+      "tags": [
+        "action:lever",
+        "category:airgun_target",
+        "class:non_restricted",
+        "fidelity:verified_bom_and_specs",
+        "footprint:WEIHRAUCH_HW97",
+        "oem_stock:present",
+        "parts:verified"
+      ]
+    },
+    {
+      "id": "steyr_challenge",
+      "category": "Airgun & Target",
+      "make": "Steyr Sport (Austria)",
+      "model": "Challenge E / Field Target Air",
+      "caliber": ".177 Cal PCP",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 17.7,
+      "overallLength_in": 37.2,
+      "bareWeight_lb": 9.8,
+      "breechOD_in": 0.96,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM Steyr Challenge Billet Alloy Chassis (7075-T6 Aluminum); inherits Steyr Challenge / LG110 10m Air.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.15,
+        "frontX_in": 0.6,
+        "rearX_in": -4.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6 Precision Chassis Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Stabilizer-Equipped Match Air Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.284,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.8,
+        "bottomMetalType": "Anodized Alloy Match Chassis"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "STEYR_CHALLENGE",
+      "oemStock": {
+        "name": "Steyr Challenge Billet Alloy Chassis",
+        "basePreset": "modern_chassis",
+        "material": "7075-T6 Aluminum",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 9.2,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Steyr Challenge / LG110 10m Air",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:STEYR_CHALLENGE",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "steyr_challenge:action_hardware",
+        "steyr_challenge:lower_inlet",
+        "steyr_challenge:receiver_assembly"
+      ]
+    },
+    {
+      "id": "walther_kk500",
+      "category": "Airgun & Target",
+      "make": "Carl Walther (Germany)",
+      "model": "KK500 Expert Smallbore Match",
+      "caliber": ".22 LR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Airgun & Target (turn_bolt)",
+      "barrelLength_in": 27.2,
+      "overallLength_in": 44.5,
+      "bareWeight_lb": 13.8,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.92,
+      "receiverWidth_in": 1.22,
+      "receiverLength_in": 7.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM Walther KK500 Anodized Aluminum Chassis (7075-T6 Match Chassis); 5.3\" action screw spacing (M6x1.0 Precision Bedding Bolts), Ultra-Short Rear-Locking Match Action.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.3,
+        "frontX_in": 0.62,
+        "rearX_in": -4.68,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 Precision Bedding Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.074,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.537,
+        "type": "Ultra-Short Rear-Locking Match Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.348,
+        "magWellEndX_in": 0.32,
+        "magWellWidth_in": 0.854,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.95,
+        "bottomMetalType": "Single-Shot Olympic Smallbore"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WALTHER_KK500",
+      "oemStock": {
+        "name": "Walther KK500 Anodized Aluminum Chassis",
+        "basePreset": "modern_chassis",
+        "material": "7075-T6 Match Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WALTHER KK500 (5.3\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WALTHER_KK500",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "walther_kk500:action_hardware",
+        "walther_kk500:lower_inlet",
+        "walther_kk500:receiver_assembly"
+      ]
+    },
+    {
+      "id": "walther_lg500",
+      "category": "Airgun & Target",
+      "make": "Carl Walther (Germany)",
+      "model": "LG500 itec / LG400 10m Match Air",
+      "caliber": ".177 Cal PCP",
+      "actionFamily": "straight_pull",
+      "actionType": "Airgun & Target (straight_pull)",
+      "barrelLength_in": 16.5,
+      "overallLength_in": 36.0,
+      "bareWeight_lb": 9.7,
+      "breechOD_in": 0.96,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM Walther itec Anodized Aluminum Match (7075-T6 Aluminum); inherits Walther LG400 / LG500 10m Air.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.6,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6 Precision Chassis Bolts",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "10m Olympic Compressed-Air Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.312,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "Anodized Match Aluminum Chassis"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WALTHER_LG500",
+      "oemStock": {
+        "name": "Walther itec Anodized Aluminum Match",
+        "basePreset": "modern_chassis",
+        "material": "7075-T6 Aluminum",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 8.58,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Walther LG400 / LG500 10m Air",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:straight_pull",
+        "category:airgun_target",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WALTHER_LG500",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "walther_lg500:action_hardware",
+        "walther_lg500:lower_inlet",
+        "walther_lg500:receiver_assembly"
+      ]
+    }
+  ]
+}

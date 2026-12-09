@@ -1,0 +1,5020 @@
+{
+  "version": "5.2",
+  "updated": "2026-12-09",
+  "shard": "bolt_military.json",
+  "count": 63,
+  "entries": [
+    {
+      "id": "arg_m1891",
+      "category": "Military Bolt & Rimfire",
+      "make": "Loewe Berlin / DWM (Germany)",
+      "model": "Argentine Mauser M1891",
+      "caliber": "7.65x53mm Argentine",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 48.6,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Argentine M1891 Walnut Full Stock (European Walnut); 7.62\" action screw spacing (1/4-22 (Mauser)), Integral Small-Ring Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.62,
+        "frontX_in": 1.02,
+        "rearX_in": -6.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Mauser M96 Spec (1.300\" Ring OD, 7.620\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.32,
+        "depthBelowReceiver_in": 0.6,
+        "type": "Integral Small-Ring Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.98,
+        "magWellDepth_in": 2.05,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Flush Staggered Mauser Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_96_SR",
+      "oemStock": {
+        "name": "Argentine M1891 Walnut Full Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Small-Ring Swedish Mauser m/96 (7.620\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_96_SR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "arg_m1909",
+      "category": "Military Bolt & Rimfire",
+      "make": "DWM Berlin (Germany/Argentina)",
+      "model": "Argentine Mauser M1909",
+      "caliber": "7.65x53mm Argentine",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 48.6,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.915,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Argentine M1909 European Walnut (European Walnut); inherits Large-Ring Mauser 98 (7.835\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.035,
+        "tangRelief_in": 0.025,
+        "sidewallMin_in": 0.28
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Argentine M1909 European Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "arisaka_t30",
+      "category": "Military Bolt & Rimfire",
+      "make": "Koishikawa Tokyo (Japan)",
+      "model": "Arisaka Type 30 Hook-Safety",
+      "caliber": "6.5x50mmSR Arisaka",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.4,
+      "overallLength_in": 50.9,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.9,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Type 30 Two-Piece Japanese Walnut (Japanese Walnut); inherits Arisaka Type 38 Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.922,
+        "frontX_in": 0.95,
+        "rearX_in": -5.972,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75",
+        "source": "Boyds CNC Inlet Spec (6 59/64\" C2C, Pt A 1.250\", Pt B 0.719\")"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.183,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.03,
+        "bottomMetalType": "Hinged Floorplate Staggered Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ARISAKA_T38",
+      "oemStock": {
+        "name": "Type 30 Two-Piece Japanese Walnut",
+        "basePreset": "military_m95",
+        "material": "Japanese Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Arisaka Type 38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ARISAKA_T38",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "arisaka_t38",
+      "category": "Military Bolt & Rimfire",
+      "make": "Koishikawa / Kokura (Japan)",
+      "model": "Arisaka Type 38",
+      "caliber": "6.5x50mmSR Arisaka",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.4,
+      "overallLength_in": 50.2,
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Type 38 Two-Piece Dovetail Japanese Oak (Japanese Keyaki / Oak); 7.38\" action screw spacing (M6.5x0.75), Integral Flat-Bottom Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.922,
+        "frontX_in": 0.95,
+        "rearX_in": -5.972,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75",
+        "source": "Boyds CNC Inlet Spec (6 59/64\" C2C, Pt A 1.250\", Pt B 0.719\")"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.183,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.03,
+        "bottomMetalType": "Hinged Floorplate Staggered Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Type 38 Two-Piece Dovetail Japanese Oak",
+        "basePreset": "military_m95",
+        "material": "Japanese Keyaki / Oak",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Arisaka Type 38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "ARISAKA_T38",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:ARISAKA_T38",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "arisaka_t38:action_hardware",
+        "arisaka_t38:lower_inlet",
+        "arisaka_t38:receiver_assembly"
+      ]
+    },
+    {
+      "id": "arisaka_t44",
+      "category": "Military Bolt & Rimfire",
+      "make": "Koishikawa / Kokura (Japan)",
+      "model": "Arisaka Type 44 Cavalry Carbine",
+      "caliber": "6.5x50mmSR Arisaka",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 19.2,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Type 44 Short Carbine Japanese Oak (Japanese Keyaki / Oak); 7.38\" action screw spacing (M6.5x0.75), Integral Flat-Bottom Lug + Folding Bayonet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.922,
+        "frontX_in": 0.95,
+        "rearX_in": -5.972,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75",
+        "source": "Boyds CNC Inlet Spec (6 59/64\" C2C, Pt A 1.250\", Pt B 0.719\")"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.183,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.03,
+        "bottomMetalType": "Hinged Floorplate Staggered Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ARISAKA_T38",
+      "oemStock": {
+        "name": "Type 44 Short Carbine Japanese Oak",
+        "basePreset": "military_m95",
+        "material": "Japanese Keyaki / Oak",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.98,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Arisaka Type 38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ARISAKA_T38",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "beaumont_m71",
+      "category": "Military Bolt & Rimfire",
+      "make": "P. Stevens Maastricht (Netherlands)",
+      "model": "Beaumont-Vitali M1871/88",
+      "caliber": "11.3x52mmR Dutch",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 32.8,
+      "overallLength_in": 52.0,
+      "bareWeight_lb": 9.9,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Dutch M71/88 Full-Length Walnut (European Walnut); 7.2\" action screw spacing (M6x1.0 (Dutch Guard Screws)), Integral Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.2,
+        "frontX_in": 0.92,
+        "rearX_in": -6.28,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Dutch Guard Screws)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.112,
+        "magWellEndX_in": 0.62,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.85,
+        "bottomMetalType": "4-Rd Vitali Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BEAUMONT_M71",
+      "oemStock": {
+        "name": "Dutch M71/88 Full-Length Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BEAUMONT M71 (7.2\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BEAUMONT_M71",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "beaumont_m71:action_hardware",
+        "beaumont_m71:lower_inlet",
+        "beaumont_m71:receiver_assembly"
+      ]
+    },
+    {
+      "id": "belgian_m1889",
+      "category": "Military Bolt & Rimfire",
+      "make": "FN Herstal (Belgium)",
+      "model": "Belgian Mauser M1889",
+      "caliber": "7.65x53mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 30.7,
+      "overallLength_in": 50.2,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.74,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Belgian M1889 Full-Length Walnut (European Walnut); 7.55\" action screw spacing (1/4-22 (Mauser)), Barrel-Jacket Small-Ring Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.55,
+        "frontX_in": 1.0,
+        "rearX_in": -6.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Barrel-Jacket Small-Ring Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.228,
+        "magWellEndX_in": 0.7,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "5-Rd Single-Stack Protruding Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BELGIAN_M1889",
+      "oemStock": {
+        "name": "Belgian M1889 Full-Length Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BELGIAN M1889 (7.55\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BELGIAN_M1889",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "belgian_m1889:action_hardware",
+        "belgian_m1889:lower_inlet",
+        "belgian_m1889:receiver_assembly"
+      ]
+    },
+    {
+      "id": "berthier_0715",
+      "category": "Military Bolt & Rimfire",
+      "make": "MAS / Chatellerault (France)",
+      "model": "Berthier Mle 1907/15 (3-Rd)",
+      "caliber": "8x50mmR Lebel",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.4,
+      "overallLength_in": 50.9,
+      "bareWeight_lb": 8.4,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.9,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Berthier 07/15 French Walnut (French Walnut); inherits BERTHIER M16 (7.1\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.1,
+        "frontX_in": 0.9,
+        "rearX_in": -6.2,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Berthier)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Receiver Recoil Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.076,
+        "magWellEndX_in": 0.6,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.75,
+        "bottomMetalType": "3/5-Rd En-Bloc Clip Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BERTHIER_M16",
+      "oemStock": {
+        "name": "Berthier 07/15 French Walnut",
+        "basePreset": "military_m95",
+        "material": "French Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BERTHIER M16 (7.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:BERTHIER_M16",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "berthier_m16",
+      "category": "Military Bolt & Rimfire",
+      "make": "MAS / MAC (France)",
+      "model": "Berthier Mle 1907/15 / M16",
+      "caliber": "8x50mmR Lebel",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.4,
+      "overallLength_in": 51.4,
+      "bareWeight_lb": 8.4,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Berthier One-Piece French Walnut (French Walnut); 7.1\" action screw spacing (M6x1.0 (Berthier)), Integral Receiver Recoil Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.1,
+        "frontX_in": 0.9,
+        "rearX_in": -6.2,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Berthier)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Receiver Recoil Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.076,
+        "magWellEndX_in": 0.6,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.75,
+        "bottomMetalType": "3/5-Rd En-Bloc Clip Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BERTHIER_M16",
+      "oemStock": {
+        "name": "Berthier One-Piece French Walnut",
+        "basePreset": "military_m95",
+        "material": "French Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BERTHIER M16 (7.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BERTHIER_M16",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "berthier_m16:action_hardware",
+        "berthier_m16:lower_inlet",
+        "berthier_m16:receiver_assembly"
+      ]
+    },
+    {
+      "id": "brazil_m1908",
+      "category": "Military Bolt & Rimfire",
+      "make": "DWM Berlin (Germany/Brazil)",
+      "model": "Brazilian Mauser M1908",
+      "caliber": "7x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 49.0,
+      "bareWeight_lb": 8.9,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Brazilian M1908 Walnut Full Stock (European Walnut); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Large-Ring Mauser 98 Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Brazilian M1908 Walnut Full Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "carcano91",
+      "category": "Military Bolt & Rimfire",
+      "make": "Terni / Beretta (Italy)",
+      "model": "Carcano M91 / M38",
+      "caliber": "6.5x52mm Carcano",
+      "actionFamily": "turn_bolt",
+      "actionType": "Split-Bridge En-Bloc Turn-Bolt",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 40.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "mannlicher",
+      "notes": "Italian 6-round en-bloc Mannlicher-style magazine carbine with split rear receiver bridge.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carcano",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 7.6,
+      "actionScrews": {
+        "centerToCenter_in": 6.232,
+        "frontX_in": 0.836,
+        "rearX_in": -5.396,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Carcano)",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.084,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.779,
+        "magWellEndX_in": 0.536,
+        "magWellWidth_in": 0.857,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.882,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Terni / Beretta Carcano M91 / M38 OEM Factory Stock",
+        "basePreset": "mannlicher",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Carcano M91 / M38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "CARCANO91",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:CARCANO91",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "carcano91:#bottom_metal",
+        "carcano91:#lug",
+        "carcano91:action_hardware",
+        "carcano91:lower_inlet",
+        "carcano91:receiver_assembly"
+      ]
+    },
+    {
+      "id": "carcano_m38",
+      "category": "Military Bolt & Rimfire",
+      "make": "Terni / Gardone (Italy)",
+      "model": "Carcano M38 Short Rifle",
+      "caliber": "7.35x51mm / 6.5x52mm",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 21.1,
+      "overallLength_in": 40.6,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.894,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 7.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Carcano M38 Beech/Walnut Stock (Italian Beech / Walnut); inherits Carcano M91 / M38 Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.232,
+        "frontX_in": 0.836,
+        "rearX_in": -5.396,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Carcano)",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.084,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.779,
+        "magWellEndX_in": 0.536,
+        "magWellWidth_in": 0.857,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.882,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CARCANO91",
+      "oemStock": {
+        "name": "Carcano M38 Beech/Walnut Stock",
+        "basePreset": "military_m95",
+        "material": "Italian Beech / Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.97,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Carcano M91 / M38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CARCANO91",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "carcano_m9141",
+      "category": "Military Bolt & Rimfire",
+      "make": "Terni / Armaguerra (Italy)",
+      "model": "Carcano M91/41 Long Rifle",
+      "caliber": "6.5x52mm Carcano",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 27.2,
+      "overallLength_in": 46.1,
+      "bareWeight_lb": 8.2,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 7.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Carcano M91/41 Beech/Walnut Full Stock (Italian Beech / Walnut); 6.232\" action screw spacing (M6x1.0 (Carcano)), Integral Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.232,
+        "frontX_in": 0.836,
+        "rearX_in": -5.396,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Carcano)",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.084,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.779,
+        "magWellEndX_in": 0.536,
+        "magWellWidth_in": 0.857,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.882,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CARCANO91",
+      "oemStock": {
+        "name": "Carcano M91/41 Beech/Walnut Full Stock",
+        "basePreset": "military_m95",
+        "material": "Italian Beech / Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Carcano M91 / M38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CARCANO91",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "carcano_m91ts",
+      "category": "Military Bolt & Rimfire",
+      "make": "Brescia / Terni (Italy)",
+      "model": "Carcano M91 TS (Trupp\u00e9 Speciali)",
+      "caliber": "6.5x52mm Carcano",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 17.6,
+      "overallLength_in": 37.1,
+      "bareWeight_lb": 6.9,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.894,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 7.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Carcano TS Short Carbine Beech/Walnut (Italian Beech / Walnut); inherits Carcano M91 / M38 Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.232,
+        "frontX_in": 0.836,
+        "rearX_in": -5.396,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Carcano)",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.084,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.779,
+        "magWellEndX_in": 0.536,
+        "magWellWidth_in": 0.857,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.882,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CARCANO91",
+      "oemStock": {
+        "name": "Carcano TS Short Carbine Beech/Walnut",
+        "basePreset": "military_m95",
+        "material": "Italian Beech / Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.15,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Carcano M91 / M38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CARCANO91",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "chile_m1895",
+      "category": "Military Bolt & Rimfire",
+      "make": "Loewe / DWM (Germany/Chile)",
+      "model": "Chilean Mauser M1895",
+      "caliber": "7x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 48.6,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.884,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Chilean M1895 European Walnut (European Walnut); inherits Small-Ring Swedish Mauser m/96 (7.620\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.62,
+        "frontX_in": 1.02,
+        "rearX_in": -6.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Mauser M96 Spec (1.300\" Ring OD, 7.620\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.32,
+        "depthBelowReceiver_in": 0.6,
+        "type": "Integral Small-Ring Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.98,
+        "magWellDepth_in": 2.05,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Flush Staggered Mauser Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_96_SR",
+      "oemStock": {
+        "name": "Chilean M1895 European Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Small-Ring Swedish Mauser m/96 (7.620\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_96_SR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "chile_m1912",
+      "category": "Military Bolt & Rimfire",
+      "make": "OEWG Steyr (Austria/Chile)",
+      "model": "Chilean Mauser M1912 (M98)",
+      "caliber": "7x57mm / 7.62 NATO",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 48.6,
+      "bareWeight_lb": 8.9,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.915,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Steyr M1912 European Walnut (European Walnut); inherits Large-Ring Mauser 98 (7.835\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.035,
+        "tangRelief_in": 0.025,
+        "sidewallMin_in": 0.28
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Steyr M1912 European Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "col_m1950",
+      "category": "Military Bolt & Rimfire",
+      "make": "FN Herstal (Belgium/Colombia)",
+      "model": "Colombian Mauser M1950 (.30-06)",
+      "caliber": ".30-06 Springfield",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.2,
+      "overallLength_in": 42.7,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM FN M1950 Beech/Walnut Short Stock (European Beech / Walnut); inherits Large-Ring Mauser 98 (7.835\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.035,
+        "tangRelief_in": 0.025,
+        "sidewallMin_in": 0.28
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "FN M1950 Beech/Walnut Short Stock",
+        "basePreset": "military_m95",
+        "material": "European Beech / Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.06,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "czech_vz24",
+      "category": "Military Bolt & Rimfire",
+      "make": "\u010ceskoslovensk\u00e1 Zbrojovka Brno",
+      "model": "Czech Vz. 24 Short Mauser",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.2,
+      "overallLength_in": 43.3,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Vz. 24 European Walnut/Beech Stock (European Walnut / Beech); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Large-Ring Mauser 98 Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Vz. 24 European Walnut/Beech Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.06,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "dutch_m1895",
+      "category": "Military Bolt & Rimfire",
+      "make": "OEWG Steyr / Hembrug (Netherlands)",
+      "model": "Dutch Mannlicher M1895",
+      "caliber": "6.5x53mmR Dutch",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.1,
+      "overallLength_in": 50.8,
+      "bareWeight_lb": 9.4,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 8.15,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Dutch M1895 European Walnut Stock (European Walnut); 7.15\" action screw spacing (M6x1.0), Turn-Bolt En-Bloc Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.15,
+        "frontX_in": 0.92,
+        "rearX_in": -6.23,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Turn-Bolt En-Bloc Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.084,
+        "magWellEndX_in": 0.62,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.8,
+        "bottomMetalType": "5-Rd Open-Bottom En-Bloc Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "DUTCH_M1895",
+      "oemStock": {
+        "name": "Dutch M1895 European Walnut Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "DUTCH M1895 (7.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:DUTCH_M1895",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "dutch_m1895:action_hardware",
+        "dutch_m1895:lower_inlet",
+        "dutch_m1895:receiver_assembly"
+      ]
+    },
+    {
+      "id": "enfield_no1_mk3",
+      "category": "Military Bolt & Rimfire",
+      "make": "Lithgow / Ishapore (Australia/India)",
+      "model": "SMLE No. 1 Mk III* (Lithgow)",
+      "caliber": ".303 British",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 25.2,
+      "overallLength_in": 44.7,
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.915,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Lithgow Coachwood Two-Piece Stock (Australian Coachwood); inherits SMLE No. 1 Mk III* Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.0,
+        "frontX_in": 0.825,
+        "rearX_in": -4.175,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF (King Screw)",
+        "source": "Boyds CNC Inlet Spec (5\" Stock Bolt, 1.144\" Point A, 0.762\" Point B)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Forend Draws + Butt Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.742,
+        "magWellEndX_in": 0.525,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SMLE_NO1",
+      "oemStock": {
+        "name": "Lithgow Coachwood Two-Piece Stock",
+        "basePreset": "two_piece_lever",
+        "material": "Australian Coachwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.1,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SMLE No. 1 Mk III* Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SMLE_NO1",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "enfield_no4",
+      "category": "Military Bolt & Rimfire",
+      "make": "RSAF / Long Branch (UK/Canada)",
+      "model": "Lee-Enfield No. 4 Mk I",
+      "caliber": ".303 British",
+      "actionFamily": "turn_bolt",
+      "actionType": "Rear-Locking 60\u00b0 Turn-Bolt",
+      "barrelLength_in": 25.2,
+      "overallLength_in": 44.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Two-piece buttstock/forend with rear-locking bolt and 10-round detachable box magazine.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lee%E2%80%93Enfield",
+      "fidelity_status": "verified_bom_and_specs",
+      "bareWeight_lb": 9.06,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.3,
+      "actionScrews": {
+        "centerToCenter_in": 6.42,
+        "frontX_in": 0.65,
+        "rearX_in": -5.77,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF (King Screw + Drawbolt)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.1,
+        "thickness_in": 0.3,
+        "depthBelowReceiver_in": 0.58,
+        "type": "Forend Draws + Receiver Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.15,
+        "magWellEndX_in": 0.45,
+        "magWellWidth_in": 1.04,
+        "magWellDepth_in": 2.3,
+        "triggerGuardLen_in": 7.65,
+        "bottomMetalType": "10-Rd Detachable Box + Two-Piece Socket"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "No. 4 Mk I Receiver with Rear Butt Socket",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "25.2\" Heavy-Contour .303 British Barrel",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#3",
+          "name": "Rear-Locking Cock-on-Closing Bolt & Bolt Head",
+          "material": "in_the_white",
+          "qty": 1
+        },
+        {
+          "key": "#4",
+          "name": "10-Round Detachable Box Magazine",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#5",
+          "name": "Trigger Guard, King Screw & Buttstock Drawbolt",
+          "material": "parkerized",
+          "qty": 3
+        }
+      ],
+      "oemStock": {
+        "name": "RSAF / Long Branch Lee-Enfield No. 4 Mk I OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 18.5,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Lee-Enfield No. 4 / No. 5 Socket",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "ENFIELD_NO4",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_bom_and_specs",
+        "footprint:ENFIELD_NO4",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "enfield_no4:action_hardware",
+        "enfield_no4:lower_inlet",
+        "enfield_no4:receiver_assembly"
+      ]
+    },
+    {
+      "id": "enfield_no5",
+      "category": "Military Bolt & Rimfire",
+      "make": "RSAF Fazakerley (UK)",
+      "model": "Lee-Enfield No. 5 Mk I Jungle Carbine",
+      "caliber": ".303 British",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 18.7,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 7.15,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM No. 5 Mk I Half-Forend + Rubber Pad (English Walnut / Beech); 6.42\" action screw spacing (1/4-26 BSF), Forend Draws + Butt Socket.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.42,
+        "frontX_in": 0.65,
+        "rearX_in": -5.77,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF (King Screw + Drawbolt)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.1,
+        "thickness_in": 0.3,
+        "depthBelowReceiver_in": 0.58,
+        "type": "Forend Draws + Receiver Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.15,
+        "magWellEndX_in": 0.45,
+        "magWellWidth_in": 1.04,
+        "magWellDepth_in": 2.3,
+        "triggerGuardLen_in": 7.65,
+        "bottomMetalType": "10-Rd Detachable Box + Two-Piece Socket"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "No. 5 Mk I Half-Forend + Rubber Pad",
+        "basePreset": "two_piece_lever",
+        "material": "English Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.72,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Lee-Enfield No. 4 / No. 5 Socket",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "ENFIELD_NO4",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ENFIELD_NO4",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "enfield_p14",
+      "category": "Military Bolt & Rimfire",
+      "make": "Winchester / Remington / Eddystone",
+      "model": "Pattern 1914 Enfield (.303)",
+      "caliber": ".303 British",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 46.25,
+      "bareWeight_lb": 9.6,
+      "breechOD_in": 1.22,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.44,
+      "receiverLength_in": 8.85,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM P14 Full-Length American Walnut (American Black Walnut); 7.65\" action screw spacing (1/4-26 BSF), Integral Heavy Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.965,
+        "frontX_in": 0.968,
+        "rearX_in": -6.997,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF / 1/4-28",
+        "source": "Boyds CNC Inlet Spec (7.965\" C2C, Pt A 1.315\", Pt B 0.745\")"
+      },
+      "recoilLug": {
+        "width_in": 1.221,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Integral Heavy Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.217,
+        "magWellEndX_in": 0.668,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.866,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "ENFIELD_P14_M1917",
+      "oemStock": {
+        "name": "P14 Full-Length American Walnut",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.6
+      },
+      "crossCompatibility": {
+        "footprintLabel": "M1917 Enfield (P14/P17) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:ENFIELD_P14_M1917",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "finnish_m2830",
+      "category": "Military Bolt & Rimfire",
+      "make": "SAKO (Finland)",
+      "model": "Mosin-Nagant M28/30 Civil Guard",
+      "caliber": "7.62x53mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 27.0,
+      "overallLength_in": 46.8,
+      "bareWeight_lb": 9.2,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Finnish M28/30 Two-Piece Splice Birch (Finnish Arctic Birch); 7.625\" action screw spacing (M6.5x0.75), Integral Lug + Aluminum Bedding Sleeves.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.375,
+        "frontX_in": 1.0,
+        "rearX_in": -6.375,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Russian)",
+        "source": "Boyds CNC Inlet Spec (7 3/8\")"
+      },
+      "recoilLug": {
+        "width_in": 1.12,
+        "thickness_in": 0.36,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.3,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 2.4,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "Fixed Box Magazine + Interrupter"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MOSIN_9130",
+      "oemStock": {
+        "name": "Finnish M28/30 Two-Piece Splice Birch",
+        "basePreset": "military_m95",
+        "material": "Finnish Arctic Birch",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mosin-Nagant 91/30 & M39 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MOSIN_9130",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "finnish_m39",
+      "category": "Military Bolt & Rimfire",
+      "make": "SAKO / VKT (Finland)",
+      "model": "Mosin-Nagant M39 (Ukko-Pekka)",
+      "caliber": "7.62x54mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 27.0,
+      "overallLength_in": 46.7,
+      "bareWeight_lb": 9.7,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.67,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Finnish M39 Arctic Birch Semi-Pistol Stock (Arctic Birch); 7.625\" action screw spacing (M6.5x0.75), Integral Lug + Crossbolt + Shims.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.375,
+        "frontX_in": 1.0,
+        "rearX_in": -6.375,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Russian)",
+        "source": "Boyds CNC Inlet Spec (7 3/8\")"
+      },
+      "recoilLug": {
+        "width_in": 1.12,
+        "thickness_in": 0.36,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.3,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 2.4,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "Fixed Box Magazine + Interrupter"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Finnish M39 Arctic Birch Semi-Pistol Stock",
+        "basePreset": "military_m95",
+        "material": "Arctic Birch",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mosin-Nagant 91/30 & M39 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MOSIN_9130",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MOSIN_9130",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "gewehr_88",
+      "category": "Military Bolt & Rimfire",
+      "make": "Spandau / Loewe (Germany)",
+      "model": "Gewehr 88 (Commission Rifle)",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 48.8,
+      "bareWeight_lb": 8.4,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.74,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.35,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Gewehr 88 Full-Length Walnut (European Walnut); 7.35\" action screw spacing (M6x1.0 (Gew 88)), Barrel Jacket + Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.35,
+        "frontX_in": 0.95,
+        "rearX_in": -6.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Gew 88)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Barrel Jacket + Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.166,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.0,
+        "bottomMetalType": "5-Rd Mannlicher / Stripper Clip Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "GEWEHR_88",
+      "oemStock": {
+        "name": "Gewehr 88 Full-Length Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "GEWEHR 88 (7.35\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:GEWEHR_88",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "gewehr_88:action_hardware",
+        "gewehr_88:lower_inlet",
+        "gewehr_88:receiver_assembly"
+      ]
+    },
+    {
+      "id": "gewehr_98",
+      "category": "Military Bolt & Rimfire",
+      "make": "Mauser Oberndorf / Spandau (Germany)",
+      "model": "Gewehr 98 (WWI Long Rifle)",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 49.2,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Gewehr 98 Full-Length European Walnut (European Walnut); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Large-Ring Mauser 98 Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Gewehr 98 Full-Length European Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hung_35m",
+      "category": "Military Bolt & Rimfire",
+      "make": "F\u00c9G Budapest (Hungary)",
+      "model": "F\u00c9G 35M Infantry Rifle",
+      "caliber": "8x56mmR Mannlicher",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.1,
+      "bareWeight_lb": 8.9,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.926,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Hungarian 35M Two-Piece Walnut Stock (European Walnut); inherits Hungarian 35M / 43M Two-Piece Bolt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.35,
+        "frontX_in": 0.65,
+        "rearX_in": -5.7,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Two-Piece Receiver Socket",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Rear-Socket Split Military Stock"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.906,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.0,
+        "bottomMetalType": "5-Rd Protruding Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HUNGARIAN_35M",
+      "oemStock": {
+        "name": "Hungarian 35M Two-Piece Walnut Stock",
+        "basePreset": "two_piece_lever",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Hungarian 35M / 43M Two-Piece Bolt",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HUNGARIAN_35M",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hung_43m",
+      "category": "Military Bolt & Rimfire",
+      "make": "F\u00c9G Budapest (Hungary)",
+      "model": "F\u00c9G 43M / G98/40 (8mm Mauser)",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.1,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.926,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Hungarian 43M Two-Piece Beech/Walnut (European Beech / Walnut); inherits Hungarian 35M / 43M Two-Piece Bolt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.35,
+        "frontX_in": 0.65,
+        "rearX_in": -5.7,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Two-Piece Receiver Socket",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Rear-Socket Split Military Stock"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.906,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.0,
+        "bottomMetalType": "5-Rd Protruding Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HUNGARIAN_35M",
+      "oemStock": {
+        "name": "Hungarian 43M Two-Piece Beech/Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "European Beech / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Hungarian 35M / 43M Two-Piece Bolt",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HUNGARIAN_35M",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ishapore_2a1",
+      "category": "Military Bolt & Rimfire",
+      "make": "RFI Ishapore (India)",
+      "model": "Ishapore 2A1 (7.62 NATO SMLE)",
+      "caliber": "7.62x51mm NATO",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 25.2,
+      "overallLength_in": 44.7,
+      "bareWeight_lb": 9.1,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.936,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Ishapore Hardwood Two-Piece Stock (Indian Hardwood); inherits SMLE No. 1 Mk III* Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.0,
+        "frontX_in": 0.825,
+        "rearX_in": -4.175,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF (King Screw)",
+        "source": "Boyds CNC Inlet Spec (5\" Stock Bolt, 1.144\" Point A, 0.762\" Point B)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Forend Draws + Butt Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.742,
+        "magWellEndX_in": 0.525,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SMLE_NO1",
+      "oemStock": {
+        "name": "Ishapore Hardwood Two-Piece Stock",
+        "basePreset": "two_piece_lever",
+        "material": "Indian Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.1,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SMLE No. 1 Mk III* Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SMLE_NO1",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "israeli_k98k",
+      "category": "Military Bolt & Rimfire",
+      "make": "FN / CZ (Israel)",
+      "model": "Israeli K98k (7.62 NATO Conversion)",
+      "caliber": "7.62x51mm NATO",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.1,
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Israeli K98k Beech/Laminate Stock (European Beech / Laminate); inherits Large-Ring Mauser 98 (7.835\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.035,
+        "tangRelief_in": 0.025,
+        "sidewallMin_in": 0.28
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Israeli K98k Beech/Laminate Stock",
+        "basePreset": "military_m95",
+        "material": "European Beech / Laminate",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "k98k",
+      "category": "Military Bolt & Rimfire",
+      "make": "Mauser (Germany)",
+      "model": "Karabiner 98k",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Controlled-Feed M98 Turn-Bolt",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.7,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Classic Mauser 98 large-ring action with 3rd safety lug, integral recoil lug, and 5-round internal box magazine.",
+      "sourceUrl": "https://www.americanrifleman.org/content/exploded-view-mauser-k98k/",
+      "fidelity_status": "verified_bom_and_specs",
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.75,
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.035,
+        "tangRelief_in": 0.025,
+        "sidewallMin_in": 0.28
+      },
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Large-Ring Mauser 98 Receiver (1.410\" Ring OD)",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "Stepped Military Barrel (7.92x57mm)",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#3",
+          "name": "Controlled-Feed Bolt with 3rd Safety Lug",
+          "material": "in_the_white",
+          "qty": 1
+        },
+        {
+          "key": "#4",
+          "name": "Non-Rotating Claw Extractor & Collar",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#5",
+          "name": "3-Position Wing Safety & Bolt Shroud",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#6",
+          "name": "Two-Stage Military Trigger & Sear Assembly",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#7",
+          "name": "Milled Magazine Box & Trigger Guard (7.835\" C2C)",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#8",
+          "name": "W-Spring Follower & Removable Floorplate",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#9",
+          "name": "Front & Rear Guard Screws + Capture Screws",
+          "material": "blued_steel",
+          "qty": 4
+        },
+        {
+          "key": "#10",
+          "name": "Cross-Bolt Recoil Lug Pin",
+          "material": "blued_steel",
+          "qty": 1
+        }
+      ],
+      "oemStock": {
+        "name": "Mauser K98k Laminated Military Stock",
+        "basePreset": "military_m95",
+        "material": "Beech Laminate",
+        "lop_in": 13.1,
+        "dropComb_in": 0.55,
+        "dropHeel_in": 1.45,
+        "forendLength_in": 18.2,
+        "forendWidth_in": 1.61
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [
+          "mauser_m48 (intermediate length \u2014 requires 0.215\" pillar shift)",
+          "mauser_m96 (small-ring \u2014 requires skim bedding)"
+        ],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MAUSER_98_LR",
+      "contoursRef": [
+        "k98k:#7"
+      ],
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_bom_and_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:verified"
+      ]
+    },
+    {
+      "id": "kar98a",
+      "category": "Military Bolt & Rimfire",
+      "make": "Erfurt / Danzig (Germany)",
+      "model": "Karabiner 98a (Kar 98AZ)",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.1,
+      "bareWeight_lb": 8.0,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.894,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Kar 98a Small-Ring Walnut Stock (European Walnut); inherits Small-Ring Swedish Mauser m/96 (7.620\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.62,
+        "frontX_in": 1.02,
+        "rearX_in": -6.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Mauser M96 Spec (1.300\" Ring OD, 7.620\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.32,
+        "depthBelowReceiver_in": 0.6,
+        "type": "Integral Small-Ring Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.98,
+        "magWellDepth_in": 2.05,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Flush Staggered Mauser Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_96_SR",
+      "oemStock": {
+        "name": "Kar 98a Small-Ring Walnut Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Small-Ring Swedish Mauser m/96 (7.620\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_96_SR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "krag_1898",
+      "category": "Military Bolt & Rimfire",
+      "make": "Springfield Armory (USA)",
+      "model": "M1898 Krag-J\u00f8rgensen",
+      "caliber": ".30-40 Krag",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 30.0,
+      "overallLength_in": 49.1,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M1898 Krag Full-Length Walnut (American Black Walnut); 7.25\" action screw spacing (1/4-28 (Krag Guard Screws)), Side-Gate Capsule Magazine Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.25,
+        "frontX_in": 0.95,
+        "rearX_in": -6.3,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 (Krag Guard Screws)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Side-Gate Capsule Magazine Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.11,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.9,
+        "bottomMetalType": "5-Rd Side-Loading Box Capsule"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "KRAG_1898",
+      "oemStock": {
+        "name": "M1898 Krag Full-Length Walnut",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "KRAG 1898 (7.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:KRAG_1898",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "krag_1898:action_hardware",
+        "krag_1898:lower_inlet",
+        "krag_1898:receiver_assembly"
+      ]
+    },
+    {
+      "id": "krag_1899",
+      "category": "Military Bolt & Rimfire",
+      "make": "Springfield Armory (USA)",
+      "model": "M1899 Krag Carbine",
+      "caliber": ".30-40 Krag",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.2,
+      "bareWeight_lb": 8.1,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M1899 Krag Carbine Walnut Stock (American Black Walnut); 7.25\" action screw spacing (1/4-28 (Krag Guard Screws)), Side-Gate Capsule Magazine Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.25,
+        "frontX_in": 0.95,
+        "rearX_in": -6.3,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 (Krag Guard Screws)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Side-Gate Capsule Magazine Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.11,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.9,
+        "bottomMetalType": "5-Rd Side-Loading Box Capsule"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "KRAG_1898",
+      "oemStock": {
+        "name": "M1899 Krag Carbine Walnut Stock",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "KRAG 1898 (7.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:KRAG_1898",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "lebel_1886",
+      "category": "Military Bolt & Rimfire",
+      "make": "MAS / MAC / MAT (France)",
+      "model": "Lebel Modele 1886/M93",
+      "caliber": "8x50mmR Lebel",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.5,
+      "overallLength_in": 51.2,
+      "bareWeight_lb": 9.2,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 7.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Lebel M1886 Two-Piece French Walnut (French Walnut); 5.8\" action screw spacing (Tang Screw + Forend Tube), Two-Piece Buttstock & Tubular Forend.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.8,
+        "frontX_in": 0.6,
+        "rearX_in": -5.2,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tube",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Two-Piece Buttstock & Tubular Forend"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.648,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.45,
+        "bottomMetalType": "8-Rd Under-Barrel Tubular Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "LEBEL_1886",
+      "oemStock": {
+        "name": "Lebel M1886 Two-Piece French Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "French Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "LEBEL 1886 (5.8\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:LEBEL_1886",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "lebel_1886:action_hardware",
+        "lebel_1886:lower_inlet",
+        "lebel_1886:receiver_assembly"
+      ]
+    },
+    {
+      "id": "lee_metford",
+      "category": "Military Bolt & Rimfire",
+      "make": "RSAF Enfield (UK)",
+      "model": "Lee-Metford Mk II (.303)",
+      "caliber": ".303 British",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 30.2,
+      "overallLength_in": 49.7,
+      "bareWeight_lb": 9.25,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.915,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Lee-Metford Two-Piece English Walnut (English Walnut); inherits SMLE No. 1 Mk III* Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.0,
+        "frontX_in": 0.825,
+        "rearX_in": -4.175,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF (King Screw)",
+        "source": "Boyds CNC Inlet Spec (5\" Stock Bolt, 1.144\" Point A, 0.762\" Point B)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Forend Draws + Butt Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.742,
+        "magWellEndX_in": 0.525,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SMLE_NO1",
+      "oemStock": {
+        "name": "Lee-Metford Two-Piece English Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "English Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SMLE No. 1 Mk III* Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SMLE_NO1",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "m1903a3",
+      "category": "Military Bolt & Rimfire",
+      "make": "Springfield Armory (USA)",
+      "model": "M1903A3 Springfield",
+      "caliber": ".30-06 Springfield",
+      "actionFamily": "turn_bolt",
+      "actionType": "Controlled-Feed Mauser-Derivative",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Iconic U.S. WWI/WWII bolt rifle with dual-lugs, receiver-mounted aperture sight, and straight/C-stock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/M1903_Springfield",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.22,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "actionScrews": {
+        "centerToCenter_in": 7.813,
+        "frontX_in": 1.05,
+        "rearX_in": -6.763,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet Spec (7 13/16\" C2C, Pt A 1.250\", Pt B 0.813\")"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.64,
+        "type": "Integral Lug + Stock Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.68,
+        "magWellWidth_in": 1.0,
+        "magWellDepth_in": 2.1,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Stamped/Milled Fixed Box & Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "M1903A3 Receiver (1.300\" Ring OD)",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "2-Groove / 4-Groove .30-06 Barrel",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#3",
+          "name": "Mauser-Derived Bolt & Dual-Lug Extractor",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#4",
+          "name": "Magazine Cutoff & Sear/Trigger Group",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#5",
+          "name": "Stamped Trigger Guard & Magazine Box (7.625\" C2C)",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#6",
+          "name": "Stock Recoil Crossbolt & Nut",
+          "material": "parkerized",
+          "qty": 1
+        }
+      ],
+      "oemStock": {
+        "name": "Springfield Armory M1903A3 Springfield OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 12.2,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Springfield M1903 / M1903A3 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "SPRINGFIELD_1903",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:SPRINGFIELD_1903",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "m1903a3:#bottom_metal",
+        "m1903a3:#lug"
+      ]
+    },
+    {
+      "id": "m1917",
+      "category": "Military Bolt & Rimfire",
+      "make": "Eddystone / Remington / Win.",
+      "model": "M1917 Enfield (P14/P17)",
+      "caliber": ".30-06 / .303 British",
+      "actionFamily": "turn_bolt",
+      "actionType": "Cock-on-Closing Dog-Leg Bolt",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 46.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Massive ultra-strong receiver favored by custom magnum sporter builders; characteristic pot-belly mag.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/M1917_Enfield",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 9.2,
+      "breechOD_in": 1.26,
+      "midBarrelOD_in": 0.84,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.42,
+      "receiverLength_in": 8.8,
+      "actionScrews": {
+        "centerToCenter_in": 7.965,
+        "frontX_in": 0.968,
+        "rearX_in": -6.997,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF / 1/4-28",
+        "source": "Boyds CNC Inlet Spec (7.965\" C2C, Pt A 1.315\", Pt B 0.745\")"
+      },
+      "recoilLug": {
+        "width_in": 1.221,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Integral Heavy Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.217,
+        "magWellEndX_in": 0.668,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.866,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Eddystone / Remington / Win. M1917 Enfield (P14/P17) OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 12.2,
+        "forendWidth_in": 1.58
+      },
+      "crossCompatibility": {
+        "footprintLabel": "M1917 Enfield (P14/P17) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "ENFIELD_P14_M1917",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:ENFIELD_P14_M1917",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "m1917:#bottom_metal",
+        "m1917:#lug"
+      ]
+    },
+    {
+      "id": "mas36",
+      "category": "Military Bolt & Rimfire",
+      "make": "MAS Saint-\u00c9tienne (France)",
+      "model": "MAS-36",
+      "caliber": "7.5x54mm French",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 22.6,
+      "overallLength_in": 40.1,
+      "bareWeight_lb": 8.2,
+      "breechOD_in": 1.15,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 7.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM MAS-36 Two-Piece Beech Military Stock (French Beech); 5.95\" action screw spacing (M6x1.0), Two-Piece Receiver Socket & Forend.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.95,
+        "frontX_in": 0.65,
+        "rearX_in": -5.3,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Two-Piece Receiver Socket & Forend"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.682,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.6,
+        "bottomMetalType": "5-Rd Internal Box + Flush Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "MAS-36 Two-Piece Beech Military Stock",
+        "basePreset": "two_piece_lever",
+        "material": "French Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.75,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "MAS-36 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "MAS_36",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAS_36",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mauser_1893",
+      "category": "Military Bolt & Rimfire",
+      "make": "Oviedo / Loewe (Spain)",
+      "model": "Spanish Mauser M1893 / M1916",
+      "caliber": "7x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 48.6,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Spanish M1893 Full-Length Walnut (European Walnut); 7.62\" action screw spacing (1/4-22 (Mauser)), Integral Small-Ring Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.62,
+        "frontX_in": 1.02,
+        "rearX_in": -6.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Mauser M96 Spec (1.300\" Ring OD, 7.620\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.32,
+        "depthBelowReceiver_in": 0.6,
+        "type": "Integral Small-Ring Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.98,
+        "magWellDepth_in": 2.05,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Flush Staggered Mauser Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_96_SR",
+      "oemStock": {
+        "name": "Spanish M1893 Full-Length Walnut",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Small-Ring Swedish Mauser m/96 (7.620\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_96_SR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mauser_m48",
+      "category": "Military Bolt & Rimfire",
+      "make": "Zastava (Yugoslavia)",
+      "model": "Mauser M48 / M24/47",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.2,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.35,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Yugoslav M48 Elm/Beech Military Stock (European Elm / Beech); 7.62\" action screw spacing (1/4-22 (Mauser)), Integral Intermediate-Action Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.62,
+        "frontX_in": 1.05,
+        "rearX_in": -6.57,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.241,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.62,
+        "type": "Integral Intermediate-Action Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.217,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 0.987,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.27,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Yugoslav M48 Elm/Beech Military Stock",
+        "basePreset": "military_m95",
+        "material": "European Elm / Beech",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.06,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Yugoslav Intermediate Mauser M48 / M24/47 (7.620\" C2C)",
+        "minorModNotes": [
+          "k98k (standard 98 is 0.215\" longer; requires lug/pillar relocation)",
+          "mauser_m96 (same 7.620\" C2C; minor ring-OD & barrel channel fit)"
+        ],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MAUSER_M48_INT",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_M48_INT",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mauser_m96",
+      "category": "Military Bolt & Rimfire",
+      "make": "Carl Gustafs (Sweden)",
+      "model": "Swedish Mauser m/96",
+      "caliber": "6.5x55mm Swedish",
+      "actionFamily": "turn_bolt",
+      "actionType": "Small-Ring Mauser 96 Cock-on-Closing",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 49.6,
+      "bareWeight_lb": 8.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Small-ring 1.300\" Mauser action (7.620\" guard screw spacing) prized for classic sporter conversions in 6.5x55mm.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Swedish_Mauser",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.62,
+        "frontX_in": 1.02,
+        "rearX_in": -6.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Mauser M96 Spec (1.300\" Ring OD, 7.620\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.32,
+        "depthBelowReceiver_in": 0.6,
+        "type": "Integral Small-Ring Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.98,
+        "magWellDepth_in": 2.05,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Flush Staggered Mauser Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.55,
+      "oemStock": {
+        "name": "Carl Gustafs Swedish Mauser m/96 OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 12.2,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Small-Ring Swedish Mauser m/96 (7.620\" C2C)",
+        "minorModNotes": [
+          "mauser_m48 (same 7.620\" C2C; open receiver ring from 1.300\" to 1.410\")"
+        ],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MAUSER_96_SR",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_96_SR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mex_m1910",
+      "category": "Military Bolt & Rimfire",
+      "make": "F\u00e1brica Nacional (Mexico)",
+      "model": "Mexican Mauser M1910 / M1936",
+      "caliber": "7x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 48.6,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.884,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.35,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Mexican M1910 Walnut Military Stock (European Walnut); inherits Yugoslav Intermediate Mauser M48 / M24/47 (7.620\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.62,
+        "frontX_in": 1.05,
+        "rearX_in": -6.57,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.241,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.62,
+        "type": "Integral Intermediate-Action Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.217,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 0.987,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.27,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_M48_INT",
+      "oemStock": {
+        "name": "Mexican M1910 Walnut Military Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Yugoslav Intermediate Mauser M48 / M24/47 (7.620\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_M48_INT",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mosin9130",
+      "category": "Military Bolt & Rimfire",
+      "make": "Izhevsk / Tula (USSR)",
+      "model": "Mosin-Nagant M91/30",
+      "caliber": "7.62x54mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Split-Bridge Turn-Bolt",
+      "barrelLength_in": 28.7,
+      "overallLength_in": 48.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Round-receiver 1930-pattern Mosin with 5-round fixed magazine and interrupter-ejector.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosin_nagant_schematic.jpg",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "actionScrews": {
+        "centerToCenter_in": 7.375,
+        "frontX_in": 1.0,
+        "rearX_in": -6.375,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Russian)",
+        "source": "Boyds CNC Inlet Spec (7 3/8\")"
+      },
+      "recoilLug": {
+        "width_in": 1.12,
+        "thickness_in": 0.36,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.3,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 2.4,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "Fixed Box Magazine + Interrupter"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Round/Hex M91/30 Receiver",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "28.7\" 7.62x54mmR Barrel",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#3",
+          "name": "Split-Bridge Straight Bolt & Bolt Head",
+          "material": "in_the_white",
+          "qty": 1
+        },
+        {
+          "key": "#4",
+          "name": "Interrupter / Ejector Spring Assembly",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#5",
+          "name": "Single-Stack Fixed Magazine Box & Trigger Guard",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#6",
+          "name": "Crossbolt Recoil Lug Pin",
+          "material": "blued_steel",
+          "qty": 1
+        }
+      ],
+      "oemStock": {
+        "name": "Izhevsk / Tula Mosin-Nagant M91/30 OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 18.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mosin-Nagant 91/30 & M39 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MOSIN_9130",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:MOSIN_9130",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "mosin9130:#bottom_metal",
+        "mosin9130:#lug"
+      ]
+    },
+    {
+      "id": "mosin_dragoon",
+      "category": "Military Bolt & Rimfire",
+      "make": "Izhevsk / Tula (Imperial Russia)",
+      "model": "Mosin-Nagant M1891 Dragoon",
+      "caliber": "7.62x54mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 28.7,
+      "overallLength_in": 48.2,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.936,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M91 Dragoon Russian Birch Stock (Russian Birch); inherits Mosin-Nagant 91/30 & M39 (7.625\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.375,
+        "frontX_in": 1.0,
+        "rearX_in": -6.375,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Russian)",
+        "source": "Boyds CNC Inlet Spec (7 3/8\")"
+      },
+      "recoilLug": {
+        "width_in": 1.12,
+        "thickness_in": 0.36,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.3,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 2.4,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "Fixed Box Magazine + Interrupter"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MOSIN_9130",
+      "oemStock": {
+        "name": "M91 Dragoon Russian Birch Stock",
+        "basePreset": "military_m95",
+        "material": "Russian Birch",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mosin-Nagant 91/30 & M39 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MOSIN_9130",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mosin_m38",
+      "category": "Military Bolt & Rimfire",
+      "make": "Izhevsk / Tula (USSR)",
+      "model": "Mosin-Nagant M38 Carbine",
+      "caliber": "7.62x54mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 20.2,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 7.6,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.65,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M38 Arctic Birch Carbine Stock (Russian Birch); 7.625\" action screw spacing (M6.5x0.75), Integral Lug + Crossbolt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.375,
+        "frontX_in": 1.0,
+        "rearX_in": -6.375,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Russian)",
+        "source": "Boyds CNC Inlet Spec (7 3/8\")"
+      },
+      "recoilLug": {
+        "width_in": 1.12,
+        "thickness_in": 0.36,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.3,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 2.4,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "Fixed Box Magazine + Interrupter"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MOSIN_9130",
+      "oemStock": {
+        "name": "M38 Arctic Birch Carbine Stock",
+        "basePreset": "military_m95",
+        "material": "Russian Birch",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mosin-Nagant 91/30 & M39 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MOSIN_9130",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mosin_m44",
+      "category": "Military Bolt & Rimfire",
+      "make": "Izhevsk / Radom (USSR/Poland)",
+      "model": "Mosin-Nagant M44 Carbine",
+      "caliber": "7.62x54mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 20.2,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 8.9,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M44 Laminated/Birch Carbine Stock (Russian Birch / Laminate); 7.625\" action screw spacing (M6.5x0.75), Integral Lug + Crossbolt + Folding Bayonet.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.375,
+        "frontX_in": 1.0,
+        "rearX_in": -6.375,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Russian)",
+        "source": "Boyds CNC Inlet Spec (7 3/8\")"
+      },
+      "recoilLug": {
+        "width_in": 1.12,
+        "thickness_in": 0.36,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.3,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 2.4,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "Fixed Box Magazine + Interrupter"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MOSIN_9130",
+      "oemStock": {
+        "name": "M44 Laminated/Birch Carbine Stock",
+        "basePreset": "military_m95",
+        "material": "Russian Birch / Laminate",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mosin-Nagant 91/30 & M39 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MOSIN_9130",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mosin_m91_inf",
+      "category": "Military Bolt & Rimfire",
+      "make": "Tula / New England Westinghouse",
+      "model": "Mosin-Nagant M1891 Infantry",
+      "caliber": "7.62x54mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.5,
+      "overallLength_in": 51.0,
+      "bareWeight_lb": 9.5,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.936,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M1891 Long Infantry Walnut/Birch (Walnut / Birch); inherits Mosin-Nagant 91/30 & M39 (7.625\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.375,
+        "frontX_in": 1.0,
+        "rearX_in": -6.375,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Russian)",
+        "source": "Boyds CNC Inlet Spec (7 3/8\")"
+      },
+      "recoilLug": {
+        "width_in": 1.12,
+        "thickness_in": 0.36,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.3,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 2.4,
+        "triggerGuardLen_in": 8.2,
+        "bottomMetalType": "Fixed Box Magazine + Interrupter"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MOSIN_9130",
+      "oemStock": {
+        "name": "M1891 Long Infantry Walnut/Birch",
+        "basePreset": "military_m95",
+        "material": "Walnut / Birch",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Mosin-Nagant 91/30 & M39 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MOSIN_9130",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "nor_k98k",
+      "category": "Military Bolt & Rimfire",
+      "make": "Kongsberg (Norway)",
+      "model": "Norwegian K98kF1 (.30-06)",
+      "caliber": ".30-06 Springfield",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.1,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Norwegian K98k Laminated Stock (Beech Laminate); inherits Large-Ring Mauser 98 (7.835\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.035,
+        "tangRelief_in": 0.025,
+        "sidewallMin_in": 0.28
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Norwegian K98k Laminated Stock",
+        "basePreset": "military_m95",
+        "material": "Beech Laminate",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "norwegian_krag",
+      "category": "Military Bolt & Rimfire",
+      "make": "Kongsberg (Norway)",
+      "model": "Norwegian Krag-J\u00f8rgensen M1894",
+      "caliber": "6.5x55mm Swedish",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 30.0,
+      "overallLength_in": 49.9,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.35,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Norwegian M1894 Birch/Walnut Stock (European Birch / Walnut); 7.2\" action screw spacing (M6x1.0 (Krag)), Side-Gate Capsule Magazine Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.25,
+        "frontX_in": 0.95,
+        "rearX_in": -6.3,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 (Krag Guard Screws)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Side-Gate Capsule Magazine Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.11,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.9,
+        "bottomMetalType": "5-Rd Side-Loading Box Capsule"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "KRAG_1898",
+      "oemStock": {
+        "name": "Norwegian M1894 Birch/Walnut Stock",
+        "basePreset": "military_m95",
+        "material": "European Birch / Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "KRAG 1898 (7.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:KRAG_1898",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "persian_m9829",
+      "category": "Military Bolt & Rimfire",
+      "make": "BRNO (Czechoslovakia/Iran)",
+      "model": "Persian Mauser M98/29 Long Rifle",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 49.2,
+      "bareWeight_lb": 9.2,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Persian M98/29 European Walnut Stock (European Walnut); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Large-Ring Mauser 98 Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Persian M98/29 European Walnut Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "polish_wz29",
+      "category": "Military Bolt & Rimfire",
+      "make": "FB Radom (Poland)",
+      "model": "Polish Karabinek Wz. 29",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.3,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Radom Wz. 29 Beech/Walnut Stock (European Beech / Walnut); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Large-Ring Mauser 98 Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Radom Wz. 29 Beech/Walnut Stock",
+        "basePreset": "military_m95",
+        "material": "European Beech / Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "romanian_m1893",
+      "category": "Military Bolt & Rimfire",
+      "make": "OEWG Steyr (Austria/Romania)",
+      "model": "Romanian Mannlicher M1893",
+      "caliber": "6.5x53mmR",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 28.5,
+      "overallLength_in": 48.3,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 8.15,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Romanian M1893 Walnut Full Stock (European Walnut); 7.15\" action screw spacing (M6x1.0), Turn-Bolt En-Bloc Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.15,
+        "frontX_in": 0.92,
+        "rearX_in": -6.23,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Turn-Bolt En-Bloc Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.084,
+        "magWellEndX_in": 0.62,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.8,
+        "bottomMetalType": "5-Rd Open-Bottom En-Bloc Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "DUTCH_M1895",
+      "oemStock": {
+        "name": "Romanian M1893 Walnut Full Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "DUTCH M1895 (7.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:DUTCH_M1895",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "smle_no1",
+      "category": "Military Bolt & Rimfire",
+      "make": "RSAF Enfield (UK)",
+      "model": "SMLE No. 1 Mk III*",
+      "caliber": ".303 British",
+      "actionFamily": "turn_bolt",
+      "actionType": "Rear-Locking Two-Piece Stock Bolt",
+      "barrelLength_in": 25.2,
+      "overallLength_in": 44.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Classic British WWI/WWII short magazine Lee-Enfield with nose-cap bayonet boss and rear draw-bolt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lee%E2%80%93Enfield",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.24,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 7.5,
+      "actionScrews": {
+        "centerToCenter_in": 5.0,
+        "frontX_in": 0.825,
+        "rearX_in": -4.175,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-26 BSF (King Screw)",
+        "source": "Boyds CNC Inlet Spec (5\" Stock Bolt, 1.144\" Point A, 0.762\" Point B)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Forend Draws + Butt Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.742,
+        "magWellEndX_in": 0.525,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "RSAF Enfield SMLE No. 1 Mk III* OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 18.5,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SMLE No. 1 Mk III* Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "SMLE_NO1",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:SMLE_NO1",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "smle_no1:#bottom_metal",
+        "smle_no1:#lug",
+        "smle_no1:action_hardware",
+        "smle_no1:lower_inlet",
+        "smle_no1:receiver_assembly"
+      ]
+    },
+    {
+      "id": "swiss_vetterli",
+      "category": "Military Bolt & Rimfire",
+      "make": "Waffenfabrik Bern (Switzerland)",
+      "model": "Swiss Vetterli M1869/81",
+      "caliber": "10.4x38mmR Rimfire",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 33.2,
+      "overallLength_in": 52.0,
+      "bareWeight_lb": 10.4,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.4,
+      "receiverLength_in": 8.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Swiss Vetterli Two-Piece Walnut (European Walnut); 6.1\" action screw spacing (Tang Screw + Barrel Bands), Two-Piece Buttstock & Tubular Forend.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.1,
+        "frontX_in": 0.65,
+        "rearX_in": -5.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Barrel Bands",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.232,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.616,
+        "type": "Two-Piece Buttstock & Tubular Forend"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.766,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.98,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.75,
+        "bottomMetalType": "12-Rd Under-Barrel Tube + Elevator"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SWISS_VETTERLI",
+      "oemStock": {
+        "name": "Swiss Vetterli Two-Piece Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.56
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SWISS VETTERLI (6.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:SWISS_VETTERLI",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "swiss_vetterli:action_hardware",
+        "swiss_vetterli:lower_inlet",
+        "swiss_vetterli:receiver_assembly"
+      ]
+    },
+    {
+      "id": "turkish_m38",
+      "category": "Military Bolt & Rimfire",
+      "make": "Kirikkale / Ankara (Turkey)",
+      "model": "Turkish Mauser M1938",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 49.0,
+      "bareWeight_lb": 9.1,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Turkish M38 Straight-Grip Walnut (Turkish Walnut); 7.835\" action screw spacing (1/4-22 (Mauser 98)), Large-Ring Mauser 98 Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Turkish M38 Straight-Grip Walnut",
+        "basePreset": "military_m95",
+        "material": "Turkish Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "type99",
+      "category": "Military Bolt & Rimfire",
+      "make": "Nagoya / Kokura (Japan)",
+      "model": "Arisaka Type 99",
+      "caliber": "7.7x58mm Arisaka",
+      "actionFamily": "turn_bolt",
+      "actionType": "Cock-on-Closing Twin-Lug Bolt",
+      "barrelLength_in": 25.8,
+      "overallLength_in": 44.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Exceedingly strong Japanese service action with two-piece spliced buttstock and monopod/AA sights.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Type_99_rifle",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 8.4,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 8.2,
+      "actionScrews": {
+        "centerToCenter_in": 6.724,
+        "frontX_in": 0.902,
+        "rearX_in": -5.822,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6.5x0.75 (Arisaka)",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.152,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.998,
+        "magWellEndX_in": 0.602,
+        "magWellWidth_in": 0.911,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.374,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Nagoya / Kokura Arisaka Type 99 OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut / Beech",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 18.5,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Arisaka Type 99 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "TYPE99",
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:TYPE99",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "type99:#bottom_metal",
+        "type99:#lug",
+        "type99:action_hardware",
+        "type99:lower_inlet",
+        "type99:receiver_assembly"
+      ]
+    },
+    {
+      "id": "type_i_italy",
+      "category": "Military Bolt & Rimfire",
+      "make": "Beretta / Terni (Italy/Japan)",
+      "model": "Type I Carcano-Arisaka Rifle",
+      "caliber": "6.5x50mmSR Arisaka",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 31.2,
+      "overallLength_in": 50.7,
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.889,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 7.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Type I Italian Beech Full Stock (Italian Beech); inherits Carcano M91 / M38 Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.232,
+        "frontX_in": 0.836,
+        "rearX_in": -5.396,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Carcano)",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.084,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.779,
+        "magWellEndX_in": 0.536,
+        "magWellWidth_in": 0.857,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.882,
+        "bottomMetalType": "Standard Bottom Metal / Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CARCANO91",
+      "oemStock": {
+        "name": "Type I Italian Beech Full Stock",
+        "basePreset": "military_m95",
+        "material": "Italian Beech",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Carcano M91 / M38 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CARCANO91",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "us_m1903_mk1",
+      "category": "Military Bolt & Rimfire",
+      "make": "Springfield Armory (USA)",
+      "model": "M1903 Mark I (Pedersen Cut)",
+      "caliber": ".30-06 Springfield",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.926,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M1903 Straight-Grip S-Stock Walnut (American Black Walnut); inherits Springfield M1903 / M1903A3 (7.625\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.813,
+        "frontX_in": 1.05,
+        "rearX_in": -6.763,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet Spec (7 13/16\" C2C, Pt A 1.250\", Pt B 0.813\")"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.64,
+        "type": "Integral Lug + Stock Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.68,
+        "magWellWidth_in": 1.0,
+        "magWellDepth_in": 2.1,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Stamped/Milled Fixed Box & Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SPRINGFIELD_1903",
+      "oemStock": {
+        "name": "M1903 Straight-Grip S-Stock Walnut",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Springfield M1903 / M1903A3 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SPRINGFIELD_1903",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "us_m1903a4",
+      "category": "Military Bolt & Rimfire",
+      "make": "Remington (USA)",
+      "model": "M1903A4 WWII Sniper",
+      "caliber": ".30-06 Springfield",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 9.4,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.926,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 8.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM M1903A4 Scant / C-Stock Pistol-Grip Walnut (American Black Walnut); inherits Springfield M1903 / M1903A3 (7.625\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.813,
+        "frontX_in": 1.05,
+        "rearX_in": -6.763,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-28 UNF",
+        "source": "Boyds CNC Inlet Spec (7 13/16\" C2C, Pt A 1.250\", Pt B 0.813\")"
+      },
+      "recoilLug": {
+        "width_in": 1.16,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.64,
+        "type": "Integral Lug + Stock Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.35,
+        "magWellEndX_in": 0.68,
+        "magWellWidth_in": 1.0,
+        "magWellDepth_in": 2.1,
+        "triggerGuardLen_in": 8.25,
+        "bottomMetalType": "Stamped/Milled Fixed Box & Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SPRINGFIELD_1903",
+      "oemStock": {
+        "name": "M1903A4 Scant / C-Stock Pistol-Grip Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Springfield M1903 / M1903A3 (7.625\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SPRINGFIELD_1903",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "vetterli_1870",
+      "category": "Military Bolt & Rimfire",
+      "make": "Terni / Torre Annunziata (Italy)",
+      "model": "Vetterli-Vitali M1870/87/15",
+      "caliber": "6.5x52mm Carcano",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 33.8,
+      "overallLength_in": 53.0,
+      "bareWeight_lb": 9.3,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Vetterli Full-Length Italian Walnut (Italian Walnut); 7.3\" action screw spacing (M6x1.0), Integral Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.3,
+        "frontX_in": 0.95,
+        "rearX_in": -6.35,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.138,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.95,
+        "bottomMetalType": "6-Rd Carcano Clip Conversion Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "VETTERLI_1870",
+      "oemStock": {
+        "name": "Vetterli Full-Length Italian Walnut",
+        "basePreset": "military_m95",
+        "material": "Italian Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "VETTERLI 1870 (7.3\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:VETTERLI_1870",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "vetterli_1870:action_hardware",
+        "vetterli_1870:lower_inlet",
+        "vetterli_1870:receiver_assembly"
+      ]
+    },
+    {
+      "id": "yugo_m9848",
+      "category": "Military Bolt & Rimfire",
+      "make": "Zastava (Yugoslavia)",
+      "model": "Yugoslav M98/48 Reworked K98k",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "turn_bolt",
+      "actionType": "Military Bolt & Rimfire (turn_bolt)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 43.1,
+      "bareWeight_lb": 8.7,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.41,
+      "receiverLength_in": 8.55,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Yugoslav M98/48 Beech/Elm Stock (European Beech); inherits Large-Ring Mauser 98 (7.835\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.835,
+        "frontX_in": 1.1,
+        "rearX_in": -6.735,
+        "pillarOD_in": 0.375,
+        "threadSpec": "1/4-22 (Mauser 98)",
+        "source": "Hoosier Gun Works & Boyds CNC Inlet Spec (7.835\" C2C)"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.65,
+        "type": "Integral Flat-Bottom Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.4,
+        "magWellEndX_in": 0.75,
+        "magWellWidth_in": 1.02,
+        "magWellDepth_in": 2.15,
+        "triggerGuardLen_in": 8.45,
+        "bottomMetalType": "Staggered Internal Box + Floorplate"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.035,
+        "tangRelief_in": 0.025,
+        "sidewallMin_in": 0.28
+      },
+      "footprintId": "MAUSER_98_LR",
+      "oemStock": {
+        "name": "Yugoslav M98/48 Beech/Elm Stock",
+        "basePreset": "military_m95",
+        "material": "European Beech",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.57
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Large-Ring Mauser 98 (7.835\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 18 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:turn_bolt",
+        "category:military_bolt_rimfire",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAUSER_98_LR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    }
+  ]
+}

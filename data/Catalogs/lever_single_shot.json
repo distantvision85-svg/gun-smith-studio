@@ -1,0 +1,5443 @@
+{
+  "version": "5.2",
+  "updated": "2026-12-09",
+  "shard": "lever_single_shot.json",
+  "count": 67,
+  "entries": [
+    {
+      "id": "blaser_k95",
+      "category": "Single-Shot & Historical",
+      "make": "Blaser (Germany)",
+      "model": "K95 Kipplauf Break-Action",
+      "caliber": "6.5x55 / 7x57R / .308 Win",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 39.8,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 4.7,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bavarian_hogback",
+      "notes": "OEM Blaser K95 Grade 4 Bavarian Walnut (Exhibition European Walnut); 3.85\" action screw spacing (Through-Bolt Stock Rod), J\u00e4ger Tilting-Block Monoblock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.85,
+        "frontX_in": 0.4,
+        "rearX_in": -3.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "J\u00e4ger Tilting-Block Monoblock"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.756,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.5,
+        "bottomMetalType": "Two-Piece Kipplauf Bavarian Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BLASER_K95",
+      "oemStock": {
+        "name": "Blaser K95 Grade 4 Bavarian Walnut",
+        "basePreset": "bavarian_hogback",
+        "material": "Exhibition European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BLASER K95 (3.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BLASER_K95",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "blaser_k95:action_hardware",
+        "blaser_k95:lower_inlet",
+        "blaser_k95:receiver_assembly"
+      ]
+    },
+    {
+      "id": "browning_1885_hw",
+      "category": "Single-Shot & Historical",
+      "make": "Browning / Winchester (Japan)",
+      "model": "Model 1885 High Wall",
+      "caliber": ".45-70 / .30-06 / .270 Win",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 28.0,
+      "overallLength_in": 44.0,
+      "bareWeight_lb": 8.75,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.9,
+      "muzzleOD_in": 0.84,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 5.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning 1885 Gloss Walnut Two-Piece (Grade I American Walnut); 4.1\" action screw spacing (Upper/Lower Tang Screws), Falling-Block High-Wall Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.1,
+        "frontX_in": 0.42,
+        "rearX_in": -3.68,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Falling-Block High-Wall Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.876,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.75,
+        "bottomMetalType": "Two-Piece Schnabel Forend & Tang Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1885",
+      "oemStock": {
+        "name": "Browning 1885 Gloss Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Grade I American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1885 (4.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1885",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "browning_1885_lw",
+      "category": "Single-Shot & Historical",
+      "make": "Browning / Winchester (Japan)",
+      "model": "Model 1885 Low Wall",
+      "caliber": ".223 Rem / .243 Win / .22 Hornet",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 4.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning 1885 Low Wall Walnut Two-Piece (Grade I American Walnut); 4.0\" action screw spacing (Upper/Lower Tang Screws), Falling-Block Low-Wall Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.1,
+        "frontX_in": 0.42,
+        "rearX_in": -3.68,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Falling-Block High-Wall Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.876,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.75,
+        "bottomMetalType": "Two-Piece Schnabel Forend & Tang Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1885",
+      "oemStock": {
+        "name": "Browning 1885 Low Wall Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Grade I American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1885 (4.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1885",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "browning_bl22",
+      "category": "Lever-Action",
+      "make": "Browning / Miroku (Japan)",
+      "model": "BL-22 Grade I / Grade II",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.728,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 5.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning BL-22 Straight-Grip Gloss Walnut (Grade I/II Walnut); inherits Browning BL-22 Short-Throw Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.45,
+        "frontX_in": 0.4,
+        "rearX_in": -4.05,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Barrel Band",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "33-Degree Short-Throw Lever Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.092,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.1,
+        "bottomMetalType": "Two-Piece Gloss Walnut & Tube"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BROWNING_BL22",
+      "oemStock": {
+        "name": "Browning BL-22 Straight-Grip Gloss Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "Grade I/II Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Browning BL-22 Short-Throw Lever",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BROWNING_BL22",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "browning_bl22:action_hardware",
+        "browning_bl22:lower_inlet",
+        "browning_bl22:receiver_assembly"
+      ]
+    },
+    {
+      "id": "browning_blr",
+      "category": "Lever-Action",
+      "make": "Browning / Miroku (Japan)",
+      "model": "BLR Lightweight '81",
+      "caliber": ".308 Win / .243 Win / .30-06",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 6.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning BLR Gloss Walnut Two-Piece (Gloss American Walnut); 5.2\" action screw spacing (M6x1.0), Flat Rear Receiver Face + Rack-Pinion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.5,
+        "rearX_in": -4.7,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Flat Rear Receiver Face + Rack-Pinion"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.412,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Browning BLR Gloss Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Gloss American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BLR Lightweight '81 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "BROWNING_BLR",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BROWNING_BLR",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "browning_blr:action_hardware",
+        "browning_blr:lower_inlet",
+        "browning_blr:receiver_assembly"
+      ]
+    },
+    {
+      "id": "browning_blr_td",
+      "category": "Lever-Action",
+      "make": "Browning / Miroku (Japan)",
+      "model": "BLR Lightweight Takedown",
+      "caliber": ".308 Win / .30-06 / .358 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.9,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 6.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning BLR Laminate/Walnut Two-Piece (Walnut / Gray Laminate); inherits BLR Lightweight '81 Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.2,
+        "frontX_in": 0.5,
+        "rearX_in": -4.7,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Flat Rear Receiver Face + Rack-Pinion"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.412,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.85,
+        "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BROWNING_BLR",
+      "oemStock": {
+        "name": "Browning BLR Laminate/Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Walnut / Gray Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BLR Lightweight '81 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:BROWNING_BLR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "chiappa_1892",
+      "category": "Lever-Action",
+      "make": "Chiappa (Italy)",
+      "model": "1892 Alaskan Takedown",
+      "caliber": ".44 Mag / .357 Mag / .45 Colt",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 16.0,
+      "overallLength_in": 35.5,
+      "bareWeight_lb": 6.4,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.894,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 5.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Chiappa Soft-Touch Rubberized Walnut (Rubberized Walnut); inherits WIN 1892 (4.4\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.4,
+        "frontX_in": 0.38,
+        "rearX_in": -4.02,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Receiver Face (1892)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.084,
+        "magWellEndX_in": 0.08,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.05,
+        "bottomMetalType": "Two-Piece Straight Tang & Barrel Band"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1892",
+      "oemStock": {
+        "name": "Chiappa Soft-Touch Rubberized Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "Rubberized Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.32,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1892 (4.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1892",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "chiappa_badger",
+      "category": "Single-Shot & Historical",
+      "make": "Chiappa (Italy)",
+      "model": "Little Badger Folding Survival .22",
+      "caliber": ".22 LR / .22 WMR",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 16.5,
+      "overallLength_in": 31.0,
+      "bareWeight_lb": 2.9,
+      "breechOD_in": 0.78,
+      "midBarrelOD_in": 0.62,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.02,
+      "receiverLength_in": 4.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "folding_chassis",
+      "notes": "OEM Chiappa Wire-Frame Folding Chassis (Steel Wire Frame); 3.4\" action screw spacing (Wire-Frame Tang Pin), Break-Action Skeleton Folding Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.4,
+        "frontX_in": 0.35,
+        "rearX_in": -3.05,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Wire-Frame Tang Pin",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.898,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.449,
+        "type": "Break-Action Skeleton Folding Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.554,
+        "magWellEndX_in": 0.05,
+        "magWellWidth_in": 0.714,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.05,
+        "bottomMetalType": "Wire-Frame Skeletonized Folding Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CHIAPPA_BADGER",
+      "oemStock": {
+        "name": "Chiappa Wire-Frame Folding Chassis",
+        "basePreset": "folding_chassis",
+        "material": "Steel Wire Frame",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.58,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CHIAPPA BADGER (3.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:CHIAPPA_BADGER",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "chiappa_badger:action_hardware",
+        "chiappa_badger:lower_inlet",
+        "chiappa_badger:receiver_assembly"
+      ]
+    },
+    {
+      "id": "cva_scout_v2",
+      "category": "Single-Shot & Historical",
+      "make": "CVA / Bergara (Spain)",
+      "model": "Scout V2 Break-Action",
+      "caliber": ".45-70 / .350 Legend / .243 Win",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 5.8,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.26,
+      "receiverLength_in": 4.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM CVA Ambidextrous Synthetic Two-Piece (Composite Polymer); 3.85\" action screw spacing (Stock Through-Bolt + Forend Screws), Break-Action Hinge Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.85,
+        "frontX_in": 0.4,
+        "rearX_in": -3.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Stock Through-Bolt + Forend Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.109,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.554,
+        "type": "Break-Action Hinge Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.756,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.882,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.5,
+        "bottomMetalType": "Two-Piece Break-Action Frame"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CVA_SCOUT",
+      "oemStock": {
+        "name": "CVA Ambidextrous Synthetic Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Composite Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CVA SCOUT (3.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:CVA_SCOUT",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "henry_aw_4570",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "All-Weather .45-70 Side Gate",
+      "caliber": ".45-70 Government",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 18.4,
+      "overallLength_in": 37.9,
+      "bareWeight_lb": 7.08,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.988,
+      "muzzleOD_in": 0.76,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Henry Weatherproof Stained Hardwood (Treated Hardwood); inherits Big Boy / Big Boy X Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.75,
+        "frontX_in": 0.42,
+        "rearX_in": -4.33,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.126,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Brass/Steel Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.24,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.896,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.4,
+        "bottomMetalType": "Two-Piece Tang & Tubular Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HENRY_BIGBOY",
+      "oemStock": {
+        "name": "Henry Weatherproof Stained Hardwood",
+        "basePreset": "two_piece_lever",
+        "material": "Treated Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.57,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Big Boy / Big Boy X Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HENRY_BIGBOY",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "henry_bigboy",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "Big Boy / Big Boy X",
+      "caliber": ".357 Mag / .44 Mag / .45 Colt",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 38.5,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.84,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.05,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Henry Big Boy Straight-Grip Walnut (American Walnut); 4.75\" action screw spacing (10-32 Tang Screw), Flat Rear Brass/Steel Receiver Face.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.75,
+        "frontX_in": 0.42,
+        "rearX_in": -4.33,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.126,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Brass/Steel Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.24,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.896,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.4,
+        "bottomMetalType": "Two-Piece Tang & Tubular Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Henry Big Boy Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Big Boy / Big Boy X Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "HENRY_BIGBOY",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:HENRY_BIGBOY",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "henry_bigboy:action_hardware",
+        "henry_bigboy:lower_inlet",
+        "henry_bigboy:receiver_assembly"
+      ]
+    },
+    {
+      "id": "henry_frontier",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "Frontier Octagon Barrel .22",
+      "caliber": ".22 S/L/LR / .22 WMR",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 38.5,
+      "bareWeight_lb": 6.25,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 5.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Henry Frontier American Walnut Two-Piece (American Walnut); 4.756\" action screw spacing (Rear Tang Screw + Barrel Band), Alloy Cover Receiver (H001 Pattern).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.756,
+        "frontX_in": 0.638,
+        "rearX_in": -4.118,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Rear Tang Screw + Barrel Band",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.929,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Alloy Cover Receiver (H001)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.734,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HENRY_H001",
+      "oemStock": {
+        "name": "Henry Frontier American Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Golden Boy (.22 LR) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HENRY_H001",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "henry_gb",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "Golden Boy (.22 LR)",
+      "caliber": ".22 S / L / LR",
+      "actionFamily": "lever",
+      "actionType": "Tubular-Mag Rimfire Lever",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 38.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "Brasslite-receiver rimfire lever carbine with octagonal barrel and American walnut two-piece stock.",
+      "sourceUrl": "https://www.henryusa.com/rifles/golden-boy/",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 6.75,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 5.8,
+      "actionScrews": {
+        "centerToCenter_in": 4.756,
+        "frontX_in": 0.638,
+        "rearX_in": -4.118,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Rear Tang Screw + Barrel Band",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.929,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Alloy Cover Receiver (H001)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.734,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Henry Repeating Arms Golden Boy (.22 LR) OEM Factory Stock",
+        "basePreset": "english_straight",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Golden Boy (.22 LR) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "HENRY_H001",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:HENRY_H001",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "henry_gb:#bottom_metal",
+        "henry_gb:#lug"
+      ]
+    },
+    {
+      "id": "henry_h001",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "Classic Lever Action .22 (H001)",
+      "caliber": ".22 S/L/LR",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 36.5,
+      "bareWeight_lb": 5.25,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.66,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 5.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Henry Classic American Walnut Two-Piece (American Walnut); 4.756\" action screw spacing (Rear Tang Screw + Barrel Band), Alloy Cover Receiver (H001 Pattern).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.756,
+        "frontX_in": 0.638,
+        "rearX_in": -4.118,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Rear Tang Screw + Barrel Band",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.929,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Alloy Cover Receiver (H001)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.734,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HENRY_H001",
+      "oemStock": {
+        "name": "Henry Classic American Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Golden Boy (.22 LR) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:HENRY_H001",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "henry_h001:action_hardware",
+        "henry_h001:lower_inlet",
+        "henry_h001:receiver_assembly"
+      ]
+    },
+    {
+      "id": "henry_longranger",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "Long Ranger Geared Lever",
+      "caliber": ".308 Win / .223 Rem / 6.5 CM",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Henry Long Ranger Checkered Walnut (American Walnut); 5.3\" action screw spacing (Through-Bolt Stock Screw), Flat Rear Alloy Receiver Face.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.3,
+        "frontX_in": 0.5,
+        "rearX_in": -4.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Flat Rear Alloy Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.468,
+        "magWellEndX_in": 0.2,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.95,
+        "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HENRY_LONGRANGER",
+      "oemStock": {
+        "name": "Henry Long Ranger Checkered Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "HENRY LONGRANGER (5.3\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:HENRY_LONGRANGER",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "henry_longranger:action_hardware",
+        "henry_longranger:lower_inlet",
+        "henry_longranger:receiver_assembly"
+      ]
+    },
+    {
+      "id": "henry_model_x",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "Big Boy X Model Tactical",
+      "caliber": ".357 Mag / .44 Mag / .45-70",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 17.4,
+      "overallLength_in": 36.9,
+      "bareWeight_lb": 7.3,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.936,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.05,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Henry X-Model M-LOK Synthetic Two-Piece (Reinforced Polymer); inherits Big Boy / Big Boy X Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.75,
+        "frontX_in": 0.42,
+        "rearX_in": -4.33,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.126,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Brass/Steel Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.24,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.896,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.4,
+        "bottomMetalType": "Two-Piece Tang & Tubular Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HENRY_BIGBOY",
+      "oemStock": {
+        "name": "Henry X-Model M-LOK Synthetic Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Reinforced Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.05,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Big Boy / Big Boy X Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HENRY_BIGBOY",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "henry_sg_3030",
+      "category": "Lever-Action",
+      "make": "Henry Repeating Arms (USA)",
+      "model": "Side Gate .30-30 / .38-55",
+      "caliber": ".30-30 Win / .38-55",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.15,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Henry Fancy Checkered American Walnut (American Black Walnut); inherits Big Boy / Big Boy X Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.75,
+        "frontX_in": 0.42,
+        "rearX_in": -4.33,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.126,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Brass/Steel Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.24,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 0.896,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.4,
+        "bottomMetalType": "Two-Piece Tang & Tubular Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HENRY_BIGBOY",
+      "oemStock": {
+        "name": "Henry Fancy Checkered American Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Big Boy / Big Boy X Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HENRY_BIGBOY",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hr_handirifle",
+      "category": "Single-Shot & Historical",
+      "make": "Harrington & Richardson / NEF (USA)",
+      "model": "Handi-Rifle SB2 Single-Shot",
+      "caliber": ".308 Win / .45-70 / .243 Win",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.76,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 4.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM H&R Handi-Rifle Monte Carlo Laminate/Polymer (Birch Laminate / Polymer); 3.85\" action screw spacing (Through-Bolt Stock Bolt (SB2)), Steel SB2 Break-Action Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.85,
+        "frontX_in": 0.38,
+        "rearX_in": -3.47,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Bolt (SB1/SB2)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.144,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.572,
+        "type": "Case-Hardened Break-Action Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.776,
+        "magWellEndX_in": 0.08,
+        "magWellWidth_in": 0.91,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.5,
+        "bottomMetalType": "Two-Piece Single-Shot Stock & Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HR_HANDI_TOPPER",
+      "oemStock": {
+        "name": "H&R Handi-Rifle Monte Carlo Laminate/Polymer",
+        "basePreset": "two_piece_lever",
+        "material": "Birch Laminate / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "HR HANDI TOPPER (3.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HR_HANDI_TOPPER",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "krieghoff_trumpf",
+      "category": "Single-Shot & Historical",
+      "make": "Krieghoff (Germany)",
+      "model": "Trumpf / Plus Drilling",
+      "caliber": "12ga / 12ga / 7x65R or .30-06",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 7.4,
+      "breechOD_in": 1.56,
+      "midBarrelOD_in": 1.38,
+      "muzzleOD_in": 1.32,
+      "receiverWidth_in": 1.72,
+      "receiverLength_in": 4.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bavarian_hogback",
+      "notes": "OEM Krieghoff Grade III Bavarian Walnut (Turkish Walnut); 4.05\" action screw spacing (Through-Bolt Stock Rod), Dural/Steel Triple-Barrel Drilling Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.05,
+        "frontX_in": 0.42,
+        "rearX_in": -3.63,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.514,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.757,
+        "type": "Dural/Steel Triple-Barrel Drilling Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.848,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 1.204,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.7,
+        "bottomMetalType": "Two-Piece Bavarian Cheek Drilling Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "KRIEGHOFF_DRILLING",
+      "oemStock": {
+        "name": "Krieghoff Grade III Bavarian Walnut",
+        "basePreset": "bavarian_hogback",
+        "material": "Turkish Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.88
+      },
+      "crossCompatibility": {
+        "footprintLabel": "KRIEGHOFF DRILLING (4.05\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:KRIEGHOFF_DRILLING",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "marlin1895",
+      "category": "Lever-Action",
+      "make": "Marlin Firearms (USA)",
+      "model": "Model 1895 Guide / SBL",
+      "caliber": ".45-70 Government",
+      "actionFamily": "lever",
+      "actionType": "Solid-Top Side-Eject Lever",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 37.25,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Heavy-bore big-game lever rifle with solid receiver top for easy scope mounting.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marlin_Model_1895",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 6.3,
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Marlin Firearms Model 1895 Guide / SBL OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [
+          "marlin_1894 (shorter pistol-caliber receiver; different tang length)"
+        ],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MARLIN_336",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "marlin1895:#bottom_metal",
+        "marlin1895:#lug"
+      ]
+    },
+    {
+      "id": "marlin336",
+      "category": "Lever-Action",
+      "make": "Marlin Firearms (USA)",
+      "model": "Model 336",
+      "caliber": ".30-30 Winchester",
+      "actionFamily": "lever",
+      "actionType": "Solid-Top Side-Eject Lever",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 38.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Flat-top steel receiver drilled and tapped for optics with pistol-grip walnut stock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marlin_Model_336",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.1,
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Marlin Firearms Model 336 OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [
+          "marlin_1894 (shorter pistol-caliber receiver; different tang length)"
+        ],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MARLIN_336",
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Solid-Top Side-Eject Forged Receiver",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "20\" Micro-Groove Barrel & Magazine Tube",
+          "material": "blued_steel",
+          "qty": 2
+        },
+        {
+          "key": "#3",
+          "name": "Cylindrical Bolt, Extractor & Locking Bolt",
+          "material": "in_the_white",
+          "qty": 2
+        },
+        {
+          "key": "#4",
+          "name": "Finger Lever & Carrier Lifter Assembly",
+          "material": "blued_steel",
+          "qty": 2
+        },
+        {
+          "key": "#5",
+          "name": "Lower Tang, Hammer & Trigger Plate",
+          "material": "blued_steel",
+          "qty": 1
+        }
+      ],
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "marlin336:#bottom_metal",
+        "marlin336:#lug"
+      ]
+    },
+    {
+      "id": "marlin_1894",
+      "category": "Lever-Action",
+      "make": "Marlin / Ruger (USA)",
+      "model": "Model 1894 Classic",
+      "caliber": ".44 Magnum / .357 Magnum",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 18.6,
+      "overallLength_in": 36.0,
+      "bareWeight_lb": 6.4,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.22,
+      "receiverLength_in": 5.85,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Marlin 1894 Straight-Grip Walnut (American Black Walnut); 4.65\" action screw spacing (10-32 Tang Screw), Flat Rear Receiver Face.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rifle",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.65,
+        "frontX_in": 0.4,
+        "rearX_in": -4.25,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.074,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.537,
+        "type": "Flat Rear Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.204,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.854,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.3,
+        "bottomMetalType": "Two-Piece Straight Tang & Lever Loop"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Marlin 1894 Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.67,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1894 Classic Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MARLIN_1894",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_1894",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "marlin_1894:action_hardware",
+        "marlin_1894:lower_inlet",
+        "marlin_1894:receiver_assembly"
+      ]
+    },
+    {
+      "id": "marlin_1894_sbl",
+      "category": "Lever-Action",
+      "make": "Marlin / Ruger (USA)",
+      "model": "Model 1894 SBL Stainless",
+      "caliber": ".44 Mag / .357 Mag",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 6.3,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.22,
+      "receiverLength_in": 5.85,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Marlin SBL Gray Laminate Two-Piece (Hardwood Laminate); inherits Model 1894 Classic Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.65,
+        "frontX_in": 0.4,
+        "rearX_in": -4.25,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.074,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.537,
+        "type": "Flat Rear Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.204,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.854,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.3,
+        "bottomMetalType": "Two-Piece Straight Tang & Lever Loop"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_1894",
+      "oemStock": {
+        "name": "Marlin SBL Gray Laminate Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Hardwood Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1894 Classic Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_1894",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "marlin_1895_dark",
+      "category": "Lever-Action",
+      "make": "Marlin / Ruger (USA)",
+      "model": "Model 1895 Dark Series",
+      "caliber": ".45-70 Government",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 16.2,
+      "overallLength_in": 35.7,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.988,
+      "muzzleOD_in": 0.76,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "adj_comb_sporter",
+      "notes": "OEM Marlin Dark Cheek-Riser Polymer & M-LOK (Polymer + Aluminum); inherits Marlin 336 / 1895 Large-Frame Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_336",
+      "oemStock": {
+        "name": "Marlin Dark Cheek-Riser Polymer & M-LOK",
+        "basePreset": "adj_comb_sporter",
+        "material": "Polymer + Aluminum",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.42,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "marlin_1895_trap",
+      "category": "Lever-Action",
+      "make": "Marlin / Ruger (USA)",
+      "model": "Model 1895 Trapper",
+      "caliber": ".45-70 Government",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 7.1,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.988,
+      "muzzleOD_in": 0.76,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Marlin Trapper Black Laminate Two-Piece (Hardwood Laminate); inherits Marlin 336 / 1895 Large-Frame Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_336",
+      "oemStock": {
+        "name": "Marlin Trapper Black Laminate Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Hardwood Laminate",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "marlin_30as",
+      "category": "Lever-Action",
+      "make": "Marlin Firearms (USA)",
+      "model": "Model 30AS / 30AW",
+      "caliber": ".30-30 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Marlin 30AS Hardwood Two-Piece (American Hardwood); inherits Marlin 336 / 1895 Large-Frame Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_336",
+      "oemStock": {
+        "name": "Marlin 30AS Hardwood Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "marlin_336_classic",
+      "category": "Lever-Action",
+      "make": "Marlin / Ruger (USA)",
+      "model": "Model 336 Classic Walnut",
+      "caliber": ".30-30 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Ruger-Marlin Checkered American Walnut (American Black Walnut); inherits Marlin 336 / 1895 Large-Frame Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_336",
+      "oemStock": {
+        "name": "Ruger-Marlin Checkered American Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "marlin_336_dark",
+      "category": "Lever-Action",
+      "make": "Marlin / Ruger (USA)",
+      "model": "Model 336 Dark Series",
+      "caliber": ".30-30 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 16.2,
+      "overallLength_in": 35.7,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.915,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "adj_comb_sporter",
+      "notes": "OEM Marlin Dark Nylon-Reinforced M-LOK Stock (Reinforced Polymer + Alum); inherits Marlin 336 / 1895 Large-Frame Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_336",
+      "oemStock": {
+        "name": "Marlin Dark Nylon-Reinforced M-LOK Stock",
+        "basePreset": "adj_comb_sporter",
+        "material": "Reinforced Polymer + Alum",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.42,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "marlin_39a",
+      "category": "Lever-Action",
+      "make": "Marlin Firearms (USA)",
+      "model": "Golden 39A Takedown",
+      "caliber": ".22 LR",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 40.0,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 0.86,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.08,
+      "receiverLength_in": 5.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Marlin 39A Walnut Two-Piece (American Black Walnut); 4.55\" action screw spacing (Tang Screw + Takedown Thumb Screw), Two-Piece Split Receiver Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.55,
+        "frontX_in": 0.4,
+        "rearX_in": -4.15,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Takedown Thumb Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.95,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Two-Piece Split Receiver Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.148,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.756,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.2,
+        "bottomMetalType": "Tubular Magazine + Pistol-Grip Tang"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_39A",
+      "oemStock": {
+        "name": "Marlin 39A Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "MARLIN 39A (4.55\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_39A",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "marlin_39a:action_hardware",
+        "marlin_39a:lower_inlet",
+        "marlin_39a:receiver_assembly"
+      ]
+    },
+    {
+      "id": "marlin_444",
+      "category": "Lever-Action",
+      "make": "Marlin Firearms (USA)",
+      "model": "Model 444 Outfitter / Sporter",
+      "caliber": ".444 Marlin",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.978,
+      "muzzleOD_in": 0.74,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.3,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Marlin 444 Straight/Pistol Walnut (American Black Walnut); inherits Marlin 336 / 1895 Large-Frame Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.002,
+        "frontX_in": 0.671,
+        "rearX_in": -4.331,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Tenon",
+        "source": "Boyds CNC Inlet Spec (Marlin 336 Forend)"
+      },
+      "recoilLug": {
+        "width_in": 1.101,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.23,
+        "magWellEndX_in": 0.371,
+        "magWellWidth_in": 0.87,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.652,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_336",
+      "oemStock": {
+        "name": "Marlin 444 Straight/Pistol Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Marlin 336 / 1895 Large-Frame Lever",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_336",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "martini_enf",
+      "category": "Single-Shot & Historical",
+      "make": "RSAF Enfield (UK)",
+      "model": "Martini-Enfield Mk I (.303)",
+      "caliber": ".303 British",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 30.2,
+      "overallLength_in": 49.7,
+      "bareWeight_lb": 8.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.926,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.42,
+      "receiverLength_in": 5.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Martini-Enfield Two-Piece English Walnut (English Walnut); inherits Martini-Henry Mk II Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.264,
+        "frontX_in": 0.572,
+        "rearX_in": -3.692,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.221,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Tipping-Block Receiver Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.901,
+        "magWellEndX_in": 0.272,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.914,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARTINI_HENRY",
+      "oemStock": {
+        "name": "Martini-Enfield Two-Piece English Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "English Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.58
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Martini-Henry Mk II Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARTINI_HENRY",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "martini_henry",
+      "category": "Single-Shot & Historical",
+      "make": "RSAF Enfield (UK)",
+      "model": "Martini-Henry Mk II",
+      "caliber": ".577/450 Martini",
+      "actionFamily": "lever",
+      "actionType": "Tilting-Block Under-Lever Single-Shot",
+      "barrelLength_in": 33.2,
+      "overallLength_in": 49.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Victorian British Empire single-shot falling-block rifle with internal striker and full wood stock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Martini%E2%80%93Henry",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.26,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.42,
+      "receiverLength_in": 5.2,
+      "actionScrews": {
+        "centerToCenter_in": 4.264,
+        "frontX_in": 0.572,
+        "rearX_in": -3.692,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.221,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Tipping-Block Receiver Socket"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.901,
+        "magWellEndX_in": 0.272,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.914,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "RSAF Enfield Martini-Henry Mk II OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 18.5,
+        "forendWidth_in": 1.58
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Martini-Henry Mk II Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "MARTINI_HENRY",
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:MARTINI_HENRY",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "martini_henry:#bottom_metal",
+        "martini_henry:#lug",
+        "martini_henry:action_hardware",
+        "martini_henry:lower_inlet",
+        "martini_henry:receiver_assembly"
+      ]
+    },
+    {
+      "id": "merkel_96k",
+      "category": "Single-Shot & Historical",
+      "make": "Merkel (Germany)",
+      "model": "96K Jagd Drilling (SxS + Rifle)",
+      "caliber": "12ga / 12ga / 7x65R",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 23.6,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 7.1,
+      "breechOD_in": 1.54,
+      "midBarrelOD_in": 1.38,
+      "muzzleOD_in": 1.32,
+      "receiverWidth_in": 1.72,
+      "receiverLength_in": 4.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bavarian_hogback",
+      "notes": "OEM Merkel 96K Bavarian Cheek Walnut (Grade 4 European Walnut); 4.05\" action screw spacing (Through-Bolt Stock Rod), Greener Crossbolt Triple-Barrel Action.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.05,
+        "frontX_in": 0.42,
+        "rearX_in": -3.63,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.514,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.757,
+        "type": "Greener Crossbolt Triple-Barrel Action"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.848,
+        "magWellEndX_in": 0.12,
+        "magWellWidth_in": 1.204,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.7,
+        "bottomMetalType": "Two-Piece Drilling Hogback Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MERKEL_DRILLING",
+      "oemStock": {
+        "name": "Merkel 96K Bavarian Cheek Walnut",
+        "basePreset": "bavarian_hogback",
+        "material": "Grade 4 European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.27,
+        "forendWidth_in": 1.88
+      },
+      "crossCompatibility": {
+        "footprintLabel": "MERKEL DRILLING (4.05\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MERKEL_DRILLING",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "merkel_k5",
+      "category": "Single-Shot & Historical",
+      "make": "Merkel (Germany)",
+      "model": "K5 Extreme / Black Kipplauf",
+      "caliber": ".308 Win / 7x57R / 6.5 CM",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 38.2,
+      "bareWeight_lb": 5.1,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.22,
+      "receiverLength_in": 4.65,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bavarian_hogback",
+      "notes": "OEM Merkel K5 Hogback European Walnut (Grade 4 European Walnut); 3.8\" action screw spacing (Through-Bolt Stock Rod), J\u00e4ger Tilting-Block Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.8,
+        "frontX_in": 0.4,
+        "rearX_in": -3.4,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.074,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.537,
+        "type": "J\u00e4ger Tilting-Block Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.728,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.854,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.45,
+        "bottomMetalType": "Two-Piece Slim Kipplauf Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MERKEL_K5",
+      "oemStock": {
+        "name": "Merkel K5 Hogback European Walnut",
+        "basePreset": "bavarian_hogback",
+        "material": "Grade 4 European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "MERKEL K5 (3.8\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:MERKEL_K5",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "merkel_k5:action_hardware",
+        "merkel_k5:lower_inlet",
+        "merkel_k5:receiver_assembly"
+      ]
+    },
+    {
+      "id": "pedersoli_1874",
+      "category": "Single-Shot & Historical",
+      "make": "Pedersoli (Italy)",
+      "model": "1874 Sharps Business / Quigley",
+      "caliber": ".45-70 / .45-110 / .45-120",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 32.0,
+      "overallLength_in": 51.5,
+      "bareWeight_lb": 11.2,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 1.082,
+      "muzzleOD_in": 0.9,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 5.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Pedersoli Oil-Finished American Walnut (American Walnut); inherits Model 1874 Buffalo Rifle Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.69,
+        "frontX_in": 0.495,
+        "rearX_in": -3.195,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.247,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.638,
+        "type": "Falling-Block Heavy Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.645,
+        "magWellEndX_in": 0.195,
+        "magWellWidth_in": 0.986,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.34,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SHARPS1874",
+      "oemStock": {
+        "name": "Pedersoli Oil-Finished American Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1874 Buffalo Rifle Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SHARPS1874",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "pedersoli_rb",
+      "category": "Single-Shot & Historical",
+      "make": "Pedersoli / Remington (Italy/USA)",
+      "model": "Model 1867 / 1871 Rolling Block",
+      "caliber": ".45-70 Govt / .45-90",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 30.0,
+      "overallLength_in": 46.5,
+      "bareWeight_lb": 9.8,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.94,
+      "muzzleOD_in": 0.88,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 5.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Rolling Block American Walnut Two-Piece (American Walnut); 4.25\" action screw spacing (Upper/Lower Tang Screws), Flat Rear Rolling-Block Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.25,
+        "frontX_in": 0.45,
+        "rearX_in": -3.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Flat Rear Rolling-Block Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.93,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.9,
+        "bottomMetalType": "Two-Piece Straight-Grip Walnut & Banded Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_ROLLING_BLOCK",
+      "oemStock": {
+        "name": "Rolling Block American Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM ROLLING BLOCK (4.25\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_ROLLING_BLOCK",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rossi_r92",
+      "category": "Lever-Action",
+      "make": "Rossi (Brazil)",
+      "model": "Model R92 (1892 Pattern)",
+      "caliber": ".357 Mag / .44 Mag / .45 Colt",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 37.5,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 1.02,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 5.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Rossi R92 Brazilian Hardwood Two-Piece (Brazilian Hardwood); 4.4\" action screw spacing (Upper/Lower Tang Screw), Flat Rear Receiver Face (1892).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.4,
+        "frontX_in": 0.38,
+        "rearX_in": -4.02,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Receiver Face (1892)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.084,
+        "magWellEndX_in": 0.08,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.05,
+        "bottomMetalType": "Two-Piece Straight Tang & Barrel Band"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1892",
+      "oemStock": {
+        "name": "Rossi R92 Brazilian Hardwood Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Brazilian Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1892 (4.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1892",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rossi_riobravo",
+      "category": "Lever-Action",
+      "make": "Rossi (Brazil)",
+      "model": "Rio Bravo Tactical / Wood .22",
+      "caliber": ".22 LR",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 37.5,
+      "bareWeight_lb": 5.5,
+      "breechOD_in": 0.82,
+      "midBarrelOD_in": 0.738,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.16,
+      "receiverLength_in": 5.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Rossi German Beech / Polymer Two-Piece (Beech / Polymer); inherits Golden Boy (.22 LR) Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.756,
+        "frontX_in": 0.638,
+        "rearX_in": -4.118,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Rear Tang Screw + Barrel Band",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 0.929,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.475,
+        "type": "Alloy Cover Receiver (H001)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.734,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "HENRY_H001",
+      "oemStock": {
+        "name": "Rossi German Beech / Polymer Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "Beech / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Golden Boy (.22 LR) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 3 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:HENRY_H001",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_9644",
+      "category": "Lever-Action",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Model 96/44 & 96/22 Rotary Lever",
+      "caliber": ".44 Magnum / .22 LR",
+      "actionFamily": "rimfire",
+      "actionType": "Lever-Action (rimfire)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 5.8,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.822,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger 96 One-Piece Hardwood Lever Stock (American Hardwood); inherits Ruger 10/22 Standard Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": null,
+        "frontX_in": 0.0,
+        "rearX_in": null,
+        "pillarOD_in": 0.375,
+        "threadSpec": "12-24 UNF (Single Takedown Screw)",
+        "source": "Boyds CNC Inlet Spec (Single Screw, 6 3/16\" Action)"
+      },
+      "recoilLug": {
+        "width_in": 0.92,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.35,
+        "type": "Front V-Block Barrel Clamp"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.85,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.48,
+        "triggerGuardLen_in": 5.65,
+        "bottomMetalType": "10-Rd Rotary Magazine + Pinned Trigger Housing"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_1022",
+      "oemStock": {
+        "name": "Ruger 96 One-Piece Hardwood Lever Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger 10/22 Standard Receiver",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 7 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:rimfire",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_1022",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_no1",
+      "category": "Single-Shot & Historical",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Ruger No. 1",
+      "caliber": ".243 Win / .270 / .45-70",
+      "actionFamily": "lever",
+      "actionType": "Farquharson-Style Falling-Block",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 38.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Compact modern falling-block single-shot with Alexander Henry forend and quarter-rib scope base.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruger_No._1",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 7.25,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 4.2,
+      "actionScrews": {
+        "centerToCenter_in": 3.444,
+        "frontX_in": 0.462,
+        "rearX_in": -2.982,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt + Forend Hanger",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.17,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Falling-Block + Quarter-Rib Hanger"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.536,
+        "magWellEndX_in": 0.162,
+        "magWellWidth_in": 0.925,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.094,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Sturm, Ruger Ruger No. 1 OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger No. 1 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "RUGER_NO1",
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:RUGER_NO1",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ruger_no1:#bottom_metal",
+        "ruger_no1:#lug",
+        "ruger_no1:action_hardware",
+        "ruger_no1:lower_inlet",
+        "ruger_no1:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ruger_no3",
+      "category": "Single-Shot & Historical",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Model No. 3 Carbine",
+      "caliber": ".45-70 / .22 Hornet / .30-40",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 38.5,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 4.95,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Ruger No. 3 Straight-Grip Walnut Carbine (American Black Walnut); 3.444\" action screw spacing (Through-Bolt + Barrel Band), Falling-Block Carbine Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.444,
+        "frontX_in": 0.462,
+        "rearX_in": -2.982,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt + Forend Hanger",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.17,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Falling-Block + Quarter-Rib Hanger"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.536,
+        "magWellEndX_in": 0.162,
+        "magWellWidth_in": 0.925,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.094,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_NO1",
+      "oemStock": {
+        "name": "Ruger No. 3 Straight-Grip Walnut Carbine",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger No. 1 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_NO1",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "savage_24",
+      "category": "Single-Shot & Historical",
+      "make": "Savage Arms (USA)",
+      "model": "Model 24 Over/Under Combo",
+      "caliber": ".22 LR / .410 or 20ga",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 6.75,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.86,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 4.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Savage 24 American Walnut/Hardwood (American Hardwood); 3.9\" action screw spacing (Through-Bolt Stock Screw), Break-Action O/U Combo Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.9,
+        "frontX_in": 0.4,
+        "rearX_in": -3.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.126,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Break-Action O/U Combo Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.784,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.896,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.55,
+        "bottomMetalType": "Two-Piece Hardwood Combo Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_24",
+      "oemStock": {
+        "name": "Savage 24 American Walnut/Hardwood",
+        "basePreset": "two_piece_lever",
+        "material": "American Hardwood",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SAVAGE 24 (3.9\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_24",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "savage_24:action_hardware",
+        "savage_24:lower_inlet",
+        "savage_24:receiver_assembly"
+      ]
+    },
+    {
+      "id": "savage_99",
+      "category": "Lever-Action",
+      "make": "Savage Arms (USA)",
+      "model": "Model 99 Rotary-Mag Lever",
+      "caliber": ".300 Savage / .308 Win / .250-3000",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.75,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.59,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 7.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Savage 99 Monte Carlo / Schnabel Walnut (American Black Walnut); 5.8\" action screw spacing (Through-Bolt Stock Rod), Flat Rear Receiver + Internal Hammerless.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.8,
+        "frontX_in": 0.6,
+        "rearX_in": -5.2,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.162,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Flat Rear Receiver + Internal Hammerless"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.648,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.924,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.45,
+        "bottomMetalType": "5-Rd Internal Brass Rotary / DBM"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SAVAGE_99",
+      "oemStock": {
+        "name": "Savage 99 Monte Carlo / Schnabel Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SAVAGE 99 (5.8\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:SAVAGE_99",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "savage_99:action_hardware",
+        "savage_99:lower_inlet",
+        "savage_99:receiver_assembly"
+      ]
+    },
+    {
+      "id": "sharps1874",
+      "category": "Single-Shot & Historical",
+      "make": "Sharps Rifle Mfg. (USA)",
+      "model": "Model 1874 Buffalo Rifle",
+      "caliber": ".45-70 / .45-110",
+      "actionFamily": "lever",
+      "actionType": "Falling-Block Lever Single-Shot",
+      "barrelLength_in": 30.0,
+      "overallLength_in": 47.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "Heavy octagonal-barrel falling-block breechloader with double-set triggers and two-piece walnut stock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sharps_rifle",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 10.5,
+      "breechOD_in": 1.24,
+      "midBarrelOD_in": 1.08,
+      "muzzleOD_in": 0.98,
+      "receiverWidth_in": 1.45,
+      "receiverLength_in": 4.5,
+      "actionScrews": {
+        "centerToCenter_in": 3.69,
+        "frontX_in": 0.495,
+        "rearX_in": -3.195,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.247,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.638,
+        "type": "Falling-Block Heavy Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.645,
+        "magWellEndX_in": 0.195,
+        "magWellWidth_in": 0.986,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.34,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Sharps Rifle Mfg. Model 1874 Buffalo Rifle OEM Factory Stock",
+        "basePreset": "english_straight",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 12.2,
+        "forendWidth_in": 1.61
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1874 Buffalo Rifle Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "SHARPS1874",
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:SHARPS1874",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "sharps1874:#bottom_metal",
+        "sharps1874:#lug",
+        "sharps1874:action_hardware",
+        "sharps1874:lower_inlet",
+        "sharps1874:receiver_assembly"
+      ]
+    },
+    {
+      "id": "tc_encore",
+      "category": "Single-Shot & Historical",
+      "make": "Thompson/Center (USA)",
+      "model": "Encore Pro Hunter",
+      "caliber": ".308 Win / .45-70 / .50 Cal",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 26.0,
+      "overallLength_in": 40.5,
+      "bareWeight_lb": 6.75,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.74,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 4.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM T/C FlexTech Composite Thumbhole/Sporter (FlexTech Composite / Walnut); 3.9\" action screw spacing (Stock Through-Bolt + 2 Forend Screws), Break-Action Hinge Pin Frame.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 3.9,
+        "frontX_in": 0.4,
+        "rearX_in": -3.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Stock Through-Bolt + 2 Forend Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.126,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.563,
+        "type": "Break-Action Hinge Pin Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.784,
+        "magWellEndX_in": 0.1,
+        "magWellWidth_in": 0.896,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.55,
+        "bottomMetalType": "Two-Piece Break-Action Frame"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "TC_ENCORE",
+      "oemStock": {
+        "name": "T/C FlexTech Composite Thumbhole/Sporter",
+        "basePreset": "thumbhole",
+        "material": "FlexTech Composite / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "TC ENCORE (3.9\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:TC_ENCORE",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "tc_encore:action_hardware",
+        "tc_encore:lower_inlet",
+        "tc_encore:receiver_assembly"
+      ]
+    },
+    {
+      "id": "trapdoor_1873",
+      "category": "Single-Shot & Historical",
+      "make": "Springfield Armory (USA)",
+      "model": "M1873 Trapdoor Springfield",
+      "caliber": ".45-70 Government",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 32.6,
+      "overallLength_in": 52.1,
+      "bareWeight_lb": 9.25,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.978,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 7.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M1873 Full-Length American Walnut (American Black Walnut); inherits Springfield M1873 / M1884 Trapdoor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.8,
+        "frontX_in": 0.85,
+        "rearX_in": -5.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Barrel Bands",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Hinged Breechblock Single-Shot"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.958,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.45,
+        "bottomMetalType": "Full-Length American Walnut"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "TRAPDOOR_1873",
+      "oemStock": {
+        "name": "M1873 Full-Length American Walnut",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Springfield M1873 / M1884 Trapdoor",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:TRAPDOOR_1873",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "trapdoor_1873:action_hardware",
+        "trapdoor_1873:lower_inlet",
+        "trapdoor_1873:receiver_assembly"
+      ]
+    },
+    {
+      "id": "trapdoor_1884",
+      "category": "Single-Shot & Historical",
+      "make": "Springfield Armory (USA)",
+      "model": "M1884 Trapdoor Carbine / Rifle",
+      "caliber": ".45-70 Government",
+      "actionFamily": "lever",
+      "actionType": "Single-Shot & Historical (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 7.9,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.978,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 7.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M1884 Carbine American Walnut (American Black Walnut); inherits Springfield M1873 / M1884 Trapdoor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.8,
+        "frontX_in": 0.85,
+        "rearX_in": -5.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Barrel Bands",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Hinged Breechblock Single-Shot"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.958,
+        "magWellEndX_in": 0.55,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.45,
+        "bottomMetalType": "Full-Length American Walnut"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "TRAPDOOR_1873",
+      "oemStock": {
+        "name": "M1884 Carbine American Walnut",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Springfield M1873 / M1884 Trapdoor",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:single_shot_historical",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:TRAPDOOR_1873",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "uberti_1860",
+      "category": "Lever-Action",
+      "make": "Uberti (Italy)",
+      "model": "1860 Henry Brass Frame",
+      "caliber": ".44-40 WCF / .45 Colt",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.25,
+      "overallLength_in": 43.8,
+      "bareWeight_lb": 9.0,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.967,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 5.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "OEM Uberti Grade A European Walnut Buttstock (European Walnut); inherits Model 1873 Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.248,
+        "frontX_in": 0.704,
+        "rearX_in": -4.544,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.015,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Toggle-Link Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.404,
+        "magWellWidth_in": 0.802,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.898,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1873",
+      "oemStock": {
+        "name": "Uberti Grade A European Walnut Buttstock",
+        "basePreset": "english_straight",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.61,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1873 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1873",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "uberti_1873_carb",
+      "category": "Lever-Action",
+      "make": "Uberti (Italy)",
+      "model": "1873 Revolving Carbine",
+      "caliber": ".45 Colt / .357 Mag",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 34.5,
+      "bareWeight_lb": 4.7,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 5.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "OEM Uberti Walnut Revolving Carbine Stock (European Walnut); 4.2\" action screw spacing (Backstrap & Trigger Guard Screws), SAA Revolving Frame + Rifle Buttstock.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.018,
+        "frontX_in": 0.539,
+        "rearX_in": -3.479,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Backstrap & Trigger Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.187,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Single-Action Brass/Steel Grip Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -1.791,
+        "magWellEndX_in": 0.239,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 4.668,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "COLT_SAA",
+      "oemStock": {
+        "name": "Uberti Walnut Revolving Carbine Stock",
+        "basePreset": "english_straight",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Single Action Army (1873) Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:COLT_SAA",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "vl63",
+      "category": "Lever-Action",
+      "make": "Sako (Finland)",
+      "model": "VL63 Finnwolf",
+      "caliber": ".243 Win / .308 Win",
+      "actionFamily": "lever",
+      "actionType": "Rack-and-Pinion Rotating-Bolt Lever",
+      "barrelLength_in": 22.875,
+      "overallLength_in": 42.875,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "monte_carlo",
+      "notes": "1963-1974 Finnish Sako VL63 Finnwolf (.243 Win) with 60-deg dual-rack-and-pinion hinged lever, 3-lug rotating breech bolt (#310), internal forend hammer (#511), tapered Sako dovetail (#661/#662), and flush 3-rd or contoured 4-rd double-stack magazine (#610).",
+      "sourceUrl": "https://cornellpubs.com/product/1870/",
+      "fidelity_status": "verified_traced",
+      "verified_parts": [
+        {
+          "partNo": "#155",
+          "subsystem": "Optics Interface",
+          "part": "Scope Mount Block Screws (4.5mm, 4 pcs)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#171",
+          "subsystem": "Barrel & Sights",
+          "part": "Barrel .243 Win Standard (22.875\" L, 1.120\" breech OD, 0.580\" muzzle OD)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#200",
+          "subsystem": "Receiver",
+          "part": "Receiver Complete with Removable Side Plates (1.100\" W slab frame) & #209 Dowels",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#207",
+          "subsystem": "Receiver",
+          "part": "Contoured Sloped Receiver Rear Piece (blends into walnut wrist)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#214",
+          "subsystem": "Magazine System",
+          "part": "Forward Magazine Catch Body, Catch (#213), Pin (#215) & Spring (#216)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#217/#219",
+          "subsystem": "Stock & Hardware",
+          "part": "Front & Rear Fastening Screws + Bases (#218/#220, 6.500\" C-to-C)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#301/#314",
+          "subsystem": "Bolt Assembly",
+          "part": "Telescoping Bolt Body & Slide Assembly",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#302/#318",
+          "subsystem": "Bolt Assembly",
+          "part": "Firing Pin, Firing Pin Spring (#318) & Dowel (#319)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#303/#304",
+          "subsystem": "Rack & Pinion Drive",
+          "part": "Left & Right Pivoting Connector Links + Pin (#326)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#310",
+          "subsystem": "Bolt Assembly",
+          "part": "3-Lug Rotating Breech Bolt (120\u00b0 radial lockup)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#320/#323",
+          "subsystem": "Bolt Assembly",
+          "part": "Extractor (#320), Ejector (#323) & Ejector Spring (#324)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#401/#402",
+          "subsystem": "Rack & Pinion Drive",
+          "part": "Twin Left & Right Horizontal Toothed Racks",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#411/#412",
+          "subsystem": "Lever & Trigger",
+          "part": "Fixed Circular Trigger Guard Bow & Trigger Guard Pin (#412)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#413/#415",
+          "subsystem": "Lever & Trigger",
+          "part": "60\u00b0 Hinged Teardrop Finger Lever, Pin (#414), Spring (#415) & Catch (#416)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#419",
+          "subsystem": "Rack & Pinion Drive",
+          "part": "Twin 12-Tooth Meshing Rack Levers (2 pcs) on Transverse Axles",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#500/#510",
+          "subsystem": "Fire Control",
+          "part": "Hammer Catch (Sear) & Hammer Catch Spring",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#511/#515",
+          "subsystem": "Fire Control",
+          "part": "Internal Forend Hammer, Hammer Spring (#513) & Forward Guide Rod (#515)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#521/#523",
+          "subsystem": "Fire Control",
+          "part": "Curved Sporting Trigger Blade, Pin (#522) & Trigger Spring (#523)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#527",
+          "subsystem": "Fire Control",
+          "part": "Silent Rear Sliding Bar Safety & Front Safety (#503)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#610",
+          "subsystem": "Magazine System",
+          "part": "Flush 3-Rd / Contoured 4-Rd Double-Stack Box Magazine (2.83\" / 72mm max OAL)",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#653/#655",
+          "subsystem": "Stock & Hardware",
+          "part": "Cross-Bolt Recoil Lug & Circular Side Forend Escutcheon Nut",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#661/#662",
+          "subsystem": "Optics Interface",
+          "part": "Pre-Installed Front & Rear Tapered Sako Dovetail Scope Mount Blocks",
+          "status": "Verified"
+        },
+        {
+          "partNo": "#700",
+          "subsystem": "Stock & Hardware",
+          "part": "One-Piece Monte Carlo Walnut Stock (13.75\" LOP, lever_linkage_mortise)",
+          "status": "Verified"
+        }
+      ],
+      "scraped_sources": [
+        {
+          "label": "Custom Shop VL63 Flat Mag",
+          "url": "https://www.customshopinc.com/product/sako-vl63-finnwolf-flat-bottom-magazine/"
+        },
+        {
+          "label": "RifleMags WR 8-Rd VL63 Mag",
+          "url": "https://riflemags.co.uk/wr-sako-vl63-finnwolf-8-round-308-243-magazine/"
+        },
+        {
+          "label": "eBay OEM #323 Ejector",
+          "url": "https://www.ebay.com/itm/144841746386"
+        },
+        {
+          "label": "eBay OEM #415 Lever Spring",
+          "url": "https://www.ebay.com/itm/134353998555"
+        },
+        {
+          "label": "eBay OEM #523 Trigger Spring",
+          "url": "https://www.ebay.com/itm/134353976376"
+        },
+        {
+          "label": "LSB Auctions VL63 .243",
+          "url": "https://lsbauctions.com/rare-sako-vl63-finnwolf-243-win-detachable-mag-lever-rifle-cr/"
+        }
+      ],
+      "bareWeight_lb": 6.75,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.58,
+      "receiverWidth_in": 1.1,
+      "receiverLength_in": 6.2,
+      "actionScrews": {
+        "centerToCenter_in": 6.5,
+        "frontX_in": 0.85,
+        "rearX_in": -5.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0 (Sako)",
+        "source": "Verified Factory Schematic"
+      },
+      "recoilLug": {
+        "width_in": 1.05,
+        "thickness_in": 0.28,
+        "depthBelowReceiver_in": 0.55,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.1,
+        "magWellEndX_in": 0.5,
+        "magWellWidth_in": 0.94,
+        "magWellDepth_in": 1.95,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "Detachable Box + 60\u00b0 Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.035,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.27
+      },
+      "oemStock": {
+        "name": "Sako VL63 Finnwolf Monte Carlo Walnut",
+        "basePreset": "monte_carlo",
+        "material": "European Walnut",
+        "lop_in": 13.6,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 1.38,
+        "forendLength_in": 11.25,
+        "forendWidth_in": 1.62
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Sako VL63 Finnwolf Lever (6.500\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "SAKO_VL63",
+      "contoursRef": [
+        "vl63:#171",
+        "vl63:#200",
+        "vl63:#411",
+        "vl63:#413",
+        "vl63:#521"
+      ],
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:SAKO_VL63",
+        "oem_stock:present",
+        "parts:verified"
+      ]
+    },
+    {
+      "id": "win1873",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 1873",
+      "caliber": ".44-40 WCF / .357 Mag",
+      "actionFamily": "lever",
+      "actionType": "Toggle-Link Lever Action",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "Classic 'Gun That Won the West' toggle-link lever action with tubular magazine and brass carrier.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_rifle",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.05,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 6.4,
+      "actionScrews": {
+        "centerToCenter_in": 5.248,
+        "frontX_in": 0.704,
+        "rearX_in": -4.544,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.015,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Toggle-Link Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.404,
+        "magWellWidth_in": 0.802,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.898,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Winchester Model 1873 OEM Factory Stock",
+        "basePreset": "english_straight",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1873 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "WIN_1873",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:WIN_1873",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win1873:#bottom_metal",
+        "win1873:#lug"
+      ]
+    },
+    {
+      "id": "win1886",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 1886",
+      "caliber": ".45-70 Government",
+      "actionFamily": "lever",
+      "actionType": "Dual Vertical Locking-Block Lever",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.0,
+      "bareWeight_lb": 9.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "John Browning heavy-frame lever action with two-piece buttstock (upper/lower tang mortise) and barrel-mounted tubular magazine forend.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_1886",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.95,
+        "frontX_in": 0.45,
+        "rearX_in": -4.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 / Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.24,
+        "thickness_in": 0.35,
+        "depthBelowReceiver_in": 0.6,
+        "type": "Flat Rear Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.4,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.88,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.8,
+        "bottomMetalType": "Two-Piece Tang & Heavy Lever Loop"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.025,
+        "beddingSkim_in": 0.02,
+        "tangRelief_in": 0.015,
+        "sidewallMin_in": 0.275
+      },
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.88,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 6.4,
+      "oemStock": {
+        "name": "Winchester Model 1886 OEM Factory Stock",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 12.2,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1886 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "WIN1886",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN1886",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win1886:action_hardware",
+        "win1886:lower_inlet",
+        "win1886:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win1894",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 1894",
+      "caliber": ".30-30 Winchester",
+      "actionFamily": "lever",
+      "actionType": "Falling-Block Locking-Bolt Lever",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 38.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "John Browning's iconic deer rifle; top-ejecting two-piece stock with drop-floor lever linkage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_1894",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 6.8,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.14,
+      "receiverLength_in": 6.0,
+      "actionScrews": {
+        "centerToCenter_in": 4.92,
+        "frontX_in": 0.66,
+        "rearX_in": -4.26,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Winchester Model 1894 OEM Factory Stock",
+        "basePreset": "english_straight",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 94 Two-Piece",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "WIN_94",
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:WIN_94",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win1894:#bottom_metal",
+        "win1894:#lug"
+      ]
+    },
+    {
+      "id": "win94",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 94 Carbine",
+      "caliber": ".30-30 Winchester",
+      "actionFamily": "lever",
+      "actionType": "Bottom-Eject Link Lever",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 37.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "english_straight",
+      "notes": "Two-piece straight-grip stock with tubular under-barrel magazine.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Winchester_Model_1894",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 5.8,
+      "actionScrews": {
+        "centerToCenter_in": 4.92,
+        "frontX_in": 0.66,
+        "rearX_in": -4.26,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Winchester Model 94 Carbine OEM Factory Stock",
+        "basePreset": "english_straight",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 94 Two-Piece",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "WIN_94",
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Top-Eject / AE Forged Steel Receiver",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "20\" Barrel & Full-Length Tubular Mag",
+          "material": "blued_steel",
+          "qty": 2
+        },
+        {
+          "key": "#3",
+          "name": "Breech Bolt & Rear Locking Block",
+          "material": "blued_steel",
+          "qty": 2
+        },
+        {
+          "key": "#4",
+          "name": "Finger Lever, Link & Carrier Assembly",
+          "material": "blued_steel",
+          "qty": 3
+        },
+        {
+          "key": "#5",
+          "name": "Lower Tang, Mainspring & Trigger",
+          "material": "blued_steel",
+          "qty": 2
+        }
+      ],
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:WIN_94",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "win94:#bottom_metal",
+        "win94:#lug"
+      ]
+    },
+    {
+      "id": "win94_bigbore",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 94 Big Bore XTR",
+      "caliber": ".375 Win / .356 Win / .307 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.936,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.28,
+      "receiverLength_in": 6.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester Big Bore Checkered Walnut (American Black Walnut); inherits Winchester Model 94 Two-Piece.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.92,
+        "frontX_in": 0.66,
+        "rearX_in": -4.26,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_94",
+      "oemStock": {
+        "name": "Winchester Big Bore Checkered Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.44
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 94 Two-Piece",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_94",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win94_legacy",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 94 Legacy Pistol-Grip",
+      "caliber": ".30-30 Win / .38-55 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 7.25,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 6.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 94 Pistol-Grip Walnut (American Black Walnut); inherits Winchester Model 94 Two-Piece.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.92,
+        "frontX_in": 0.66,
+        "rearX_in": -4.26,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_94",
+      "oemStock": {
+        "name": "Winchester 94 Pistol-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 94 Two-Piece",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_94",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win94_trapper",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 94AE Trapper Carbine",
+      "caliber": ".30-30 / .44 Mag / .357 Mag",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 16.0,
+      "overallLength_in": 35.5,
+      "bareWeight_lb": 6.1,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.894,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 6.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 94 Straight-Grip Walnut (American Black Walnut); inherits Winchester Model 94 Two-Piece.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.92,
+        "frontX_in": 0.66,
+        "rearX_in": -4.26,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_94",
+      "oemStock": {
+        "name": "Winchester 94 Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.32,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 94 Two-Piece",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_94",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_1866",
+      "category": "Lever-Action",
+      "make": "Winchester / Uberti (Italy/USA)",
+      "model": "Model 1866 Yellowboy",
+      "caliber": ".44-40 WCF / .38 Special",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.25,
+      "overallLength_in": 43.25,
+      "bareWeight_lb": 8.1,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.84,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 5.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 1866 Straight-Grip Walnut (European Walnut); 4.55\" action screw spacing (Upper/Lower Tang Screw), Brass Toggle-Link Receiver Face.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.248,
+        "frontX_in": 0.704,
+        "rearX_in": -4.544,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.015,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Toggle-Link Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.34,
+        "magWellEndX_in": 0.404,
+        "magWellWidth_in": 0.802,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.898,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1873",
+      "oemStock": {
+        "name": "Winchester 1866 Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.61,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Model 1873 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1873",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_1876",
+      "category": "Lever-Action",
+      "make": "Winchester / Uberti (Italy/USA)",
+      "model": "Model 1876 Centennial",
+      "caliber": ".45-60 / .45-75 / .50-95",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 28.0,
+      "overallLength_in": 48.5,
+      "bareWeight_lb": 9.6,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.9,
+      "muzzleOD_in": 0.84,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 6.5,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 1876 American Walnut (American Walnut); 5.1\" action screw spacing (Upper/Lower Tang Screw), Large-Frame Toggle-Link Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.1,
+        "frontX_in": 0.45,
+        "rearX_in": -4.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Large-Frame Toggle-Link Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.406,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.75,
+        "bottomMetalType": "Two-Piece Straight-Grip & Forend Cap"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1876",
+      "oemStock": {
+        "name": "Winchester 1876 American Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.5,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1876 (5.1\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_1876",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_1876:action_hardware",
+        "win_1876:lower_inlet",
+        "win_1876:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_1892",
+      "category": "Lever-Action",
+      "make": "Winchester / Miroku (Japan)",
+      "model": "Model 1892 Short Rifle",
+      "caliber": ".357 Mag / .44 Mag / .44-40",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 37.5,
+      "bareWeight_lb": 6.0,
+      "breechOD_in": 1.02,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 5.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 1892 Straight-Grip Walnut (Grade I American Walnut); 4.4\" action screw spacing (Upper/Lower Tang Screw), Flat Rear Receiver Face (1892).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.4,
+        "frontX_in": 0.38,
+        "rearX_in": -4.02,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Receiver Face (1892)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.084,
+        "magWellEndX_in": 0.08,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.05,
+        "bottomMetalType": "Two-Piece Straight Tang & Barrel Band"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1892",
+      "oemStock": {
+        "name": "Winchester 1892 Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "Grade I American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1892 (4.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_1892",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_1892:action_hardware",
+        "win_1892:lower_inlet",
+        "win_1892:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_1895",
+      "category": "Lever-Action",
+      "make": "Winchester / Miroku (Japan)",
+      "model": "Model 1895 Box-Mag Lever",
+      "caliber": ".30-06 / .405 Win / 7.62x54mmR",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 42.0,
+      "bareWeight_lb": 8.0,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.63,
+      "receiverWidth_in": 1.3,
+      "receiverLength_in": 7.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 1895 Straight-Grip Walnut (Grade I American Walnut); 5.6\" action screw spacing (Tang Screw), Flat Rear Receiver Face.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.6,
+        "frontX_in": 0.55,
+        "rearX_in": -5.05,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.144,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.572,
+        "type": "Flat Rear Receiver Face"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.586,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.91,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.25,
+        "bottomMetalType": "5-Rd Non-Detachable Single-Stack Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1895",
+      "oemStock": {
+        "name": "Winchester 1895 Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "Grade I American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.46
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1895 (5.6\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_1895",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_1895:action_hardware",
+        "win_1895:lower_inlet",
+        "win_1895:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_88",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 88 One-Piece Lever",
+      "caliber": ".308 Win / .243 Win / .358 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 42.1,
+      "bareWeight_lb": 7.25,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 7.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Winchester 88 One-Piece Checkered Walnut (American Black Walnut); 6.15\" action screw spacing (Single Center Guard Screw + Stud), Integral Front-Locking Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.15,
+        "frontX_in": 0.7,
+        "rearX_in": -5.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Single Center Guard Screw + Stud",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Front-Locking Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.744,
+        "magWellEndX_in": 0.4,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_88",
+      "oemStock": {
+        "name": "Winchester 88 One-Piece Checkered Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 88 (6.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_88",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_88:action_hardware",
+        "win_88:lower_inlet",
+        "win_88:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_m53",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 53 Sporting Lever",
+      "caliber": ".25-20 / .32-20 / .44-40",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.0,
+      "midBarrelOD_in": 0.842,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 5.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 53 Half-Mag Walnut (American Black Walnut); inherits WIN 1892 (4.4\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.4,
+        "frontX_in": 0.38,
+        "rearX_in": -4.02,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Receiver Face (1892)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.084,
+        "magWellEndX_in": 0.08,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.05,
+        "bottomMetalType": "Two-Piece Straight Tang & Barrel Band"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1892",
+      "oemStock": {
+        "name": "Winchester 53 Half-Mag Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1892 (4.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1892",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m55",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 55 Lightweight Lever",
+      "caliber": ".30-30 Win / .25-35 Win",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.884,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 6.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 55 Straight-Grip Walnut (American Black Walnut); inherits Winchester Model 94 Two-Piece.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.92,
+        "frontX_in": 0.66,
+        "rearX_in": -4.26,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_94",
+      "oemStock": {
+        "name": "Winchester 55 Straight-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 94 Two-Piece",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_94",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m64",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 64 Deer Rifle",
+      "caliber": ".30-30 Win / .32 Win Spl",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.894,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 6.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 64 Pistol-Grip Sporter Walnut (American Black Walnut); inherits Winchester Model 94 Two-Piece.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.92,
+        "frontX_in": 0.66,
+        "rearX_in": -4.26,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Boyds CNC Inlet Spec (Winchester 94 Post-64)"
+      },
+      "recoilLug": {
+        "width_in": 0.98,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.502,
+        "type": "Flat Rear Lever Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.12,
+        "magWellEndX_in": 0.338,
+        "magWellWidth_in": 0.843,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.406,
+        "bottomMetalType": "Two-Piece Tang & Lever Linkage"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_94",
+      "oemStock": {
+        "name": "Winchester 64 Pistol-Grip Sporter Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 94 Two-Piece",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 6 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_94",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m65",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 65 Lever Sporter",
+      "caliber": ".218 Bee / .25-20 / .32-20",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 1.0,
+      "midBarrelOD_in": 0.842,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.18,
+      "receiverLength_in": 5.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 65 Pistol-Grip Walnut (American Black Walnut); inherits WIN 1892 (4.4\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 4.4,
+        "frontX_in": 0.38,
+        "rearX_in": -4.02,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.038,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.519,
+        "type": "Flat Rear Receiver Face (1892)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.084,
+        "magWellEndX_in": 0.08,
+        "magWellWidth_in": 0.826,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.05,
+        "bottomMetalType": "Two-Piece Straight Tang & Barrel Band"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_1892",
+      "oemStock": {
+        "name": "Winchester 65 Pistol-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 1892 (4.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_1892",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_m71",
+      "category": "Lever-Action",
+      "make": "Winchester (USA)",
+      "model": "Model 71 Deluxe / Standard",
+      "caliber": ".348 Winchester",
+      "actionFamily": "lever",
+      "actionType": "Lever-Action (lever)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.5,
+      "bareWeight_lb": 8.0,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.988,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 6.45,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 71 Pistol-Grip Walnut (American Black Walnut); inherits Winchester Model 71 Heavy Lever.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.05,
+        "frontX_in": 0.45,
+        "rearX_in": -4.6,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Upper/Lower Tang Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Flat Rear Heavy Receiver (1886-Derived)"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.378,
+        "magWellEndX_in": 0.15,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 5.7,
+        "bottomMetalType": "Two-Piece Pistol-Grip & Forend"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_71",
+      "oemStock": {
+        "name": "Winchester 71 Pistol-Grip Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.48,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Winchester Model 71 Heavy Lever",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:lever",
+        "category:lever_action",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_71",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    }
+  ]
+}

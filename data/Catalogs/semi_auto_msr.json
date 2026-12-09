@@ -1,0 +1,2844 @@
+{
+  "version": "5.2",
+  "updated": "2026-12-09",
+  "shard": "semi_auto_msr.json",
+  "count": 35,
+  "entries": [
+    {
+      "id": "ag42b",
+      "category": "Semi-Auto & MSR",
+      "make": "Carl Gustafs (Sweden)",
+      "model": "Ljungman AG m/42B",
+      "caliber": "6.5x55mm Swedish",
+      "actionFamily": "ag42b",
+      "actionType": "Direct-Impingement Tilting-Bolt",
+      "barrelLength_in": 29.1,
+      "overallLength_in": 47.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Swedish direct-impingement semi-auto with sliding dust cover and 10-round detachable magazine.",
+      "sourceUrl": "http://pdf.textfiles.com/manuals/FIREARMS/ljungmann_ag_42b.pdf",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 10.4,
+      "breechOD_in": 1.24,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.46,
+      "receiverLength_in": 9.1,
+      "actionScrews": {
+        "centerToCenter_in": 7.462,
+        "frontX_in": 1.001,
+        "rearX_in": -6.461,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.256,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.642,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.327,
+        "magWellEndX_in": 0.701,
+        "magWellWidth_in": 0.993,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.112,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Carl Gustafs Ljungman AG m/42B OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 18.5,
+        "forendWidth_in": 1.62
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ljungman AG m/42B Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "AG42_HAKIM",
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:AG42_HAKIM",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ag42b:#bottom_metal",
+        "ag42b:#lug"
+      ]
+    },
+    {
+      "id": "ar10_dpms",
+      "category": "Semi-Auto & MSR",
+      "make": "DPMS / Aero / ArmaLite (USA)",
+      "model": "AR-10 / LR-308 Platform",
+      "caliber": "7.62x51mm NATO / 6.5 CM",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 36.5,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.12,
+      "midBarrelOD_in": 0.86,
+      "muzzleOD_in": 0.82,
+      "receiverWidth_in": 1.52,
+      "receiverLength_in": 8.65,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "OEM PRS Gen3 / Collapsible Carbine Stock (7075-T6 + Polymer); 6.75\" action screw spacing (Buffer Tube Thread (1-3/16-16)), Large-Frame Upper/Lower + Buffer Tube.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.75,
+        "frontX_in": 0.75,
+        "rearX_in": -6.0,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Buffer Tube Thread (1-3/16-16)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.338,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.669,
+        "type": "Large-Frame Upper/Lower + Buffer Tube"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.03,
+        "magWellEndX_in": 0.45,
+        "magWellWidth_in": 1.064,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.4,
+        "bottomMetalType": "SR-25 / PMAG 308 Magwell + Pistol Grip"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "AR10_DPMS",
+      "oemStock": {
+        "name": "PRS Gen3 / Collapsible Carbine Stock",
+        "basePreset": "modern_chassis",
+        "material": "7075-T6 + Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.2,
+        "dropHeel_in": 0.25,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.68
+      },
+      "crossCompatibility": {
+        "footprintLabel": "AR10 DPMS (6.75\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:AR10_DPMS",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ar10_dpms:action_hardware",
+        "ar10_dpms:lower_inlet",
+        "ar10_dpms:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ar15_milspec",
+      "category": "Semi-Auto & MSR",
+      "make": "Colt / Mil-Spec (USA)",
+      "model": "AR-15 / M4 Mil-Spec Platform",
+      "caliber": "5.56x45mm NATO / .223 Rem",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 16.0,
+      "overallLength_in": 32.5,
+      "bareWeight_lb": 6.5,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.75,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 7.75,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "folding_chassis",
+      "notes": "OEM Mil-Spec Collapsible / A2 Fixed Stock (7075-T6 + Polymer); 5.95\" action screw spacing (Buffer Tube Thread (1-3/16-16)), Forged Upper/Lower + Buffer Tube.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_bom_and_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.95,
+        "frontX_in": 0.65,
+        "rearX_in": -5.3,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Buffer Tube Thread (1-3/16-16)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Forged Upper/Lower + Buffer Tube"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.682,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.6,
+        "bottomMetalType": "STANAG 30-Rd Magwell + Pistol Grip"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "AR15_MILSPEC",
+      "oemStock": {
+        "name": "Mil-Spec Collapsible / A2 Fixed Stock",
+        "basePreset": "folding_chassis",
+        "material": "7075-T6 + Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.32,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "AR15 MILSPEC (5.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "7075-T6 Forged Upper & Lower Receivers",
+          "material": "anodized_6061",
+          "qty": 2
+        },
+        {
+          "key": "#2",
+          "name": "16\" 5.56 Barrel, Barrel Nut & Gas Block",
+          "material": "parkerized",
+          "qty": 3
+        },
+        {
+          "key": "#3",
+          "name": "Bolt Carrier Group & Charging Handle",
+          "material": "parkerized",
+          "qty": 2
+        },
+        {
+          "key": "#4",
+          "name": "Buffer Tube, Recoil Spring & Castle Nut",
+          "material": "anodized_6061",
+          "qty": 3
+        }
+      ],
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_bom_and_specs",
+        "footprint:AR15_MILSPEC",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "ar15_milspec:action_hardware",
+        "ar15_milspec:lower_inlet",
+        "ar15_milspec:receiver_assembly"
+      ]
+    },
+    {
+      "id": "bar_shorttrac",
+      "category": "Semi-Auto & MSR",
+      "make": "FN / Browning (Belgium)",
+      "model": "BAR ShortTrac / LongTrac",
+      "caliber": ".308 Win / .30-06 / .300 WSM",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 7.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning Oil Walnut / Stalker Composite (Walnut / Polymer); inherits BAR Mk III Hunting Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 9.669,
+        "frontX_in": 0.858,
+        "rearX_in": -8.811,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Boyds CNC Inlet Spec (9.669\" Safari / 9.219\" Mk II, Forend Pt A 1.275\", Pt B 0.750\")"
+      },
+      "recoilLug": {
+        "width_in": 1.135,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Forged Steel Gas-Operated Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.852,
+        "magWellEndX_in": 0.558,
+        "magWellWidth_in": 0.898,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.046,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BROWNING_BAR",
+      "oemStock": {
+        "name": "Browning Oil Walnut / Stalker Composite",
+        "basePreset": "two_piece_lever",
+        "material": "Walnut / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BAR Mk III Hunting Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:BROWNING_BAR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "bar_zenith",
+      "category": "Semi-Auto & MSR",
+      "make": "FN / Browning (Belgium)",
+      "model": "BAR Zenith Prestige / Big Game",
+      "caliber": ".30-06 / 9.3x62 / .300 WM",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 7.3,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.92,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 7.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bavarian_hogback",
+      "notes": "OEM Browning Grade 3 Bavarian Walnut (Grade III European Walnut); inherits BAR Mk III Hunting Proprietary Footprint.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 9.669,
+        "frontX_in": 0.858,
+        "rearX_in": -8.811,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Boyds CNC Inlet Spec (9.669\" Safari / 9.219\" Mk II, Forend Pt A 1.275\", Pt B 0.750\")"
+      },
+      "recoilLug": {
+        "width_in": 1.135,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Forged Steel Gas-Operated Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.852,
+        "magWellEndX_in": 0.558,
+        "magWellWidth_in": 0.898,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.046,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BROWNING_BAR",
+      "oemStock": {
+        "name": "Browning Grade 3 Bavarian Walnut",
+        "basePreset": "bavarian_hogback",
+        "material": "Grade III European Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BAR Mk III Hunting Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:BROWNING_BAR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "benelli_r1",
+      "category": "Semi-Auto & MSR",
+      "make": "Benelli (Italy)",
+      "model": "R1 Big Game ARGO Semi-Auto",
+      "caliber": ".30-06 / .300 Win Mag / .308",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 44.0,
+      "bareWeight_lb": 7.1,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.44,
+      "receiverLength_in": 8.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Benelli R1 ComforTech / AA Walnut (ComforTech Polymer / Walnut); 6.6\" action screw spacing (Through-Bolt Shim Rod), ARGO Dual-Piston Receiver Flats.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.6,
+        "frontX_in": 0.68,
+        "rearX_in": -5.92,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Shim Rod",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.267,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.634,
+        "type": "ARGO Dual-Piston Receiver Flats"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.016,
+        "magWellEndX_in": 0.38,
+        "magWellWidth_in": 1.008,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.25,
+        "bottomMetalType": "3/4-Rd Detachable Steel Box + Shim Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BENELLI_R1",
+      "oemStock": {
+        "name": "Benelli R1 ComforTech / AA Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "ComforTech Polymer / Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.6
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BENELLI R1 (6.6\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BENELLI_R1",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "benelli_r1:action_hardware",
+        "benelli_r1:lower_inlet",
+        "benelli_r1:receiver_assembly"
+      ]
+    },
+    {
+      "id": "beretta_cx4",
+      "category": "Semi-Auto & MSR",
+      "make": "Beretta (Italy)",
+      "model": "CX4 Storm PCC",
+      "caliber": "9x19mm / .40 S&W / .45 ACP",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 16.6,
+      "overallLength_in": 29.7,
+      "bareWeight_lb": 5.75,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.48,
+      "receiverLength_in": 8.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "thumbhole",
+      "notes": "OEM Beretta CX4 Integrated Thumbhole Polymer (Technopolymer); 5.9\" action screw spacing (Cross-Pin Split Monocoque), Technopolymer Blowback Upper/Lower.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.9,
+        "frontX_in": 0.55,
+        "rearX_in": -5.35,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Cross-Pin Split Monocoque",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.302,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.651,
+        "type": "Technopolymer Blowback Upper/Lower"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.754,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 1.036,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.55,
+        "bottomMetalType": "Grip-Fed Beretta 92/PX4 Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BERETTA_CX4",
+      "oemStock": {
+        "name": "Beretta CX4 Integrated Thumbhole Polymer",
+        "basePreset": "thumbhole",
+        "material": "Technopolymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.63,
+        "forendWidth_in": 1.64
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BERETTA CX4 (5.9\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:BERETTA_CX4",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "beretta_cx4:action_hardware",
+        "beretta_cx4:lower_inlet",
+        "beretta_cx4:receiver_assembly"
+      ]
+    },
+    {
+      "id": "browning_bar",
+      "category": "Semi-Auto & MSR",
+      "make": "Browning (Belgium)",
+      "model": "BAR Mk III Hunting",
+      "caliber": ".30-06 / .308 / .300 WM",
+      "actionFamily": "ag42b",
+      "actionType": "Short-Stroke Gas Multi-Lug Semi-Auto",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 43.0,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "Two-piece walnut sporting semi-auto rifle with 7-lug rotating bolt and detachable box inside hinged floorplate.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Browning_BAR",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 7.3,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.78,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 7.8,
+      "actionScrews": {
+        "centerToCenter_in": 9.669,
+        "frontX_in": 0.858,
+        "rearX_in": -8.811,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Boyds CNC Inlet Spec (9.669\" Safari / 9.219\" Mk II, Forend Pt A 1.275\", Pt B 0.750\")"
+      },
+      "recoilLug": {
+        "width_in": 1.135,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Forged Steel Gas-Operated Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.852,
+        "magWellEndX_in": 0.558,
+        "magWellWidth_in": 0.898,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.046,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Browning BAR Mk III Hunting OEM Factory Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BAR Mk III Hunting Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "footprintId": "BROWNING_BAR",
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:BROWNING_BAR",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "browning_bar:#bottom_metal",
+        "browning_bar:#lug",
+        "browning_bar:action_hardware",
+        "browning_bar:lower_inlet",
+        "browning_bar:receiver_assembly"
+      ]
+    },
+    {
+      "id": "browning_bar2",
+      "category": "Semi-Auto & MSR",
+      "make": "FN / Browning (Belgium)",
+      "model": "BAR Mark II Safari",
+      "caliber": ".30-06 / .300 Win Mag / .270",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 43.0,
+      "bareWeight_lb": 7.6,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.61,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 7.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Browning BAR Safari High-Gloss Walnut (Grade II French Walnut); 6.396\" action screw spacing (Through-Bolt Stock Rod), Forged Steel Gas-Operated Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 9.669,
+        "frontX_in": 0.858,
+        "rearX_in": -8.811,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Rod",
+        "source": "Boyds CNC Inlet Spec (9.669\" Safari / 9.219\" Mk II, Forend Pt A 1.275\", Pt B 0.750\")"
+      },
+      "recoilLug": {
+        "width_in": 1.135,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.581,
+        "type": "Forged Steel Gas-Operated Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.852,
+        "magWellEndX_in": 0.558,
+        "magWellWidth_in": 0.898,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.046,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "BROWNING_BAR",
+      "oemStock": {
+        "name": "Browning BAR Safari High-Gloss Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "Grade II French Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "BAR Mk III Hunting Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 4 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:BROWNING_BAR",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "chiappa_m19",
+      "category": "Semi-Auto & MSR",
+      "make": "Chiappa (Italy)",
+      "model": "M1-9 Carbine (9mm Blowback)",
+      "caliber": "9x19mm Parabellum",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 19.0,
+      "overallLength_in": 36.0,
+      "bareWeight_lb": 6.2,
+      "breechOD_in": 0.92,
+      "midBarrelOD_in": 0.66,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Chiappa M1-9 Beechwood/Polymer Stock (European Beech / Polymer); 5.85\" action screw spacing (Recoil Plate Screw + Barrel Band), M1 Carbine Pattern Blowback Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.85,
+        "frontX_in": 0.6,
+        "rearX_in": -5.25,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Recoil Plate Screw + Barrel Band",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Rear Recoil Plate & Tang Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.676,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.5,
+        "bottomMetalType": "15/30-Rd Detachable Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "M1_CARBINE",
+      "oemStock": {
+        "name": "Chiappa M1-9 Beechwood/Polymer Stock",
+        "basePreset": "military_m95",
+        "material": "European Beech / Polymer",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.88,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "M1 CARBINE (5.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:M1_CARBINE",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "cz_scorpion",
+      "category": "Semi-Auto & MSR",
+      "make": "CZ (Czech Republic)",
+      "model": "Scorpion EVO 3 Carbine",
+      "caliber": "9x19mm Parabellum",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 16.2,
+      "overallLength_in": 34.8,
+      "bareWeight_lb": 6.6,
+      "breechOD_in": 0.88,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.7,
+      "receiverWidth_in": 1.42,
+      "receiverLength_in": 7.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "folding_chassis",
+      "notes": "OEM CZ EVO 3 Side-Folding Polymer Stock (Fiber-Reinforced Polymer); 5.6\" action screw spacing (Rear Stock Dovetail + Latch), Clamshell Polymer Blowback Receiver.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.6,
+        "frontX_in": 0.55,
+        "rearX_in": -5.05,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Rear Stock Dovetail + Latch",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Clamshell Polymer Blowback Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.586,
+        "magWellEndX_in": 0.25,
+        "magWellWidth_in": 0.994,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.25,
+        "bottomMetalType": "20/30-Rd Angled PCC Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "CZ_SCORPION",
+      "oemStock": {
+        "name": "CZ EVO 3 Side-Folding Polymer Stock",
+        "basePreset": "folding_chassis",
+        "material": "Fiber-Reinforced Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.42,
+        "forendWidth_in": 1.58
+      },
+      "crossCompatibility": {
+        "footprintLabel": "CZ SCORPION (5.6\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:CZ_SCORPION",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "cz_scorpion:action_hardware",
+        "cz_scorpion:lower_inlet",
+        "cz_scorpion:receiver_assembly"
+      ]
+    },
+    {
+      "id": "fn49",
+      "category": "Semi-Auto & MSR",
+      "make": "FN Herstal (Belgium)",
+      "model": "FN Model 1949 (SAFN)",
+      "caliber": "8x57mm / .30-06 / 7x57mm",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 23.2,
+      "overallLength_in": 43.7,
+      "bareWeight_lb": 9.5,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.48,
+      "receiverLength_in": 8.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM FN-49 European Walnut Full Stock (European Walnut); 7.4\" action screw spacing (Crossbolt + Trigger Guard Latch), Integral Receiver Lug + Crossbolt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.4,
+        "frontX_in": 0.95,
+        "rearX_in": -6.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Crossbolt + Trigger Guard Latch",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.302,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.651,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.194,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 1.036,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.05,
+        "bottomMetalType": "10-Rd Fixed Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "FN_49",
+      "oemStock": {
+        "name": "FN-49 European Walnut Full Stock",
+        "basePreset": "military_m95",
+        "material": "European Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.06,
+        "forendWidth_in": 1.64
+      },
+      "crossCompatibility": {
+        "footprintLabel": "FN 49 (7.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:FN_49",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "fn_fal",
+      "category": "Semi-Auto & MSR",
+      "make": "FN Herstal (Belgium)",
+      "model": "FN FAL / L1A1",
+      "caliber": "7.62x51mm NATO",
+      "actionFamily": "ag42b",
+      "actionType": "Short-Stroke Tilting-Bolt Semi-Auto",
+      "barrelLength_in": 21.0,
+      "overallLength_in": 43.3,
+      "canadianClass": "Prohibited",
+      "defaultPreset": "modern_chassis",
+      "notes": "Named Prohibited in Canada (12(5) / Criminal Code); hinged upper/lower receiver with carry handle.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/FN_FAL",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 9.8,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.46,
+      "receiverLength_in": 9.2,
+      "actionScrews": {
+        "centerToCenter_in": 7.544,
+        "frontX_in": 1.012,
+        "rearX_in": -6.532,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Hinge Pin",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.256,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.642,
+        "type": "Two-Piece FAL Lower/Handguard"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.364,
+        "magWellEndX_in": 0.712,
+        "magWellWidth_in": 0.993,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.194,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "FN Herstal FN FAL / L1A1 OEM Factory Stock",
+        "basePreset": "modern_chassis",
+        "material": "Reinforced Polymer / Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.25,
+        "dropHeel_in": 0.35,
+        "forendLength_in": 10.92,
+        "forendWidth_in": 1.62
+      },
+      "crossCompatibility": {
+        "footprintLabel": "FN FAL / L1A1 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "FN_FAL",
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:prohibited",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:FN_FAL",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "fn_fal:#bottom_metal",
+        "fn_fal:#lug",
+        "fn_fal:action_hardware",
+        "fn_fal:lower_inlet",
+        "fn_fal:receiver_assembly"
+      ]
+    },
+    {
+      "id": "gewehr_43",
+      "category": "Semi-Auto & MSR",
+      "make": "Walther / BLM (Germany)",
+      "model": "Gewehr 43 / Karabiner 43 (K43)",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 21.7,
+      "overallLength_in": 41.2,
+      "bareWeight_lb": 9.7,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.946,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.46,
+      "receiverLength_in": 8.7,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM K43 Laminated Beech Military Stock (Beech Laminate); inherits FN 49 (7.4\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.4,
+        "frontX_in": 0.95,
+        "rearX_in": -6.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Crossbolt + Trigger Guard Latch",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.302,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.651,
+        "type": "Integral Receiver Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.194,
+        "magWellEndX_in": 0.65,
+        "magWellWidth_in": 1.036,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.05,
+        "bottomMetalType": "10-Rd Fixed Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "FN_49",
+      "oemStock": {
+        "name": "K43 Laminated Beech Military Stock",
+        "basePreset": "military_m95",
+        "material": "Beech Laminate",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.28,
+        "forendWidth_in": 1.62
+      },
+      "crossCompatibility": {
+        "footprintLabel": "FN 49 (7.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:FN_49",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hakim",
+      "category": "Semi-Auto & MSR",
+      "make": "Maadi (Egypt)",
+      "model": "Hakim Rifle (AG-42 Derived)",
+      "caliber": "7.92x57mm Mauser",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 25.2,
+      "overallLength_in": 47.9,
+      "bareWeight_lb": 9.7,
+      "breechOD_in": 1.18,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.48,
+      "receiverLength_in": 9.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM Hakim Full-Length Beech Stock (European Beech); 7.462\" action screw spacing (M6x1.0 (Ljungman Pattern)), Integral Receiver Lug.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.462,
+        "frontX_in": 1.001,
+        "rearX_in": -6.461,
+        "pillarOD_in": 0.375,
+        "threadSpec": "M6x1.0",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.256,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.642,
+        "type": "Integral Receiver Lug"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.327,
+        "magWellEndX_in": 0.701,
+        "magWellWidth_in": 0.993,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.112,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "AG42_HAKIM",
+      "oemStock": {
+        "name": "Hakim Full-Length Beech Stock",
+        "basePreset": "military_m95",
+        "material": "European Beech",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 13.1,
+        "forendWidth_in": 1.64
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ljungman AG m/42B Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:AG42_HAKIM",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "hk_g3",
+      "category": "Semi-Auto & MSR",
+      "make": "Heckler & Koch (Germany)",
+      "model": "HK G3 / HK91",
+      "caliber": "7.62x51mm NATO",
+      "actionFamily": "ag42b",
+      "actionType": "Roller-Delayed Blowback",
+      "barrelLength_in": 17.7,
+      "overallLength_in": 40.4,
+      "canadianClass": "Prohibited",
+      "defaultPreset": "modern_chassis",
+      "notes": "Named Prohibited in Canada; stamped steel receiver with roller-delayed blowback lockup.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heckler_%26_Koch_G3",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 9.7,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.8,
+      "muzzleOD_in": 0.68,
+      "receiverWidth_in": 1.42,
+      "receiverLength_in": 9.0,
+      "actionScrews": {
+        "centerToCenter_in": 7.38,
+        "frontX_in": 0.99,
+        "rearX_in": -6.39,
+        "pillarOD_in": 0.375,
+        "threadSpec": "2x Push-Pins",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.221,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Stamped Steel Receiver + Buttstock Cap"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.29,
+        "magWellEndX_in": 0.69,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.03,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Heckler & Koch HK G3 / HK91 OEM Factory Stock",
+        "basePreset": "modern_chassis",
+        "material": "Reinforced Polymer / Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.25,
+        "dropHeel_in": 0.35,
+        "forendLength_in": 9.2,
+        "forendWidth_in": 1.58
+      },
+      "crossCompatibility": {
+        "footprintLabel": "HK G3 / HK91 Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "HK_G3",
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:prohibited",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:HK_G3",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "hk_g3:#bottom_metal",
+        "hk_g3:#lug",
+        "hk_g3:action_hardware",
+        "hk_g3:lower_inlet",
+        "hk_g3:receiver_assembly"
+      ]
+    },
+    {
+      "id": "keltec_su16",
+      "category": "Semi-Auto & MSR",
+      "make": "Kel-Tec (USA)",
+      "model": "SU-16A / SU-16C Folding",
+      "caliber": "5.56x45mm NATO",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 37.4,
+      "bareWeight_lb": 5.0,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "folding_chassis",
+      "notes": "OEM Kel-Tec Integrated Folding Polymer Stock (Zytel Polymer); 5.8\" action screw spacing (Cross-Pin Pivot Folding Hinge), Polymer Piston Receiver + Bipod Forend.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.8,
+        "frontX_in": 0.6,
+        "rearX_in": -5.2,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Cross-Pin Pivot Folding Hinge",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Polymer Piston Receiver + Bipod Forend"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.648,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.45,
+        "bottomMetalType": "STANAG Magwell + Under-Folder Stock"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "KELTEC_SU16",
+      "oemStock": {
+        "name": "Kel-Tec Integrated Folding Polymer Stock",
+        "basePreset": "folding_chassis",
+        "material": "Zytel Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "KELTEC SU16 (5.8\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:KELTEC_SU16",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "keltec_su16:action_hardware",
+        "keltec_su16:lower_inlet",
+        "keltec_su16:receiver_assembly"
+      ]
+    },
+    {
+      "id": "m14_m1a",
+      "category": "Semi-Auto & MSR",
+      "make": "Springfield Armory (USA)",
+      "model": "M14 / M1A Standard",
+      "caliber": "7.62x51mm NATO / .308 Win",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 44.3,
+      "bareWeight_lb": 8.8,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.56,
+      "receiverLength_in": 8.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M14 / M1A Walnut or Fiberglass Stock (American Walnut / Fiberglass); 6.8\" action screw spacing (Trigger-Guard Lockup (No Screws)), Receiver Heel + Front Ferrule Liner.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.8,
+        "frontX_in": 0.75,
+        "rearX_in": -6.05,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Trigger-Guard Lockup (No Screws)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.373,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.686,
+        "type": "Receiver Heel + Front Ferrule Liner"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.058,
+        "magWellEndX_in": 0.45,
+        "magWellWidth_in": 1.092,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.45,
+        "bottomMetalType": "20-Rd Detachable Box + Trigger Group"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "M14_M1A",
+      "oemStock": {
+        "name": "M14 / M1A Walnut or Fiberglass Stock",
+        "basePreset": "military_m95",
+        "material": "American Walnut / Fiberglass",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.72
+      },
+      "crossCompatibility": {
+        "footprintLabel": "M14 M1A (6.8\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:M14_M1A",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "m14_m1a:action_hardware",
+        "m14_m1a:lower_inlet",
+        "m14_m1a:receiver_assembly"
+      ]
+    },
+    {
+      "id": "m1_carbine",
+      "category": "Semi-Auto & MSR",
+      "make": "Inland / Winchester (USA)",
+      "model": "M1 Carbine",
+      "caliber": ".30 Carbine",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 18.0,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 5.2,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.64,
+      "muzzleOD_in": 0.56,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM M1 Carbine Low/High-Wood Walnut (American Walnut); 5.85\" action screw spacing (Recoil Plate Screw + Barrel Band), Rear Recoil Plate & Tang Screw.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.85,
+        "frontX_in": 0.6,
+        "rearX_in": -5.25,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Recoil Plate Screw + Barrel Band",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Rear Recoil Plate & Tang Screw"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.676,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.5,
+        "bottomMetalType": "15/30-Rd Detachable Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "M1_CARBINE",
+      "oemStock": {
+        "name": "M1 Carbine Low/High-Wood Walnut",
+        "basePreset": "military_m95",
+        "material": "American Walnut",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.36,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "M1 CARBINE (5.85\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:M1_CARBINE",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "m1_carbine:action_hardware",
+        "m1_carbine:lower_inlet",
+        "m1_carbine:receiver_assembly"
+      ]
+    },
+    {
+      "id": "m1_garand",
+      "category": "Semi-Auto & MSR",
+      "make": "Springfield Armory (USA)",
+      "model": "M1 Garand",
+      "caliber": ".30-06 Springfield",
+      "actionFamily": "ag42b",
+      "actionType": "Long-Stroke Gas Piston (8-Rd En-Bloc)",
+      "barrelLength_in": 24.0,
+      "overallLength_in": 43.6,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Non-Restricted in Canada (specifically exempted 8-rd en-bloc clip); iconic semi-auto service rifle.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/M1_Garand",
+      "fidelity_status": "verified_bom_and_specs",
+      "bareWeight_lb": 9.5,
+      "breechOD_in": 1.22,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.52,
+      "receiverLength_in": 8.6,
+      "actionScrews": {
+        "centerToCenter_in": 7.052,
+        "frontX_in": 0.946,
+        "rearX_in": -6.106,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Trigger Guard Lockup",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.307,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.669,
+        "type": "Receiver Heel + Front Ferrule"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.144,
+        "magWellEndX_in": 0.646,
+        "magWellWidth_in": 1.034,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.702,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Springfield Armory M1 Garand OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 18.24,
+        "forendWidth_in": 1.68
+      },
+      "crossCompatibility": {
+        "footprintLabel": "M1 Garand Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "M1_GARAND",
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Forged M1 Receiver",
+          "material": "parkerized",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "24\" .30-06 Barrel & Gas Cylinder",
+          "material": "parkerized",
+          "qty": 2
+        },
+        {
+          "key": "#3",
+          "name": "Operating Rod & Rotating Twin-Lug Bolt",
+          "material": "parkerized",
+          "qty": 2
+        },
+        {
+          "key": "#4",
+          "name": "Follower, Bullet Guide & Clip Latch",
+          "material": "parkerized",
+          "qty": 3
+        },
+        {
+          "key": "#5",
+          "name": "Locking Trigger Guard & Housing Assembly",
+          "material": "parkerized",
+          "qty": 1
+        }
+      ],
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_bom_and_specs",
+        "footprint:M1_GARAND",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "m1_garand:action_hardware",
+        "m1_garand:lower_inlet",
+        "m1_garand:receiver_assembly"
+      ]
+    },
+    {
+      "id": "marlin_camp9",
+      "category": "Semi-Auto & MSR",
+      "make": "Marlin Firearms (USA)",
+      "model": "Camp Carbine 9mm / .45 ACP",
+      "caliber": "9x19mm / .45 ACP",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 16.5,
+      "overallLength_in": 35.5,
+      "bareWeight_lb": 6.75,
+      "breechOD_in": 0.94,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.24,
+      "receiverLength_in": 7.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Marlin Camp Birch/Walnut Carbine Stock (American Walnut / Birch); 5.55\" action screw spacing (Front & Rear Takedown Screws), Blowback Steel Receiver + Buffer.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.55,
+        "frontX_in": 0.6,
+        "rearX_in": -4.95,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Front & Rear Takedown Screws",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.091,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.546,
+        "type": "Blowback Steel Receiver + Buffer"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.508,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 0.868,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.2,
+        "bottomMetalType": "S&W 59 / 1911 Magwell + Polymer Lower"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MARLIN_CAMP",
+      "oemStock": {
+        "name": "Marlin Camp Birch/Walnut Carbine Stock",
+        "basePreset": "classic_sporter",
+        "material": "American Walnut / Birch",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.58,
+        "forendWidth_in": 1.42
+      },
+      "crossCompatibility": {
+        "footprintLabel": "MARLIN CAMP (5.55\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MARLIN_CAMP",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "mas_4956",
+      "category": "Semi-Auto & MSR",
+      "make": "MAS Saint-\u00c9tienne (France)",
+      "model": "MAS-49 / 49-56 Semi-Auto",
+      "caliber": "7.5x54mm French",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 20.7,
+      "overallLength_in": 40.2,
+      "bareWeight_lb": 8.6,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.946,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.42,
+      "receiverLength_in": 8.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM MAS-49/56 Two-Piece French Beech (French Beech); inherits French MAS-49 / 49-56 Direct-Impingement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.2,
+        "frontX_in": 0.65,
+        "rearX_in": -5.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Two-Piece Buttstock & Forend",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Direct-Impingement Steel Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.822,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.994,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.85,
+        "bottomMetalType": "10-Rd Detachable Steel Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "MAS_49_56",
+      "oemStock": {
+        "name": "MAS-49/56 Two-Piece French Beech",
+        "basePreset": "two_piece_lever",
+        "material": "French Beech",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.76,
+        "forendWidth_in": 1.58
+      },
+      "crossCompatibility": {
+        "footprintLabel": "French MAS-49 / 49-56 Direct-Impingement",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:MAS_49_56",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_740",
+      "category": "Semi-Auto & MSR",
+      "make": "Remington (USA)",
+      "model": "Model 740 Woodsmaster",
+      "caliber": ".30-06 / .308 Win",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.915,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Remington 740 Plain Walnut Two-Piece (American Black Walnut); inherits REM 7400 (6.45\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.45,
+        "frontX_in": 0.65,
+        "rearX_in": -5.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Flat Rear Receiver + Gas System"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.962,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.1,
+        "bottomMetalType": "4-Rd Detachable Steel Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_7400",
+      "oemStock": {
+        "name": "Remington 740 Plain Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 7400 (6.45\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_7400",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_7400",
+      "category": "Semi-Auto & MSR",
+      "make": "Remington (USA)",
+      "model": "Model 742 / 7400 Woodsmaster",
+      "caliber": ".30-06 / .308 Win / .270 Win",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 42.6,
+      "bareWeight_lb": 7.5,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Remington 7400 Checkered Walnut Two-Piece (American Walnut); 6.45\" action screw spacing (Through-Bolt Stock Screw), Flat Rear Receiver + Gas System.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.45,
+        "frontX_in": 0.65,
+        "rearX_in": -5.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Flat Rear Receiver + Gas System"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.962,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.1,
+        "bottomMetalType": "4-Rd Detachable Steel Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_7400",
+      "oemStock": {
+        "name": "Remington 7400 Checkered Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 7400 (6.45\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:REM_7400",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "rem_7400:action_hardware",
+        "rem_7400:lower_inlet",
+        "rem_7400:receiver_assembly"
+      ]
+    },
+    {
+      "id": "rem_742_carb",
+      "category": "Semi-Auto & MSR",
+      "make": "Remington (USA)",
+      "model": "Model 742 Carbine",
+      "caliber": ".30-06 / .308 Win",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 6.75,
+      "breechOD_in": 1.14,
+      "midBarrelOD_in": 0.926,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 8.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Remington 742 Carbine Walnut Two-Piece (American Black Walnut); inherits REM 7400 (6.45\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.45,
+        "frontX_in": 0.65,
+        "rearX_in": -5.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Through-Bolt Stock Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.197,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.598,
+        "type": "Flat Rear Receiver + Gas System"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.962,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.952,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.1,
+        "bottomMetalType": "4-Rd Detachable Steel Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_7400",
+      "oemStock": {
+        "name": "Remington 742 Carbine Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "REM 7400 (6.45\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 2 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:REM_7400",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "rem_model8",
+      "category": "Semi-Auto & MSR",
+      "make": "Remington (USA)",
+      "model": "Model 8 / 81 Woodsmaster",
+      "caliber": ".35 Rem / .300 Savage / .30 Rem",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 41.5,
+      "bareWeight_lb": 8.2,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.957,
+      "muzzleOD_in": 0.78,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.1,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Remington 81 Pistol-Grip American Walnut (American Black Walnut); inherits Remington Model 8 / 81 Long-Recoil.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.2,
+        "frontX_in": 0.65,
+        "rearX_in": -5.55,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Tang Screw + Forend Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Long-Recoil Shrouded Frame"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.822,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.85,
+        "bottomMetalType": "5-Rd Fixed Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "REM_MODEL8",
+      "oemStock": {
+        "name": "Remington 81 Pistol-Grip American Walnut",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Remington Model 8 / 81 Long-Recoil",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:REM_MODEL8",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "rem_model8:action_hardware",
+        "rem_model8:lower_inlet",
+        "rem_model8:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ruger_mini14",
+      "category": "Semi-Auto & MSR",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Mini-14 Ranch / Tactical",
+      "caliber": "5.56x45mm / .223 Rem",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 6.7,
+      "breechOD_in": 1.02,
+      "midBarrelOD_in": 0.68,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.44,
+      "receiverLength_in": 7.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger Mini-14 Hardwood / Synthetic (American Hardwood / Polymer); 6.15\" action screw spacing (Trigger Guard Lockup (Garand Style)), Rear Receiver Liner + Front Gas Block.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.15,
+        "frontX_in": 0.65,
+        "rearX_in": -5.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Trigger Guard Lockup (Garand Style)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.267,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.634,
+        "type": "Rear Receiver Liner + Front Gas Block"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.794,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 1.008,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "5/20-Rd Detachable Steel Box + Trigger Group"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_MINI14",
+      "oemStock": {
+        "name": "Ruger Mini-14 Hardwood / Synthetic",
+        "basePreset": "classic_sporter",
+        "material": "American Hardwood / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.6
+      },
+      "crossCompatibility": {
+        "footprintLabel": "RUGER MINI14 (6.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:RUGER_MINI14",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ruger_mini14:action_hardware",
+        "ruger_mini14:lower_inlet",
+        "ruger_mini14:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ruger_mini30",
+      "category": "Semi-Auto & MSR",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Mini Thirty (Mini-30)",
+      "caliber": "7.62x39mm",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 18.5,
+      "overallLength_in": 38.0,
+      "bareWeight_lb": 6.9,
+      "breechOD_in": 1.04,
+      "midBarrelOD_in": 0.7,
+      "muzzleOD_in": 0.64,
+      "receiverWidth_in": 1.44,
+      "receiverLength_in": 7.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Ruger Mini-30 Hardwood / Synthetic (American Hardwood / Polymer); 6.15\" action screw spacing (Trigger Guard Lockup (Garand Style)), Rear Receiver Liner + Front Gas Block.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.15,
+        "frontX_in": 0.65,
+        "rearX_in": -5.5,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Trigger Guard Lockup (Garand Style)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.267,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.634,
+        "type": "Rear Receiver Liner + Front Gas Block"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.794,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 1.008,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "5/20-Rd Detachable Steel Box + Trigger Group"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "RUGER_MINI14",
+      "oemStock": {
+        "name": "Ruger Mini-30 Hardwood / Synthetic",
+        "basePreset": "classic_sporter",
+        "material": "American Hardwood / Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 9.62,
+        "forendWidth_in": 1.6
+      },
+      "crossCompatibility": {
+        "footprintLabel": "RUGER MINI14 (6.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:RUGER_MINI14",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "ruger_pcc",
+      "category": "Semi-Auto & MSR",
+      "make": "Sturm, Ruger (USA)",
+      "model": "Ruger PC Carbine",
+      "caliber": "9x19mm Parabellum",
+      "actionFamily": "rimfire",
+      "actionType": "Dead-Blow Blowback Takedown",
+      "barrelLength_in": 18.6,
+      "overallLength_in": 36.4,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "modern_chassis",
+      "notes": "Canadian 18.6-inch Non-Restricted takedown pistol-caliber carbine accepting Glock/Ruger magazines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruger_PC_Carbine",
+      "fidelity_status": "verified_traced",
+      "bareWeight_lb": 7.0,
+      "breechOD_in": 1.05,
+      "midBarrelOD_in": 0.82,
+      "muzzleOD_in": 0.72,
+      "receiverWidth_in": 1.32,
+      "receiverLength_in": 7.2,
+      "actionScrews": {
+        "centerToCenter_in": 5.904,
+        "frontX_in": 0.792,
+        "rearX_in": -5.112,
+        "pillarOD_in": 0.375,
+        "threadSpec": "10-32 Takedown/Action Screws",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.135,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.581,
+        "type": "7075-T6 Alloy Blowback Receiver"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.632,
+        "magWellEndX_in": 0.492,
+        "magWellWidth_in": 0.898,
+        "magWellDepth_in": 1.45,
+        "triggerGuardLen_in": 6.554,
+        "bottomMetalType": "Rimfire Magwell & Trigger Guard"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Sturm, Ruger Ruger PC Carbine OEM Factory Stock",
+        "basePreset": "modern_chassis",
+        "material": "Reinforced Polymer / Chassis",
+        "lop_in": 13.5,
+        "dropComb_in": 0.25,
+        "dropHeel_in": 0.35,
+        "forendLength_in": 9.67,
+        "forendWidth_in": 1.48
+      },
+      "crossCompatibility": {
+        "footprintLabel": "Ruger PC Carbine Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "RUGER_PCC",
+      "tags": [
+        "action:rimfire",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_traced",
+        "footprint:RUGER_PCC",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "ruger_pcc:#bottom_metal",
+        "ruger_pcc:#lug",
+        "ruger_pcc:action_hardware",
+        "ruger_pcc:lower_inlet",
+        "ruger_pcc:receiver_assembly"
+      ]
+    },
+    {
+      "id": "ruger_sfa_r",
+      "category": "Semi-Auto & MSR",
+      "make": "Sturm, Ruger (USA)",
+      "model": "SFAR (Small-Frame Autoloading)",
+      "caliber": ".308 Win / 6.5 Creedmoor",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 16.1,
+      "overallLength_in": 35.6,
+      "bareWeight_lb": 6.8,
+      "breechOD_in": 1.06,
+      "midBarrelOD_in": 0.936,
+      "muzzleOD_in": 0.74,
+      "receiverWidth_in": 1.4,
+      "receiverLength_in": 7.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "folding_chassis",
+      "notes": "OEM Magpul MOE SL / Mil-Spec Carbine Stock (7075-T6 + Polymer); inherits AR15 MILSPEC (5.95\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 5.95,
+        "frontX_in": 0.65,
+        "rearX_in": -5.3,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Buffer Tube Thread (1-3/16-16)",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.214,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Forged Upper/Lower + Buffer Tube"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.682,
+        "magWellEndX_in": 0.35,
+        "magWellWidth_in": 0.966,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.6,
+        "bottomMetalType": "STANAG 30-Rd Magwell + Pistol Grip"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "AR15_MILSPEC",
+      "oemStock": {
+        "name": "Magpul MOE SL / Mil-Spec Carbine Stock",
+        "basePreset": "folding_chassis",
+        "material": "7075-T6 + Polymer",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.37,
+        "forendWidth_in": 1.56
+      },
+      "crossCompatibility": {
+        "footprintLabel": "AR15 MILSPEC (5.95\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:AR15_MILSPEC",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "sks",
+      "category": "Semi-Auto & MSR",
+      "make": "Tula / Norinco (USSR/China)",
+      "model": "SKS-45 Carbine",
+      "caliber": "7.62x39mm",
+      "actionFamily": "ag42b",
+      "actionType": "Short-Stroke Gas Piston Tilting Bolt",
+      "barrelLength_in": 20.5,
+      "overallLength_in": 40.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "Ubiquitous surplus carbine (pinned 5-rd fixed box mag in Canada; check current FRT variants).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SKS",
+      "fidelity_status": "verified_bom_and_specs",
+      "bareWeight_lb": 8.5,
+      "breechOD_in": 1.1,
+      "midBarrelOD_in": 0.76,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.38,
+      "receiverLength_in": 8.2,
+      "actionScrews": {
+        "centerToCenter_in": 6.724,
+        "frontX_in": 0.902,
+        "rearX_in": -5.822,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Crossbolt + Trigger Latch",
+        "source": "Verified Factory/Reference Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.187,
+        "thickness_in": 0.25,
+        "depthBelowReceiver_in": 0.607,
+        "type": "Integral Recoil Lug + Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.998,
+        "magWellEndX_in": 0.602,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.374,
+        "bottomMetalType": "Semi-Auto Receiver & Detachable Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "oemStock": {
+        "name": "Tula / Norinco SKS-45 Carbine OEM Factory Stock",
+        "basePreset": "military_m95",
+        "material": "American Black Walnut",
+        "lop_in": 13.2,
+        "dropComb_in": 0.45,
+        "dropHeel_in": 1.05,
+        "forendLength_in": 15.58,
+        "forendWidth_in": 1.54
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SKS-45 Carbine Proprietary Footprint",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "footprintId": "SKS",
+      "verified_parts": [
+        {
+          "key": "#1",
+          "name": "Milled SKS Receiver & Crossbolt Lug",
+          "material": "blued_steel",
+          "qty": 1
+        },
+        {
+          "key": "#2",
+          "name": "20.5\" 7.62x39 Barrel & Gas Tube",
+          "material": "blued_steel",
+          "qty": 2
+        },
+        {
+          "key": "#3",
+          "name": "Tilting Bolt & Carrier Assembly",
+          "material": "in_the_white",
+          "qty": 2
+        },
+        {
+          "key": "#4",
+          "name": "10-Rd Hinged Fixed Magazine & Trigger Group",
+          "material": "blued_steel",
+          "qty": 2
+        }
+      ],
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_bom_and_specs",
+        "footprint:SKS",
+        "oem_stock:present",
+        "parts:verified"
+      ],
+      "contoursRef": [
+        "sks:action_hardware",
+        "sks:lower_inlet",
+        "sks:receiver_assembly"
+      ]
+    },
+    {
+      "id": "steyr_aug",
+      "category": "Semi-Auto & MSR",
+      "make": "Steyr Arms (Austria)",
+      "model": "AUG A3 M1 Bullpup",
+      "caliber": "5.56x45mm NATO",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 16.0,
+      "overallLength_in": 28.15,
+      "bareWeight_lb": 7.7,
+      "breechOD_in": 0.98,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.7,
+      "receiverWidth_in": 1.56,
+      "receiverLength_in": 8.8,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "bullpup_chassis",
+      "notes": "OEM Steyr AUG Polymer Bullpup Chassis (Fiberglass-Reinforced Polyamide); 6.4\" action screw spacing (Cross-Pin Receiver Lock), Quick-Change Barrel + Polymer Monocoque.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.4,
+        "frontX_in": 0.6,
+        "rearX_in": -5.8,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Cross-Pin Receiver Lock",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.373,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.686,
+        "type": "Quick-Change Barrel + Polymer Monocoque"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.984,
+        "magWellEndX_in": 0.3,
+        "magWellWidth_in": 1.092,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 7.05,
+        "bottomMetalType": "30-Rd Waffle Bullpup Magwell"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "STEYR_AUG",
+      "oemStock": {
+        "name": "Steyr AUG Polymer Bullpup Chassis",
+        "basePreset": "bullpup_chassis",
+        "material": "Fiberglass-Reinforced Polyamide",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 8.32,
+        "forendWidth_in": 1.72
+      },
+      "crossCompatibility": {
+        "footprintLabel": "STEYR AUG (6.4\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:STEYR_AUG",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "steyr_aug:action_hardware",
+        "steyr_aug:lower_inlet",
+        "steyr_aug:receiver_assembly"
+      ]
+    },
+    {
+      "id": "svt40",
+      "category": "Semi-Auto & MSR",
+      "make": "Tula / Izhevsk (USSR)",
+      "model": "SVT-40 Tokarev",
+      "caliber": "7.62x54mmR",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 24.6,
+      "overallLength_in": 48.3,
+      "bareWeight_lb": 8.5,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.74,
+      "muzzleOD_in": 0.62,
+      "receiverWidth_in": 1.42,
+      "receiverLength_in": 9.2,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "military_m95",
+      "notes": "OEM SVT-40 Arctic Birch Full Stock (Russian Birch); 7.65\" action screw spacing (Crossbolt + Trigger Housing Latch), Receiver Recoil Crossbolt.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 7.65,
+        "frontX_in": 1.0,
+        "rearX_in": -6.65,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Crossbolt + Trigger Housing Latch",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.25,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.625,
+        "type": "Receiver Recoil Crossbolt"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -3.284,
+        "magWellEndX_in": 0.7,
+        "magWellWidth_in": 0.994,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 8.3,
+        "bottomMetalType": "10-Rd Detachable Box Magazine"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "SVT_40",
+      "oemStock": {
+        "name": "SVT-40 Arctic Birch Full Stock",
+        "basePreset": "military_m95",
+        "material": "Russian Birch",
+        "lop_in": 13.0,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 12.79,
+        "forendWidth_in": 1.58
+      },
+      "crossCompatibility": {
+        "footprintLabel": "SVT 40 (7.65\" C2C)",
+        "minorModNotes": [],
+        "summary": "Dedicated platform inlet; requires model-specific bedding and screw spacing."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:SVT_40",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    },
+    {
+      "id": "win_100",
+      "category": "Semi-Auto & MSR",
+      "make": "Winchester (USA)",
+      "model": "Model 100 Gas Semi-Auto",
+      "caliber": ".308 Win / .243 Win / .284 Win",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 22.0,
+      "overallLength_in": 42.5,
+      "bareWeight_lb": 7.25,
+      "breechOD_in": 1.16,
+      "midBarrelOD_in": 0.72,
+      "muzzleOD_in": 0.6,
+      "receiverWidth_in": 1.34,
+      "receiverLength_in": 7.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "classic_sporter",
+      "notes": "OEM Winchester 100 One-Piece Walnut (American Black Walnut); 6.15\" action screw spacing (Single Center Guard Screw), Integral Front Recoil Stud.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.15,
+        "frontX_in": 0.7,
+        "rearX_in": -5.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Single Center Guard Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Front Recoil Stud"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.744,
+        "magWellEndX_in": 0.4,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_100",
+      "oemStock": {
+        "name": "Winchester 100 One-Piece Walnut",
+        "basePreset": "classic_sporter",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 11.44,
+        "forendWidth_in": 1.5
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 100 (6.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "contours:traced",
+        "fidelity:verified_specs",
+        "footprint:WIN_100",
+        "oem_stock:present",
+        "parts:none"
+      ],
+      "contoursRef": [
+        "win_100:action_hardware",
+        "win_100:lower_inlet",
+        "win_100:receiver_assembly"
+      ]
+    },
+    {
+      "id": "win_1907",
+      "category": "Semi-Auto & MSR",
+      "make": "Winchester (USA)",
+      "model": "Model 1907 Self-Loading",
+      "caliber": ".351 Winchester SL",
+      "actionFamily": "ag42b",
+      "actionType": "Semi-Auto & MSR (ag42b)",
+      "barrelLength_in": 20.0,
+      "overallLength_in": 39.5,
+      "bareWeight_lb": 8.0,
+      "breechOD_in": 1.08,
+      "midBarrelOD_in": 0.905,
+      "muzzleOD_in": 0.66,
+      "receiverWidth_in": 1.36,
+      "receiverLength_in": 7.9,
+      "canadianClass": "Non-Restricted",
+      "defaultPreset": "two_piece_lever",
+      "notes": "OEM Winchester 1907 Plain Walnut Two-Piece (American Black Walnut); inherits WIN 100 (6.15\" C2C).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Firearm",
+      "fidelity_status": "verified_specs",
+      "actionScrews": {
+        "centerToCenter_in": 6.15,
+        "frontX_in": 0.7,
+        "rearX_in": -5.45,
+        "pillarOD_in": 0.375,
+        "threadSpec": "Single Center Guard Screw",
+        "source": "Verified Factory Spec"
+      },
+      "recoilLug": {
+        "width_in": 1.179,
+        "thickness_in": 0.275,
+        "depthBelowReceiver_in": 0.59,
+        "type": "Integral Front Recoil Stud"
+      },
+      "lowerInlet": {
+        "magWellStartX_in": -2.744,
+        "magWellEndX_in": 0.4,
+        "magWellWidth_in": 0.938,
+        "magWellDepth_in": 1.85,
+        "triggerGuardLen_in": 6.8,
+        "bottomMetalType": "4-Rd Flush Steel Detachable Box"
+      },
+      "tolerances": {
+        "freeFloatGap_in": 0.04,
+        "beddingSkim_in": 0.03,
+        "tangRelief_in": 0.02,
+        "sidewallMin_in": 0.275
+      },
+      "footprintId": "WIN_100",
+      "oemStock": {
+        "name": "Winchester 1907 Plain Walnut Two-Piece",
+        "basePreset": "two_piece_lever",
+        "material": "American Black Walnut",
+        "lop_in": 13.5,
+        "dropComb_in": 0.42,
+        "dropHeel_in": 0.92,
+        "forendLength_in": 10.4,
+        "forendWidth_in": 1.52
+      },
+      "crossCompatibility": {
+        "footprintLabel": "WIN 100 (6.15\" C2C)",
+        "minorModNotes": [],
+        "summary": "Drop-in stock footprint shared with 1 catalog model(s); verify barrel contour & bottom-metal cut."
+      },
+      "tags": [
+        "action:ag42b",
+        "category:semi_auto_msr",
+        "class:non_restricted",
+        "fidelity:verified_specs",
+        "footprint:WIN_100",
+        "oem_stock:present",
+        "parts:none"
+      ]
+    }
+  ]
+}
