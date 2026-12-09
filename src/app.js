@@ -359,17 +359,17 @@ function bootGunSmithStudio() {
     if (!_mb) {
       const _metalMat = new THREE.MeshPhysicalMaterial({
         color: mCfg.color, metalness: mCfg.metalness, roughness: mCfg.roughness,
-        envMapIntensity: 1.55, clearcoat: 0.35, clearcoatRoughness: 0.22,
+        envMapIntensity: 1.78, clearcoat: 0.48, clearcoatRoughness: 0.16,
         normalMap: steelMaps.normalMap, normalScale: new THREE.Vector2(0.18, 0.18),
         roughnessMap: steelMaps.roughnessMap
       });
       const _boltSteelMat = new THREE.MeshPhysicalMaterial({
-        color: 0xd8e0eb, metalness: 0.96, roughness: 0.15, envMapIntensity: 1.85,
+        color: 0xe4eaf2, metalness: 0.96, roughness: 0.12, envMapIntensity: 2.05,
         clearcoat: 0.45, clearcoatRoughness: 0.12,
         normalMap: steelMaps.normalMap, normalScale: new THREE.Vector2(0.12, 0.12)
       });
       const _darkSteelMat = new THREE.MeshPhysicalMaterial({
-        color: 0x222936, metalness: 0.88, roughness: 0.28, envMapIntensity: 1.45,
+        color: 0x283140, metalness: 0.88, roughness: 0.24, envMapIntensity: 1.65,
         clearcoat: 0.28, clearcoatRoughness: 0.22,
         normalMap: steelMaps.normalMap, normalScale: new THREE.Vector2(0.20, 0.20)
       });
@@ -513,8 +513,8 @@ function bootGunSmithStudio() {
           }
           rifleGroup.add(thGroup);
         } else if (v71Arch === 'billet_chassis') {
-          const bMat = new THREE.MeshStandardMaterial({ color: 0x2a3439, metalness: 0.72, roughness: 0.34 });
-          const gMat = new THREE.MeshStandardMaterial({ color: 0x14171f, metalness: 0.15, roughness: 0.78 });
+          const bMat = new THREE.MeshPhysicalMaterial({ color: 0x3b4652, metalness: 0.78, roughness: 0.28, clearcoat: 0.28, clearcoatRoughness: 0.30, envMapIntensity: 1.55 });
+          const gMat = new THREE.MeshStandardMaterial({ color: 0x232934, metalness: 0.18, roughness: 0.70 });
           const chGroup = buildBilletChassisGroup(THREE, rifle, p, preset, { xButt, xForend }, bMat, gMat);
           v71CoreMesh = chGroup.getObjectByName('stock_core_solid');
           if (v71CoreMesh) v71CoreMesh.name = 'export_stock_hull';
@@ -538,7 +538,7 @@ function bootGunSmithStudio() {
             const hmMat = applyStockVertexColors(segGeom);
             const finalSegGeom = (!state.fastPreview && !state.xrayMode) ? splitCreaseNormals(segGeom, 38) : segGeom;
             if (v71Arch === 'adjustable_composite' && segIdx === 0) {
-              const hwMat = new THREE.MeshStandardMaterial({ color: 0x161922, roughness: 0.55, metalness: 0.25 });
+              const hwMat = new THREE.MeshStandardMaterial({ color: 0x28303b, roughness: 0.48, metalness: 0.35 });
               const compGroup = buildAdjustableCompositeGroup(THREE, finalSegGeom, p, { xButt, xForend }, hmMat || activeStockMat, hwMat);
               v71CoreMesh = compGroup.getObjectByName('stock_core_solid');
               if (v71CoreMesh) v71CoreMesh.name = 'export_stock_hull';
@@ -570,7 +570,7 @@ function bootGunSmithStudio() {
 
         // Engineered Modern Stock Hardware (Folding Hinge, Flat Forend Rail, Rear Bag-Rider, Bullpup Forward Grip)
         if (!state.xrayMode) {
-          const chassisMat = new THREE.MeshStandardMaterial({ color: 0x1e2430, metalness: 0.84, roughness: 0.28 });
+          const chassisMat = new THREE.MeshStandardMaterial({ color: 0x323b48, metalness: 0.82, roughness: 0.28, envMapIntensity: 1.45 });
           const steelPinMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.92, roughness: 0.20 });
 
           // Machined Rear Folding Hinge Block (Folding Tactical Chassis)
@@ -623,7 +623,7 @@ function bootGunSmithStudio() {
 
         // Adjustable Cheek Riser + Dual Guide Posts (PRS Crossover, Modern Chassis, Adj-Comb Sporter)
         if (preset.adjCheekRiser && !state.xrayMode) {
-          const riserMat = new THREE.MeshStandardMaterial({ color: 0x161922, roughness: 0.55, metalness: 0.25 });
+          const riserMat = new THREE.MeshStandardMaterial({ color: 0x28303b, roughness: 0.48, metalness: 0.35 });
           const postMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.9, roughness: 0.22 });
           const stComb = evaluateStation(-13.2);
           const riser = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.58, 1.32), riserMat);

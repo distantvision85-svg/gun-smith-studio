@@ -152,10 +152,7 @@ export function buildCalibratedContourParts(ctx) {
       geom = new THREE.ExtrudeGeometry(sh, {
         depth: thick,
         curveSegments: state.fastPreview ? 12 : 28,
-        bevelEnabled: !state.fastPreview,
-        bevelThickness: 0.020,
-        bevelSize: 0.016,
-        bevelSegments: 3
+        bevelEnabled:true,bevelThickness:0.024,bevelSize:0.020,bevelSegments:state.fastPreview?1:3
       });
       geom.translate(0, 0, -thick * 0.5);
     }
@@ -1010,12 +1007,7 @@ const levPivot = new THREE.Group();
     rBridge.position.set(-(recLen - rBridgeLen * 0.5), 0.0, 0);
     recGrp.add(rBridge);
 
-    const leftWall = new THREE.Mesh(new THREE.BoxGeometry(midLen + 0.12, outerR * 1.45, outerR * 0.36), metalMat);
-    leftWall.position.set(-(fRingLen + midLen * 0.5), -0.06, -(outerR - outerR * 0.18));
-    recGrp.add(leftWall);
-    const rightWall = new THREE.Mesh(new THREE.BoxGeometry(midLen + 0.12, outerR * 0.95, outerR * 0.34), metalMat);
-    rightWall.position.set(-(fRingLen + midLen * 0.5), -0.24, outerR - outerR * 0.17);
-    recGrp.add(rightWall);
+    const cSh=new THREE.Shape(),a0=1.12*Math.PI,a1=2.62*Math.PI;cSh.absarc(0,0,outerR,a0,a1,false);cSh.lineTo(Math.cos(a1)*boreR,Math.sin(a1)*boreR);cSh.absarc(0,0,boreR,a1,a0,true);cSh.closePath();const cG=new THREE.ExtrudeGeometry(cSh,{depth:midLen+0.08,curveSegments:20,bevelEnabled:true,bevelThickness:0.015,bevelSize:0.014,bevelSegments:2});cG.rotateY(Math.PI/2);cG.translate(-(fRingLen+midLen+0.04),0,0);recGrp.add(new THREE.Mesh(cG,metalMat));
 
     if (isTikkaSako) {
       const dovetail = new THREE.Mesh(new THREE.BoxGeometry(recLen * 0.86, 0.14, 0.52), darkSteelMat);
@@ -1104,10 +1096,7 @@ const levPivot = new THREE.Group();
         new THREE.Vector3(hx - 0.32, -0.46, 1.48)
       ]);
       boltRotGrp.add(new THREE.Mesh(new THREE.TubeGeometry(hCurve, 16, 0.115, 12, false), boltSteelMat));
-      const knob = new THREE.Mesh(new THREE.SphereGeometry(0.27, 18, 18), boltSteelMat);
-      knob.scale.set(1.05, 1.15, 1.0);
-      knob.position.set(hx - 0.36, -0.58, 1.62);
-      boltRotGrp.add(knob);
+      const kP=[[0.01,-0.34],[0.11,-0.3],[0.14,-0.16],[0.26,0.06],[0.28,0.2],[0.18,0.34],[0.01,0.38]].map(([x,y])=>new THREE.Vector2(x,y));const knob=new THREE.Mesh(new THREE.LatheGeometry(kP,20),darkSteelMat);knob.position.set(hx-0.38,-0.62,1.66);knob.rotation.set(1.12,0,-0.28);boltRotGrp.add(knob);for(let i=0;i<6;i++){const a=i*Math.PI/3,fl=new THREE.Mesh(new THREE.BoxGeometry(midLen*0.72,0.036,0.042),darkSteelMat);fl.position.set(-(fRingLen+midLen*0.5),Math.sin(a)*0.322,Math.cos(a)*0.322);fl.rotation.x=-a;boltRotGrp.add(fl);}
     }
     bGrp.add(boltRotGrp);
 
@@ -1120,7 +1109,7 @@ const levPivot = new THREE.Group();
     const shroud = new THREE.Mesh(new THREE.CylinderGeometry(0.37, 0.34, 0.72, 18), darkSteelMat);
     shroud.rotation.z = Math.PI / 2;
     shroud.position.set(-recLen - 0.45, 0.0, 0);
-    bGrp.add(shroud);
+    bGrp.add(shroud);const cN=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.22,0.28,14),boltSteelMat);cN.rotation.z=Math.PI/2;cN.position.set(-recLen-0.88,0.04,0);bGrp.add(cN);
 
     tagPartGroup(bGrp, `${rifle.name} ${isStraight ? 'Straight-Pull' : 'Turn-Bolt'} Internals`, isBlaser ? 'Radial collet, hollow carrier & firing pin' : (isMauserCRF ? 'CRF claw, hollow bolt, firing pin & shroud' : 'Hollow bolt, firing pin, mainspring & dual lugs'));
     rifleGroup.add(bGrp);
@@ -1145,11 +1134,13 @@ const levPivot = new THREE.Group();
     tgGrp.add(boltStop);
 
     const bellyY = (typeof lowerTangY2 === 'number' && Number.isFinite(lowerTangY2)) ? Math.max(-1.62, Math.min(-1.18, lowerTangY2)) : -1.42;
-    const strap = new THREE.Mesh(new THREE.BoxGeometry(recLen * 0.92, 0.09, Math.min(0.88, recW * 0.68)), darkSteelMat);
+    if(!_contourRes.hasCalibratedBottomMetal){
+const strap = new THREE.Mesh(new THREE.BoxGeometry(recLen * 0.92, 0.09, Math.min(0.88, recW * 0.68)), darkSteelMat);
     strap.position.set(-recLen * 0.52, bellyY + 0.02 - ex * 1.8, 0);
     tgGrp.add(strap);
     const tgBow = new THREE.Mesh(makeGuardBowGeom(-recLen * 0.68, -recLen * 0.94, bellyY - ex * 1.8, bellyY - 0.82 - ex * 1.8, 0.40, 0.09), metalMat);
     tgGrp.add(tgBow);
+}
     const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.70, width: 0.13, depth: 0.09, bow: 0.14, serrations: true }), boltSteelMat);
     trigger.position.set(-recLen * 0.81, bellyY + 0.04 - ex * 1.6, 0);
     tgGrp.add(trigger);
