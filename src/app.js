@@ -3763,6 +3763,24 @@ function bootGunSmithStudio() {
   } else {
     runBindUI();
   }
+
+  // Wire selectable Suppressor, Rear Monopod & Optic Profile controls
+  (() => {
+    const bindChk = (id, key) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.addEventListener('change', () => { state[key] = el.checked; if (typeof syncUIAndScene === 'function') syncUIAndScene(); });
+    };
+    const initAccControls = () => {
+      bindChk('chk-suppressor', 'showSuppressor');
+      bindChk('chk-monopod', 'showMonopod');
+      const os = document.getElementById('sel-optic-style');
+      if (os) os.addEventListener('change', () => { state.opticStyle = os.value; if (typeof syncUIAndScene === 'function') syncUIAndScene(); });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAccControls);
+    else initAccControls();
+    initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', getPresetId: () => state.presetId || 'classic_sporter', getActiveProfile: () => getPhotoProfile(state.presetId || 'classic_sporter'), onApplyProfile: (prof) => { const pid = state.presetId || 'classic_sporter'; setPhotoProfile(pid, prof); if (state.params) state.params.photoBlend = 100; const sl = document.getElementById('sl-photoBlend'); if (sl) { sl.value = '100'; sl.dispatchEvent(new Event('input', { bubbles: true })); } if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
+  })();
 }
 
 // Wait cleanly for Three.js r168 ES importmap shim before booting
@@ -3835,21 +3853,3 @@ window.__gssRenderFootprintRefs = function(rifle, footprintId) {
 
 
 if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initSidebarFeatureSwitcher); } else { initSidebarFeatureSwitcher(); }
-
-// Wire selectable Suppressor, Rear Monopod & Optic Profile controls
-(() => {
-  const bindChk = (id, key) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    el.addEventListener('change', () => { state[key] = el.checked; if (typeof syncUIAndScene === 'function') syncUIAndScene(); });
-  };
-  const initAccControls = () => {
-    bindChk('chk-suppressor', 'showSuppressor');
-    bindChk('chk-monopod', 'showMonopod');
-    const os = document.getElementById('sel-optic-style');
-    if (os) os.addEventListener('change', () => { state.opticStyle = os.value; if (typeof syncUIAndScene === 'function') syncUIAndScene(); });
-  };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAccControls);
-  else initAccControls();
-  initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', getPresetId: () => state.presetId || 'classic_sporter', getActiveProfile: () => getPhotoProfile(state.presetId || 'classic_sporter'), onApplyProfile: (prof) => { const pid = state.presetId || 'classic_sporter'; setPhotoProfile(pid, prof); if (state.params) state.params.photoBlend = 100; const sl = document.getElementById('sl-photoBlend'); if (sl) { sl.value = '100'; sl.dispatchEvent(new Event('input', { bubbles: true })); } if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
-})();
