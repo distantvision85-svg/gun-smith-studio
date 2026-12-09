@@ -33,6 +33,7 @@ import { bindStudioUI } from './ui/ui-bindings.js?v=127';
 import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=127';
 import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=127';
 import { initPhotoWorkbench } from './ui/photo-workbench.js?v=127';
+import { initPartInspector } from './ui/part-inspector.js?v=127';
 import { initBlueprintTracer } from './ui/blueprint-tracer.js?v=127';
 import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=127';
 loadPhotoSilhouettes().then(() => { if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); });
@@ -3782,7 +3783,8 @@ function bootGunSmithStudio() {
     };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAccControls);
     else initAccControls();
-    initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', getPresetId: () => state.presetId || 'classic_sporter', getActiveProfile: () => getPhotoProfile(state.presetId || 'classic_sporter'), onApplyProfile: (prof) => { const pid = state.presetId || 'classic_sporter'; setPhotoProfile(pid, prof); if (state.params) state.params.photoBlend = 100; const sl = document.getElementById('sl-photoBlend'); if (sl) { sl.value = '100'; sl.dispatchEvent(new Event('input', { bubbles: true })); } if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
+    initPartInspector({ THREE, getCamera: () => camera, getRifleGroup: () => rifleGroup });
+  initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', getPresetId: () => state.presetId || 'classic_sporter', getActiveProfile: () => getPhotoProfile(state.presetId || 'classic_sporter'), onApplyProfile: (prof) => { const pid = state.presetId || 'classic_sporter'; setPhotoProfile(pid, prof); if (state.params) state.params.photoBlend = 100; const sl = document.getElementById('sl-photoBlend'); if (sl) { sl.value = '100'; sl.dispatchEvent(new Event('input', { bubbles: true })); } if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
   })();
 }
 

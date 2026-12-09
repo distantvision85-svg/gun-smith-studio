@@ -150,7 +150,7 @@ export function initBlueprintTracer({ state, showToast, switchPane, getRifleGrou
         const rawUrl=(localStorage.getItem('gss_scraper_url')||document.getElementById('set-scraper-url')?.value||'').trim();
         if(rawUrl&&/^https:\/\//.test(rawUrl)){
           showToast('Saving traced contour to Drive...');
-          try{const res=await fetch(rawUrl,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({source:'blueprint_tracer',key:lastKey,exportedAt:new Date().toISOString(),contours:window.PART_CONTOURS})});showToast(res.ok?'Saved traced contour to Drive ✓':'Drive sync error');return;}catch(e){showToast('Drive sync failed, downloading locally');}
+          try{const fn='gss_tracer_'+new Date().toISOString().replace(/[:.]/g,'-').slice(0,19)+'.json';const res=await fetch(rawUrl+(rawUrl.includes('?')?'&':'?')+'action=saveSnapshot',{method:'POST',redirect:'follow',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({filename:fn,snapshot:{source:'blueprint_tracer',key:lastKey,exportedAt:new Date().toISOString(),contours:window.PART_CONTOURS}})});showToast(res.ok?'Saved traced contour to Drive ✓':'Drive sync error');return;}catch(e){showToast('Drive sync failed, downloading locally');}
         }
         const b=new Blob([JSON.stringify(window.PART_CONTOURS,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='part_contours.json';a.click();URL.revokeObjectURL(a.href);showToast('Exported part_contours.json');
       });

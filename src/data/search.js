@@ -29,6 +29,7 @@ export function searchCatalog(indexDoc, tagIndexDoc = null, filters = {}) {
     fidelity = 'all',
     canadianClass = 'all',
     footprintId = 'all',
+    hasGlbOnly = false,
     tags = [],
   } = filters;
 
@@ -45,6 +46,7 @@ export function searchCatalog(indexDoc, tagIndexDoc = null, filters = {}) {
     if (canadianClass !== 'all' && m.canadianClass !== canadianClass) return false;
     if (fidelity !== 'all' && m.fidelity_status !== fidelity) return false;
     if (footprintId !== 'all' && m.footprintId !== footprintId) return false;
+    if (hasGlbOnly && !m.hasGlb) return false;
     if (q) {
       const hay = `${m.displayName || m.name || ''} ${m.make || ''} ${m.model || ''} ${m.caliber || ''} ${m.id}`.toLowerCase();
       if (!hay.includes(q)) return false;
