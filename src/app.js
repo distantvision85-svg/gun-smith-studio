@@ -19,6 +19,7 @@ import {
 } from './geometry/stock-architectures.js?v=127';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=127';
 import { buildRifleAccessories } from './geometry/accessories.js?v=127';
+import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=127';
 import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=127';
 import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=127';
 import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=127';
@@ -43,7 +44,7 @@ if (!SLIDER_DEFS.some(x => x.key === 'photoBlend')) {
   SLIDER_DEFS.push({ key: 'photoBlend', label: 'Photo Silhouette Blend', min: 0, max: 100, step: 5, unit: '%' });
 }
 Object.values(RIFLE_PROFILES).forEach(rp => {
-  if (rp && rp.defaults) rp.defaults = Object.assign({ photoBlend: 0 }, DEFAULT_EXTRA_PARAMS_V78, rp.defaults);
+  if (rp && rp.defaults) rp.defaults = Object.assign({ photoBlend: 100 }, DEFAULT_EXTRA_PARAMS_V78, rp.defaults);
 });
 
 // Sync VL63 default profile baseline to verified CAD specs (1.10" receiver, 6.20" length, 22.875" barrel)
@@ -622,6 +623,8 @@ function bootGunSmithStudio() {
             rifleGroup.add(fwdGuard);
           }
         }
+
+        if (!state.xrayMode) { const _is2P = state.presetId === 'two_piece_lever' || ['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle)); rifleGroup.add(buildStockHardwareGroup(THREE, { rifle, p, preset, presetId: state.presetId, bounds: { xButt, xForend }, evaluateStation, isTwoPiece: _is2P })); }
 
         // Adjustable Cheek Riser + Dual Guide Posts (PRS Crossover, Modern Chassis, Adj-Comb Sporter)
         if (preset.adjCheekRiser && !state.xrayMode) {

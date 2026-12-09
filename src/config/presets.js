@@ -794,7 +794,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: 'Carbon Fiber + Magnesium', weightLb: 1.9, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 10.5, lopRangeIn: '12.5-14.5', folding: true, railInterface: 'M-LOK / ARCA Option' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 4.4, sidewallTarget: 0.24, lop: 13.5, dropComb: 0.22, dropHeel: 0.28, castOff: 0.0, forendLength: 11.5, forendWidth: 1.65, gripDepth: 1.65, gripAngle: 80, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 4.4, sidewallTarget: 0.24, lop: 13.5, dropComb: 0.22, dropHeel: 0.28, castOff: 0.0, forendLength: 11.5, forendWidth: 1.65, gripDepth: 1.65, gripAngle: 80, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   mdt_acc_elite: {
@@ -812,7 +812,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061-T6 Billet Aluminum', weightLb: 6.1, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.35, forendLengthIn: 17.0, lopRangeIn: '12.25-14.75', folding: false, railInterface: 'Full-Length ARCA + M-LOK Weights' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.065, cheekBoxiness: 5.4, sidewallTarget: 0.30, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 16.5, forendWidth: 2.05, gripDepth: 1.90, gripAngle: 85, pitch: 0.4, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.065, cheekBoxiness: 5.4, sidewallTarget: 0.30, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 16.5, forendWidth: 2.05, gripDepth: 1.90, gripAngle: 85, pitch: 0.4, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   mdt_xrs: {
@@ -829,7 +829,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061 Aluminum Core + Polymer Panels', weightLb: 3.9, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 12.5, lopRangeIn: '13.0-15.0', folding: false, railInterface: 'M-LOK (Optional Enclosed ARCA)' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 3.6, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.24, dropHeel: 0.30, castOff: 0.0, forendLength: 12.5, forendWidth: 1.95, gripDepth: 1.72, gripAngle: 78, pitch: 0.8, cheekRelief: 0.15, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 3.6, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.24, dropHeel: 0.30, castOff: 0.0, forendLength: 12.5, forendWidth: 1.95, gripDepth: 1.72, gripAngle: 78, pitch: 0.8, cheekRelief: 0.15, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   krg_whiskey3: {
@@ -847,7 +847,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: 'Monolithic Aluminum + Polymer Panels', weightLb: 4.3, bedding: 'Aluminum Backbone', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 13.25, lopRangeIn: '12.8-14.6', folding: true, railInterface: 'Integrated ARCA + 3/6/9 M-LOK' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 5.0, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.20, dropHeel: 0.26, castOff: 0.0, forendLength: 13.25, forendWidth: 1.92, gripDepth: 1.85, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 5.0, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.20, dropHeel: 0.26, castOff: 0.0, forendLength: 13.25, forendWidth: 1.92, gripDepth: 1.85, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   cadex_dual_strike: {
@@ -865,7 +865,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061-T6 Billet Aluminum', weightLb: 6.4, bedding: 'Detachable Base Billet', magSystem: 'AICS / CIP / .50', maxBarrelOD: 1.80, forendLengthIn: 15.5, lopRangeIn: '12.95-14.57', folding: true, railInterface: '20 MOA Full-Length Dual Top Rail + Tube' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.080, cheekBoxiness: 5.6, sidewallTarget: 0.34, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 15.5, forendWidth: 2.15, gripDepth: 1.92, gripAngle: 84, pitch: 0.4, cheekRelief: 0.0, padThick: 0.95, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.080, cheekBoxiness: 5.6, sidewallTarget: 0.34, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 15.5, forendWidth: 2.15, gripDepth: 1.92, gripAngle: 84, pitch: 0.4, cheekRelief: 0.0, padThick: 0.95, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   xlr_element4: {
@@ -882,7 +882,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061-T6 Aluminum or Magnesium', weightLb: 2.4, bedding: 'Multi-Point Radial Cut', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 12.0, lopRangeIn: '12.5-14.5', folding: true, railInterface: 'Machined RRS 1.5" ARCA + Bubble Level' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 4.8, sidewallTarget: 0.26, lop: 13.5, dropComb: 0.20, dropHeel: 0.24, castOff: 0.0, forendLength: 12.25, forendWidth: 1.78, gripDepth: 1.78, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 4.8, sidewallTarget: 0.26, lop: 13.5, dropComb: 0.20, dropHeel: 0.24, castOff: 0.0, forendLength: 12.25, forendWidth: 1.78, gripDepth: 1.78, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   // --- 5 NEW v78 STOCK PROFILES ---
