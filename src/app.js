@@ -30,8 +30,8 @@ import { createBlueprints2D } from './views/blueprints-2d.js';
 import { createCadExporters } from './cad/cad-exports.js';
 import { bindStudioUI } from './ui/ui-bindings.js?v=127';
 import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=127';
-import { loadPhotoSilhouettes, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=127';
-import { initPhotoWorkbench } from './ui/photo-workbench.js';
+import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=127';
+import { initPhotoWorkbench } from './ui/photo-workbench.js?v=127';
 import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=127';
 loadPhotoSilhouettes().then(() => { if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); });
 
@@ -2867,6 +2867,7 @@ function bootGunSmithStudio() {
         return [Number(((pt.x - originPt.x) * sc).toFixed(4)), Number(((originPt.y - pt.y) * sc).toFixed(4))];
       };
 
+      window.__loadTracerUrl=(u)=>{const im=new Image();im.crossOrigin='anonymous';im.onload=()=>{img=im;datumPts=[];tracePts=[];draw();};im.src=u;const t=document.querySelector('[data-pane=tracer]');if(t)t.click();};
       const draw = () => {
         ctx.fillStyle = '#0d1117';
         ctx.fillRect(0, 0, canvas.width, canvas.height);
@@ -4018,5 +4019,5 @@ if (document.readyState === 'loading') { document.addEventListener('DOMContentLo
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAccControls);
   else initAccControls();
-  initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', onApplyProfile: (prof) => { setPhotoProfile(state.presetId || 'classic_sporter', prof); if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
+  initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', getPresetId: () => state.presetId || 'classic_sporter', getActiveProfile: () => getPhotoProfile(state.presetId || 'classic_sporter'), onApplyProfile: (prof) => { const pid = state.presetId || 'classic_sporter'; setPhotoProfile(pid, prof); if (state.params) state.params.photoBlend = 100; const sl = document.getElementById('sl-photoBlend'); if (sl) { sl.value = '100'; sl.dispatchEvent(new Event('input', { bubbles: true })); } if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
 })();

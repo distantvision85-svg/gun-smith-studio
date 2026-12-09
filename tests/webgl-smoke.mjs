@@ -49,7 +49,7 @@ try {
 
   const captureAndCheck = async (name) => {
     const file = path.join(OUT, name);
-    const buf = await page.screenshot({ path: file });
+    const buf = await page.screenshot({ path: file, animations: 'disabled', timeout: 60000 });
     if (buf.length < 15000) {
       throw new Error(`Screenshot ${name} looks blank (${buf.length} bytes)`);
     }

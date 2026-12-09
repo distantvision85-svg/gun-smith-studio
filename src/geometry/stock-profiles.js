@@ -296,7 +296,7 @@ const PRESET_TO_SILHOUETTE = {
   barracuda_thumbhole: 'thumbhole_sporter',
   prs_crossover: 'prs_crossover',
   fclass_open_benchrest: 'fclass_benchrest',
-  aics_ax_billet: 'tactical_chassis',
+  aics_ax_billet: 'billet_chassis_mdt',
   desert_tech_bullpup: 'bullpup_chassis',
   mdt_hnt26: 'mdt_hnt26',
   mdt_acc_elite: 'mdt_acc_elite',
@@ -324,7 +324,7 @@ export function buildStockProfileCurves(ctx) {
   const d = sharedDatums(ctx);
   const family = resolveProfileFamily(ctx.presetId, ctx.preset, ctx.p);
   const curves = BUILDERS[family](d);
-  const silKey = PRESET_TO_SILHOUETTE[ctx.presetId] || FAMILY_TO_SILHOUETTE[family] || ctx.presetId;
+  const silKey = getPhotoProfile(ctx.presetId) ? ctx.presetId : (PRESET_TO_SILHOUETTE[ctx.presetId] || FAMILY_TO_SILHOUETTE[family] || ctx.presetId);
   const photoProf = getPhotoProfile(silKey);
   const blend = Math.max(0, Math.min(1, ((ctx.p && ctx.p.photoBlend) || 0) / 100));
   const isCal = photoProf && photoProf.datum === 'bore_centerline_in' && photoProf.bareStockValid;
