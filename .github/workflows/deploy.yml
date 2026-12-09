@@ -77,12 +77,12 @@ jobs:
           path: |
             ~/.cache/ms-playwright
             ~/.npm
-          key: ${{ runner.os }}-pw-shell-1.52.0
+          key: ${{ runner.os }}-pw-shell-v2
 
       - name: Run Playwright WebGL regression tests
         run: |
-          npm install --no-save playwright-core@1.52.0
-          test "${{ steps.pw-cache.outputs.cache-hit }}" = "true" || npx playwright-core install --only-shell chromium
+          npm install --no-save playwright-core
+          npx playwright-core install --only-shell chromium
           python3 -m http.server 8765 --directory _site >/tmp/gss_test_srv.log 2>&1 &
           SRV_PID=$!
           trap "kill $SRV_PID 2>/dev/null || true" EXIT
