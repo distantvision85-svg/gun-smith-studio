@@ -5,7 +5,7 @@
  *   the receiver or oversized bars hanging below the stock) transformed identically to steelGroup.
  */
 
-import { initManifoldEngine, subtractWithManifold, subtractWithCloudManifold } from '../backend/manifold-inlet-bridge.js';
+import { initManifoldEngine, subtractWithManifold, subtractWithCloudManifold } from '../backend/manifold-inlet-bridge.js?v=127';
 
 function makeSteelMatrix(THREE, steelOffset = {}) {
   const ox = Number(steelOffset.x || 0);

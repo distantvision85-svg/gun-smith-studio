@@ -1,7 +1,0 @@
-FROM us-west1-docker.pkg.dev/gun-smith-studio/cloud-run-source-deploy/gss-base:latest
-WORKDIR /app
-COPY assets/ ./assets/
-COPY data/ ./data/
-COPY . .
-EXPOSE 8080
-CMD ["sh", "-c", "python server.py --host 0.0.0.0 --port ${PORT:-8080} --workers 2"]
