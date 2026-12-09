@@ -669,13 +669,13 @@ export function buildActionForModel(ctx) {
     }
     if (!isAssemblyView || state.partVis.triggerGroup) {
       const levPivot = new THREE.Group();
-      levPivot.position.set(-recLen * 0.42, -0.92 - ex * 1.6, 0);
+      levPivot.position.set(-recLen * 0.42, -0.74 - ex * 1.6, 0);
       levPivot.rotation.z = -cyc * 0.96;
       const loop = new THREE.Mesh(makeGuardBowGeom(0, -3.45, 0, -1.05, 0.42, 0.11), metalMat);
       levPivot.add(loop);
       rifleGroup.add(levPivot);
       const trigger = new THREE.Mesh(makeSculptedTriggerGeom({ length: 0.72, width: 0.135, depth: 0.095, bow: 0.14 }), boltSteelMat);
-      trigger.position.set(-recLen * 0.64, -0.96 - ex * 1.5, 0);
+      trigger.position.set(-recLen * 0.64, -0.78 - ex * 1.5, 0);
       rifleGroup.add(trigger);
     }
     addActionHardware();
@@ -1157,7 +1157,7 @@ export function buildActionForModel(ctx) {
   if (!isAssemblyView || state.partVis.lowerMag) {
     const magGrp = new THREE.Group();
     const mx = Math.min(-1.2, Math.max(-recLen * 0.72, magCenterX));
-    addHollowBoxMag(magGrp, mx, -1.32 - ex * 3.1, magLenDatum, magHDatum, magWDatum);
+    addHollowBoxMag(magGrp, mx, -1.08 - ex * 3.1, magLenDatum, Math.min(1.22, magHDatum), magWDatum);
     tagPartGroup(magGrp, `${rifle.name} Hollow Magazine & Follower`, '4-wall datum box, hinged floorplate, follower & W-leaf spring');
     rifleGroup.add(magGrp);
   }

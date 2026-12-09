@@ -20,10 +20,10 @@ function sharedDatums(ctx) {
   const recCrestY = isM95 ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
   const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
   const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
-  const magDepthNeeded = rifle.id === 'vl63' ? 1.96 : (isM95 ? 1.50 : Math.max(1.48, Math.min(1.82, (rifle.magBoxDepth || 1.68) + 0.04)));
+  const magDepthNeeded = rifle.id === 'vl63' ? 2.02 : (isM95 ? 1.68 : Math.max(1.86, Math.min(2.14, (rifle.magBoxDepth || 1.92) + 0.12)));
   const magBellyY = -magDepthNeeded;
-  const frontBellyY = isM95 ? -1.36 : (rifle.id === 'vl63' ? -1.82 : -Math.max(1.32, Math.min(1.66, Math.max(rifle.recoilLugDepth || 0.92, magDepthNeeded * 0.80) + 0.22)));
-  const trigArchY = Math.max(magBellyY + 0.10, -1.56);
+  const frontBellyY = isM95 ? -1.48 : (rifle.id === 'vl63' ? -1.86 : -Math.max(1.52, Math.min(1.82, Math.max(rifle.recoilLugDepth || 0.98, magDepthNeeded * 0.84) + 0.22)));
+  const trigArchY = Math.max(magBellyY + 0.06, -1.86);
   const forendMidBotY = -Math.max(0.88, Math.min(1.12, getBarrelRadiusAtX(xForend * 0.55, rifle) + 0.54));
   const forendTipBotY = -Math.max(0.62, Math.min(0.82, getBarrelRadiusAtX(xForend, rifle) + 0.36));
 

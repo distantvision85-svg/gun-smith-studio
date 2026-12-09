@@ -526,7 +526,7 @@ function bootGunSmithStudio() {
             hullSegments.push(buildUnifiedStockGeometry(uChStart, uCapStart, 110, 0));
           } else if (state.presetId === 'two_piece_lever' || (['lever_tubular','break_ou','break_sxs','pump_semi_shotgun','falling_block_muzzle'].includes(classifyActionArchitecture(rifle)) && !/muzzleloader|hawken|lyman|penn|brown_bess|knight/i.test((rifle.category||'')+' '+rifle.id))) {
             const recLen = rifle.receiverLength || 6.50;
-            const uButtEnd = solveCurveAtX(curves.topPts, -(recLen - 0.10)).u;
+            const uButtEnd = solveCurveAtX(curves.topPts, -(Math.min(recLen, 6.20) - 0.18)).u;
             const uForendStart = solveCurveAtX(curves.topPts, 0.08).u;
             hullSegments.push(buildUnifiedStockGeometry(0.0, uButtEnd, 90, 0));
             if (uForendStart < uCapStart - 0.02) hullSegments.push(buildUnifiedStockGeometry(uForendStart, uCapStart, 90, 0));
@@ -765,7 +765,7 @@ function bootGunSmithStudio() {
           }
         }
 
-        if (state.showGripCap && p.gripDepth > 0.25 && !preset.chassis && !preset.thumbhole) {
+        if (state.showGripCap && p.gripDepth > 0.25 && !preset.chassis && !preset.thumbhole && state.presetId !== 'two_piece_lever' && !['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle))) {
           const gx = (curves.gripCapFrontX + curves.gripCapRearX) * 0.5;
           const stGrip = evaluateStation(gx);
           const gy = Math.min((curves.gripCapFrontY + curves.gripCapRearY) * 0.5, stGrip.yBot);
@@ -802,7 +802,7 @@ function bootGunSmithStudio() {
           rifleGroup.add(arGrip);
         }
 
-        if (state.showCheckering && !state.xrayMode) {
+        if (state.showCheckering && !state.xrayMode && v71Arch !== 'billet_chassis' && !preset.chassis) {
           const chkMaps = getCheckeringMaps();
           const chkMat = new THREE.MeshStandardMaterial({
             color: 0x2c190e,
@@ -819,7 +819,7 @@ function bootGunSmithStudio() {
           [-1, 1].forEach(side => {
             const forendChk = new THREE.Mesh(buildConformingCheckeringGeometry('forend', side), chkMat);
             rifleGroup.add(forendChk);
-            if (p.gripDepth > 0.25) {
+            if (p.gripDepth > 0.25 && state.presetId !== 'two_piece_lever' && !['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle))) {
               const gripChk = new THREE.Mesh(buildConformingCheckeringGeometry('grip', side), chkMat);
               rifleGroup.add(gripChk);
             }
