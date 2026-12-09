@@ -1,4 +1,4 @@
-export function initBlueprintTracer({ state, showToast, switchPane, getRifleGroup }) {
+export function initBlueprintTracer({ state, showToast, switchPane, getRifleGroup, RIFLE_PROFILES }) {
 
       const canvas = document.getElementById('tracer-canvas');
       if (!canvas) return;

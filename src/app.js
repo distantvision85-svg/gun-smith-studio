@@ -2850,7 +2850,7 @@ function bootGunSmithStudio() {
         'm95m:#tang': { name: 'Steyr M95M Twin-Rail Rear Tang', epistemic: 'Verified', pivot: [-5.85, -0.20], thickness_z: 0.64, outer_contour: [[-5.85, 0.06], [-7.42, 0.06], [-7.68, -0.22], [-7.54, -0.46], [-5.85, -0.46]] }
       }
     };
-    initBlueprintTracer({ state, showToast, switchPane, getRifleGroup: () => (typeof rifleGroup !== "undefined" ? rifleGroup : null) });
+    initBlueprintTracer({ state, showToast, switchPane, RIFLE_PROFILES, getRifleGroup: () => (typeof rifleGroup !== "undefined" ? rifleGroup : null) });
 
 
 
