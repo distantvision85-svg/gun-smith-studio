@@ -26,6 +26,19 @@ def build_index(refs="refs", out="data/ref_collections.json"):
         cols.setdefault(f, []).append(m); cnt["total"] += 1
         cnt["byOrigin"][m["origin"]] = cnt["byOrigin"].get(m["origin"], 0) + 1
         cnt["byRole"][m["role"]] = cnt["byRole"].get(m["role"], 0) + 1
-    with open(out, "w", encoding="utf-8") as fp: json.dump({"version": "1.0", "summary": cnt, "collections": cols}, fp, indent=2)
+    by_id = {}
+    if Path("data/index.json").exists():
+        import re
+        norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+        nmap = {norm(k): k for k in cols if k not in ("stocks", "stock_style_examples", "patents")}
+        for m in json.load(open("data/index.json", encoding="utf-8")).get("models", []):
+            mid = m.get("id", ""); n = norm(mid)
+            hit = mid if mid in cols else nmap.get(n)
+            if not hit:
+                for nk, fk in nmap.items():
+                    if len(nk) >= 4 and (n.startswith(nk) or nk.startswith(n)): hit = fk; break
+            if hit: by_id[mid] = hit
+    raw_base = "https://raw.githubusercontent.com/distantvision85-svg/gun-smith-studio/main/"
+    with open(out, "w", encoding="utf-8") as fp: json.dump({"version": "1.1", "rawBase": raw_base, "summary": {**cnt, "mappedModels": len(by_id)}, "byModelId": by_id, "collections": cols}, fp, indent=2)
     print("Indexed", cnt["total"], "images across", len(cols), "collections", cnt["byOrigin"])
 if __name__ == "__main__": build_index(sys.argv[1] if len(sys.argv) > 1 else "refs")

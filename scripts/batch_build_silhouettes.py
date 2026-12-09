@@ -17,7 +17,8 @@ def run(dirs=("refs/stocks", "refs/stock_style_examples"), out="data/stock_silho
             try: res = extract(str(img), LEN.get(k, 31.0), qa_out=f"refs/_qa/{k}.png")
             except Exception as e: print(f"ERR  {k}: {e}"); sk += 1; continue
             pr = res["params"]
-            v = 3.4 <= pr["buttHeight"] <= 6.2 and 0.6 <= pr["forendDepth"] <= 2.8 and 1.0 <= pr["wristHeight"] <= 2.4
+            is_ch = any(w in k for w in ("chassis","cadex","mdt","krg","xlr","bullpup"))
+            v = 3.4 <= pr["buttHeight"] <= 6.3 and 0.6 <= pr["forendDepth"] <= 2.9 and 1.0 <= pr["wristHeight"] <= (4.8 if is_ch else 2.4)
             if col and p.name in col.get("collections", {}):
                 for it in col["collections"][p.name]:
                     if it["file"] == img.name:

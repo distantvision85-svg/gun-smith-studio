@@ -341,6 +341,7 @@ export function buildStockProfileCurves(ctx) {
     });
     curves.topPts = apply(curves.topPts, 'yTop');
     curves.botPts = apply(curves.botPts, 'yBot');
+    if (isCal && photoProf.epistemic && photoProf.epistemic.z === 'measured_top_photo') curves.zHalfAtU = (u) => { const st = samplePhotoStation(silKey, clamp(u, 0, 1), 1.0); return (st && typeof st.zHalf === 'number') ? st.zHalf : null; };
   }
   return curves;
 }

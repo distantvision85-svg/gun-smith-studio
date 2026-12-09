@@ -113,7 +113,7 @@ function catmullRom2D(pts, u) {
       const channelRadius = inlet.halfWidth;
       const woodWallZ = Math.max(0, Math.max(zTop, zBot) - inlet.halfWidth);
 
-      return { u, top, bot, x: midX, yTop: top.y, yBot: bot.y, zTop: v71Profile.zTop, zBot: v71Profile.zBot, boxiness: v71Profile.boxiness, zCenter, cheekBulge, channelRadius, inlet, woodWallZ };
+      return { u, top, bot, x: midX, yTop: top.y, yBot: bot.y, zTop: (curves.zHalfAtU && curves.zHalfAtU(u) != null) ? Math.max(inlet.halfWidth + 0.08, curves.zHalfAtU(u) * 0.72) : v71Profile.zTop, zBot: (curves.zHalfAtU && curves.zHalfAtU(u) != null) ? Math.max(inlet.halfWidth + 0.10, curves.zHalfAtU(u)) : v71Profile.zBot, boxiness: v71Profile.boxiness, zCenter, cheekBulge, channelRadius, inlet, woodWallZ };
     }
 
     // Station-by-station inner inlet profile (barrel float, recoil lug seat, receiver/mag mortise, rear tang)
