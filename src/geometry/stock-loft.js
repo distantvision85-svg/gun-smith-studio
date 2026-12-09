@@ -70,7 +70,7 @@ function catmullRom2D(pts, u) {
       const recLen = rifle.receiverLength || 6.50;
       const recZoneEnd = Math.min(-5.5, -(recLen - 0.35));
       const v71Profile = evaluateCrossSectionProfile(midX, rifle, p, preset, { xButt, xForend });
-      const recHalfW = Math.max(((rifle.receiverWidth || 1.15) * 0.5) + (preset.sidewallTarget || 0.24), rifle.id === 'm95m' ? 0.94 : 0.78);
+      const recHalfW = Math.max(((rifle.receiverWidth || 1.15) * 0.5) + (preset.sidewallTarget || 0.19), rifle.id === 'm95m' ? 0.90 : 0.62);
       const minForendHalfW = Math.max(p.forendWidth * 0.5, ((rifle.breechOD || 1.12) * 0.5) + 0.20);
       const forendHalfW = Math.max(p.forendWidth * 0.5, minForendHalfW);
       let zTop = 0.42, zBot = 0.84;

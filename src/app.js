@@ -524,12 +524,12 @@ function bootGunSmithStudio() {
           if (preset.chassis) {
             const uChStart = solveCurveAtX(curves.topPts, -8.35).u;
             hullSegments.push(buildUnifiedStockGeometry(uChStart, uCapStart, 110, 0));
-          } else if (state.presetId === 'two_piece_lever') {
+          } else if (state.presetId === 'two_piece_lever' || ['lever_tubular','break_ou','break_sxs','pump_semi_shotgun','falling_block_muzzle'].includes(classifyActionArchitecture(rifle))) {
             const recLen = rifle.receiverLength || 6.50;
-            const uButtEnd = solveCurveAtX(curves.topPts, -(recLen - 0.15)).u;
-            const uForendStart = solveCurveAtX(curves.topPts, 0.05).u;
+            const uButtEnd = solveCurveAtX(curves.topPts, -(recLen - 0.10)).u;
+            const uForendStart = solveCurveAtX(curves.topPts, 0.08).u;
             hullSegments.push(buildUnifiedStockGeometry(0.0, uButtEnd, 90, 0));
-            hullSegments.push(buildUnifiedStockGeometry(uForendStart, uCapStart, 90, 0));
+            if (uForendStart < uCapStart - 0.02) hullSegments.push(buildUnifiedStockGeometry(uForendStart, uCapStart, 90, 0));
           } else {
             hullSegments.push(buildUnifiedStockGeometry(0.0, uCapStart, 180, 0));
           }
