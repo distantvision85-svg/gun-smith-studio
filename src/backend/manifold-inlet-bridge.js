@@ -1,5 +1,5 @@
 function getAuthHeaders_() { const t = (typeof localStorage !== 'undefined' && localStorage.getItem('gss_api_token')) || ''; return t ? { 'Content-Type': 'application/json', Authorization: 'Bearer ' + t } : { 'Content-Type': 'application/json' }; }
-const CLOUD_RUN_BASE = (typeof location !== 'undefined' && location.hostname.endsWith('github.io')) ? 'https://gun-smith-studio-659234514529.us-west1.run.app' : '';
+const CLOUD_RUN_BASE = (typeof location !== 'undefined' && location.hostname.endsWith('github.io')) ? 'https://apps-backend-659234514529.us-west1.run.app' : '';
 
 /**
  * Gun-Smith Studio v88 — Hybrid Modeling Engine Bridge

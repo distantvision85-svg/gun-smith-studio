@@ -3591,7 +3591,7 @@ function bootGunSmithStudio() {
                 const token = (localStorage.getItem('gss_api_token') || '').trim();
                 const hdrs = { 'Content-Type': 'application/json' };
                 if (token) hdrs['Authorization'] = 'Bearer ' + token;
-                const apiBase = (location.hostname.endsWith('github.io')) ? 'https://gun-smith-studio-659234514529.us-west1.run.app' : '';
+                const apiBase = (location.hostname.endsWith('github.io')) ? 'https://apps-backend-659234514529.us-west1.run.app' : '';
                 const res = await fetch(apiBase + '/api/cad/union', { method: 'POST', headers: hdrs, body: JSON.stringify({ meshes: parts }) });
                 if (res.ok) {
                   const data = await res.json();
@@ -3671,7 +3671,7 @@ function bootGunSmithStudio() {
           const p = state.params;
           showToast('Compiling precision B-Rep .STEP via Cloud Run build123d...');
           try {
-            const _apiBase = location.hostname.endsWith('github.io') ? 'https://gun-smith-studio-659234514529.us-west1.run.app' : '';
+            const _apiBase = location.hostname.endsWith('github.io') ? 'https://apps-backend-659234514529.us-west1.run.app' : '';
             const resp = await fetch(`${_apiBase}/api/cad/compile`, {
               credentials: 'include',
               method: 'POST',
