@@ -334,7 +334,7 @@ export function buildStockProfileCurves(ctx) {
   const photoProf = getPhotoProfile(silKey);
   const blend = Math.max(0, Math.min(1, ((ctx.p && ctx.p.photoBlend) || 0) / 100));
   const isCal = photoProf && photoProf.datum === 'bore_centerline_in' && photoProf.bareStockValid;
-  const effBlend = isCal ? (ctx.p && ctx.p.photoBlend != null ? blend : 1.0) : blend;
+  const effBlend = blend;
   if (photoProf && photoProf.bareStockValid && effBlend > 0) {
     const stockLen = Math.max(12, d.xForend - d.xButt);
     const scale = isCal ? 1.0 : stockLen;

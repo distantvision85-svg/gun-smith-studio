@@ -45,7 +45,7 @@ if (!SLIDER_DEFS.some(x => x.key === 'photoBlend')) {
   SLIDER_DEFS.push({ key: 'photoBlend', label: 'Photo Silhouette Blend', min: 0, max: 100, step: 5, unit: '%' });
 }
 Object.values(RIFLE_PROFILES).forEach(rp => {
-  if (rp && rp.defaults) rp.defaults = Object.assign({ photoBlend: 100 }, DEFAULT_EXTRA_PARAMS_V78, rp.defaults);
+  if (rp && rp.defaults) rp.defaults = Object.assign({}, DEFAULT_EXTRA_PARAMS_V78, rp.defaults, { photoBlend: 0, castOff: 0.0, palmSwell: 0.0 });
 });
 
 // Sync VL63 default profile baseline to verified CAD specs (1.10" receiver, 6.20" length, 22.875" barrel)
@@ -261,7 +261,7 @@ function bootGunSmithStudio() {
             const cfg = resolveModelStockConfig(item, fp);
             const pr = STOCK_PRESETS[cfg.preset] || STOCK_PRESETS.classic_sporter;
             return Object.assign({}, DEFAULT_EXTRA_PARAMS_V78, {
-              lop: 13.5, dropComb: 0.52, dropHeel: 1.12, castOff: 0.125,
+              lop: 13.5, dropComb: 0.52, dropHeel: 1.12, castOff: 0.0,
               forendLength: 11.2, forendWidth: 1.55,
               gripDepth: 1.25, gripAngle: 54, pitch: 3.0, cheekRelief: 0.18, padThick: 0.70,
               cheekStyle: 'shadowline', forendTip: 'rounded',
@@ -2181,7 +2181,7 @@ function bootGunSmithStudio() {
       state.presetId = resolvedId;
       const pr = STOCK_PRESETS[resolvedId];
       if (!pr) return;
-      state.params = autoFitStockToAction(RIFLE_PROFILES[state.rifleId], { ...state.params, ...pr.params });
+      state.params = autoFitStockToAction(RIFLE_PROFILES[state.rifleId], { ...DEFAULT_EXTRA_PARAMS_V78, ...pr.params, photoBlend: 0, castOff: 0.0, palmSwell: 0.0 });
       if (state.activePane === 'assembly') {
         switchPane('studio3d');
       } else {
@@ -3195,7 +3195,7 @@ function bootGunSmithStudio() {
           defaultPreset: 'oem_factory',
           xrayFlagLabel: `${c2c}" C2C • ${fp ? fp.label : 'Custom Bench Spec'}`,
           defaults: {
-            lop: 13.5, dropComb: 0.45, dropHeel: 0.95, castOff: 0.125,
+            lop: 13.5, dropComb: 0.45, dropHeel: 0.95, castOff: 0.0,
             forendLength: oem.forendLength_in, forendWidth: oem.forendWidth_in,
             gripDepth: 1.25, gripAngle: 54, pitch: 3.0, cheekRelief: 0.18, padThick: 0.70,
             cheekStyle: 'shadowline', forendTip: 'rounded',

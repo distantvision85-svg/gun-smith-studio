@@ -27,7 +27,7 @@
         recommendedBlank: '34.5" L × 7.25" H × 2.375" T (10/4 Rough Stock)',
         defaultPreset: 'classic_sporter',
         defaults: {
-          lop: 13.75, dropComb: 0.45, dropHeel: 0.95, castOff: 0.125,
+          lop: 13.75, dropComb: 0.45, dropHeel: 0.95, castOff: 0.0,
           forendLength: 11.50, forendWidth: 1.48, gripDepth: 1.25, gripAngle: 52,
           pitch: 3.5, cheekRelief: 0.20, padThick: 0.75,
           cheekStyle: 'shadowline', forendTip: 'ebony'
@@ -97,7 +97,7 @@
         recommendedBlank: '34.0" L × 7.25" H × 2.375" T (Walnut / Laminate)',
         defaultPreset: 'monte_carlo',
         defaults: {
-          lop: 13.75, dropComb: 0.48, dropHeel: 1.38, castOff: 0.125,
+          lop: 13.75, dropComb: 0.48, dropHeel: 1.38, castOff: 0.0,
           forendLength: 11.25, forendWidth: 1.44, gripDepth: 1.25, gripAngle: 54,
           pitch: 3.5, cheekRelief: 0.22, padThick: 0.50,
           cheekStyle: 'shadowline', forendTip: 'ebony'
@@ -146,7 +146,7 @@
         actionType: 'Straight-Pull Bolt (Front-Locking)', barrelLength: 25.67, overallLength: 43.50, bareWeight: '8.82 lb (4.0 kg)',
         breechOD: 1.18, midBarrelOD: 0.78, muzzleOD: 0.63, receiverWidth: 1.22, receiverLength: 6.50,
         defaultPreset: 'bavarian_hogback',
-        defaults: { lop: 13.50, dropComb: 0.48, dropHeel: 1.25, castOff: 0.125, forendLength: 12.0, forendWidth: 1.54, gripDepth: 1.20, gripAngle: 52, pitch: 3.5, cheekRelief: 0.20, padThick: 0.50, cheekStyle: 'bavarian', forendTip: 'schnabel' },
+        defaults: { lop: 13.50, dropComb: 0.48, dropHeel: 1.25, castOff: 0.0, forendLength: 12.0, forendWidth: 1.54, gripDepth: 1.20, gripAngle: 52, pitch: 3.5, cheekRelief: 0.20, padThick: 0.50, cheekStyle: 'bavarian', forendTip: 'schnabel' },
         xrayFlagLabel: 'K31 Compact Front-Locking Straight-Pull Receiver & Heavy Barrel Contour',
         flags: [{ id: 'FLAG 1', title: 'Heavy Barrel & 6-Rd Detachable Box Mag', detail: 'Swiss K31 features a 652 mm (25.67") heavy-contour barrel and compact straight-pull receiver with aluminum barrel-band/tang bedding.' }],
         specsTable: [
@@ -163,7 +163,7 @@
         actionType: 'Rack & Pinion Lever-Action', barrelLength: 20.0, overallLength: 40.0, bareWeight: '6 lb 8 oz',
         breechOD: 1.08, midBarrelOD: 0.74, muzzleOD: 0.57, receiverWidth: 1.08, receiverLength: 6.00,
         defaultPreset: 'classic_sporter',
-        defaults: { lop: 13.75, dropComb: 0.75, dropHeel: 1.31, castOff: 0.10, forendLength: 10.5, forendWidth: 1.40, gripDepth: 1.15, gripAngle: 50, pitch: 3.5, cheekRelief: 0.0, padThick: 0.50, cheekStyle: 'none', forendTip: 'rounded' },
+        defaults: { lop: 13.75, dropComb: 0.75, dropHeel: 1.31, castOff: 0.0, forendLength: 10.5, forendWidth: 1.40, gripDepth: 1.15, gripAngle: 50, pitch: 3.5, cheekRelief: 0.0, padThick: 0.50, cheekStyle: 'none', forendTip: 'rounded' },
         xrayFlagLabel: 'BLR Rack-and-Pinion Lever & Two-Piece Through-Bolt Stock',
         flags: [{ id: 'FLAG 1', title: 'Closest Modern Sibling to Sako VL63', detail: 'Uses a rack-and-pinion gear train driving a multi-lug rotating bolt with a 4-round detachable box magazine; factory stock uses 13-3/4" LOP, 3/4" drop at comb, 1-5/16" drop at heel.' }],
         specsTable: [
@@ -181,7 +181,7 @@
         actionType: 'Hammerless Lever-Action', barrelLength: 22.0, overallLength: 41.75, bareWeight: '7.25 lb',
         breechOD: 1.12, midBarrelOD: 0.76, muzzleOD: 0.59, receiverWidth: 1.12, receiverLength: 6.10,
         defaultPreset: 'classic_sporter',
-        defaults: { lop: 13.50, dropComb: 0.55, dropHeel: 1.25, castOff: 0.10, forendLength: 10.75, forendWidth: 1.44, gripDepth: 1.10, gripAngle: 48, pitch: 3.5, cheekRelief: 0.0, padThick: 0.45, cheekStyle: 'none', forendTip: 'schnabel' },
+        defaults: { lop: 13.50, dropComb: 0.55, dropHeel: 1.25, castOff: 0.0, forendLength: 10.75, forendWidth: 1.44, gripDepth: 1.10, gripAngle: 48, pitch: 3.5, cheekRelief: 0.0, padThick: 0.45, cheekStyle: 'none', forendTip: 'schnabel' },
         xrayFlagLabel: 'Savage 99 Hammerless Receiver & Tang Through-Bolt Interface',
         flags: [{ id: 'FLAG 1', title: 'Two-Piece Tang Through-Bolt Stock', detail: 'Classic hammerless lever action using a rear through-bolt stock attachment and slim schnabel or sporter forend.' }],
         specsTable: [
@@ -196,7 +196,7 @@
         actionType: '2-Lug Push-Feed Turn-Bolt', barrelLength: 22.0, overallLength: 42.5, bareWeight: '7.25 lb',
         breechOD: 1.20, midBarrelOD: 0.82, muzzleOD: 0.65, receiverWidth: 1.35, receiverLength: 7.90,
         defaultPreset: 'benchrest',
-        defaults: { lop: 13.50, dropComb: 0.35, dropHeel: 0.55, castOff: 0.05, forendLength: 12.0, forendWidth: 1.85, gripDepth: 1.45, gripAngle: 64, pitch: 2.0, cheekRelief: 0.16, padThick: 0.75, cheekStyle: 'rollover', forendTip: 'rounded' },
+        defaults: { lop: 13.50, dropComb: 0.35, dropHeel: 0.55, castOff: 0.0, forendLength: 12.0, forendWidth: 1.85, gripDepth: 1.45, gripAngle: 64, pitch: 2.0, cheekRelief: 0.16, padThick: 0.75, cheekStyle: 'rollover', forendTip: 'rounded' },
         xrayFlagLabel: 'R700 SA 6.500" Screw Spacing (1/4"-28) & 1.350" Cylindrical Receiver',
         flags: [{ id: 'FLAG 1', title: '6.500" Action Screw Spacing & BDL/DBM Inlet', detail: 'Standard Remington 700 SA uses 6.500" center-to-center 1/4"-28 SHCS (65 in-lb front, 45-55 in-lb rear). Extensive 3D-printable PETG-CF chassis files exist on Thingiverse and GrabCAD.' }],
         specsTable: [
@@ -215,7 +215,7 @@
         actionType: '2-Lug Push-Feed Turn-Bolt', barrelLength: 24.0, overallLength: 44.5, bareWeight: '7.50 lb',
         breechOD: 1.20, midBarrelOD: 0.82, muzzleOD: 0.65, receiverWidth: 1.35, receiverLength: 8.75,
         defaultPreset: 'classic_sporter',
-        defaults: { lop: 13.50, dropComb: 0.45, dropHeel: 0.85, castOff: 0.125, forendLength: 12.25, forendWidth: 1.55, gripDepth: 1.25, gripAngle: 54, pitch: 3.5, cheekRelief: 0.15, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony' },
+        defaults: { lop: 13.50, dropComb: 0.45, dropHeel: 0.85, castOff: 0.0, forendLength: 12.25, forendWidth: 1.55, gripDepth: 1.25, gripAngle: 54, pitch: 3.5, cheekRelief: 0.15, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony' },
         xrayFlagLabel: 'R700 LA 7.350" Screw Spacing (1/4"-28) & 1.350" Cylindrical Receiver',
         flags: [{ id: 'FLAG 1', title: '7.350" Long-Action Footprint', detail: '7.350" center-to-center action screw spacing; distinct inlet footprint from Short Action.' }],
         specsTable: [
@@ -230,7 +230,7 @@
         actionType: '2-Lug Flat-Bottom Turn-Bolt', barrelLength: 22.4, overallLength: 42.6, bareWeight: '6.4 lb',
         breechOD: 1.15, midBarrelOD: 0.78, muzzleOD: 0.62, receiverWidth: 1.26, receiverLength: 8.10,
         defaultPreset: 'classic_sporter',
-        defaults: { lop: 13.50, dropComb: 0.45, dropHeel: 0.80, castOff: 0.10, forendLength: 11.75, forendWidth: 1.52, gripDepth: 1.30, gripAngle: 58, pitch: 3.0, cheekRelief: 0.15, padThick: 0.65, cheekStyle: 'shadowline', forendTip: 'rounded' },
+        defaults: { lop: 13.50, dropComb: 0.45, dropHeel: 0.80, castOff: 0.0, forendLength: 11.75, forendWidth: 1.52, gripDepth: 1.30, gripAngle: 58, pitch: 3.0, cheekRelief: 0.15, padThick: 0.65, cheekStyle: 'shadowline', forendTip: 'rounded' },
         xrayFlagLabel: 'Tikka T3x Flat-Bottom Receiver, Modular Steel Recoil Lug & M6-1.0 Screws',
         flags: [{ id: 'FLAG 1', title: 'Universal Action Length & M6-1.0 Metric Screws', detail: 'All Tikka T3/T3x calibers share one external receiver footprint using M6-1.0 x 20mm action screws and a drop-in steel recoil lug.' }],
         specsTable: [
@@ -246,7 +246,7 @@
         actionType: '2-Lug Floating-Head Turn-Bolt', barrelLength: 22.0, overallLength: 42.25, bareWeight: '7.1 lb',
         breechOD: 1.18, midBarrelOD: 0.80, muzzleOD: 0.64, receiverWidth: 1.35, receiverLength: 7.80,
         defaultPreset: 'thumbhole',
-        defaults: { lop: 13.50, dropComb: 0.38, dropHeel: 0.80, castOff: 0.05, forendLength: 11.75, forendWidth: 1.78, gripDepth: 1.55, gripAngle: 66, pitch: 2.5, cheekRelief: 0.20, padThick: 0.70, cheekStyle: 'rollover', forendTip: 'rounded' },
+        defaults: { lop: 13.50, dropComb: 0.38, dropHeel: 0.80, castOff: 0.0, forendLength: 11.75, forendWidth: 1.78, gripDepth: 1.55, gripAngle: 66, pitch: 2.5, cheekRelief: 0.20, padThick: 0.70, cheekStyle: 'rollover', forendTip: 'rounded' },
         xrayFlagLabel: 'Savage 110 3rd Gen 4.400" SA Screw Spacing & Barrel Nut Clearance',
         flags: [{ id: 'FLAG 1', title: '4.400" SA vs 5.062" LA Screw Spacing', detail: '3rd Gen (2006+) Short Action uses 4.400" center-to-center spacing (30-35 in-lb torque); barrel channel must clear the external Savage barrel nut.' }],
         specsTable: [
@@ -261,7 +261,7 @@
         actionType: 'Controlled-Feed Turn-Bolt', barrelLength: 23.62, overallLength: 43.70, bareWeight: '8.6 lb',
         breechOD: 1.14, midBarrelOD: 0.90, muzzleOD: 0.61, receiverWidth: 1.41, receiverLength: 8.65,
         defaultPreset: 'classic_sporter',
-        defaults: { lop: 13.75, dropComb: 0.45, dropHeel: 0.95, castOff: 0.125, forendLength: 11.75, forendWidth: 1.52, gripDepth: 1.25, gripAngle: 52, pitch: 3.5, cheekRelief: 0.20, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony' },
+        defaults: { lop: 13.75, dropComb: 0.45, dropHeel: 0.95, castOff: 0.0, forendLength: 11.75, forendWidth: 1.52, gripDepth: 1.25, gripAngle: 52, pitch: 3.5, cheekRelief: 0.20, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony' },
         xrayFlagLabel: 'Mauser 98 Large-Ring 1.410" OD & 7.92x57mm Staggered Box Mag',
         flags: [{ id: 'FLAG 1', title: 'GrabCAD Blueprint Reference Match', detail: 'Same 7.92x57mm chambering as the M95M; genuine SolidWorks/STEP K98k stock models are available on GrabCAD for contour comparison.' }],
         specsTable: [
@@ -281,7 +281,7 @@
         actionType: 'Split-Bridge Turn-Bolt', barrelLength: 28.75, overallLength: 48.50, bareWeight: '8.75 lb (4.0 kg)',
         breechOD: 1.16, midBarrelOD: 0.78, muzzleOD: 0.60, receiverWidth: 1.24, receiverLength: 7.60,
         defaultPreset: 'classic_sporter',
-        defaults: { lop: 13.50, dropComb: 0.48, dropHeel: 1.05, castOff: 0.10, forendLength: 12.5, forendWidth: 1.56, gripDepth: 1.20, gripAngle: 52, pitch: 3.5, cheekRelief: 0.15, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'rounded' },
+        defaults: { lop: 13.50, dropComb: 0.48, dropHeel: 1.05, castOff: 0.0, forendLength: 12.5, forendWidth: 1.56, gripDepth: 1.20, gripAngle: 52, pitch: 3.5, cheekRelief: 0.15, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'rounded' },
         xrayFlagLabel: 'Mosin M91/30 Deep Fixed Box Magazine & Cross-Bolt Recoil Lug',
         flags: [{ id: 'FLAG 1', title: 'Long 28.75" Barrel & Deep Fixed Mag', detail: 'Requires deep bottom-metal mortising for the 5-round fixed box magazine (STEP model linked on GrabCAD).' }],
         specsTable: [
@@ -300,7 +300,7 @@
         actionType: 'Rear-Locking Turn-Bolt', barrelLength: 25.20, overallLength: 44.50, bareWeight: '8.8–9.25 lb',
         breechOD: 1.25, midBarrelOD: 0.80, muzzleOD: 0.62, receiverWidth: 1.28, receiverLength: 7.50,
         defaultPreset: 'english_straight',
-        defaults: { lop: 13.25, dropComb: 0.58, dropHeel: 1.25, castOff: 0.125, forendLength: 11.5, forendWidth: 1.48, gripDepth: 0.30, gripAngle: 42, pitch: 4.0, cheekRelief: 0.0, padThick: 0.45, cheekStyle: 'none', forendTip: 'ebony' },
+        defaults: { lop: 13.25, dropComb: 0.58, dropHeel: 1.25, castOff: 0.0, forendLength: 11.5, forendWidth: 1.48, gripDepth: 0.30, gripAngle: 42, pitch: 4.0, cheekRelief: 0.0, padThick: 0.45, cheekStyle: 'none', forendTip: 'ebony' },
         xrayFlagLabel: 'Lee-Enfield No. 4 Two-Piece Butt/Forend & 31.75mm Breech OD',
         flags: [{ id: 'FLAG 1', title: 'Two-Piece Stock Socket & 31.75mm Breech', detail: 'Uses a buttstock socket bolt separate from the forend; 31.75 mm barrel breech OD (Lothar Walther contour).' }],
         specsTable: [
@@ -316,7 +316,7 @@
         actionType: 'Blowback Semi-Auto', barrelLength: 18.50, overallLength: 37.00, bareWeight: '5.0 lb (2.3 kg)',
         breechOD: 0.92, midBarrelOD: 0.72, muzzleOD: 0.56, receiverWidth: 1.24, receiverLength: 6.10,
         defaultPreset: 'thumbhole',
-        defaults: { lop: 13.50, dropComb: 0.40, dropHeel: 0.85, castOff: 0.05, forendLength: 9.75, forendWidth: 1.50, gripDepth: 1.45, gripAngle: 64, pitch: 2.5, cheekRelief: 0.16, padThick: 0.50, cheekStyle: 'rollover', forendTip: 'rounded' },
+        defaults: { lop: 13.50, dropComb: 0.40, dropHeel: 0.85, castOff: 0.0, forendLength: 9.75, forendWidth: 1.50, gripDepth: 1.45, gripAngle: 64, pitch: 2.5, cheekRelief: 0.16, padThick: 0.50, cheekStyle: 'rollover', forendTip: 'rounded' },
         xrayFlagLabel: 'Ruger 10/22 Single Takedown Screw (20-25 in-lb) & V-Block Barrel Mount',
         flags: [{ id: 'FLAG 1', title: 'Most Widely 3D-Printed Rifle Stock Platform', detail: 'Single takedown screw (20-25 in-lb) with flush 10-round rotary mag; dozens of open-source printable STLs on Thingiverse and Printables.' }],
         specsTable: [
@@ -356,7 +356,7 @@
       actionType: 'Prescribed Prohibited Semi-Auto', barrelLength: 22.0, overallLength: 44.3, bareWeight: '9.2 lb',
       breechOD: 1.22, midBarrelOD: 0.80, muzzleOD: 0.66, receiverWidth: 1.38, receiverLength: 8.2,
       defaultPreset: 'classic_sporter',
-      defaults: { lop: 13.25, dropComb: 0.45, dropHeel: 0.85, castOff: 0.05, forendLength: 12.0, forendWidth: 1.62, gripDepth: 1.10, gripAngle: 48, pitch: 3.0, cheekRelief: 0.0, padThick: 0.50, cheekStyle: 'none', forendTip: 'rounded' },
+      defaults: { lop: 13.25, dropComb: 0.45, dropHeel: 0.85, castOff: 0.0, forendLength: 12.0, forendWidth: 1.62, gripDepth: 1.10, gripAngle: 48, pitch: 3.0, cheekRelief: 0.0, padThick: 0.50, cheekStyle: 'none', forendTip: 'rounded' },
       xrayFlagLabel: 'RCMP Prohibited Class: Prescribed Make/Model (OIC), Altered <660mm/<457mm, >=20mm Bore, or >10,000 J',
       flags: [{ id: 'RCMP OIC', title: 'Prescribed Prohibited Reference Only', detail: 'Includes AR-15/M16/AR-10, Ruger Mini-14, M14, Vz.58, AK-47, XCR, CZ Scorpion, SIG MCX/MPX, Swiss Arms SG550/551, >10,000 J (.50 BMG), >=20mm bore, and altered <660mm/<457mm rifles. Verify specific variants on the official RCMP FRT.' }],
       specsTable: [['Classification', 'Prohibited (Prescribed by Regulation / OIC)', 'Verified', 'Public Safety Canada / RCMP'], ['Altered Rifle Threshold', '< 660 mm OAL or < 457 mm (18") Cut Barrel', 'Verified', 'RCMP Classes of Firearms']],
@@ -372,7 +372,7 @@
       actionType: 'Direct Impingement Semi-Auto (Tilting Bolt)', barrelLength: 24.5, overallLength: 47.8, bareWeight: '10.4 lb (4.71 kg)',
       breechOD: 1.24, midBarrelOD: 0.84, muzzleOD: 0.65, receiverWidth: 1.48, receiverLength: 9.2,
       defaultPreset: 'mannlicher',
-      defaults: { lop: 13.5, dropComb: 0.48, dropHeel: 1.15, castOff: 0.08, forendLength: 18.5, forendWidth: 1.66, gripDepth: 1.05, gripAngle: 46, pitch: 3.5, cheekRelief: 0.0, padThick: 0.25, cheekStyle: 'none', forendTip: 'mannlicher_cap' },
+      defaults: { lop: 13.5, dropComb: 0.48, dropHeel: 1.15, castOff: 0.0, forendLength: 18.5, forendWidth: 1.66, gripDepth: 1.05, gripAngle: 46, pitch: 3.5, cheekRelief: 0.0, padThick: 0.25, cheekStyle: 'none', forendTip: 'mannlicher_cap' },
       xrayFlagLabel: 'AG42-B Direct-Impingement Gas Tube, Sliding Top Cover & 10-Rd Box Mag (Prohibited Canada Mar 7, 2025 SOR/2025-86)',
       flags: [
         { id: 'CANADA OIC', title: 'Prohibited in Canada (March 7, 2025 — SOR/2025-86)', detail: 'Explicitly listed under SOR/98-462 ("Ljungman AG42, AG42B, Hakim") as of March 7, 2025. Reference specifications only.' },
@@ -441,7 +441,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
   steelSeatX: 0.0, steelSeatY: 0.0, steelSeatZ: 0.0, steelSeatPitch: 0.0, freeFloat: 0.040,
   receiverStockWidth: 1.60, receiverStockDepth: 1.54, forendDepth: 1.20,
   wristWidth: 1.08, wristHeight: 1.42, buttWidth: 1.46, buttHeight: 4.72,
-  cheekBoxiness: 2.3, sidewallTarget: 0.20, wristPinch: 0.14, palmSwell: 0.06, toeDrop: 0.0
+  cheekBoxiness: 2.3, sidewallTarget: 0.20, wristPinch: 0.14, palmSwell: 0.0, toeDrop: 0.0, photoBlend: 0, lop: 13.5, castOff: 0.0
 };
 
 
@@ -453,7 +453,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         combType: 'straight',
         thumbhole: false,
         chassis: false,
-        params: { dropComb: 0.36, dropHeel: 0.68, castOff: 0.125, forendLength: 11.5, forendWidth: 1.36, gripDepth: 0.98, gripAngle: 48, pitch: 3.5, cheekRelief: 0.18, padThick: 0.70, cheekStyle: 'shadowline', forendTip: 'rounded', forendDepth: 1.2, buttHeight: 4.72, buttWidth: 1.46, wristWidth: 1.08, wristHeight: 1.42, cheekBoxiness: 2.2}
+        params: { dropComb: 0.36, dropHeel: 0.68, castOff: 0.0, forendLength: 11.5, forendWidth: 1.36, gripDepth: 0.98, gripAngle: 48, pitch: 3.5, cheekRelief: 0.18, padThick: 0.70, cheekStyle: 'shadowline', forendTip: 'rounded', forendDepth: 1.2, buttHeight: 4.72, buttWidth: 1.46, wristWidth: 1.08, wristHeight: 1.42, cheekBoxiness: 2.2}
       },
       monte_carlo: {
         name: 'Monte Carlo Sporter',
@@ -462,7 +462,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Raised parallel comb shelf with a distinct rear step-down to the heel. Elevates eye alignment cleanly to telescopic optics while keeping buttplate shoulder seating low.',
         combType: 'monte_carlo',
         thumbhole: false,
-        params: { dropComb: 0.28, dropHeel: 1.08, castOff: 0.125, forendLength: 11.25, forendWidth: 1.36, gripDepth: 1.04, gripAngle: 50, pitch: 3.5, cheekRelief: 0.30, padThick: 0.55, cheekStyle: 'rollover', forendTip: 'ebony', forendDepth: 1.2, buttHeight: 4.75, buttWidth: 1.48, wristWidth: 1.08, wristHeight: 1.42, cheekBoxiness: 2.3}
+        params: { dropComb: 0.28, dropHeel: 1.08, castOff: 0.0, forendLength: 11.25, forendWidth: 1.36, gripDepth: 1.04, gripAngle: 50, pitch: 3.5, cheekRelief: 0.30, padThick: 0.55, cheekStyle: 'rollover', forendTip: 'ebony', forendDepth: 1.2, buttHeight: 4.75, buttWidth: 1.48, wristWidth: 1.08, wristHeight: 1.42, cheekBoxiness: 2.3}
       },
       bavarian_hogback: {
         name: 'European / Bavarian Hogback',
@@ -471,7 +471,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Distinctive arched "swine-back" comb that drops rapidly toward the heel, paired with a sculpted Bavarian double-rabbet cheekpiece and curved Schnabel forend tip.',
         combType: 'hogback',
         thumbhole: false,
-        params: { dropComb: 0.38, dropHeel: 1.45, castOff: 0.18, wristWidth: 1.04, forendLength: 11.0, forendWidth: 1.3, gripDepth: 1.04, gripAngle: 48, pitch: 4.5, cheekRelief: 0.34, padThick: 0.35, cheekStyle: 'bavarian', forendTip: 'schnabel', forendDepth: 1.16, wristHeight: 1.38, buttHeight: 4.68, cheekBoxiness: 2.2}
+        params: { dropComb: 0.38, dropHeel: 1.45, castOff: 0.0, wristWidth: 1.04, forendLength: 11.0, forendWidth: 1.3, gripDepth: 1.04, gripAngle: 48, pitch: 4.5, cheekRelief: 0.34, padThick: 0.35, cheekStyle: 'bavarian', forendTip: 'schnabel', forendDepth: 1.16, wristHeight: 1.38, buttHeight: 4.68, cheekBoxiness: 2.2}
       },
       mannlicher: {
         name: 'Mannlicher Full-Length (Stutzen)',
@@ -480,7 +480,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Continuous full-length forend extending to a steel nose cap near the muzzle, giving classic European balance, barrel protection, and unmistakable silhouette.',
         combType: 'hogback',
         thumbhole: false,
-        params: { dropComb: 0.4, dropHeel: 1.15, castOff: 0.125, wristWidth: 1.06, forendLength: 20.5, forendWidth: 1.26, gripDepth: 0.98, gripAngle: 46, pitch: 3.5, cheekRelief: 0.26, padThick: 0.25, cheekStyle: 'bavarian', forendTip: 'mannlicher_cap', forendDepth: 1.15, wristHeight: 1.38, buttHeight: 4.65, cheekBoxiness: 2.2}
+        params: { dropComb: 0.4, dropHeel: 1.15, castOff: 0.0, wristWidth: 1.06, forendLength: 20.5, forendWidth: 1.26, gripDepth: 0.98, gripAngle: 46, pitch: 3.5, cheekRelief: 0.26, padThick: 0.25, cheekStyle: 'bavarian', forendTip: 'mannlicher_cap', forendDepth: 1.15, wristHeight: 1.38, buttHeight: 4.65, cheekBoxiness: 2.2}
       },
       thumbhole: {
         name: 'Thumbhole Sporter / Varmint',
@@ -489,7 +489,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Vertical ergonomic pistol grip with an enclosed thumbhole cutout and lower bridge strut. Reduces wrist torque for crisp trigger break paired with a wider beavertail forend.',
         combType: 'monte_carlo',
         thumbhole: true,
-        params: { dropComb: 0.32, dropHeel: 0.68, castOff: 0.05, forendLength: 12.25, forendWidth: 1.72, gripDepth: 1.48, gripAngle: 70, pitch: 2.0, cheekRelief: 0.24, padThick: 0.75, cheekStyle: 'rollover', forendTip: 'rounded', forendDepth: 1.38, buttHeight: 4.75}
+        params: { dropComb: 0.32, dropHeel: 0.68, castOff: 0.0, forendLength: 12.25, forendWidth: 1.72, gripDepth: 1.48, gripAngle: 70, pitch: 2.0, cheekRelief: 0.24, padThick: 0.75, cheekStyle: 'rollover', forendTip: 'rounded', forendDepth: 1.38, buttHeight: 4.75}
       },
       benchrest: {
         name: 'Precision / Tactical Benchrest',
@@ -507,7 +507,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Trim straight wrist with no pistol grip projection, slender splinter forend, and brisk pointability for quick snap-shooting in heavy timber.',
         combType: 'straight',
         thumbhole: false,
-        params: { dropComb: 0.46, dropHeel: 1.05, castOff: 0.15, wristWidth: 1.02, forendLength: 10.0, forendWidth: 1.18, gripDepth: 0, gripAngle: 34, pitch: 4.0, cheekRelief: 0.0, padThick: 0.25, cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.1, wristHeight: 1.32, buttHeight: 4.6, cheekBoxiness: 2}
+        params: { dropComb: 0.46, dropHeel: 1.05, castOff: 0.0, wristWidth: 1.02, forendLength: 10.0, forendWidth: 1.18, gripDepth: 0, gripAngle: 34, pitch: 4.0, cheekRelief: 0.0, padThick: 0.25, cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.1, wristHeight: 1.32, buttHeight: 4.6, cheekBoxiness: 2}
       },
       prs_crossover: {
         name: 'Precision Rifle / PRS Crossover',
@@ -540,7 +540,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         combType: 'straight',
         thumbhole: false,
         adjCheekRiser: true,
-        params: { dropComb: 0.34, dropHeel: 0.66, castOff: 0.125, forendLength: 11.5, forendWidth: 1.4, gripDepth: 1.05, gripAngle: 52, pitch: 3.5, cheekRelief: 0.18, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony', forendDepth: 1.24, buttHeight: 4.75, cheekBoxiness: 2.5}
+        params: { dropComb: 0.34, dropHeel: 0.66, castOff: 0.0, forendLength: 11.5, forendWidth: 1.4, gripDepth: 1.05, gripAngle: 52, pitch: 3.5, cheekRelief: 0.18, padThick: 0.75, cheekStyle: 'shadowline', forendTip: 'ebony', forendDepth: 1.24, buttHeight: 4.75, cheekBoxiness: 2.5}
       },
       military_m95: {
         name: 'Original Military M95 / M95M Full Stock',
@@ -572,7 +572,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         desc: 'Engineered straight negative-comb recoil line (0.30" comb / 0.38" heel) to eliminate muzzle jump, paired with a steep 76° vertical palm-swell grip and slender fluted forend.',
         combType: 'straight',
         thumbhole: false,
-        params: { dropComb: 0.28, dropHeel: 0.36, castOff: 0.08, forendLength: 11.2, forendWidth: 1.32, gripDepth: 1.22, gripAngle: 68, pitch: 2.0, cheekRelief: 0.14, padThick: 0.80, cheekStyle: 'shadowline', forendTip: 'rounded', forendDepth: 1.14, buttHeight: 4.62, buttWidth: 1.42, cheekBoxiness: 2.3}
+        params: { dropComb: 0.28, dropHeel: 0.36, castOff: 0.0, forendLength: 11.2, forendWidth: 1.32, gripDepth: 1.22, gripAngle: 68, pitch: 2.0, cheekRelief: 0.14, padThick: 0.80, cheekStyle: 'shadowline', forendTip: 'rounded', forendDepth: 1.14, buttHeight: 4.62, buttWidth: 1.42, cheekBoxiness: 2.3}
       },
       skeleton_thumbhole: {
         name: 'Skeletonized Adjustable Thumbhole (At-One / GRS)',
@@ -584,7 +584,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         adjCheekRiser: true,
         flatForendRail: true,
         skeletalRear: true,
-        params: { dropComb: 0.36, dropHeel: 0.65, castOff: 0.10, forendLength: 12.0, forendWidth: 1.72, gripDepth: 1.70, gripAngle: 74, pitch: 2.0, cheekRelief: 0.16, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+        params: { dropComb: 0.36, dropHeel: 0.65, castOff: 0.0, forendLength: 12.0, forendWidth: 1.72, gripDepth: 1.70, gripAngle: 74, pitch: 2.0, cheekRelief: 0.16, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
       },
       bullpup_chassis: {
         name: 'Engineered Bullpup Conversion Chassis',
@@ -605,7 +605,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
         combType: 'straight',
         thumbhole: false,
         twoPiece: true,
-        params: { dropComb: 0.44, dropHeel: 1.05, castOff: 0.10, wristWidth: 1.06, forendLength: 10.25, forendWidth: 1.28, gripDepth: 0.92, gripAngle: 46, pitch: 3.5, cheekRelief: 0.12, padThick: 0.55, cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.16, buttHeight: 4.62, cheekBoxiness: 2.2}
+        params: { dropComb: 0.44, dropHeel: 1.05, castOff: 0.0, wristWidth: 1.06, forendLength: 10.25, forendWidth: 1.28, gripDepth: 0.92, gripAngle: 46, pitch: 3.5, cheekRelief: 0.12, padThick: 0.55, cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.16, buttHeight: 4.62, cheekBoxiness: 2.2}
       },
 
 
@@ -624,7 +624,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'oil',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      lop: 13.75, dropComb: 0.36, dropHeel: 0.68, castOff: 0.125,
+      lop: 13.75, dropComb: 0.36, dropHeel: 0.68, castOff: 0.0,
       forendLength: 11.5, forendWidth: 1.36, gripDepth: 0.96, gripAngle: 48,
       pitch: 3.5, cheekRelief: 0.20, padThick: 0.75,
       cheekStyle: 'shadowline', forendTip: 'ebony', forendDepth: 1.18, buttHeight: 4.72, buttWidth: 1.46, wristWidth: 1.08, wristHeight: 1.4, cheekBoxiness: 2.3}
@@ -643,7 +643,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
       freeFloat: 0.050, cheekBoxiness: 3.6, forendDepth: 1.38, buttHeight: 4.75,
-      lop: 13.75, dropComb: 0.3, dropHeel: 0.66, castOff: 0.05,
+      lop: 13.75, dropComb: 0.3, dropHeel: 0.66, castOff: 0.0,
       forendLength: 12.25, forendWidth: 1.72, gripDepth: 1.52, gripAngle: 74,
       pitch: 2.0, cheekRelief: 0.26, padThick: 0.70,
       cheekStyle: 'rollover', forendTip: 'rounded'
@@ -688,8 +688,8 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'matte',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.050, cheekBoxiness: 2.1, sidewallTarget: 0.22, wristWidth: 1.12, palmSwell: 0.04, toeDrop: -0.20,
-      lop: 13.85, dropComb: 0.24, dropHeel: 0.34, castOff: 0.08,
+      freeFloat: 0.050, cheekBoxiness: 2.1, sidewallTarget: 0.22, wristWidth: 1.12, palmSwell: 0.0, toeDrop: -0.20,
+      lop: 13.85, dropComb: 0.24, dropHeel: 0.34, castOff: 0.0,
       forendLength: 13.0, forendWidth: 1.82, gripDepth: 1.58, gripAngle: 82,
       pitch: 1.0, cheekRelief: 0.10, padThick: 0.90,
       cheekStyle: 'none', forendTip: 'rounded', forendDepth: 1.38, buttHeight: 4.75}
@@ -707,8 +707,8 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'oil',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      cheekBoxiness: 3.2, palmSwell: 0.12, buttHeight: 4.78,
-      lop: 13.75, dropComb: 0.34, dropHeel: 0.88, castOff: 0.125,
+      cheekBoxiness: 3.2, palmSwell: 0.0, buttHeight: 4.78,
+      lop: 13.75, dropComb: 0.34, dropHeel: 0.88, castOff: 0.0,
       forendLength: 11.75, forendWidth: 1.54, gripDepth: 1.48, gripAngle: 74,
       pitch: 2.5, cheekRelief: 0.28, padThick: 0.80,
       cheekStyle: 'rollover', forendTip: 'rounded', forendDepth: 1.32}
@@ -794,7 +794,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: 'Carbon Fiber + Magnesium', weightLb: 1.9, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 10.5, lopRangeIn: '12.5-14.5', folding: true, railInterface: 'M-LOK / ARCA Option' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 4.4, sidewallTarget: 0.24, lop: 13.5, dropComb: 0.22, dropHeel: 0.28, castOff: 0.0, forendLength: 11.5, forendWidth: 1.65, gripDepth: 1.65, gripAngle: 80, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 4.4, sidewallTarget: 0.24, lop: 13.5, dropComb: 0.22, dropHeel: 0.28, castOff: 0.0, forendLength: 11.5, forendWidth: 1.65, gripDepth: 1.65, gripAngle: 80, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   mdt_acc_elite: {
@@ -812,7 +812,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061-T6 Billet Aluminum', weightLb: 6.1, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.35, forendLengthIn: 17.0, lopRangeIn: '12.25-14.75', folding: false, railInterface: 'Full-Length ARCA + M-LOK Weights' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.065, cheekBoxiness: 5.4, sidewallTarget: 0.30, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 16.5, forendWidth: 2.05, gripDepth: 1.90, gripAngle: 85, pitch: 0.4, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.065, cheekBoxiness: 5.4, sidewallTarget: 0.30, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 16.5, forendWidth: 2.05, gripDepth: 1.90, gripAngle: 85, pitch: 0.4, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   mdt_xrs: {
@@ -829,7 +829,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061 Aluminum Core + Polymer Panels', weightLb: 3.9, bedding: 'V-Block', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 12.5, lopRangeIn: '13.0-15.0', folding: false, railInterface: 'M-LOK (Optional Enclosed ARCA)' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 3.6, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.24, dropHeel: 0.30, castOff: 0.0, forendLength: 12.5, forendWidth: 1.95, gripDepth: 1.72, gripAngle: 78, pitch: 0.8, cheekRelief: 0.15, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 3.6, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.24, dropHeel: 0.30, castOff: 0.0, forendLength: 12.5, forendWidth: 1.95, gripDepth: 1.72, gripAngle: 78, pitch: 0.8, cheekRelief: 0.15, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   krg_whiskey3: {
@@ -847,7 +847,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: 'Monolithic Aluminum + Polymer Panels', weightLb: 4.3, bedding: 'Aluminum Backbone', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 13.25, lopRangeIn: '12.8-14.6', folding: true, railInterface: 'Integrated ARCA + 3/6/9 M-LOK' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 5.0, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.20, dropHeel: 0.26, castOff: 0.0, forendLength: 13.25, forendWidth: 1.92, gripDepth: 1.85, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 5.0, sidewallTarget: 0.28, lop: 13.75, dropComb: 0.20, dropHeel: 0.26, castOff: 0.0, forendLength: 13.25, forendWidth: 1.92, gripDepth: 1.85, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.85, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   cadex_dual_strike: {
@@ -865,7 +865,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061-T6 Billet Aluminum', weightLb: 6.4, bedding: 'Detachable Base Billet', magSystem: 'AICS / CIP / .50', maxBarrelOD: 1.80, forendLengthIn: 15.5, lopRangeIn: '12.95-14.57', folding: true, railInterface: '20 MOA Full-Length Dual Top Rail + Tube' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.080, cheekBoxiness: 5.6, sidewallTarget: 0.34, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 15.5, forendWidth: 2.15, gripDepth: 1.92, gripAngle: 84, pitch: 0.4, cheekRelief: 0.0, padThick: 0.95, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.080, cheekBoxiness: 5.6, sidewallTarget: 0.34, lop: 13.75, dropComb: 0.18, dropHeel: 0.22, castOff: 0.0, forendLength: 15.5, forendWidth: 2.15, gripDepth: 1.92, gripAngle: 84, pitch: 0.4, cheekRelief: 0.0, padThick: 0.95, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   xlr_element4: {
@@ -882,7 +882,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultSkin: 'carbon_twill',
     defaultFinish: 'matte',
     chassisSpecs: { material: '6061-T6 Aluminum or Magnesium', weightLb: 2.4, bedding: 'Multi-Point Radial Cut', magSystem: 'AICS', maxBarrelOD: 1.25, forendLengthIn: 12.0, lopRangeIn: '12.5-14.5', folding: true, railInterface: 'Machined RRS 1.5" ARCA + Bubble Level' },
-    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 100, freeFloat: 0.060, cheekBoxiness: 4.8, sidewallTarget: 0.26, lop: 13.5, dropComb: 0.20, dropHeel: 0.24, castOff: 0.0, forendLength: 12.25, forendWidth: 1.78, gripDepth: 1.78, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
+    params: { ...DEFAULT_EXTRA_PARAMS_V78, photoBlend: 0, freeFloat: 0.060, cheekBoxiness: 4.8, sidewallTarget: 0.26, lop: 13.5, dropComb: 0.20, dropHeel: 0.24, castOff: 0.0, forendLength: 12.25, forendWidth: 1.78, gripDepth: 1.78, gripAngle: 82, pitch: 0.5, cheekRelief: 0.0, padThick: 0.75, cheekStyle: 'none', forendTip: 'rounded' }
   },
 
   // --- 5 NEW v78 STOCK PROFILES ---
@@ -901,7 +901,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
       freeFloat: 0.045, cheekBoxiness: 2.5, sidewallTarget: 0.34, forendDepth: 1.42, wristPinch: 0.06, buttHeight: 4.95,
-      lop: 14.00, dropComb: 0.34, dropHeel: 0.58, castOff: 0.15,
+      lop: 14.00, dropComb: 0.34, dropHeel: 0.58, castOff: 0.0,
       forendLength: 11.75, forendWidth: 1.56, gripDepth: 1.12, gripAngle: 48,
       pitch: 2.5, cheekRelief: 0.22, padThick: 1.00,
       cheekStyle: 'shadowline', forendTip: 'ebony', buttWidth: 1.56}
@@ -945,7 +945,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
       freeFloat: 0.050, cheekBoxiness: 2.1, sidewallTarget: 0.20, forendDepth: 1.1, wristPinch: 0.22, buttHeight: 4.55,
-      lop: 13.50, dropComb: 0.38, dropHeel: 0.42, castOff: 0.08,
+      lop: 13.50, dropComb: 0.38, dropHeel: 0.42, castOff: 0.0,
       forendLength: 10.75, forendWidth: 1.24, gripDepth: 0.94, gripAngle: 52,
       pitch: 2.0, cheekRelief: 0.12, padThick: 0.85,
       cheekStyle: 'none', forendTip: 'rounded', buttWidth: 1.38, wristWidth: 1.02}
@@ -966,8 +966,8 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     defaultFinish: 'satin',
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
-      freeFloat: 0.045, cheekBoxiness: 4.2, sidewallTarget: 0.26, forendDepth: 1.36, palmSwell: 0.14,
-      lop: 13.75, dropComb: 0.26, dropHeel: 0.38, castOff: 0.05,
+      freeFloat: 0.045, cheekBoxiness: 4.2, sidewallTarget: 0.26, forendDepth: 1.36, palmSwell: 0.0,
+      lop: 13.75, dropComb: 0.26, dropHeel: 0.38, castOff: 0.0,
       forendLength: 12.5, forendWidth: 1.72, gripDepth: 1.5, gripAngle: 76,
       pitch: 1.5, cheekRelief: 0.12, padThick: 0.80,
       cheekStyle: 'none', forendTip: 'rounded', buttHeight: 4.75}
@@ -988,7 +988,7 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     params: {
       ...DEFAULT_EXTRA_PARAMS_V78,
       freeFloat: 0.040, cheekBoxiness: 2.2, sidewallTarget: 0.22, forendDepth: 1.16, wristPinch: 0.20, buttHeight: 4.65,
-      lop: 13.625, dropComb: 0.38, dropHeel: 1.32, castOff: 0.18,
+      lop: 13.625, dropComb: 0.38, dropHeel: 1.32, castOff: 0.0,
       forendLength: 11.0, forendWidth: 1.3, gripDepth: 1.02, gripAngle: 48,
       pitch: 4.0, cheekRelief: 0.28, padThick: 0.40,
       cheekStyle: 'bavarian', forendTip: 'schnabel', wristWidth: 1.04, wristHeight: 1.38}
@@ -1018,4 +1018,5 @@ const DEFAULT_EXTRA_PARAMS_V78 = {
     ];
 
 
+Object.values(STOCK_PRESETS).forEach(s => { if (s && s.params) s.params = { ...DEFAULT_EXTRA_PARAMS_V78, ...s.params, castOff: 0.0, palmSwell: 0.0, photoBlend: 0 }; });
 export { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 };
