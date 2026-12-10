@@ -187,17 +187,12 @@ class StudioHandler(SimpleHTTPRequestHandler):
     }
 
     def end_headers(self):
-        origin = self.headers.get("Origin", "")
-        if origin in self.ALLOWED_ORIGINS:
-            self.send_header("Access-Control-Allow-Origin", origin)
-            self.send_header("Access-Control-Allow-Credentials", "true")
-            self.send_header("Vary", "Origin")
-        else:
-            origin = (self.headers.get("Origin") or "").strip()
+        origin = (self.headers.get("Origin") or "").strip()
         extra_origins = [o.strip() for o in os.environ.get("GSS_ALLOWED_ORIGINS", "").split(",") if o.strip()]
-        allowed = {"https://distantvision85-svg.github.io", *extra_origins}
+        allowed = {*self.ALLOWED_ORIGINS, "https://distantvision85-svg.github.io", *extra_origins}
         if origin in allowed or origin.startswith(("http://localhost:", "http://127.0.0.1:")):
             self.send_header("Access-Control-Allow-Origin", origin)
+            self.send_header("Access-Control-Allow-Credentials", "true")
             self.send_header("Vary", "Origin")
         else:
             self.send_header("Access-Control-Allow-Origin", "https://distantvision85-svg.github.io")
