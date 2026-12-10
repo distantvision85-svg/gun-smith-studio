@@ -13,11 +13,6 @@ export function buildStockHardwareGroup(THREE,{p,preset,presetId,bounds,evaluate
     [[xButt+2.45,'rear'],[fx,'front']].forEach(([sx,t])=>{const st=evaluateStation(sx),zc=st.zCenter||0;add(new THREE.CylinderGeometry(0.14,0.16,0.10,14),sm,sx,st.yBot-0.04,zc,'stock_hw_stud_'+t);add(new THREE.TorusGeometry(0.11,0.035,8,16),sm,sx,st.yBot-0.16,zc,'stock_hw_eye_'+t,0,Math.PI/2);});
     const sl=evaluateStation(-0.35),bw=Math.max(sl.zTop,sl.zBot)*2+0.05;
     add(new THREE.CylinderGeometry(0.15,0.15,bw,16),bm,-0.35,Math.max(sl.yBot+0.45,-1.05),sl.zCenter||0,'stock_hw_recoil_crossbolt',Math.PI/2);
-    if(!skipGripCap&&!preset?.thumbhole&&!/english|military|lever/i.test(presetId||'')){
-      const sg=evaluateStation(-8.55),zc=sg.zCenter||0;
-      add(new THREE.CylinderGeometry(0.54,0.58,0.16,18),cm,-8.62,sg.yBot-0.05,zc,'stock_hw_grip_cap',0,0,0.32,1.25,1,0.85);
-      add(new THREE.CylinderGeometry(0.55,0.56,0.05,18),spm,-8.60,sg.yBot+0.05,zc,'stock_hw_grip_spacer',0,0,0.32,1.25,1,0.85);
-    }
   }
   if(isTwoPiece){const sf=evaluateStation(0.20);add(new THREE.BoxGeometry(0.42,Math.max(0.75,sf.yTop-sf.yBot+0.06),Math.max(sf.zTop,sf.zBot)*2+0.08),sm,0.18,(sf.yTop+sf.yBot)*0.5,sf.zCenter||0,'stock_hw_forend_iron');}
   if(tagPartGroup)tagPartGroup(g,'Stock Hardware','QD cups, sling swivel studs, recoil crossbolt & forend iron');

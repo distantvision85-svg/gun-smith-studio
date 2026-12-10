@@ -771,7 +771,7 @@ function bootGunSmithStudio() {
           }
         }
 
-        if (state.showGripCap && p.gripDepth > 0.25 && !preset.chassis && !preset.thumbhole && state.presetId !== 'two_piece_lever' && !['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle))) {
+        if (false && state.showGripCap && p.gripDepth > 0.25 && !preset.chassis && !preset.thumbhole && state.presetId !== 'two_piece_lever' && !['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle))) {
           const gx = (curves.gripCapFrontX + curves.gripCapRearX) * 0.5;
           const stGrip = evaluateStation(gx);
           const gy = Math.min((curves.gripCapFrontY + curves.gripCapRearY) * 0.5, stGrip.yBot);

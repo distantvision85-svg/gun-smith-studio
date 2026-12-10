@@ -20,10 +20,10 @@ function sharedDatums(ctx) {
   const recCrestY = isM95 ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
   const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
   const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
-  const magDepthNeeded = rifle.id === 'vl63' ? 2.02 : (isM95 ? 1.68 : Math.max(1.86, Math.min(2.14, (rifle.magBoxDepth || 1.92) + 0.12)));
+  const magDepthNeeded = rifle.id === 'vl63' ? 2.02 : (isM95 ? 1.66 : Math.max(1.86, Math.min(2.14, (rifle.magBoxDepth || 1.92) + 0.12)));
   const magBellyY = -magDepthNeeded;
-  const frontBellyY = isM95 ? -1.48 : (rifle.id === 'vl63' ? -1.86 : -Math.max(1.52, Math.min(1.82, Math.max(rifle.recoilLugDepth || 0.98, magDepthNeeded * 0.84) + 0.22)));
-  const trigArchY = Math.max(magBellyY + 0.06, -1.86);
+  const frontBellyY = isM95 ? -1.58 : (rifle.id === 'vl63' ? -1.86 : -Math.max(1.52, Math.min(1.82, Math.max(rifle.recoilLugDepth || 0.98, magDepthNeeded * 0.84) + 0.22)));
+  const trigArchY = Math.min(magBellyY + 0.02, -1.66);
   const forendMidBotY = -Math.max(0.88, Math.min(1.12, getBarrelRadiusAtX(xForend * 0.55, rifle) + 0.54));
   const forendTipBotY = -Math.max(0.62, Math.min(0.82, getBarrelRadiusAtX(xForend, rifle) + 0.36));
 
@@ -78,8 +78,8 @@ function buildClassicSporterCurves(d) {
   const gripDrop = 0.52 + Math.min(1.75, d.p.gripDepth || 1.15) * 0.40;
   const gripCapFrontX = d.trigArchX - 0.62 - Math.cos(angleRad) * gripDrop * 0.68;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 1.10 * Math.max(0.6, gripOn);
-  const gripCapRearY = gripCapFrontY + 0.24;
+  const gripCapRearX = gripCapFrontX - 0.54 * Math.max(0.6, gripOn);
+  const gripCapRearY = gripCapFrontY + 0.58;
   const coveX = gripCapRearX - 1.12;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.72));
   const combNoseY = -(d.p.dropComb || 0.45);
@@ -105,8 +105,8 @@ function buildMonteCarloCurves(d) {
   const gripDrop = 0.58 + Math.min(1.75, d.p.gripDepth || 1.22) * 0.44;
   const gripCapFrontX = d.trigArchX - 0.56 - Math.cos(angleRad) * gripDrop * 0.62;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 1.12 * gripOn;
-  const gripCapRearY = gripCapFrontY + 0.26;
+  const gripCapRearX = gripCapFrontX - 0.54 * gripOn;
+  const gripCapRearY = gripCapFrontY + 0.58;
   const coveX = gripCapRearX - 1.10;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.74));
   const combNoseY = -(d.p.dropComb || 0.24);
@@ -130,8 +130,8 @@ function buildBavarianHogbackCurves(d) {
   const gripDrop = 0.58 + Math.min(1.75, d.p.gripDepth || 1.22) * 0.44;
   const gripCapFrontX = d.trigArchX - 0.56 - Math.cos(angleRad) * gripDrop * 0.60;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 1.10;
-  const gripCapRearY = gripCapFrontY + 0.22;
+  const gripCapRearX = gripCapFrontX - 0.54;
+  const gripCapRearY = gripCapFrontY + 0.58;
   const coveX = gripCapRearX - 1.12;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.74));
   const combNoseY = -(d.p.dropComb || 0.42);
@@ -162,7 +162,7 @@ function buildMannlicherCurves(d) {
 
 function buildEnglishStraightCurves(d) {
   const gripCapFrontX = d.trigArchX - 1.05;
-  const gripCapRearX = gripCapFrontX - 1.15;
+  const gripCapRearX = gripCapFrontX - 0.54;
   const coveX = gripCapRearX - 1.15;
   const gripCapFrontY = lerp(d.trigArchY, d.toeY, 0.11);
   const gripCapRearY = lerp(d.trigArchY, d.toeY, 0.22);
@@ -188,7 +188,7 @@ function buildBenchrestCurves(d) {
   const gripDrop = 1.02 + Math.min(1.85, d.p.gripDepth || 1.55) * 0.54;
   const gripCapFrontX = d.trigArchX - 0.28 - Math.cos(angleRad) * gripDrop * 0.55;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 1.15;
+  const gripCapRearX = gripCapFrontX - 0.54;
   const gripCapRearY = gripCapFrontY + 0.08;
   const coveX = gripCapRearX - 1.05;
   const coveY = Math.max(d.toeY + 0.85, gripCapRearY + 0.82);
@@ -213,7 +213,7 @@ function buildMilitaryFullCurves(d) {
   const gripDrop = 0.95;
   const gripCapFrontX = d.trigArchX - 0.42 - Math.cos(angleRad) * gripDrop * 0.68;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 1.15;
+  const gripCapRearX = gripCapFrontX - 0.54;
   const gripCapRearY = gripCapFrontY + 0.20;
   const coveX = gripCapRearX - 1.20;
   const coveY = Math.max(d.toeY + 1.25, gripCapRearY + 0.42);

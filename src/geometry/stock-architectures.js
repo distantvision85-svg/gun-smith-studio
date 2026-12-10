@@ -56,17 +56,17 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
   } else if (midX > recZoneEnd) {
     // Begin tapering cleanly behind the magazine so the trigger zone is slim and sleek
     const tR = smoothstep(recZoneEnd, -2.2, midX);
-    const trigHalfW = Math.min(wristHalfW * 1.06, recHalfW * 0.66);
+    const trigHalfW = Math.min(wristHalfW * 0.92, recHalfW * 0.58);
     zTop = lerp(trigHalfW * 0.92, recHalfW, tR);
     zBot = lerp(trigHalfW * 0.96, recHalfW * 0.94, tR);
     boxiness = lerp(1.82, Math.min(userBoxiness, 2.2), tR);
   } else if (midX > recZoneEnd - 4.2) {
     const tG = smoothstep(recZoneEnd - 4.2, recZoneEnd, midX);
-    const slimW = Math.min(wristHalfW, 0.48);
+    const slimW = Math.min(wristHalfW * 0.80, 0.39);
     const trigHalfW = Math.min(wristHalfW * 1.06, recHalfW * 0.66);
     const wristPinch = Math.sin(tG * Math.PI) * Math.max(0.07, userWristPinch);
-    zTop = lerp(slimW * 0.72, trigHalfW * 0.92, tG) - wristPinch * 0.20;
-    zBot = lerp(slimW * 0.88, trigHalfW * 0.96, tG) - wristPinch * 0.24;
+    zTop = lerp(slimW * 0.68, trigHalfW * 0.84, tG) - wristPinch * 0.22;
+    zBot = lerp(slimW * 0.70, trigHalfW * 0.82, tG) - wristPinch * 0.26;
     boxiness = lerp(1.75, 1.82, tG);
   } else {
     const tB = clamp((-10.0 - midX) / Math.max(1, -10.0 - bounds.xButt), 0, 1);

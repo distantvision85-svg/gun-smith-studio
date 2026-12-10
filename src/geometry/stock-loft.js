@@ -362,10 +362,18 @@ function catmullRom2D(pts, u) {
           let y = midY + dyHalf * ribParam;
           if (ribParam < -0.15) {
             const wb = Math.abs(ribParam), wF = smoothstep(-0.6, 2.2, midX), wR = smoothstep(-6.8, -5.4, midX) * (1 - smoothstep(-0.6, 1.2, midX)), wW = smoothstep(-10.8, -9.2, midX) * (1 - smoothstep(-6.8, -5.4, midX)), wT = smoothstep(-9.8, xButt, midX);
-            if (wF > 0.001 && Number.isFinite(p.forendDepth)) y -= (p.forendDepth - 1.45) * 0.55 * wF * wb;
-            if (wR > 0.001 && Number.isFinite(p.receiverStockDepth)) y -= (p.receiverStockDepth - 1.75) * 0.55 * wR * wb;
-            if (wW > 0.001 && Number.isFinite(p.wristHeight)) y -= (p.wristHeight - 1.65) * 0.55 * wW * wb;
+            if (wF > 0.001 && Number.isFinite(p.forendDepth)) y -= (p.forendDepth - 1.20) * 0.55 * wF * wb;
+            if (wR > 0.001 && Number.isFinite(p.receiverStockDepth)) y -= (p.receiverStockDepth - 1.54) * 0.55 * wR * wb;
+            if (wW > 0.001 && Number.isFinite(p.wristHeight)) y -= (p.wristHeight - 1.42) * 0.55 * wW * wb;
             if (wT > 0.001 && Number.isFinite(p.toeDrop)) y += p.toeDrop * wT * wb;
+          }
+          if (p.gripDepth > 0.35 && !preset.chassis && state.presetId !== 'english_straight' && cosT < -0.25 && curves.gripCapFrontX !== undefined) {
+            const gF = curves.botPts[7][0] - 0.12, gT = curves.gripCapFrontX;
+            if (x <= gF && x >= gT - 0.35) {
+              const tF = clamp((gF - x) / Math.max(0.6, gF - gT), 0, 1), lm = Math.pow(Math.max(0, -cosT), 1.5);
+              if (tF > 0.06 && tF < 0.94) { const gr = Math.max(0, Math.sin(tF * Math.PI * 6)) * Math.sin(tF * Math.PI); y += gr * 0.075 * lm; x -= gr * 0.035 * lm; }
+              const tp = Math.exp(-Math.pow((x - gT) / 0.36, 2)); halfW *= (1 - 0.34 * tp * lm); y -= 0.14 * tp * lm;
+            }
           }
           let zLocal = sinT * halfW;
 
