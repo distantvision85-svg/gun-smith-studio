@@ -43,9 +43,9 @@ export async function auditStock(spec, actionDatums = {}, opts = {}) {
 
 export async function compileStockSpec(spec, actionDatums = {}, opts = {}) {
   return postJson('/api/cad/compile', {
-    ...actionDatums,
-    stock_spec: spec,
-    formats: opts.formats || ['glb', 'step'],
+    formats: opts.formats || ['glb'],
+    inline_glb: true,
+    recipe: { ...actionDatums, stock_spec: spec },
   }, opts.authHeader);
 }
 

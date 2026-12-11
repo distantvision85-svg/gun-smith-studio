@@ -28,7 +28,7 @@ function mountAIStockDesignerPanel() {
     out.textContent = 'Compiling B-Rep CAD...';
     try {
       const d = window.activeModelDatums || { receiver_width_in: 1.35, barrel_breech_od_in: 1.20 };
-      out.textContent = JSON.stringify(await window.GSSStockDesigner.compileStockSpec(last.spec, d), null, 2);
+      const r = await window.GSSStockDesigner.compileStockSpec(last.spec, d); if (r.glb_base64 && window.gssLoadAICompiledGlb) window.gssLoadAICompiledGlb(r.glb_base64); out.textContent = JSON.stringify({ engine: r.engine, bounds_in: r.bounds_in, cnc_bed_pass: r.cnc_bed_pass, loaded: Boolean(r.glb_base64) }, null, 2);
     } catch (e) { out.textContent = `CAD Error: ${e.message}`; }
   };
 }

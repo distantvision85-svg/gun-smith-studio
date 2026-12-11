@@ -2,8 +2,8 @@
 // Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=127, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
 import { createStudioStore } from './state/store.js?v=127';
-import './backend/stock-designer-client.js?v=131';
-import './ui/ai-stock-designer-panel.js?v=131';
+import './backend/stock-designer-client.js?v=132';
+import './ui/ai-stock-designer-panel.js?v=132';
 import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=127';
 import { clamp, smoothstep, lerp } from './geometry/math.js?v=127';
 import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=127';
@@ -399,6 +399,7 @@ function bootGunSmithStudio() {
     const { metalMat, boltSteelMat, darkSteelMat, castHousingMat, knurledSteelMat, springSteelMat, brassPillarMat, recessSlotMat } = _mb;
 
       const rifle = RIFLE_PROFILES[state.rifleId];
+      window.activeModelDatums = { id: rifle.id, receiver_width_in: rifle.receiverWidth || 1.15, receiver_length_in: rifle.receiverLength || 6.5, barrel_breech_od_in: rifle.breechOD || 1.2, breech_od_in: rifle.breechOD || 1.2, muzzle_od_in: rifle.muzzleOD || 0.7, front_screw_x_in: rifle.frontScrewX ?? -0.65, rear_screw_x_in: rifle.rearScrewX ?? -7.15, trigger_x_in: rifle.triggerX ?? -4.25 };
       const preset = STOCK_PRESETS[state.presetId];
       const p = state.params;
       const { xButt, xForend } = getStockBounds();
@@ -431,6 +432,18 @@ function bootGunSmithStudio() {
       });
 
       const curves = getUnifiedStockControlCurves();
+      window.gssLoadAICompiledGlb = (b64) => {
+        const bin = atob(b64), u8 = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+        new THREE.GLTFLoader().parse(u8.buffer, '', (gltf) => {
+          const prev = rifleGroup.getObjectByName('ai_compiled_stock');
+          if (prev) rifleGroup.remove(prev);
+          ['export_stock_hull', 'export_stock_hull_1'].forEach((n) => { const m = rifleGroup.getObjectByName(n); if (m) m.visible = false; });
+          const g = gltf.scene; g.name = 'ai_compiled_stock'; g.scale.setScalar(1 / 25.4);
+          g.traverse((o) => { if (o.isMesh) { o.material = stockMat; o.castShadow = true; o.receiveShadow = true; } });
+          rifleGroup.add(g);
+        });
+      };
       const hasForendCap = !preset.chassis && p.forendTip !== 'rounded';
       const uCapStart = hasForendCap ? 0.945 : 1.0;
 
