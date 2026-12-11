@@ -6,7 +6,8 @@ const API_BASE = location.hostname.endsWith('github.io')
 
 async function postJson(path, payload, authHeader = null) {
   const headers = { 'Content-Type': 'application/json' };
-  if (authHeader) headers['Authorization'] = authHeader;
+  const tok = (authHeader || localStorage.getItem('gss_api_token') || '').trim();
+  if (tok) headers['Authorization'] = /^(Bearer|Basic)\s/i.test(tok) ? tok : `Bearer ${tok}`;
   const resp = await fetch(`${API_BASE}${path}`, {
     method: 'POST',
     headers,
