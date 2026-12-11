@@ -320,6 +320,7 @@ function catmullRom2D(pts, u) {
       const { xButt, xForend } = getStockBounds();
       const preset = STOCK_PRESETS[state.presetId];
       const p = state.params;
+      const rifle = RIFLE_PROFILES[state.rifleId] || {};
       const numRing = 64;
       const positions = [];
       const uvs = [];
