@@ -83,7 +83,7 @@ function buildClassicSporterCurves(d) {
   const coveX = gripCapRearX - 1.12;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.72));
   const combNoseY = -(d.p.dropComb || 0.45);
-  const tangY = -0.26;
+  const tangY = -0.14;
   const saddleY = Math.max(-0.74, Math.min(-0.60, combNoseY - 0.24));
   const combRearX = Math.min(coveX - 2.2, d.xButt + 2.30);
   const combRearY = lerp(combNoseY, d.heelY, 0.72);
@@ -92,7 +92,7 @@ function buildClassicSporterCurves(d) {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.02,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + schnabel
@@ -110,7 +110,7 @@ function buildMonteCarloCurves(d) {
   const coveX = gripCapRearX - 1.10;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.74));
   const combNoseY = -(d.p.dropComb || 0.24);
-  const tangY = -0.22;
+  const tangY = -0.12;
   const saddleY = Math.max(-0.70, Math.min(-0.56, combNoseY - 0.24));
   const combRearX = Math.min(coveX - 2.4, d.xButt + 2.45);
   const combRearY = combNoseY + 0.10;
@@ -118,7 +118,7 @@ function buildMonteCarloCurves(d) {
     heelStepX: d.xButt + 1.55, heelStepY: d.heelY + 0.06,
     combRearX, combRearY, combMidY: combNoseY + 0.14,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.04,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.24), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + (d.p.forendTip === 'schnabel' ? -0.34 : 0)
@@ -135,7 +135,7 @@ function buildBavarianHogbackCurves(d) {
   const coveX = gripCapRearX - 1.12;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.74));
   const combNoseY = -(d.p.dropComb || 0.42);
-  const tangY = -0.22;
+  const tangY = -0.12;
   const saddleY = Math.max(-0.72, Math.min(-0.58, combNoseY - 0.24));
   const combRearX = Math.min(coveX - 2.1, d.xButt + 2.40);
   const combRearY = lerp(combNoseY, d.heelY, 0.48) + 0.18;
@@ -143,7 +143,7 @@ function buildBavarianHogbackCurves(d) {
     heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
     combRearX, combRearY, combMidY: combNoseY + 0.36,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.04,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.26), toe2Y: lerp(d.toeY, coveY, 0.54), toe3Y: lerp(d.toeY, coveY, 0.80),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY - 0.38
@@ -176,7 +176,7 @@ function buildEnglishStraightCurves(d) {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.38),
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.04,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.75),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY + 0.06
@@ -201,7 +201,7 @@ function buildBenchrestCurves(d) {
     heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
     combRearX, combRearY, combMidY: combNoseY - 0.02,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.16,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: d.toeY + 0.24, toe2Y: d.toeY + 0.34, toe3Y: coveY - 0.28,
     forendMidBotY: d.forendMidBotY - 0.42, forendTipBotY: d.forendTipBotY - 0.42
@@ -218,7 +218,7 @@ function buildMilitaryFullCurves(d) {
   const coveX = gripCapRearX - 1.20;
   const coveY = Math.max(d.toeY + 1.25, gripCapRearY + 0.42);
   const combNoseY = -(d.p.dropComb || 0.52);
-  const tangY = -0.38;
+  const tangY = -0.22;
   const saddleY = Math.max(combNoseY - 0.20, Math.min(tangY - 0.12, combNoseY - 0.16));
   const combRearX = Math.min(coveX - 2.2, d.xButt + 2.25);
   const combRearY = lerp(combNoseY, d.heelY, 0.72);
@@ -226,7 +226,7 @@ function buildMilitaryFullCurves(d) {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: -0.16,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidY: d.forendMidY + 0.12, forendTipY: d.forendTipY + 0.10,
@@ -244,7 +244,7 @@ function buildTacticalChassisCurves(d) {
   const coveX = gripCapRearX - 0.95;
   const coveY = Math.max(d.toeY + 1.65, gripCapRearY + 1.25);
   const combNoseY = -0.18;
-  const tangY = -0.22;
+  const tangY = -0.12;
   const saddleY = -0.44;
   const combRearX = Math.min(coveX - 2.2, d.xButt + 2.20);
   const combRearY = -0.18;

@@ -1,4 +1,4 @@
-import { buildStockProfileCurves } from './stock-profiles.js?v=133';
+import { buildStockProfileCurves } from './stock-profiles.js?v=134';
 // Gun-Smith Studio v88 — Unified Curved-Rib Gunstock Lofting, Spline Curves & Dual-Inlet Geometry
 export function createStockLoftEngine({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, V3_MACHINING_SPECS,
@@ -345,7 +345,8 @@ function catmullRom2D(pts, u) {
         const ringPts = [];
         for (let ir = 0; ir <= numRing; ir++) {
           const theta = (ir / numRing) * Math.PI * 2;
-          const se = superellipseUnit(theta, rib.boxiness || 2.2);
+          const _inRec = midX > -(rifle.receiverLength || 6.5) - 0.35 && midX < 1.2;
+          const se = superellipseUnit(theta, (_inRec && Math.cos(theta) > 0) ? Math.max(rib.boxiness || 2.2, 4.4) : (rib.boxiness || 2.2));
           const cosT = se.cosS; // +1 at Top profile, -1 at Bottom profile (flat-cheeked superellipse)
           const sinT = se.sinS; // +1 Right (+Z), -1 Left (-Z)
 
@@ -360,6 +361,13 @@ function catmullRom2D(pts, u) {
 
           let x = midX + dxHalf * ribParam;
           let y = midY + dyHalf * ribParam;
+          if (sinT > 0.22 && cosT > 0.15 && (rifle.id === 'm95m' || /straight|m95|k31|ross/i.test((rifle.actionType || '') + ' ' + (rifle.id || '')))) {
+            if (x <= -3.85 && x >= -6.65) {
+              const _nf = x > -4.05 ? (-3.85 - x) / 0.20 : (x < -6.05 ? (x - (-6.65)) / 0.60 : 1.0);
+              const _rm = clamp((sinT - 0.22) / 0.22, 0, 1) * clamp((cosT - 0.15) / 0.22, 0, 1);
+              y -= 0.42 * clamp(_nf, 0, 1) * _rm;
+            }
+          }
           if (ribParam < -0.15) {
             const wb = Math.abs(ribParam), wF = smoothstep(-0.6, 2.2, midX), wR = smoothstep(-6.8, -5.4, midX) * (1 - smoothstep(-0.6, 1.2, midX)), wW = smoothstep(-10.8, -9.2, midX) * (1 - smoothstep(-6.8, -5.4, midX)), wT = smoothstep(-9.8, xButt, midX);
             if (wF > 0.001 && Number.isFinite(p.forendDepth)) y -= (p.forendDepth - 1.20) * 0.55 * wF * wb;

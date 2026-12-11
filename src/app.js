@@ -18,7 +18,7 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=127';
+} from './geometry/stock-architectures.js?v=134';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=127';
 import { buildRifleAccessories } from './geometry/accessories.js?v=127';
 import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=127';
@@ -28,7 +28,7 @@ import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=127';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=127';
 import { createPBRMaterialBank } from './scene/pbr-materials.js?v=127';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=127';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=133';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=134';
 import { createBlueprints2D } from './views/blueprints-2d.js?v=127';
 import { createCadExporters } from './cad/cad-exports.js?v=127';
 import { bindStudioUI } from './ui/ui-bindings.js?v=127';

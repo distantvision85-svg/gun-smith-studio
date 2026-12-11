@@ -29,7 +29,7 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
   const recLen = rifle.receiverLength || 6.50;
   const recZoneEnd = Math.min(-5.2, -(recLen - 0.35));
   const targetWall = Number.isFinite(params.sidewallTarget) ? params.sidewallTarget : (preset.sidewallTarget || 0.24);
-  const userBoxiness = Number.isFinite(params.cheekBoxiness) ? Math.min(2.5, params.cheekBoxiness) : (preset.boxiness || 2.1);
+  const userBoxiness = Number.isFinite(params.cheekBoxiness) ? Math.min(4.8, params.cheekBoxiness) : (preset.boxiness || 3.8);
   const userWristPinch = Number.isFinite(params.wristPinch) ? params.wristPinch : 0.10;
 
   const userRecHalfW = Number.isFinite(params.receiverStockWidth) ? (params.receiverStockWidth * 0.5) : null;
@@ -59,7 +59,7 @@ export function evaluateCrossSectionProfile(midX, rifle, params, preset, bounds)
     const trigHalfW = Math.min(wristHalfW * 0.92, recHalfW * 0.58);
     zTop = lerp(trigHalfW * 0.92, recHalfW, tR);
     zBot = lerp(trigHalfW * 0.96, recHalfW * 0.94, tR);
-    boxiness = lerp(1.82, Math.min(userBoxiness, 2.2), tR);
+    boxiness = lerp(2.6, Math.max(userBoxiness, 3.8), tR);
   } else if (midX > recZoneEnd - 4.2) {
     const tG = smoothstep(recZoneEnd - 4.2, recZoneEnd, midX);
     const slimW = Math.min(wristHalfW * 0.80, 0.39);
