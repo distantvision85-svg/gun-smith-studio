@@ -15,7 +15,7 @@ async function postJson(path, payload, authHeader = null) {
   });
   const data = await resp.json().catch(() => ({ ok: false, error: `HTTP ${resp.status}` }));
   if (resp.status === 401) throw new Error(tok ? 'HTTP 401: token rejected by apps-backend' : 'HTTP 401: set Cloud Run Token in Settings (gear icon)');
-  if (!resp.ok) throw new Error(data.error || `HTTP ${resp.status}`);
+  if (!resp.ok) throw new Error((data.error || `HTTP ${resp.status}`) + (data.detail ? ` — ${data.detail}` : ''));
   return data;
 }
 
