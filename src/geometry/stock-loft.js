@@ -408,6 +408,22 @@ function catmullRom2D(pts, u) {
             const shG = (cEnv > 0.04 && cEnv < 0.20) ? -0.032 * Math.sin(((cEnv - 0.04) / 0.16) * Math.PI) : 0; zLocal -= (rib.cheekBulge * bevel + shG) * Math.abs(sinT);
           }
 
+          if (!preset.chassis && Math.abs(sinT) > 0.35 && cosT > -0.45 && cosT < 0.55) {
+            const rBack = -(rifle.receiverLength || 6.5) - 0.55, rTail = rBack - 1.25;
+            if (x <= 0.65 && x >= rTail) {
+              const xE = x > 0.35 ? (0.65 - x) / 0.30 : (x < rBack ? clamp((x - rTail) / 1.25, 0, 1) : 1.0);
+              const ySpan = 0.50 * (x < rBack ? (0.35 + 0.65 * xE) : 1.0);
+              const yE = clamp(1 - Math.abs(cosT - 0.06) / Math.max(0.12, ySpan), 0, 1);
+              zLocal += Math.sign(sinT) * 0.036 * Math.pow(xE * yE, 0.32);
+            }
+          }
+          if (!preset.chassis && p.gripDepth > 0.35 && state.presetId !== 'english_straight' && cosT < -0.55 && curves.coveX !== undefined) {
+            const csX = (curves.gripCapRearX + curves.coveX) * 0.5, csD = Math.abs(x - csX);
+            if (csD < 0.52) {
+              const csE = Math.sin((1 - csD / 0.52) * Math.PI * 0.5) * Math.pow(clamp((-cosT - 0.55) / 0.45, 0, 1), 1.2);
+              y -= 0.042 * csE; zLocal += Math.sign(sinT) * 0.018 * csE;
+            }
+          }
           let z = rib.zCenter + zLocal;
 
           // Carve accurate station-by-station inner inlet (barrel free-float, receiver bedding, recoil lug seat, mag mortise)
