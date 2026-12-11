@@ -48,7 +48,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
     function buildStudioEnvMap(rend) {
       const pmrem = new THREE.PMREMGenerator(rend);
       const envScene = new THREE.Scene();
-      envScene.background = new THREE.Color(0x0f141e);
+      envScene.background = new THREE.Color(0x3a4659);
 
       // Procedural HDR Studio Gradient Dome (zenith -> workshop horizon -> negative-fill floor)
       const domeCanvas = document.createElement('canvas');
@@ -114,7 +114,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
     function initThreeJS() {
       const host = document.getElementById('webgl-host-main');
       scene = new THREE.Scene();
-      scene.background = new THREE.Color(0x11151d);
+      scene.background = new THREE.Color(0x1e2633);
 
       camera = new THREE.PerspectiveCamera(32, host.clientWidth / Math.max(1, host.clientHeight), 0.1, 220);
 
@@ -123,7 +123,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       renderer.setSize(host.clientWidth, host.clientHeight);
       if (THREE.SRGBColorSpace) renderer.outputColorSpace = THREE.SRGBColorSpace; else renderer.outputEncoding = THREE.sRGBEncoding;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 1.08;
+      renderer.toneMappingExposure = 1.25;
       renderer.shadowMap.enabled = true;
       renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       renderer.domElement.style.touchAction = 'none';
@@ -134,10 +134,10 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       scene.environment = studioEnvTex;
 
       // Balanced Studio Lighting
-      hemiLight = new THREE.HemisphereLight(0xfff8ee, 0x262c38, 0.72);
+      hemiLight = new THREE.HemisphereLight(0xfff8ee, 0x475569, 1.85);
       scene.add(hemiLight);
 
-      keyLight = new THREE.DirectionalLight(0xfff1dc, 1.38);
+      keyLight = new THREE.DirectionalLight(0xfff1dc, 3.4);
       keyLight.position.set(14, 22, 18);
       keyLight.castShadow = true;
       const shRes = window.innerWidth < 768 ? 1024 : 2048;
@@ -154,11 +154,11 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       keyLight.shadow.normalBias = 0.025;
       scene.add(keyLight);
 
-      fillLight = new THREE.DirectionalLight(0xcbe0ff, 0.65);
+      fillLight = new THREE.DirectionalLight(0xcbe0ff, 1.85);
       fillLight.position.set(-18, 10, -16);
       scene.add(fillLight);
 
-      rimLight = new THREE.DirectionalLight(0xffb86c, 0.65);
+      rimLight = new THREE.DirectionalLight(0xffb86c, 1.45);
       rimLight.position.set(-8, -6, -18);
       scene.add(rimLight);
 
@@ -222,19 +222,19 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
     function applyLightingPreset() {
       needsRender = true;
       if (state.lighting === 'workshop') {
-        scene.background = new THREE.Color(0x11151d);
-        hemiLight.intensity = 0.72;
-        keyLight.color.setHex(0xfff1dc); keyLight.intensity = 1.25;
-        fillLight.color.setHex(0xcbe0ff); fillLight.intensity = 0.65;
-        rimLight.color.setHex(0xffb86c); rimLight.intensity = 0.65;
-        renderer.toneMappingExposure = 1.08;
+        scene.background = new THREE.Color(0x1e2633);
+        hemiLight.intensity = 1.85;
+        keyLight.color.setHex(0xfff1dc); keyLight.intensity = 3.4;
+        fillLight.color.setHex(0xcbe0ff); fillLight.intensity = 1.85;
+        rimLight.color.setHex(0xffb86c); rimLight.intensity = 1.45;
+        renderer.toneMappingExposure = 1.25;
       } else if (state.lighting === 'daylight') {
         scene.background = new THREE.Color(0x1c222e);
-        hemiLight.intensity = 0.95;
-        keyLight.color.setHex(0xffffff); keyLight.intensity = 1.25;
-        fillLight.color.setHex(0xe2eeff); fillLight.intensity = 0.85;
+        hemiLight.intensity = 2.35;
+        keyLight.color.setHex(0xffffff); keyLight.intensity = 3.8;
+        fillLight.color.setHex(0xe2eeff); fillLight.intensity = 2.2;
         rimLight.color.setHex(0xdbeafe); rimLight.intensity = 0.45;
-        renderer.toneMappingExposure = 1.15;
+        renderer.toneMappingExposure = 1.35;
       } else {
         scene.background = new THREE.Color(0x090b0f);
         hemiLight.intensity = 0.35;

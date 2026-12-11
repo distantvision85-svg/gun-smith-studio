@@ -423,8 +423,8 @@ function bootGunSmithStudio() {
         clearcoatRoughness: finishCfg.clearcoatRoughness,
         sheen: state.finish === 'oil' ? 0.35 : 0.08,
         sheenRoughness: 0.65,
-        envMapIntensity: 1.28,
-        vertexColors: true,
+        envMapIntensity: 1.45,
+        vertexColors: false,
         transparent: state.xrayMode,
         opacity: state.xrayMode ? 0.32 : 1.0,
         depthWrite: !state.xrayMode
@@ -499,8 +499,8 @@ function bootGunSmithStudio() {
               map: state.skinId === 'carbon_twill' ? pbrSet.map : null,
               metalness: state.skinId === 'carbon_twill' ? 0.35 : 0.78,
               roughness: state.finish === 'gloss' ? 0.22 : (state.finish === 'oil' ? 0.56 : 0.36),
-              envMapIntensity: 1.25,
-              vertexColors: true,
+              envMapIntensity: 1.45,
+              vertexColors: false,
               transparent: state.xrayMode,
               opacity: state.xrayMode ? 0.32 : 1.0
             })
