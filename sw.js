@@ -1,8 +1,12 @@
 // Gun-Smith Studio Offline PWA Service Worker
-const CACHE_NAME = 'gss-cache-v127';
+const CACHE_NAME = 'gss-cache-v128';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './manifest.json',
+  './assets/icon.svg',
+  './assets/icon-192.png',
+  './assets/icon-512.png',
   './css/tailwind.min.css',
   './css/studio.css',
   './data/index.json',
@@ -34,6 +38,6 @@ self.addEventListener('fetch', (e) => {
         caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
       }
       return res;
-    }).catch(() => caches.match(req))
+    }).catch(() => caches.match(req).then((m) => m || (req.mode === 'navigate' ? caches.match('./index.html') : undefined)))
   );
 });
