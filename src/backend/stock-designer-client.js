@@ -25,7 +25,7 @@ export async function designStock(prompt, actionDatums = {}, opts = {}) {
     category: opts.category || null,
     action_datums: actionDatums,
     auto_repair: opts.autoRepair ?? true,
-    model: opts.model || 'gemini-2.5-flash',
+    model: opts.model || 'gemini-3.5-flash-lite',
   }, opts.authHeader);
   return {
     ...res,

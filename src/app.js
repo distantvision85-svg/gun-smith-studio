@@ -2,8 +2,8 @@
 // Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=127, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
 import { createStudioStore } from './state/store.js?v=127';
-import './backend/stock-designer-client.js?v=129';
-import './ui/ai-stock-designer-panel.js?v=129';
+import './backend/stock-designer-client.js?v=130';
+import './ui/ai-stock-designer-panel.js?v=130';
 import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=127';
 import { clamp, smoothstep, lerp } from './geometry/math.js?v=127';
 import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=127';
