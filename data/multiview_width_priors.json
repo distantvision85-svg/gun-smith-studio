@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "description": "Top-view (zHalf) and underside bottom-metal width priors anchored to X=0 breech face.",
+  "models": {
+    "m95m": { "receiver_half_w_in": 0.90, "wrist_half_w_in": 0.69, "butt_half_w_in": 0.81, "mag_flange_half_w_in": 0.44, "forend_tip_half_w_in": 0.64 },
+    "vl63": { "receiver_half_w_in": 0.88, "wrist_half_w_in": 0.72, "butt_half_w_in": 0.85, "mag_flange_half_w_in": 0.46, "forend_tip_half_w_in": 0.68 },
+    "rem700sa": { "receiver_half_w_in": 0.96, "wrist_half_w_in": 0.74, "butt_half_w_in": 0.88, "mag_flange_half_w_in": 0.52, "forend_tip_half_w_in": 0.71 },
+    "mauser98k": { "receiver_half_w_in": 0.94, "wrist_half_w_in": 0.70, "butt_half_w_in": 0.82, "mag_flange_half_w_in": 0.48, "forend_tip_half_w_in": 0.65 },
+    "mdt_acc_elite": { "receiver_half_w_in": 0.86, "wrist_half_w_in": 0.64, "butt_half_w_in": 0.97, "mag_flange_half_w_in": 0.58, "forend_tip_half_w_in": 0.97 }
+  }
+}

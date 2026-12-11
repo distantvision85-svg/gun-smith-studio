@@ -465,11 +465,15 @@ function catmullRom2D(pts, u) {
           }
           positions.push(pt[0], pt[1], pt[2]);
           // v88 World-Space Triplanar / Blank-Axis Projected UVs (zero grip stretching)
-          const uWorld = (pt[0] - xButt) / 14.0;
+          // Blank-axis grain alignment (11 deg wrist-to-butt tilt so grain flows straight through wrist)
+          const _dxB = pt[0] - xButt;
+          const _gx = _dxB * 0.9816 + pt[1] * 0.1908;
+          const _gy = -_dxB * 0.1908 + pt[1] * 0.9816;
+          const uWorld = _gx / 14.0;
           const ringSinT = Math.sin((ir / numRing) * Math.PI * 2);
           const vWorld = (Math.abs(ringSinT) > 0.65)
-            ? (pt[1] + 5.0) / 7.5
-            : ((pt[2] * 0.85 + pt[1] * 0.45) + 5.0) / 7.5;
+            ? (_gy + 5.0) / 7.5
+            : ((pt[2] * 0.85 + _gy * 0.45) + 5.0) / 7.5;
           uvs.push(uWorld, vWorld);
         }
       }

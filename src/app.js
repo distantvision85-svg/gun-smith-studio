@@ -4,6 +4,8 @@
 import { createStudioStore } from './state/store.js?v=127';
 import './backend/stock-designer-client.js?v=132';
 import './ui/ai-stock-designer-panel.js?v=132';
+import './scene/bordered-checkering.js?v=135';
+import './geometry/stock-hardware-accents.js?v=135';
 import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=127';
 import { clamp, smoothstep, lerp } from './geometry/math.js?v=127';
 import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=127';
@@ -18,7 +20,7 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=134';
+} from './geometry/stock-architectures.js?v=135';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=127';
 import { buildRifleAccessories } from './geometry/accessories.js?v=127';
 import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=127';
@@ -28,7 +30,7 @@ import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=127';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=127';
 import { createPBRMaterialBank } from './scene/pbr-materials.js?v=127';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=127';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=134';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=135';
 import { createBlueprints2D } from './views/blueprints-2d.js?v=127';
 import { createCadExporters } from './cad/cad-exports.js?v=127';
 import { bindStudioUI } from './ui/ui-bindings.js?v=127';
