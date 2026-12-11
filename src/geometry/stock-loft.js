@@ -1,4 +1,4 @@
-import { buildStockProfileCurves } from './stock-profiles.js?v=127';
+import { buildStockProfileCurves } from './stock-profiles.js?v=133';
 // Gun-Smith Studio v88 — Unified Curved-Rib Gunstock Lofting, Spline Curves & Dual-Inlet Geometry
 export function createStockLoftEngine({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, V3_MACHINING_SPECS,
@@ -186,10 +186,10 @@ function catmullRom2D(pts, u) {
         lower = { type: 'pillar_escutcheon_bore', halfWidth: 0.22, recessDepth: 0.25, isThrough: true };
       } else if (x <= magFrontX + 0.35 && x >= magRearX - 0.25) {
         // Bottom-metal / solid-bottom magazine housing flange step (#507670 on M95M, #610 on VL63)
-        lower = { type: 'lower_bottom_metal_flange', halfWidth: magHalfW + 0.14, recessDepth: 0.28, isThrough: true };
+        lower = { type: 'lower_bottom_metal_flange', halfWidth: magHalfW + 0.14, recessDepth: 0.10, isThrough: true };
       } else if (x < magRearX - 0.25 && x >= rearScrewX - 0.40) {
         // Trigger guard bow clearance + flush lower rear tang strap recess
-        lower = { type: 'lower_tang_and_guard_inlet', halfWidth: 0.29, recessDepth: 0.18, isThrough: (x >= magRearX - 1.35) };
+        lower = { type: 'lower_tang_and_guard_inlet', halfWidth: 0.29, recessDepth: 0.06, isThrough: (x >= magRearX - 1.35) };
       }
       const isThroughCut = Boolean(upper.isMortise && lower.isThrough);
       return { upper, lower, isThroughCut };
