@@ -4,8 +4,8 @@
 import { createStudioStore } from './state/store.js?v=127';
 import './backend/stock-designer-client.js?v=132';
 import './ui/ai-stock-designer-panel.js?v=132';
-import './scene/bordered-checkering.js?v=135';
-import './geometry/stock-hardware-accents.js?v=135';
+import './scene/bordered-checkering.js?v=136';
+import './geometry/stock-hardware-accents.js?v=136';
 import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=127';
 import { clamp, smoothstep, lerp } from './geometry/math.js?v=127';
 import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=127';
@@ -20,7 +20,7 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=135';
+} from './geometry/stock-architectures.js?v=136';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=127';
 import { buildRifleAccessories } from './geometry/accessories.js?v=127';
 import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=127';
@@ -30,7 +30,7 @@ import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=127';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=127';
 import { createPBRMaterialBank } from './scene/pbr-materials.js?v=127';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=127';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=135';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=136';
 import { createBlueprints2D } from './views/blueprints-2d.js?v=127';
 import { createCadExporters } from './cad/cad-exports.js?v=127';
 import { bindStudioUI } from './ui/ui-bindings.js?v=127';
@@ -409,7 +409,7 @@ function bootGunSmithStudio() {
       // Photorealistic Wood / Composite PBR Material (Albedo + Synthesized Normal Map + Pore Roughness Map + Clearcoat)
       const pbrSet = getSkinPBRSet(state.skinId);
       const finishCfg = {
-        oil: { roughness: 0.68, clearcoat: 0.22, clearcoatRoughness: 0.44, normScale: 0.85 },
+        oil: { roughness: 0.46, clearcoat: 0.28, clearcoatRoughness: 0.36, normScale: 0.78 },
         satin: { roughness: 0.46, clearcoat: 0.62, clearcoatRoughness: 0.20, normScale: 0.65 },
         gloss: { roughness: 0.22, clearcoat: 1.0, clearcoatRoughness: 0.05, normScale: 0.38 }
       }[state.finish] || { roughness: 0.46, clearcoat: 0.62, clearcoatRoughness: 0.20, normScale: 0.65 };
@@ -788,7 +788,7 @@ function bootGunSmithStudio() {
           }
         }
 
-        if (false && state.showGripCap && p.gripDepth > 0.25 && !preset.chassis && !preset.thumbhole && state.presetId !== 'two_piece_lever' && !['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle))) {
+        if (state.showGripCap && p.gripDepth > 0.25 && !preset.chassis && !preset.thumbhole && state.presetId !== 'two_piece_lever' && !['lever_tubular','break_ou','break_sxs','pump_semi_shotgun'].includes(classifyActionArchitecture(rifle))) {
           const gx = (curves.gripCapFrontX + curves.gripCapRearX) * 0.5;
           const stGrip = evaluateStation(gx);
           const gy = Math.min((curves.gripCapFrontY + curves.gripCapRearY) * 0.5, stGrip.yBot);
@@ -826,7 +826,7 @@ function bootGunSmithStudio() {
         }
 
         if (state.showCheckering && !state.xrayMode && v71Arch !== 'billet_chassis' && !preset.chassis) {
-          const chkMaps = getCheckeringMaps();
+          const chkMaps = window.GSSCheckering ? window.GSSCheckering.createBorderedCheckeringMaps(THREE, 20) : getCheckeringMaps();
           const chkMat = new THREE.MeshStandardMaterial({
             color: 0x2c190e,
             map: chkMaps.map,

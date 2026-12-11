@@ -1,4 +1,4 @@
-import { buildStockProfileCurves } from './stock-profiles.js?v=134';
+import { buildStockProfileCurves } from './stock-profiles.js?v=136';
 // Gun-Smith Studio v88 — Unified Curved-Rib Gunstock Lofting, Spline Curves & Dual-Inlet Geometry
 export function createStockLoftEngine({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, V3_MACHINING_SPECS,
@@ -353,6 +353,7 @@ function catmullRom2D(pts, u) {
 
           const tVert = (1 - cosT) * 0.5; // 0 at top, 1 at bottom
           let halfW = lerp(rib.zTop, rib.zBot, Math.pow(tVert, 0.72));
+          if (!preset.chassis && preset.combType !== 'benchrest' && midX > 0.2) { halfW *= tVert < 0.35 ? 1 - 0.10 * (1 - tVert / 0.35) : 1 + 0.08 * Math.sin((tVert - 0.35) / 0.65 * Math.PI); }
 
           // Slightly flatten benchrest forend belly
           let ribParam = cosT;
@@ -385,6 +386,13 @@ function catmullRom2D(pts, u) {
             }
           }
           let zLocal = sinT * halfW;
+          if (!preset.chassis && curves.topPts && curves.botPts && Math.abs(sinT) > 0.22) {
+            const cnX = curves.topPts[4][0], cnY = curves.topPts[4][1], tX = curves.botPts[0][0], tY = curves.botPts[0][1], fD = cnX - x;
+            if (fD > -0.18 && fD < 1.55) {
+              const rayY = (cnY - 0.24) + ((tY - (cnY - 0.24)) / Math.max(2, cnX - tX)) * Math.max(0, fD), dR = Math.abs(y - rayY);
+              if (dR < 0.34) zLocal -= Math.sign(sinT) * 0.075 * Math.sin(clamp((fD + 0.18) / 1.73, 0, 1) * Math.PI) * Math.pow(1 - dR / 0.34, 1.6);
+            }
+          }
 
           // Subtle dominant-hand palm swell through pistol grip zone
           if (p.gripDepth > 0.25 && midX < -6.8 && midX > -9.4 && sinT * palmDir > 0 && cosT < 0.2) {
@@ -397,7 +405,7 @@ function catmullRom2D(pts, u) {
             const cNorm = (cosT + 0.58) / 1.38;
             const cEnv = Math.sin(cNorm * Math.PI);
             const bevel = p.cheekStyle === 'bavarian' ? Math.pow(cEnv, 0.35) : Math.pow(cEnv, 0.52);
-            zLocal -= rib.cheekBulge * bevel * Math.abs(sinT);
+            const shG = (cEnv > 0.04 && cEnv < 0.20) ? -0.032 * Math.sin(((cEnv - 0.04) / 0.16) * Math.PI) : 0; zLocal -= (rib.cheekBulge * bevel + shG) * Math.abs(sinT);
           }
 
           let z = rib.zCenter + zLocal;
