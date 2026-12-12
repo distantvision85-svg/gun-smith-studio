@@ -111,6 +111,11 @@ function catmullRom2D(pts, u) {
       // Station-by-station inner inlet profile at top.x
       const inlet = evaluateInletProfileAtX(top.x, rifle);
       const channelRadius = inlet.halfWidth;
+      if (inlet.halfWidth > 0 && midX > -recLen - 0.45) {
+        const minTopW = inlet.halfWidth + (midX <= 0.6 ? 0.25 : 0.19);
+        if (zTop < minTopW) zTop = minTopW;
+        if (zBot < minTopW * 0.92) zBot = minTopW * 0.92;
+      }
       const woodWallZ = Math.max(0, Math.max(zTop, zBot) - inlet.halfWidth);
 
       return { u, top, bot, x: midX, yTop: top.y, yBot: bot.y, zTop: (curves.zHalfAtU && curves.zHalfAtU(u) != null) ? Math.max(inlet.halfWidth + 0.08, curves.zHalfAtU(u) * 0.72) : v71Profile.zTop, zBot: (curves.zHalfAtU && curves.zHalfAtU(u) != null) ? Math.max(inlet.halfWidth + 0.10, curves.zHalfAtU(u)) : v71Profile.zBot, boxiness: v71Profile.boxiness, zCenter, cheekBulge, channelRadius, inlet, woodWallZ };
@@ -346,14 +351,14 @@ function catmullRom2D(pts, u) {
         const ringPts = [];
         for (let ir = 0; ir <= numRing; ir++) {
           const theta = (ir / numRing) * Math.PI * 2;
-          const _inRec = midX > -(rifle.receiverLength || 6.5) - 0.35 && midX < 1.2;
-          const se = superellipseUnit(theta, (_inRec && Math.cos(theta) > 0) ? Math.max(rib.boxiness || 2.2, 4.4) : (rib.boxiness || 2.2));
+          const _inTop = midX > -(rifle.receiverLength || 6.5) - 0.45 && midX < xForend - 0.25;
+          const se = superellipseUnit(theta, (_inTop && Math.cos(theta) > 0) ? Math.max(rib.boxiness || 2.2, 8.5) : (rib.boxiness || 2.2));
           const cosT = se.cosS; // +1 at Top profile, -1 at Bottom profile (flat-cheeked superellipse)
           const sinT = se.sinS; // +1 Right (+Z), -1 Left (-Z)
 
           const tVert = (1 - cosT) * 0.5; // 0 at top, 1 at bottom
           let halfW = lerp(rib.zTop, rib.zBot, Math.pow(tVert, 0.72));
-          if (!preset.chassis && preset.combType !== 'benchrest' && midX > 0.2) { halfW *= tVert < 0.35 ? 1 - 0.10 * (1 - tVert / 0.35) : 1 + 0.08 * Math.sin((tVert - 0.35) / 0.65 * Math.PI); }
+          if (!preset.chassis && preset.combType !== 'benchrest' && midX > 0.2 && tVert > 0.45) { halfW *= 1 + 0.06 * Math.sin((tVert - 0.45) / 0.55 * Math.PI); }
 
           // Slightly flatten benchrest forend belly
           let ribParam = cosT;
@@ -434,18 +439,20 @@ function catmullRom2D(pts, u) {
           const zRelInlet = z - _relZ;
           const yOffInlet = _relY;
           const stInlet = evaluateInletProfileAtX(x - _relX, RIFLE_PROFILES[state.rifleId]);
-          if (stInlet.halfWidth > 0 && cosT > 0.32) {
-            const rL = rifle.receiverLength || 6.5, rY = rifle.id === 'm95m' ? 0.14 : Math.max(0.14, Math.min(0.22, (rifle.breechOD || 1.15) * 0.16));
-            const fY = x <= 0 ? rY : lerp(rY, Math.max(0.06, getBarrelRadiusAtX(xForend, rifle) * 0.32), clamp(x / Math.max(1, xForend), 0, 1));
-            if (x >= -rL - 0.25 && cosT > 0.46) y = Math.min(y, fY);
+          const rL = rifle.receiverLength || 6.5, rY = rifle.id === 'm95m' ? 0.16 : Math.max(0.16, Math.min(0.24, (rifle.breechOD || 1.15) * 0.18));
+          const fY = x <= 0 ? rY : lerp(rY, Math.max(0.08, getBarrelRadiusAtX(xForend, rifle) * 0.36), clamp(x / Math.max(1, xForend), 0, 1));
+          if (cosT > 0.36 && x >= -rL - 0.65) {
+            y = lerp(y, Math.min(y, fY), smoothstep(-rL - 0.65, -rL - 0.10, x));
+          }
+          if (stInlet.halfWidth > 0 && cosT > 0.42) {
             const az = Math.abs(zRelInlet), hw = stInlet.halfWidth;
-            if (az < hw * 1.06) {
+            if (az < hw * 0.99) {
               const r = Math.min(0.99, az / hw), sq = Math.sqrt(1 - r * r);
               const gY = stInlet.type === 'barrel_float' ? yOffInlet - sq * hw * 0.90
                 : stInlet.type === 'recoil_lug_seat' ? yOffInlet + stInlet.depthY * (1 - 0.12 * r * r)
                 : stInlet.type === 'receiver_mag_mortise' ? (az < (stInlet.magHalfWidth || 0.42) ? Math.max(rib.bot.y + 0.14, yOffInlet + stInlet.depthY * 0.72) : yOffInlet - sq * hw * 0.92)
                 : yOffInlet + Math.min(-0.28, stInlet.depthY * Math.sqrt(1 - r * r * 0.65));
-              const tY = lerp(Math.min(y, gY), Math.min(y, fY), smoothstep(hw * 0.88, hw * 1.06, az));
+              const tY = lerp(Math.min(y, gY), fY, smoothstep(hw * 0.86, hw * 0.99, az));
               if (y > tY) y = tY;
             }
           }
