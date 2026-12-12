@@ -92,8 +92,8 @@ function buildClassicSporterCurves(d) {
   return packCurves(d, {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
-    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
+    combNoseX: Math.min(coveX - 0.35, -(d.recLen + 2.55)), combNoseY, wristX: Math.min(gripCapRearX - 0.48, -(d.recLen + 1.55)), saddleY,
+    tangTailX: Math.min(gripCapFrontX - 0.52, -(d.recLen + 0.82)), tangY: -0.25, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + schnabel
@@ -118,8 +118,8 @@ function buildMonteCarloCurves(d) {
   return packCurves(d, {
     heelStepX: d.xButt + 1.55, heelStepY: d.heelY + 0.06,
     combRearX, combRearY, combMidY: combNoseY + 0.14,
-    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
+    combNoseX: Math.min(coveX - 0.35, -(d.recLen + 2.55)), combNoseY, wristX: Math.min(gripCapRearX - 0.48, -(d.recLen + 1.55)), saddleY,
+    tangTailX: Math.min(gripCapFrontX - 0.52, -(d.recLen + 0.82)), tangY: -0.25, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.24), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + (d.p.forendTip === 'schnabel' ? -0.34 : 0)
@@ -143,8 +143,8 @@ function buildBavarianHogbackCurves(d) {
   return packCurves(d, {
     heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
     combRearX, combRearY, combMidY: combNoseY + 0.36,
-    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
+    combNoseX: Math.min(coveX - 0.35, -(d.recLen + 2.55)), combNoseY, wristX: Math.min(gripCapRearX - 0.48, -(d.recLen + 1.55)), saddleY,
+    tangTailX: Math.min(gripCapFrontX - 0.52, -(d.recLen + 0.82)), tangY: -0.25, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.26), toe2Y: lerp(d.toeY, coveY, 0.54), toe3Y: lerp(d.toeY, coveY, 0.80),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY - 0.38
@@ -176,8 +176,8 @@ function buildEnglishStraightCurves(d) {
   return packCurves(d, {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.38),
-    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
+    combNoseX: Math.min(coveX - 0.35, -(d.recLen + 2.55)), combNoseY, wristX: Math.min(gripCapRearX - 0.48, -(d.recLen + 1.55)), saddleY,
+    tangTailX: Math.min(gripCapFrontX - 0.52, -(d.recLen + 0.82)), tangY: -0.25, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.75),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY + 0.06
@@ -201,8 +201,8 @@ function buildBenchrestCurves(d) {
   return packCurves(d, {
     heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
     combRearX, combRearY, combMidY: combNoseY - 0.02,
-    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY + 0.04,
+    combNoseX: Math.min(coveX - 0.35, -(d.recLen + 2.55)), combNoseY, wristX: Math.min(gripCapRearX - 0.48, -(d.recLen + 1.55)), saddleY,
+    tangTailX: Math.min(gripCapFrontX - 0.52, -(d.recLen + 0.82)), tangY: -0.25, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY + 0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: d.toeY + 0.24, toe2Y: d.toeY + 0.34, toe3Y: coveY - 0.28,
     forendMidBotY: d.forendMidBotY - 0.42, forendTipBotY: d.forendTipBotY - 0.42
@@ -226,8 +226,8 @@ function buildMilitaryFullCurves(d) {
   return packCurves(d, {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
-    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY + 0.04,
+    combNoseX: Math.min(coveX - 0.35, -(d.recLen + 2.55)), combNoseY, wristX: Math.min(gripCapRearX - 0.48, -(d.recLen + 1.55)), saddleY,
+    tangTailX: Math.min(gripCapFrontX - 0.52, -(d.recLen + 0.82)), tangY: -0.25, bridgeX: d.trigArchX + 0.65, bridgeY: d.recCrestY + 0.04,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidY: d.forendMidY + 0.12, forendTipY: d.forendTipY + 0.10,
@@ -252,8 +252,8 @@ function buildTacticalChassisCurves(d) {
   return packCurves(d, {
     heelStepX: d.xButt + 1.00, heelStepY: -0.22,
     combRearX, combRearY, combMidY: -0.18,
-    combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.65, bridgeY: -0.12,
+    combNoseX: Math.min(coveX - 0.35, -(d.recLen + 2.55)), combNoseY, wristX: Math.min(gripCapRearX - 0.48, -(d.recLen + 1.55)), saddleY,
+    tangTailX: Math.min(gripCapFrontX - 0.52, -(d.recLen + 0.82)), tangY: -0.25, bridgeX: d.trigArchX + 0.65, bridgeY: -0.12,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: d.toeY + 0.25, toe2Y: d.toeY + 0.45, toe3Y: coveY - 0.20,
     forendMidBotY: d.forendMidBotY - 0.22, forendTipBotY: d.forendMidBotY - 0.22

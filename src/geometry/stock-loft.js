@@ -382,7 +382,16 @@ function catmullRom2D(pts, u) {
             if (wW > 0.001 && Number.isFinite(p.wristHeight)) y -= (p.wristHeight - 1.42) * 0.55 * wW * wb;
             if (wT > 0.001 && Number.isFinite(p.toeDrop)) y += p.toeDrop * wT * wb;
           }
-          // Solid flush pistol grip front (no scalloped gap behind trigger guard tang)
+          // Fill lower trigger-guard tang chord so wood sits 100% solid behind trigger guard (zero hole)
+          if (!preset.chassis && cosT < -0.18 && curves.botPts && curves.gripCapFrontX !== undefined) {
+            const tgF = curves.botPts[7][0] + 0.15, tgR = curves.gripCapFrontX;
+            if (x <= tgF && x >= tgR) {
+              const tC = clamp((tgF - x) / Math.max(0.25, tgF - tgR), 0, 1);
+              const chordY = lerp(curves.botPts[7][1] - 0.04, curves.gripCapFrontY, tC);
+              const lm = smoothstep(-0.18, -0.58, cosT);
+              if (y > chordY) y = lerp(y, chordY, lm);
+            }
+          }
           let zLocal = sinT * halfW;
           if (!preset.chassis && curves.topPts && curves.botPts && Math.abs(sinT) > 0.22) {
             const cnX = curves.topPts[4][0], cnY = curves.topPts[4][1], tX = curves.botPts[0][0], tY = curves.botPts[0][1], fD = cnX - x;
@@ -434,8 +443,8 @@ function catmullRom2D(pts, u) {
           const stInlet = evaluateInletProfileAtX(x - _relX, RIFLE_PROFILES[state.rifleId]);
           const rL = rifle.receiverLength || 6.5, rY = rifle.id === 'm95m' ? 0.16 : Math.max(0.16, Math.min(0.24, (rifle.breechOD || 1.15) * 0.18));
           const fY = x <= 0 ? rY : lerp(rY, Math.max(0.08, getBarrelRadiusAtX(xForend, rifle) * 0.36), clamp(x / Math.max(1, xForend), 0, 1));
-          if (cosT > 0.36 && x >= -rL - 0.65) {
-            y = lerp(y, Math.min(y, fY), smoothstep(-rL - 0.65, -rL - 0.10, x));
+          if (cosT > 0.36 && x >= -rL - 0.85) {
+            y = lerp(y, Math.min(y, fY), smoothstep(-rL - 0.85, -rL + 0.35, x));
           }
           if (stInlet.halfWidth > 0 && cosT > 0.42) {
             const az = Math.abs(zRelInlet), hw = stInlet.halfWidth;
