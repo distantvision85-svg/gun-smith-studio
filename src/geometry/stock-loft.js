@@ -415,13 +415,6 @@ function catmullRom2D(pts, u) {
               zLocal += Math.sign(sinT) * 0.036 * Math.pow(xE * yE, 0.32);
             }
           }
-          if (!preset.chassis && p.gripDepth > 0.35 && state.presetId !== 'english_straight' && cosT < -0.55 && curves.coveX !== undefined) {
-            const csX = (curves.gripCapRearX + curves.coveX) * 0.5, csD = Math.abs(x - csX);
-            if (csD < 0.52) {
-              const csE = Math.sin((1 - csD / 0.52) * Math.PI * 0.5) * Math.pow(clamp((-cosT - 0.55) / 0.45, 0, 1), 1.2);
-              y -= 0.042 * csE; zLocal += Math.sign(sinT) * 0.018 * csE;
-            }
-          }
           let z = rib.zCenter + zLocal;
 
           // Carve accurate station-by-station inner inlet (barrel free-float, receiver bedding, recoil lug seat, mag mortise)
@@ -463,17 +456,6 @@ function catmullRom2D(pts, u) {
             if (lw > 0 && ld > 0 && Math.abs(zRelInlet) < lw * 1.02) {
               const lRatio = Math.min(0.99, Math.abs(zRelInlet) / (lw * 1.02));
               y = Math.min(rib.top.y - 0.22, y + ld * (1 - 0.35 * lRatio * lRatio));
-            }
-          }
-
-          // Solid post-inlet fill behind trigger guard so zero hole can open along lower tang
-          if (!preset.chassis && cosT < -0.15 && curves.botPts && curves.gripCapFrontX !== undefined) {
-            const tgF = -6.22, tgR = Math.min(curves.gripCapFrontX, -7.25);
-            if (x <= tgF && x >= tgR) {
-              const tC = clamp((tgF - x) / Math.max(0.25, tgF - tgR), 0, 1);
-              const chordY = lerp(curves.botPts[7][1] - 0.12, curves.gripCapFrontY - 0.08, tC);
-              const lm = smoothstep(-0.15, -0.52, cosT);
-              if (y > chordY) y = lerp(y, chordY, lm);
             }
           }
 

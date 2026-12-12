@@ -2,7 +2,7 @@ import { getPhotoProfile, samplePhotoStation } from './photo-silhouette-loader.j
 // Gun-Smith Studio v120 — Independent Per-Category Photo-Calibrated Stock Profile Builders
 const lerp = (a, b, t) => a + (b - a) * t;
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-const alignGripCapRearY = (fx, fy, rx, d) => { const sl = (d.heelY - fy) / Math.min(-2, d.xButt - fx); return clamp(fy + sl * (rx - fx), fy + 0.06, fy + 0.16); };
+const alignGripCapRearY = (fx, fy, rx, d) => { const sl = (d.heelY - fy) / Math.min(-2, d.xButt - fx); return clamp(fy + sl * (rx - fx), fy + 0.04, fy + 0.14); };
 
 function sharedDatums(ctx) {
   const { p, rifle, xButt, xForend, getBarrelRadiusAtX } = ctx;
@@ -77,12 +77,12 @@ function buildClassicSporterCurves(d) {
   const gripOn = Math.min(1, Math.max(0.25, (d.p.gripDepth || 1.2) / 1.25));
   const angleRad = ((d.p.gripAngle || 52) * Math.PI) / 180;
   const gripDrop = 0.52 + Math.min(1.75, d.p.gripDepth || 1.15) * 0.40;
-  const gripCapFrontX = d.trigArchX - 0.36 - Math.cos(angleRad) * gripDrop * 0.56;
+  const gripCapFrontX = d.trigArchX - 0.55 - Math.cos(angleRad) * gripDrop * 0.65;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 0.78 * Math.max(0.6, gripOn);
+  const gripCapRearX = gripCapFrontX - 0.95 * Math.max(0.6, gripOn);
   const gripCapRearY = alignGripCapRearY(gripCapFrontX, gripCapFrontY, gripCapRearX, d);
-  const coveX = gripCapRearX - 1.12;
-  const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.72));
+  const coveX = gripCapRearX - 1.25;
+  const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.52));
   const combNoseY = -(d.p.dropComb || 0.45);
   const tangY = -0.22;
   const saddleY = Math.max(-0.74, Math.min(-0.60, combNoseY - 0.24));
