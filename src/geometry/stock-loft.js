@@ -369,10 +369,10 @@ function catmullRom2D(pts, u) {
           let x = midX + dxHalf * ribParam;
           let y = midY + dyHalf * ribParam;
           if (sinT > 0.22 && cosT > 0.15 && (rifle.id === 'm95m' || /straight|m95|k31|ross/i.test((rifle.actionType || '') + ' ' + (rifle.id || '')))) {
-            if (x <= -3.85 && x >= -7.45) {
-              const _nf = x > -4.15 ? (-3.85 - x) / 0.30 : (x < -6.75 ? (x - (-7.45)) / 0.70 : 1.0);
-              const _rm = smoothstep(0.24, 0.55, sinT) * smoothstep(0.16, 0.50, cosT);
-              y -= 0.30 * clamp(_nf, 0, 1) * _rm;
+            if (x <= -5.80 && x >= -7.45) {
+              const _nf = x > -5.94 ? (-5.80 - x) / 0.14 : (x < -6.85 ? (x - (-7.45)) / 0.60 : 1.0);
+              const _rm = smoothstep(0.24, 0.52, sinT) * smoothstep(0.16, 0.46, cosT);
+              y -= 0.28 * clamp(_nf, 0, 1) * _rm;
             }
           }
           if (ribParam < -0.15) {
