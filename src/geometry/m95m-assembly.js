@@ -86,43 +86,28 @@ export function buildM95MAssembly(ctx) {
             // Flush Rounded-Tip Upper Rear Tang w/ Central Cocking-Piece Slot (matches steyr M95M.jpeg & 480721)
             const tangPlan = new THREE.Shape();
             tangPlan.moveTo(-5.82, -0.31);
-            tangPlan.lineTo(-7.22, -0.26);
-            tangPlan.absarc(-7.22, 0, 0.26, -Math.PI / 2, Math.PI / 2, true);
+            tangPlan.lineTo(-6.70, -0.26);
+            tangPlan.absarc(-6.70, 0, 0.26, -Math.PI / 2, Math.PI / 2, true);
             tangPlan.lineTo(-5.82, 0.31);
             tangPlan.closePath();
             const tangSlot = new THREE.Path();
             tangSlot.moveTo(-5.88, -0.11);
-            tangSlot.lineTo(-7.04, -0.11);
-            tangSlot.lineTo(-7.04, 0.11);
+            tangSlot.lineTo(-6.54, -0.11);
+            tangSlot.lineTo(-6.54, 0.11);
             tangSlot.lineTo(-5.88, 0.11);
             tangSlot.closePath();
             tangPlan.holes.push(tangSlot);
-            const tangGeom = new THREE.ExtrudeGeometry(tangPlan, { depth: 0.16, bevelEnabled: true, bevelThickness: 0.018, bevelSize: 0.015, bevelSegments: 2 });
+            const tangGeom = new THREE.ExtrudeGeometry(tangPlan, { depth: 0.38, bevelEnabled: true, bevelThickness: 0.022, bevelSize: 0.015, bevelSegments: 2 });
             tangGeom.rotateX(Math.PI / 2);
             const tangMesh = new THREE.Mesh(tangGeom, metalMat);
-            tangMesh.position.set(0, -0.26, 0);
+            tangMesh.position.set(0, -0.24, 0);
             upperGrp.add(tangMesh);
             // Low flush side guide lips framing the open cocking-piece slot (no overhanging rear tab)
             [-0.22, 0.22].forEach(zRail => {
-              const slideRail = new THREE.Mesh(new THREE.BoxGeometry(1.26, 0.12, 0.09), metalMat);
-              slideRail.position.set(-6.48, -0.20, zRail);
+              const slideRail = new THREE.Mesh(new THREE.BoxGeometry(0.84, 0.10, 0.09), metalMat);
+              slideRail.position.set(-6.28, -0.19, zRail);
               upperGrp.add(slideRail);
             });
-            // Internal sear & ejector guide blades inside the open rear slide slot
-            [-0.085, 0.085].forEach(zBlade => {
-              const blade = new THREE.Mesh(new THREE.BoxGeometry(1.12, 0.12, 0.032), darkSteelMat);
-              blade.position.set(-6.46, -0.32, zBlade);
-              upperGrp.add(blade);
-            });
-            // Flush slotted rear tang screw seated inside rounded tang tail
-            const tangScrew = new THREE.Mesh(new THREE.CylinderGeometry(0.10, 0.10, 0.06, 16), boltSteelMat);
-            const tangPinX = -7.22;
-            tangScrew.position.set(tangPinX, -0.24, 0);
-            upperGrp.add(tangScrew);
-            const tangScrewSlot = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.025, 0.03), recessSlotMat);
-            tangScrewSlot.position.set(-7.22, -0.205, 0);
-            upperGrp.add(tangScrewSlot);
-
             tagPartGroup(upperGrp, 'Steyr M95M Upper Receiver', '32.05mm ring, stepped lug, hollow raceway & beveled tang');
             rifleGroup.add(upperGrp);
           }
@@ -563,15 +548,7 @@ export function buildM95MAssembly(ctx) {
             lowerGrp.add(tgBow);
 
             // 5g. Flush Wrist-Conforming Rounded-Tip Rear Mounting Tang + Slotted Rear Action Screw
-            const rTailX = -7.02;
-            const stStrapFront = evaluateStation(-6.30);
-            const stStrapRear = evaluateStation(rTailX);
-            const strapY1 = Math.max(tgTopY, stStrapFront.yBot + 0.105);
-            const strapY2 = stStrapRear.yBot + 0.115;
-            const rtDx = rTailX - (-6.30);
-            const rtDy = strapY2 - strapY1;
-            const rtLen = Math.hypot(rtDx, rtDy);
-            const rtAngle = Math.atan2(rtDy, rtDx) + Math.PI;
+            const strapY1 = tpY, rtLen = 0.40, rtAngle = 0;
             const rTangGrp = new THREE.Group();
             rTangGrp.position.set(-6.30, strapY1, 0);
             rTangGrp.rotation.z = rtAngle;
@@ -748,13 +725,13 @@ export function buildM95MAssembly(ctx) {
             addSlottedScrew(hwGrp, frontScrewX, fTopY + 0.14, fBotY - 0.04, 0.105, 0.21, true);
 
             // Rear Action / Tang Screw & 3/8" Pillar seated strictly flush beneath upper tang underside (-0.43")
-            const rTopY = -0.43;
-            const rBotY = lowerTangY2 + 0.02;
+            const rTopY = -0.60;
+            const rBotY = -1.62;
             const rLen = Math.max(0.72, rTopY - rBotY);
             const rPillar = new THREE.Mesh(new THREE.CylinderGeometry(0.1875, 0.1875, rLen, 18), brassPillarMat);
-            rPillar.position.set(-7.22, (rTopY + rBotY) * 0.5, 0);
+            rPillar.position.set(-6.68, (rTopY + rBotY) * 0.5, 0);
             hwGrp.add(rPillar);
-            addSlottedScrew(hwGrp, -7.22, rTopY + 0.12, rBotY + 0.06, 0.105, 0.21, true);
+            addSlottedScrew(hwGrp, -6.68, rTopY + 0.14, rBotY - 0.02, 0.105, 0.21, true);
 
             // Transverse Recoil Crossbolt bearing behind recoil lug spur (X = -1.36", Y = -1.04", clear of front pillar)
             const crossShaft = new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.135, 1.76, 16), boltSteelMat);
