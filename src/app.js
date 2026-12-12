@@ -4,8 +4,8 @@
 import { createStudioStore } from './state/store.js?v=127';
 import './backend/stock-designer-client.js?v=132';
 import './ui/ai-stock-designer-panel.js?v=132';
-import './scene/bordered-checkering.js?v=136';
-import './geometry/stock-hardware-accents.js?v=136';
+import './scene/bordered-checkering.js?v=137';
+import './geometry/stock-hardware-accents.js?v=137';
 import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=127';
 import { clamp, smoothstep, lerp } from './geometry/math.js?v=127';
 import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=127';
@@ -20,7 +20,7 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=136';
+} from './geometry/stock-architectures.js?v=137';
 import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=127';
 import { buildRifleAccessories } from './geometry/accessories.js?v=127';
 import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=127';
@@ -30,7 +30,7 @@ import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=127';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=127';
 import { createPBRMaterialBank } from './scene/pbr-materials.js?v=127';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=127';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=136';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=137';
 import { createBlueprints2D } from './views/blueprints-2d.js?v=127';
 import { createCadExporters } from './cad/cad-exports.js?v=127';
 import { bindStudioUI } from './ui/ui-bindings.js?v=127';
@@ -607,10 +607,11 @@ function bootGunSmithStudio() {
           // Integrated Flat-Bottom Forend Tracking / Arca Rail Plate (Chassis, PRS, Benchrest, Bullpup)
           if (preset.flatForendRail || preset.combType === 'benchrest' || state.presetId === 'modern_chassis' || state.presetId === 'prs_crossover') {
             const { xForend } = getStockBounds();
-            const railLen = Math.max(4.0, xForend - 1.2);
-            const stMid = evaluateStation(xForend * 0.45);
-            const flatPlate = new THREE.Mesh(new THREE.BoxGeometry(railLen, 0.18, Math.max(1.48, state.params.forendWidth * 0.92)), chassisMat);
-            flatPlate.position.set(railLen * 0.5 + 0.4, stMid.yBot - 0.04, 0);
+            const xR = 0.6, xF = Math.max(4.4, xForend - 1.6), stR = evaluateStation(xR), stF = evaluateStation(xF);
+            const rLen = Math.hypot(xF - xR, stF.yBot - stR.yBot), rW = Math.min(1.50, Math.min(stR.zBot, stF.zBot) * 1.72);
+            const flatPlate = new THREE.Mesh(new THREE.BoxGeometry(rLen, 0.14, rW), chassisMat);
+            flatPlate.position.set((xR + xF) * 0.5, (stR.yBot + stF.yBot) * 0.5 + 0.03, 0);
+            flatPlate.rotation.z = Math.atan2(stF.yBot - stR.yBot, xF - xR);
             rifleGroup.add(flatPlate);
           }
 
@@ -825,10 +826,10 @@ function bootGunSmithStudio() {
           rifleGroup.add(arGrip);
         }
 
-        if (state.showCheckering && !state.xrayMode && v71Arch !== 'billet_chassis' && !preset.chassis) {
+        if (state.showCheckering && !state.xrayMode && v71Arch !== 'billet_chassis' && !preset.chassis && state.presetId !== 'prs_crossover' && preset.combType !== 'benchrest') {
           const chkMaps = window.GSSCheckering ? window.GSSCheckering.createBorderedCheckeringMaps(THREE, 20) : getCheckeringMaps();
           const chkMat = new THREE.MeshStandardMaterial({
-            color: 0x2c190e,
+            color: 0xffffff,
             map: chkMaps.map,
             normalMap: chkMaps.normalMap,
             normalScale: new THREE.Vector2(1.85, 1.85),
