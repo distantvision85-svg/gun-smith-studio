@@ -382,16 +382,6 @@ function catmullRom2D(pts, u) {
             if (wW > 0.001 && Number.isFinite(p.wristHeight)) y -= (p.wristHeight - 1.42) * 0.55 * wW * wb;
             if (wT > 0.001 && Number.isFinite(p.toeDrop)) y += p.toeDrop * wT * wb;
           }
-          // Fill lower trigger-guard tang chord so wood sits 100% solid behind trigger guard (zero hole)
-          if (!preset.chassis && cosT < -0.18 && curves.botPts && curves.gripCapFrontX !== undefined) {
-            const tgF = curves.botPts[7][0] + 0.15, tgR = curves.gripCapFrontX;
-            if (x <= tgF && x >= tgR) {
-              const tC = clamp((tgF - x) / Math.max(0.25, tgF - tgR), 0, 1);
-              const chordY = lerp(curves.botPts[7][1] - 0.04, curves.gripCapFrontY, tC);
-              const lm = smoothstep(-0.18, -0.58, cosT);
-              if (y > chordY) y = lerp(y, chordY, lm);
-            }
-          }
           let zLocal = sinT * halfW;
           if (!preset.chassis && curves.topPts && curves.botPts && Math.abs(sinT) > 0.22) {
             const cnX = curves.topPts[4][0], cnY = curves.topPts[4][1], tX = curves.botPts[0][0], tY = curves.botPts[0][1], fD = cnX - x;
@@ -443,8 +433,13 @@ function catmullRom2D(pts, u) {
           const stInlet = evaluateInletProfileAtX(x - _relX, RIFLE_PROFILES[state.rifleId]);
           const rL = rifle.receiverLength || 6.5, rY = rifle.id === 'm95m' ? 0.16 : Math.max(0.16, Math.min(0.24, (rifle.breechOD || 1.15) * 0.18));
           const fY = x <= 0 ? rY : lerp(rY, Math.max(0.08, getBarrelRadiusAtX(xForend, rifle) * 0.36), clamp(x / Math.max(1, xForend), 0, 1));
-          if (cosT > 0.36 && x >= -rL - 0.85) {
-            y = lerp(y, Math.min(y, fY), smoothstep(-rL - 0.85, -rL + 0.35, x));
+          if (cosT > 0.36 && x >= -rL - 0.90) {
+            y = lerp(y, Math.min(y, fY), smoothstep(-rL - 0.90, -rL + 0.35, x));
+            if (x <= -5.80 && x >= -7.65) {
+              const tSup = smoothstep(-7.65, -7.25, x) * smoothstep(0.36, 0.72, cosT);
+              const minTangY = lerp(-0.24, -0.16, smoothstep(-7.55, -5.80, x));
+              if (y < minTangY) y = lerp(y, minTangY, tSup);
+            }
           }
           if (stInlet.halfWidth > 0 && cosT > 0.42) {
             const az = Math.abs(zRelInlet), hw = stInlet.halfWidth;
@@ -453,14 +448,14 @@ function catmullRom2D(pts, u) {
               const gY = stInlet.type === 'barrel_float' ? yOffInlet - sq * hw * 0.90
                 : stInlet.type === 'recoil_lug_seat' ? yOffInlet + stInlet.depthY * (1 - 0.12 * r * r)
                 : stInlet.type === 'receiver_mag_mortise' ? (az < (stInlet.magHalfWidth || 0.42) ? Math.max(rib.bot.y + 0.14, yOffInlet + stInlet.depthY * 0.72) : yOffInlet - sq * hw * 0.92)
-                : yOffInlet + Math.min(-0.28, stInlet.depthY * Math.sqrt(1 - r * r * 0.65));
+                : (x <= -5.85 ? Math.max(yOffInlet - 0.40, yOffInlet + stInlet.depthY * 0.5) : yOffInlet + Math.min(-0.28, stInlet.depthY * Math.sqrt(1 - r * r * 0.65)));
               const tY = lerp(Math.min(y, gY), fY, smoothstep(hw * 0.86, hw * 0.99, az));
               if (y > tY) y = tY;
             }
           }
 
           // Automatic underside inlet (trigger housing, bottom metal & mag well) tracking manual steel alignment
-          if (cosT < -0.35) {
+          if (cosT < -0.35 && x > -6.25) {
             const dualIn = evaluateDualInletAtX(x - _relX, RIFLE_PROFILES[state.rifleId]);
             const lw = dualIn && dualIn.lower ? dualIn.lower.halfWidth : 0;
             const ld = dualIn && dualIn.lower ? dualIn.lower.recessDepth : 0;
@@ -470,7 +465,16 @@ function catmullRom2D(pts, u) {
             }
           }
 
-          // Legacy M95M bolt scallop removed
+          // Solid post-inlet fill behind trigger guard so zero hole can open along lower tang
+          if (!preset.chassis && cosT < -0.15 && curves.botPts && curves.gripCapFrontX !== undefined) {
+            const tgF = -6.22, tgR = Math.min(curves.gripCapFrontX, -7.25);
+            if (x <= tgF && x >= tgR) {
+              const tC = clamp((tgF - x) / Math.max(0.25, tgF - tgR), 0, 1);
+              const chordY = lerp(curves.botPts[7][1] - 0.12, curves.gripCapFrontY - 0.08, tC);
+              const lm = smoothstep(-0.15, -0.52, cosT);
+              if (y > chordY) y = lerp(y, chordY, lm);
+            }
+          }
 
           // Smooth rounded forend nose taper at very tip (u > 0.97)
           if (u > 0.97 && xShift === 0) {
