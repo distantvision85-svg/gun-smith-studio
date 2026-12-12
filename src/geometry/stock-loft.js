@@ -434,21 +434,20 @@ function catmullRom2D(pts, u) {
           const zRelInlet = z - _relZ;
           const yOffInlet = _relY;
           const stInlet = evaluateInletProfileAtX(x - _relX, RIFLE_PROFILES[state.rifleId]);
-          if (stInlet.halfWidth > 0 && cosT > 0.28 && Math.abs(zRelInlet) < stInlet.halfWidth * 0.98) {
-            const ratio = Math.min(0.99, Math.abs(zRelInlet) / stInlet.halfWidth);
-            let grooveY;
-            if (stInlet.type === 'barrel_float') {
-              grooveY = yOffInlet - Math.sqrt(1 - ratio * ratio) * stInlet.halfWidth * 0.90;
-            } else if (stInlet.type === 'recoil_lug_seat') {
-              grooveY = yOffInlet + stInlet.depthY * (1 - 0.12 * ratio * ratio);
-            } else if (stInlet.type === 'receiver_mag_mortise') {
-              grooveY = Math.abs(zRelInlet) < (stInlet.magHalfWidth || 0.42)
-                ? Math.max(rib.bot.y + 0.14, yOffInlet + stInlet.depthY * 0.72)
-                : yOffInlet - Math.sqrt(1 - ratio * ratio) * stInlet.halfWidth * 0.92;
-            } else {
-              grooveY = yOffInlet + Math.min(-0.28, stInlet.depthY * Math.sqrt(1 - ratio * ratio * 0.65));
+          if (stInlet.halfWidth > 0 && cosT > 0.32) {
+            const rL = rifle.receiverLength || 6.5, rY = rifle.id === 'm95m' ? 0.14 : Math.max(0.14, Math.min(0.22, (rifle.breechOD || 1.15) * 0.16));
+            const fY = x <= 0 ? rY : lerp(rY, Math.max(0.06, getBarrelRadiusAtX(xForend, rifle) * 0.32), clamp(x / Math.max(1, xForend), 0, 1));
+            if (x >= -rL - 0.25 && cosT > 0.46) y = Math.min(y, fY);
+            const az = Math.abs(zRelInlet), hw = stInlet.halfWidth;
+            if (az < hw * 1.06) {
+              const r = Math.min(0.99, az / hw), sq = Math.sqrt(1 - r * r);
+              const gY = stInlet.type === 'barrel_float' ? yOffInlet - sq * hw * 0.90
+                : stInlet.type === 'recoil_lug_seat' ? yOffInlet + stInlet.depthY * (1 - 0.12 * r * r)
+                : stInlet.type === 'receiver_mag_mortise' ? (az < (stInlet.magHalfWidth || 0.42) ? Math.max(rib.bot.y + 0.14, yOffInlet + stInlet.depthY * 0.72) : yOffInlet - sq * hw * 0.92)
+                : yOffInlet + Math.min(-0.28, stInlet.depthY * Math.sqrt(1 - r * r * 0.65));
+              const tY = lerp(Math.min(y, gY), Math.min(y, fY), smoothstep(hw * 0.88, hw * 1.06, az));
+              if (y > tY) y = tY;
             }
-            if (y > grooveY) y = grooveY;
           }
 
           // Automatic underside inlet (trigger housing, bottom metal & mag well) tracking manual steel alignment
@@ -462,12 +461,7 @@ function catmullRom2D(pts, u) {
             }
           }
 
-          // Smooth feathered sporter bolt-handle scallop on Steyr M95M (+Z side)
-          if (state.rifleId === 'm95m' && x < -4.95 && x > -6.15 && sinT > 0.35 && cosT > 0.12) {
-            const nU = Math.sin(((x - -6.15) / 1.20) * Math.PI);
-            const sMask = smoothstep(0.35, 0.88, sinT) * smoothstep(0.12, 0.68, cosT);
-            y -= 0.24 * nU * nU * sMask;
-          }
+          // Legacy M95M bolt scallop removed
 
           // Smooth rounded forend nose taper at very tip (u > 0.97)
           if (u > 0.97 && xShift === 0) {

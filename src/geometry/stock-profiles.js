@@ -17,10 +17,10 @@ function sharedDatums(ctx) {
   const toeX = xButt + buttH * Math.tan(pitchRad);
 
   const isM95 = rifle.id === 'm95m';
-  const breechTopY = isM95 ? 0.24 : Math.max(0.22, Math.min(0.36, (rifle.breechOD || 1.15) * 0.24));
-  const recCrestY = isM95 ? 0.14 : Math.max(0.18, Math.min(0.30, (rifle.receiverWidth || 1.25) * 0.22));
-  const forendMidY = Math.max(0.18, getBarrelRadiusAtX(xForend * 0.55, rifle) * 0.65);
-  const forendTipY = Math.max(0.10, getBarrelRadiusAtX(xForend, rifle) * 0.45);
+  const breechTopY = isM95 ? 0.14 : Math.max(0.14, Math.min(0.22, (rifle.breechOD || 1.15) * 0.16));
+  const recCrestY = breechTopY;
+  const forendMidY = lerp(breechTopY, Math.max(0.06, getBarrelRadiusAtX(xForend, rifle) * 0.32), 0.55);
+  const forendTipY = Math.max(0.06, getBarrelRadiusAtX(xForend, rifle) * 0.32);
   const magDepthNeeded = rifle.id === 'vl63' ? 2.12 : (isM95 ? 1.88 : Math.max(1.98, Math.min(2.28, (rifle.magBoxDepth || 1.95) + 0.18)));
   const magBellyY = -magDepthNeeded;
   const frontBellyY = isM95 ? -1.78 : (rifle.id === 'vl63' ? -1.96 : -Math.max(1.68, Math.min(2.02, Math.max(rifle.recoilLugDepth || 1.05, magDepthNeeded * 0.88) + 0.24)));
@@ -93,7 +93,7 @@ function buildClassicSporterCurves(d) {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.36),
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.52), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + schnabel
@@ -119,7 +119,7 @@ function buildMonteCarloCurves(d) {
     heelStepX: d.xButt + 1.55, heelStepY: d.heelY + 0.06,
     combRearX, combRearY, combMidY: combNoseY + 0.14,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.24), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.78),
     forendMidBotY: d.forendMidBotY, forendTipBotY: d.forendTipBotY + (d.p.forendTip === 'schnabel' ? -0.34 : 0)
@@ -144,7 +144,7 @@ function buildBavarianHogbackCurves(d) {
     heelStepX: d.xButt + 1.10, heelStepY: lerp(d.heelY, combRearY, 0.55),
     combRearX, combRearY, combMidY: combNoseY + 0.36,
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.26), toe2Y: lerp(d.toeY, coveY, 0.54), toe3Y: lerp(d.toeY, coveY, 0.80),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY - 0.38
@@ -177,7 +177,7 @@ function buildEnglishStraightCurves(d) {
     heelStepX: d.xButt + 1.15, heelStepY: lerp(d.heelY, combRearY, 0.50),
     combRearX, combRearY, combMidY: lerp(combNoseY, d.heelY, 0.38),
     combNoseX: coveX, combNoseY, wristX: gripCapRearX, saddleY,
-    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY + 0.06,
+    tangTailX: gripCapFrontX + 0.15, tangY, bridgeX: d.trigArchX + 0.20, bridgeY: d.recCrestY,
     coveX, coveY, gripCapRearX, gripCapRearY, gripCapFrontX, gripCapFrontY,
     toe1Y: lerp(d.toeY, coveY, 0.25), toe2Y: lerp(d.toeY, coveY, 0.50), toe3Y: lerp(d.toeY, coveY, 0.75),
     forendMidBotY: d.forendMidBotY + 0.08, forendTipBotY: d.forendTipBotY + 0.06
