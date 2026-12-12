@@ -369,10 +369,10 @@ function catmullRom2D(pts, u) {
           let x = midX + dxHalf * ribParam;
           let y = midY + dyHalf * ribParam;
           if (sinT > 0.22 && cosT > 0.15 && (rifle.id === 'm95m' || /straight|m95|k31|ross/i.test((rifle.actionType || '') + ' ' + (rifle.id || '')))) {
-            if (x <= -3.85 && x >= -6.65) {
-              const _nf = x > -4.05 ? (-3.85 - x) / 0.20 : (x < -6.05 ? (x - (-6.65)) / 0.60 : 1.0);
-              const _rm = clamp((sinT - 0.22) / 0.22, 0, 1) * clamp((cosT - 0.15) / 0.22, 0, 1);
-              y -= 0.42 * clamp(_nf, 0, 1) * _rm;
+            if (x <= -3.85 && x >= -7.45) {
+              const _nf = x > -4.15 ? (-3.85 - x) / 0.30 : (x < -6.75 ? (x - (-7.45)) / 0.70 : 1.0);
+              const _rm = smoothstep(0.24, 0.55, sinT) * smoothstep(0.16, 0.50, cosT);
+              y -= 0.30 * clamp(_nf, 0, 1) * _rm;
             }
           }
           if (ribParam < -0.15) {
@@ -382,14 +382,7 @@ function catmullRom2D(pts, u) {
             if (wW > 0.001 && Number.isFinite(p.wristHeight)) y -= (p.wristHeight - 1.42) * 0.55 * wW * wb;
             if (wT > 0.001 && Number.isFinite(p.toeDrop)) y += p.toeDrop * wT * wb;
           }
-          if (p.gripDepth > 0.35 && !preset.chassis && state.presetId !== 'english_straight' && cosT < -0.25 && curves.gripCapFrontX !== undefined) {
-            const gF = curves.botPts[7][0] - 0.12, gT = curves.gripCapFrontX;
-            if (x <= gF && x >= gT - 0.35) {
-              const tF = clamp((gF - x) / Math.max(0.6, gF - gT), 0, 1), lm = Math.pow(Math.max(0, -cosT), 1.5);
-              if (tF > 0.06 && tF < 0.94) { const gr = Math.max(0, Math.sin(tF * Math.PI * 6)) * Math.sin(tF * Math.PI); y += gr * 0.075 * lm; x -= gr * 0.035 * lm; }
-              const tp = Math.exp(-Math.pow((x - gT) / 0.36, 2)); halfW *= (1 - 0.34 * tp * lm); y -= 0.14 * tp * lm;
-            }
-          }
+          // Solid flush pistol grip front (no scalloped gap behind trigger guard tang)
           let zLocal = sinT * halfW;
           if (!preset.chassis && curves.topPts && curves.botPts && Math.abs(sinT) > 0.22) {
             const cnX = curves.topPts[4][0], cnY = curves.topPts[4][1], tX = curves.botPts[0][0], tY = curves.botPts[0][1], fD = cnX - x;

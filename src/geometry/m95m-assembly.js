@@ -563,11 +563,11 @@ export function buildM95MAssembly(ctx) {
             lowerGrp.add(tgBow);
 
             // 5g. Flush Wrist-Conforming Rounded-Tip Rear Mounting Tang + Slotted Rear Action Screw
-            const rTailX = -7.22;
+            const rTailX = -7.02;
             const stStrapFront = evaluateStation(-6.30);
             const stStrapRear = evaluateStation(rTailX);
-            const strapY1 = Math.max(tgTopY, stStrapFront.yBot + 0.04);
-            const strapY2 = stStrapRear.yBot + 0.04;
+            const strapY1 = Math.max(tgTopY, stStrapFront.yBot + 0.105);
+            const strapY2 = stStrapRear.yBot + 0.115;
             const rtDx = rTailX - (-6.30);
             const rtDy = strapY2 - strapY1;
             const rtLen = Math.hypot(rtDx, rtDy);

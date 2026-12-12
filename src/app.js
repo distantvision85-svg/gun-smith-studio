@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — Modular ES Orchestrator
-// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=127, vl63-assembly.js,
+// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=138, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
 import { createStudioStore } from './state/store.js?v=127';
 import './backend/stock-designer-client.js?v=132';
@@ -26,7 +26,7 @@ import { buildRifleAccessories } from './geometry/accessories.js?v=127';
 import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=127';
 import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=127';
 import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=127';
-import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=127';
+import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=138';
 import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=127';
 import { createPBRMaterialBank } from './scene/pbr-materials.js?v=127';
 import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=127';
