@@ -187,8 +187,9 @@ function catmullRom2D(pts, u) {
         : (rifle.magBoxWidth || 0.86)) * 0.5 + ((mSpec && mSpec.tolerances && mSpec.tolerances.beddingSkim_in) || 0.018);
       let lower = { type: 'solid_belly', halfWidth: 0, recessDepth: 0, isThrough: false };
 
-      if (Math.abs(x - frontScrewX) <= 0.28 || Math.abs(x - rearScrewX) <= 0.28) {
-        lower = { type: 'pillar_escutcheon_bore', halfWidth: 0.22, recessDepth: 0.25, isThrough: true };
+      if (Math.min(Math.abs(x - frontScrewX), Math.abs(x - rearScrewX)) <= 0.30) {
+        const _sd = Math.min(Math.abs(x - frontScrewX), Math.abs(x - rearScrewX));
+        lower = { type: 'pillar_escutcheon_bore', halfWidth: 0.24, recessDepth: 0.06 * smoothstep(0.30, 0.08, _sd), isThrough: true };
       } else if (x <= magFrontX + 0.35 && x >= magRearX - 0.25) {
         // Bottom-metal / solid-bottom magazine housing flange step (#507670 on M95M, #610 on VL63)
         lower = { type: 'lower_bottom_metal_flange', halfWidth: magHalfW + 0.14, recessDepth: 0.10, isThrough: true };
@@ -631,19 +632,21 @@ function catmullRom2D(pts, u) {
           const cosT = se.cosS;
           const sinT = se.sinS;
           const tVert = (1 - cosT) * 0.5;
-          const halfW = lerp(rib.zTop, rib.zBot, Math.pow(tVert, 0.72));
+          let halfW = lerp(rib.zTop, rib.zBot, Math.pow(tVert, 0.72));
+          if (!preset.chassis && preset.combType !== 'benchrest' && midX > 0.2 && tVert > 0.45) halfW *= 1 + 0.06 * Math.sin((tVert - 0.45) / 0.55 * Math.PI);
           let ribParam = cosT;
           if (preset.combType === 'benchrest' && midX >= -0.5 && cosT < -0.55) ribParam = -0.86;
 
           const x = midX + dxHalf * ribParam;
-          const y = midY + dyHalf * ribParam;
+          let y = midY + dyHalf * ribParam;
+          if (ribParam < -0.15) { const wb = Math.abs(ribParam), f = smoothstep(-0.6, 2.2, midX), r = smoothstep(-6.8, -5.4, midX) * (1 - smoothstep(-0.6, 1.2, midX)), w = smoothstep(-10.8, -9.2, midX) * (1 - smoothstep(-6.8, -5.4, midX)); y -= (((p.forendDepth ?? 1.20) - 1.20) * f + ((p.receiverStockDepth ?? 1.54) - 1.54) * r + ((p.wristHeight ?? 1.42) - 1.42) * w) * 0.55 * wb; }
           let zLocal = sinT * halfW;
           if (p.gripDepth > 0.25 && midX < -6.8 && midX > -9.4 && sinT * palmDir > 0 && cosT < 0.2) {
             const gEnv = Math.sin(((midX - -9.4) / 2.6) * Math.PI);
-            zLocal += palmDir * 0.11 * gEnv * Math.abs(sinT);
+            zLocal += palmDir * (p.palmSwell ?? 0.09) * gEnv * Math.abs(sinT);
           }
           // Subtle +0.010" outward surface offset prevents Z-fighting while hugging exact hull
-          const z = rib.zCenter + zLocal + side * 0.005;
+          const z = rib.zCenter + zLocal + side * 0.003;
           positions.push(x, y, z);
           const uScale = zone === 'forend' ? 3.2 : 1.5;
           const vScale = zone === 'forend' ? 1.1 : 0.9;

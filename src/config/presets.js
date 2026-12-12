@@ -15,7 +15,7 @@
         receiverWidth: 1.060,
         receiverLength: 6.85,
         frontScrewX: -0.65,
-        rearScrewX: -7.35,
+        rearScrewX: -6.68,
         recoilLugX: -0.65,
         recoilLugDepth: 1.05,
         recoilLugWidth: 0.85,
@@ -43,7 +43,7 @@
             detail: 'Unlike the open en-bloc drop-through chute on standard M95s, the M95M feeds from 5-round stripper clips in a closed-bottom fixed box. Maintain >= 0.350" wood wall thickness around the magazine well.'
           },
           {
-            id: 'FLAG 3', title: 'Rear Action Screw & Tang Offset (-7.350")',
+            id: 'FLAG 3', title: 'Rear Action Screw & Tang Offset (-6.680")',
             detail: 'Rear pillar bore (0.375" OD) at X=-7.350" must terminate cleanly into the trigger guard tang strap ahead of the pistol grip cap sweep (X=-8.100") to avoid breakout.'
           }
         ],
@@ -54,7 +54,7 @@
           ['Trigger Guard Assembly (M95 Ref)', '7.875" L × 0.75" W × 2.625" H', 'Verified', 'APEX Gun Parts (MNLR-0142)', '0.63 lb surplus housing ref.', 7.875],
           ['Receiver Ring OD', '1.262" (32.05 mm)', 'Extrapolated', 'Steyr M95M CAD DB v4', '+0.015" radial bedding', 1.262],
           ['Barrel Forend Tip OD', '0.760" (19.30 mm)', 'Extrapolated', 'Steyr M95M CAD DB v4', '+0.040" radial float', 0.760],
-          ['Rear Action Screw Offset', '-7.350" (-186.69 mm)', 'Extrapolated', 'Steyr M95M CAD DB v4', '3/8" OD pillar, >=0.50" grip gap', -7.350],
+          ['Rear Action Screw Offset', '-6.680" (-169.67 mm)', 'Extrapolated', 'Steyr M95M CAD DB v4', '3/8" OD pillar, >=0.50" grip gap', -7.350],
           ['Receiver Main Body Width', '1.060" (26.92 mm)', 'Unverified', 'Bench Caliper Req. (CAD DB)', '±0.015" (1/8" R internal corners)', 1.060],
           ['Receiver Main Body Length', '6.850" (173.99 mm)', 'Unverified', 'Bench Caliper Req. (CAD DB)', '±0.015" from X=0', 6.850],
           ['Recoil Lug Face (X)', '-0.650" (0.32"T × 0.85"W × 1.05"D)', 'Unverified', 'Bench Caliper Req. (CAD DB)', '0.000" rear / +0.015" front', -0.650],

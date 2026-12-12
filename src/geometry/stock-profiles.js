@@ -2,7 +2,7 @@ import { getPhotoProfile, samplePhotoStation } from './photo-silhouette-loader.j
 // Gun-Smith Studio v120 — Independent Per-Category Photo-Calibrated Stock Profile Builders
 const lerp = (a, b, t) => a + (b - a) * t;
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-const alignGripCapRearY = (fx, fy, rx, d) => { const sl = (d.heelY - fy) / Math.min(-2, d.xButt - fx); return clamp(fy + sl * (rx - fx), fy + 0.28, fy + 0.72); };
+const alignGripCapRearY = (fx, fy, rx, d) => { const sl = (d.heelY - fy) / Math.min(-2, d.xButt - fx); return clamp(fy + sl * (rx - fx), fy + 0.06, fy + 0.16); };
 
 function sharedDatums(ctx) {
   const { p, rifle, xButt, xForend, getBarrelRadiusAtX } = ctx;
@@ -79,7 +79,7 @@ function buildClassicSporterCurves(d) {
   const gripDrop = 0.52 + Math.min(1.75, d.p.gripDepth || 1.15) * 0.40;
   const gripCapFrontX = d.trigArchX - 0.36 - Math.cos(angleRad) * gripDrop * 0.56;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 0.54 * Math.max(0.6, gripOn);
+  const gripCapRearX = gripCapFrontX - 0.78 * Math.max(0.6, gripOn);
   const gripCapRearY = alignGripCapRearY(gripCapFrontX, gripCapFrontY, gripCapRearX, d);
   const coveX = gripCapRearX - 1.12;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.72));
@@ -106,7 +106,7 @@ function buildMonteCarloCurves(d) {
   const gripDrop = 0.58 + Math.min(1.75, d.p.gripDepth || 1.22) * 0.44;
   const gripCapFrontX = d.trigArchX - 0.34 - Math.cos(angleRad) * gripDrop * 0.54;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 0.54 * gripOn;
+  const gripCapRearX = gripCapFrontX - 0.78 * gripOn;
   const gripCapRearY = alignGripCapRearY(gripCapFrontX, gripCapFrontY, gripCapRearX, d);
   const coveX = gripCapRearX - 1.10;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.74));
@@ -131,7 +131,7 @@ function buildBavarianHogbackCurves(d) {
   const gripDrop = 0.58 + Math.min(1.75, d.p.gripDepth || 1.22) * 0.44;
   const gripCapFrontX = d.trigArchX - 0.34 - Math.cos(angleRad) * gripDrop * 0.52;
   const gripCapFrontY = d.trigArchY - Math.sin(angleRad) * gripDrop;
-  const gripCapRearX = gripCapFrontX - 0.54;
+  const gripCapRearX = gripCapFrontX - 0.78;
   const gripCapRearY = alignGripCapRearY(gripCapFrontX, gripCapFrontY, gripCapRearX, d);
   const coveX = gripCapRearX - 1.12;
   const coveY = Math.max(d.toeY + 1.35, Math.min(d.trigArchY - 0.35, gripCapRearY + 0.74));
