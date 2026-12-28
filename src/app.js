@@ -3834,10 +3834,11 @@ window.__gssRenderFootprintRefs = function(rifle, footprintId) {
     const imgs = entry.images || [];
     const comps = entry.componentKeys || [];
     if (badge) badge.textContent = `${imgs.length} Photo${imgs.length === 1 ? '' : 's'}`;
+    const escAttr = (s) => String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     grid.innerHTML = imgs.map(im => `
-      <button type="button" data-ref-url="${im.url}" data-ref-title="${(im.title || '').replace(/"/g, '&quot;')}"
+      <button type="button" data-ref-url="${escAttr(im.url)}" data-ref-title="${escAttr(im.title)}"
         class="group relative aspect-[4/3] rounded overflow-hidden border border-slate-700/80 bg-slate-900 hover:border-sky-400 transition">
-        <img src="${im.url}" loading="lazy" alt="${(im.title || '').replace(/"/g, '&quot;')}"
+        <img src="${escAttr(im.url)}" loading="lazy" alt="${escAttr(im.title)}"
           class="w-full h-full object-cover group-hover:scale-105 transition duration-200" />
       </button>
     `).join('');
