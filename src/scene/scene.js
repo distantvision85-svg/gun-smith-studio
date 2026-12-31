@@ -20,6 +20,10 @@ export function disposeObject3DRecursive(root) {
       for (const m of mats) {
         if (m && !m.userData?.sharedCached && typeof m.dispose === 'function' && !disposedMats.has(m)) {
           disposedMats.add(m);
+          ['map', 'normalMap', 'roughnessMap', 'bumpMap', 'metalnessMap', 'aoMap', 'emissiveMap'].forEach(k => {
+            const tex = m[k];
+            if (tex && !tex.userData?.sharedCached && typeof tex.dispose === 'function') tex.dispose();
+          });
           m.dispose();
         }
       }
@@ -108,6 +112,8 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
 
       const rt = pmrem.fromScene(envScene, 0.025);
       pmrem.dispose();
+      disposeObject3DRecursive(envScene);
+      domeTex.dispose();
       return rt.texture;
     }
 
@@ -128,6 +134,8 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       renderer.domElement.style.touchAction = 'none';
       renderer.domElement.style.cursor = 'grab';
+      renderer.domElement.addEventListener('webglcontextlost', (e) => { e.preventDefault(); }, false);
+      renderer.domElement.addEventListener('webglcontextrestored', () => { needsRender = true; }, false);
       host.appendChild(renderer.domElement);
 
       studioEnvTex = buildStudioEnvMap(renderer);

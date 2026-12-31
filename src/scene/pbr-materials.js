@@ -183,7 +183,7 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
           if (imgEl) {
             imgEl.addEventListener('load', () => {
               applyImg();
-              scheduleRebuildRifle3D();
+              if (typeof onTextureReady === 'function') onTextureReady();
             }, { once: true });
           }
         }

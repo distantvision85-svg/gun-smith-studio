@@ -17,6 +17,7 @@ function mountAIStockDesignerPanel() {
     if (!pr) return (out.textContent = 'Enter a prompt first.');
     out.textContent = 'Designing + auditing...'; cad.disabled = true; cad.style.opacity = '.5';
     try {
+      if (!window.GSSStockDesigner) throw new Error('Stock designer client not loaded');
       const d = window.activeModelDatums || { receiver_width_in: 1.35, barrel_breech_od_in: 1.20 };
       last = await window.GSSStockDesigner.designStock(pr, d, { category: cat });
       out.textContent = JSON.stringify({ category: last.category, benchmarks: last.benchmarks_used, audit: last.audit, resolved: last.resolved }, null, 2);
@@ -24,12 +25,15 @@ function mountAIStockDesignerPanel() {
     } catch (e) { out.textContent = `Error: ${e.message}`; }
   };
   cad.onclick = async () => {
-    if (!last?.spec) return;
+    if (!last?.spec || cad.disabled) return;
+    cad.disabled = true; cad.style.opacity = '.5';
     out.textContent = 'Compiling B-Rep CAD...';
     try {
+      if (!window.GSSStockDesigner) throw new Error('Stock designer client not loaded');
       const d = window.activeModelDatums || { receiver_width_in: 1.35, barrel_breech_od_in: 1.20 };
       const r = await window.GSSStockDesigner.compileStockSpec(last.spec, d); if (r.glb_base64 && window.gssLoadAICompiledGlb) window.gssLoadAICompiledGlb(r.glb_base64); out.textContent = JSON.stringify({ engine: r.engine, bounds_in: r.bounds_in, cnc_bed_pass: r.cnc_bed_pass, loaded: Boolean(r.glb_base64) }, null, 2);
     } catch (e) { out.textContent = `CAD Error: ${e.message}`; }
+    finally { cad.disabled = false; cad.style.opacity = '1'; }
   };
 }
 document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', mountAIStockDesignerPanel) : mountAIStockDesignerPanel();

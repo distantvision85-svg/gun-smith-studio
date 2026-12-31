@@ -1,4 +1,4 @@
-export function initPartInspector({ THREE, getCamera, getRifleGroup, hostSelector = '#webgl-host-main' }) {
+export function initPartInspector({ THREE, getCamera, getRifleGroup, requestRender, hostSelector = '#webgl-host-main' }) {
   const host = document.querySelector(hostSelector);
   if (!host || document.getElementById('gss-part-inspector')) return;
   const card = document.createElement('div');
@@ -13,6 +13,7 @@ export function initPartInspector({ THREE, getCamera, getRifleGroup, hostSelecto
     if (!activeObj) return;
     activeObj.visible = !activeObj.visible;
     card.querySelector('#pi-vis').textContent = activeObj.visible ? 'Hide' : 'Show';
+    if (typeof requestRender === 'function') requestRender();
   };
   host.addEventListener('pointerdown', (e) => { downPt = { x: e.clientX, y: e.clientY }; });
   host.addEventListener('pointerup', (e) => {

@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — Sidebar, Viewport, GLB Auto-Loader (275 Footprints), Dashboard & Settings UI Bindings
-import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=127';
+import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=140';
 
 export function bindStudioUI(ctx) {
   const {
@@ -11,7 +11,8 @@ export function bindStudioUI(ctx) {
     handleDatabaseImport, selectRifle, applyPreset, switchPane,
     exportStockSTL, exportActionSTL, export2DDXF, exportCurrentCAD,
     generateTwoSidedCncDxf, exportInletCuttersSTL, exportCompleteAssemblySTL,
-    showToast, getActiveCanadianClass, setActiveCanadianClass
+    showToast, getActiveCanadianClass, setActiveCanadianClass,
+    getActiveDbCategory, setActiveDbCategory, CALIPER_STORAGE_KEY
   } = ctx;
 
   const THREE = window.THREE;
@@ -19,7 +20,7 @@ export function bindStudioUI(ctx) {
 
       if (window.__gssBootstrapped) return;
       window.__gssBootstrapped = true;
-      if (window.lucide) lucide.createIcons();
+      if (window.lucide) window.lucide.createIcons();
       try { populateRifleDropdown(); } catch (err) { console.error('populateRifleDropdown:', err); }
       try { renderSliders(); } catch (err) { console.error('renderSliders:', err); }
       try { initSkinSwatches(); } catch (err) { console.error('initSkinSwatches:', err); }
@@ -757,7 +758,7 @@ export function bindStudioUI(ctx) {
         (scheduleActionMotionUpdate || scheduleRebuildRifle3D)();
       });
       document.getElementById('set-db-cat').addEventListener('change', e => {
-        activeDbCategory = e.target.value;
+        if (typeof setActiveDbCategory === 'function') setActiveDbCategory(e.target.value);
         try { localStorage.setItem('gss_db_cat', e.target.value); } catch (err) {}
         if (typeof renderSpecsPane === 'function') renderSpecsPane();
       });
@@ -801,14 +802,16 @@ export function bindStudioUI(ctx) {
           cameraFov: document.getElementById('set-camera-fov').value,
           bpTheme: document.getElementById('set-bp-theme').value,
           cadUnits: state.cadUnits,
-          dbCat: activeDbCategory
+          dbCat: typeof getActiveDbCategory === 'function' ? getActiveDbCategory() : 'All'
         };
         const blob = new Blob([JSON.stringify(profile, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
+        a.href = url;
         a.download = 'gun_smith_studio_ui_profile.json';
+        document.body.appendChild(a);
         a.click();
-        URL.revokeObjectURL(a.href);
+        setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 400);
         showToast('Exported UI settings profile');
       });
       document.getElementById('btn-clear-calipers').addEventListener('click', () => {
@@ -839,7 +842,7 @@ export function bindStudioUI(ctx) {
         state.explodePct = 0;
         const _sg2 = sceneMgr.getStudioGrid(); if (_sg2) _sg2.visible = true; sceneMgr.requestRender();
         if (window.studioAxes) window.studioAxes.visible = false;
-        activeDbCategory = 'All';
+        if (typeof setActiveDbCategory === 'function') setActiveDbCategory('All');
         syncSettingsDrawer();
         syncUIAndScene();
         if (typeof renderSpecsPane === 'function') renderSpecsPane();
@@ -862,7 +865,7 @@ export function bindStudioUI(ctx) {
         const savedBp = localStorage.getItem('gss_bp_theme'); if (savedBp) applyBpTheme(savedBp);
         const savedCadU = localStorage.getItem('gss_cad_units'); if (savedCadU) state.cadUnits = savedCadU;
         if (localStorage.getItem('gss_part_tooltips') === '0') state.showPartTooltips = false;
-        const savedDbCat = localStorage.getItem('gss_db_cat'); if (savedDbCat) activeDbCategory = savedDbCat;
+        const savedDbCat = localStorage.getItem('gss_db_cat'); if (savedDbCat && typeof setActiveDbCategory === 'function') setActiveDbCategory(savedDbCat);
         const savedScraper = localStorage.getItem('gss_scraper_url');
         if (savedScraper && document.getElementById('set-scraper-url')) document.getElementById('set-scraper-url').value = savedScraper;
       } catch (e) {}

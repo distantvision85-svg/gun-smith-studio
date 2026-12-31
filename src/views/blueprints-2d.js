@@ -1,7 +1,8 @@
 // Gun-Smith Studio v88 — 2D Orthographic CAD Blueprints (Side, Top, Cross-Section Slicer)
-import { classifyActionArchitecture } from '../geometry/action-families.js?v=127';
+import { classifyActionArchitecture } from '../geometry/action-families.js?v=140';
 export function createBlueprints2D({
   state, RIFLE_PROFILES, STOCK_PRESETS,
+  catmullRom2D, lerp,
   getStockBounds, getBarrelRadiusAtX, getUnifiedStockControlCurves,
   evaluateStation, evaluateInletProfileAtX, evaluateDualInletAtX,
   classifySidewallThickness, computeEnvelopeKPIs, fmtDim

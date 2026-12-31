@@ -1,4 +1,4 @@
-function getAuthHeaders_() { const t = (typeof localStorage !== 'undefined' && localStorage.getItem('gss_api_token')) || ''; return t ? { 'Content-Type': 'application/json', Authorization: 'Bearer ' + t } : { 'Content-Type': 'application/json' }; }
+function getAuthHeaders_() { const t = ((typeof localStorage !== 'undefined' && localStorage.getItem('gss_api_token')) || '').trim(); return t ? { 'Content-Type': 'application/json', Authorization: /^(Bearer|Basic)\s/i.test(t) ? t : 'Bearer ' + t } : { 'Content-Type': 'application/json' }; }
 const CLOUD_RUN_BASE = (typeof location !== 'undefined' && location.hostname.endsWith('github.io')) ? 'https://apps-backend-659234514529.us-west1.run.app' : '';
 
 /**
@@ -151,7 +151,10 @@ export async function submitServerJob(endpoint, payload, onProgress = null) {
     };
     es.onerror = () => {
       es.close();
-      fetch(`${CLOUD_RUN_BASE}/api/jobs/${job_id}`, { credentials: 'include' }).then(r => r.json()).then(d => {
+      fetch(`${CLOUD_RUN_BASE}/api/jobs/${job_id}`, { credentials: 'include', headers: getAuthHeaders_() }).then(r => {
+        if (!r.ok) throw new Error(`Job status HTTP ${r.status}`);
+        return r.json();
+      }).then(d => {
         if (d.status === 'done') resolve(d.result);
         else reject(new Error(d.error || 'SSE stream interrupted'));
       }).catch(reject);

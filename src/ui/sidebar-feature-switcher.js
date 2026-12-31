@@ -17,14 +17,23 @@ export function initSidebarFeatureSwitcher() {
     return { key, label, el };
   });
 
-  select.innerHTML = meta.map(m => `<option value="${m.key}">${m.label}</option>`).join('');
+  select.replaceChildren();
+  meta.forEach(m => {
+    const opt = document.createElement('option');
+    opt.value = m.key;
+    opt.textContent = m.label;
+    select.appendChild(opt);
+  });
 
-  let stackSetting = localStorage.getItem('gss_feature_stack_count') || '1';
+  const safeGet = (k, fb) => { try { return localStorage.getItem(k) || fb; } catch { return fb; } };
+  const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+
+  let stackSetting = safeGet('gss_feature_stack_count', '1');
   if (stackSelect) stackSelect.value = stackSetting;
 
   // Default focused feature: Stock Style Preset (or first section)
   const defaultKey = (meta.find(m => /stock_style/i.test(m.key)) || meta[0]).key;
-  let activeKey = localStorage.getItem('gss_active_sidebar_feature') || defaultKey;
+  let activeKey = safeGet('gss_active_sidebar_feature', defaultKey);
   if (!meta.some(m => m.key === activeKey)) activeKey = defaultKey;
   select.value = activeKey;
 
@@ -55,7 +64,7 @@ export function initSidebarFeatureSwitcher() {
 
   select.addEventListener('change', () => {
     activeKey = select.value;
-    localStorage.setItem('gss_active_sidebar_feature', activeKey);
+    safeSet('gss_active_sidebar_feature', activeKey);
     recentKeys = [activeKey, ...recentKeys.filter(k => k !== activeKey)];
     applyLayout();
   });
@@ -63,7 +72,7 @@ export function initSidebarFeatureSwitcher() {
   if (stackSelect) {
     stackSelect.addEventListener('change', () => {
       stackSetting = stackSelect.value;
-      localStorage.setItem('gss_feature_stack_count', stackSetting);
+      safeSet('gss_feature_stack_count', stackSetting);
       applyLayout();
     });
   }

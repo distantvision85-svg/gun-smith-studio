@@ -1,6 +1,6 @@
 // Datum-Anchored Modern Accessories Builder (Optics, 1913 Rail, ARCA/M-LOK, Bipod, Monopod, Brake/Suppressor)
-import { getAccessoryDatums } from './stock-architectures.js?v=127';
-import { classifyActionArchitecture } from './action-families.js?v=127';
+import { getAccessoryDatums } from './stock-architectures.js?v=140';
+import { classifyActionArchitecture } from './action-families.js?v=140';
 
 export function buildRifleAccessories({
   THREE, state, rifle, preset, p, xForend, ex, isAssemblyView,

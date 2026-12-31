@@ -1,7 +1,8 @@
-import { downloadBlob } from './exporters.js?v=127';
+import { downloadBlob } from './exporters.js?v=140';
 // Gun-Smith Studio v88 — STL, 2D/CNC DXF, and Parametric JSON CAD Exporters
 export function createCadExporters({
-  THREE, state, RIFLE_PROFILES, STOCK_PRESETS,
+  THREE, state, RIFLE_PROFILES, STOCK_PRESETS, SKIN_CATALOG,
+  catmullRom2D,
   getRifleGroup, getStockBounds, getBarrelRadiusAtX,
   evaluateStation, evaluateInletProfileAtX, evaluateDualInletAtX,
   getUnifiedStockControlCurves, lerp, loadCaliperMeasurements,
@@ -15,7 +16,7 @@ export function createCadExporters({
     }
 
     function meshesToBinarySTL(meshes) {
-      const { scale } = getStlExportUnitInfo();
+      const { unit, scale } = getStlExportUnitInfo();
       let triCount = 0;
       const tris = [];
       const vA = new THREE.Vector3(), vB = new THREE.Vector3(), vC = new THREE.Vector3();
@@ -41,7 +42,7 @@ export function createCadExporters({
       });
       const buf = new ArrayBuffer(84 + triCount * 50);
       const dv = new DataView(buf);
-      const hdr = 'Gun-Smith Studio Binary STL (Inches)';
+      const hdr = `Gun-Smith Studio Binary STL (${unit === 'mm' ? 'Millimeters' : 'Inches'})`;
       for (let i = 0; i < hdr.length && i < 80; i++) dv.setUint8(i, hdr.charCodeAt(i));
       dv.setUint32(80, triCount, true);
       let off = 84;
@@ -293,6 +294,8 @@ export function createCadExporters({
       const meshes = [];
       cutterGrp.traverse(o => { if (o.isMesh) meshes.push(o); });
       downloadBlob(meshesToBinarySTL(meshes), `${rifle.id}_${state.presetId}_upper_lower_inlet_cutters_${unit}.stl`);
+      meshes.forEach(m => { if (m.geometry) m.geometry.dispose(); });
+      mat.dispose();
       showToast(`Exported 3D Upper + Lower Inlet Cutters (.STL in ${unit.toUpperCase()})`);
     }
 

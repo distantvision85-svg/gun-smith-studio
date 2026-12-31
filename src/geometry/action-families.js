@@ -3,8 +3,8 @@
 //   break_ou, break_sxs, pump_semi_shotgun, lever_tubular, msr_semi, ag42b,
 //   straight_pull_modern, rimfire_semi, falling_block_muzzle, turn_bolt_detailed
 
-import { buildExtraActionFamily, classifyExtraActionArchitecture } from './action-families-extra.js?v=127';
-import { buildActionDetails } from './action-details.js?v=127';
+import { buildExtraActionFamily, classifyExtraActionArchitecture } from './action-families-extra.js?v=140';
+import { buildActionDetails } from './action-details.js?v=140';
 
 export function classifyActionArchitecture(rifle) {
   const id = String(rifle.id || '').toLowerCase();
