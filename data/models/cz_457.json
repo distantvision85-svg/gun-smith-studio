@@ -13,7 +13,7 @@
   "magwell_wxd_in": "0.68x1.45",
   "fidelity_status": "parametric_baseline",
   "tags": [
-    "action:unknown",
+    "action:rimfire",
     "category:rifle",
     "fidelity:parametric_baseline",
     "class:non_restricted",
@@ -22,5 +22,7 @@
   ],
   "updatedAt": "2026-12-07T10:51:34.730Z",
   "caliber": ".22 LR",
-  "footprintId": "CZ_457"
+  "footprintId": "CZ_457",
+  "actionFamily": "rimfire",
+  "actionType": "Rimfire Bolt Action"
 }

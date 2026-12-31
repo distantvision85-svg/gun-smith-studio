@@ -11607,9 +11607,9 @@
       "model": "Sako VL63 Finnwolf",
       "category": "Modern Centerfire Bolt",
       "caliber": ".243 Win / .308 Win",
-      "actionFamily": "bolt",
+      "actionFamily": "lever",
       "footprintId": "SAKO_VL63",
-      "fidelity_status": "verified_specs",
+      "fidelity_status": "verified_bom_and_specs",
       "canadianClass": "Non-Restricted",
       "hasParts": false,
       "hasContours": false,
@@ -11623,7 +11623,8 @@
         "footprint:SAKO_VL63",
         "parts:none"
       ],
-      "file": "models/sako_vl63_finnwolf.json"
+      "file": "models/sako_vl63_finnwolf.json",
+      "actionType": "Lever Action (Rack & Pinion)"
     },
     {
       "id": "sauer_100",

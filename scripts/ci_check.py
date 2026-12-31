@@ -34,6 +34,8 @@ for mf in model_files:
         doc = json.loads(mf.read_text(encoding="utf-8"))
         if not doc.get("id"):
             errors.append(f"{mf.name}: missing id")
+        if not doc.get("actionFamily"):
+            errors.append(f"{mf.name}: missing actionFamily")
     except Exception as e:
         errors.append(f"{mf.name}: invalid JSON ({e})")
 

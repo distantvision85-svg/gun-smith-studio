@@ -13,7 +13,7 @@
   "magwell_wxd_in": "0.993x1.85",
   "fidelity_status": "parametric_baseline",
   "tags": [
-    "action:unknown",
+    "action:ag42b",
     "category:rifle",
     "fidelity:parametric_baseline",
     "class:non_restricted",
@@ -22,5 +22,7 @@
   ],
   "updatedAt": "2026-12-07T10:51:34.730Z",
   "caliber": "6.5x55mm Swedish",
-  "footprintId": "AG42_HAKIM"
+  "footprintId": "AG42_HAKIM",
+  "actionFamily": "ag42b",
+  "actionType": "Direct-Impingement Semi-Auto"
 }

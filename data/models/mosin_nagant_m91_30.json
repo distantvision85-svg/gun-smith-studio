@@ -13,7 +13,7 @@
   "magwell_wxd_in": "0.938x1.85",
   "fidelity_status": "parametric_baseline",
   "tags": [
-    "action:unknown",
+    "action:turn_bolt",
     "category:rifle",
     "fidelity:parametric_baseline",
     "class:non_restricted",
@@ -22,5 +22,7 @@
   ],
   "updatedAt": "2026-12-07T10:51:34.730Z",
   "caliber": "7.62x54mmR",
-  "footprintId": "MOSIN_9130"
+  "footprintId": "MOSIN_9130",
+  "actionFamily": "turn_bolt",
+  "actionType": "Bolt Action (Turn-Bolt)"
 }

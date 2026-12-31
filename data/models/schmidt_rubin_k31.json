@@ -13,7 +13,7 @@
   "magwell_wxd_in": "0.979x1.85",
   "fidelity_status": "parametric_baseline",
   "tags": [
-    "action:unknown",
+    "action:straight_pull",
     "category:rifle",
     "fidelity:parametric_baseline",
     "class:non_restricted",
@@ -22,5 +22,7 @@
   ],
   "updatedAt": "2026-12-07T10:51:34.730Z",
   "caliber": "7.5x55mm Swiss",
-  "footprintId": "SWISS_K31"
+  "footprintId": "SWISS_K31",
+  "actionFamily": "straight_pull",
+  "actionType": "Straight-Pull Bolt Action"
 }
