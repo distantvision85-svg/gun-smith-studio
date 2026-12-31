@@ -150,6 +150,54 @@ try:
 except Exception as e:
     errors.append(f"server.py security check import/execution error: {e}")
 
+# =========================================================================
+# SUITE 5: Research Scraper & 1:1 Fidelity Unit Checks
+# =========================================================================
+try:
+    rs_spec = importlib.util.spec_from_file_location("gss_research_scraper_ci", ROOT / "scripts" / "research_scraper.py")
+    rs = importlib.util.module_from_spec(rs_spec)
+    rs_spec.loader.exec_module(rs)
+
+    sample_text = (
+        "Overall length: 1107 mm. Barrel length: 652 mm. Weight: 4.0 kg. "
+        "Action screw spacing: 6.500 in with 1/4-28 UNF screws. Recoil lug thickness: 0.25 in.\n"
+        "#155 - Scope Mount Block Screw\n"
+        "310. Breech Bolt Rotating Head\n"
+        "521: Trigger Assembly\n"
+    )
+    ex = rs.extract_dimensions(sample_text, "https://example.test/spec", "Test Spec", source_tier=1)
+    dims_by_field = {d["field"]: d["value"] for d in ex["dimensions"]}
+    if abs(dims_by_field.get("overallLength_in", 0) - 43.5827) > 0.01:
+        errors.append(f"research_scraper.py mm->in normalization mismatch: {dims_by_field.get('overallLength_in')}")
+    if abs(dims_by_field.get("actionScrews.centerToCenter_in", 0) - 6.5) > 0.001:
+        errors.append("research_scraper.py failed to extract actionScrews.centerToCenter_in")
+    if "1/4-28UNF" not in ex["threads"]:
+        errors.append(f"research_scraper.py failed to extract 1/4-28 UNF thread: {ex['threads']}")
+
+    bom = rs.extract_bom_parts(sample_text, "https://example.test/bom", "Test BOM")
+    if len(bom) != 3 or bom[0]["subsystem"] != "Optics Interface" or bom[1]["subsystem"] != "Bolt Assembly":
+        errors.append(f"research_scraper.py BOM subsystem parsing mismatch: {bom}")
+
+    rec = rs.reconcile_dimensions(
+        [
+            {"field": "receiverWidth_in", "value": 1.35, "tier": 1, "sourceUrl": "https://a.test"},
+            {"field": "receiverWidth_in", "value": 1.355, "tier": 2, "sourceUrl": "https://b.test"},
+            {"field": "barrelLength_in", "value": 20.0, "tier": 2, "sourceUrl": "https://a.test"},
+            {"field": "barrelLength_in", "value": 24.0, "tier": 2, "sourceUrl": "https://b.test"},
+        ]
+    )
+    if rec["consensus"].get("receiverWidth_in", {}).get("status") != "agreed":
+        errors.append("research_scraper.py failed to promote agreed consensus dimension")
+    if not any(c["field"] == "barrelLength_in" for c in rec["conflicts"]):
+        errors.append("research_scraper.py failed to flag conflicting barrelLength_in")
+
+    k31_doc = json.loads((ROOT / "data" / "models" / "k31.json").read_text(encoding="utf-8"))
+    k31_score = rs.score_model_fidelity(k31_doc)["score"]
+    if not (0 <= k31_score <= 100):
+        errors.append(f"research_scraper.py invalid fidelity score: {k31_score}")
+except Exception as e:
+    errors.append(f"research_scraper.py unit check error: {e}")
+
 if errors:
     print(f"CI CHECK FAILED ({len(errors)} error(s)):")
     for err in errors[:30]:
