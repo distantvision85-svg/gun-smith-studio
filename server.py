@@ -20,6 +20,7 @@ import hmac
 import json
 import os
 import queue
+import re
 import sys
 import tempfile
 import threading
@@ -223,6 +224,8 @@ class StudioHandler(SimpleHTTPRequestHandler):
         raw = self.rfile.read(length) if length > 0 else b"{}"
         return json.loads(raw.decode("utf-8") or "{}")
 
+    MODEL_SLUG_RE = re.compile(r"^[A-Za-z0-9._-]{1,80}$")
+
     def _resolve_safe_path(self, raw_path: str, allowed_root: Path) -> Path:
         candidate = Path(raw_path)
         resolved = (candidate if candidate.is_absolute() else (ROOT_DIR / candidate)).resolve()
@@ -230,6 +233,18 @@ class StudioHandler(SimpleHTTPRequestHandler):
         if resolved != allowed and allowed not in resolved.parents:
             raise ValueError("Path escapes allowed workspace directory")
         return resolved
+
+    def _sanitize_job_payload(self, job_type: str, payload: dict) -> dict:
+        safe = dict(payload) if isinstance(payload, dict) else {}
+        if job_type == "compile_cad":
+            safe["output_dir"] = str(self._resolve_safe_path(safe.get("output_dir") or str(ROOT_DIR / "data" / "meshes"), ROOT_DIR / "data"))
+        elif job_type in ("validate_global", "propagate_footprint"):
+            safe["data_dir"] = str(self._resolve_safe_path(safe.get("data_dir") or str(ROOT_DIR / "data"), ROOT_DIR / "data"))
+        elif job_type == "trace_photo":
+            if not safe.get("image_path"):
+                raise ValueError("Missing image_path for trace_photo job")
+            safe["image_path"] = str(self._resolve_safe_path(str(safe["image_path"]), ROOT_DIR))
+        return safe
 
     def _check_basic_auth(self) -> bool:
         """Optional HTTP Basic / Bearer Auth gate enabled whenever GSS_AUTH_PASS or GSS_API_TOKEN is set."""
@@ -372,25 +387,27 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 return self._send_json(result)
 
             if path == "/api/validate/global":
-                if body.get("async", True):
-                    job = JOB_MANAGER.submit("validate_global", body)
+                safe_body = self._sanitize_job_payload("validate_global", body)
+                if safe_body.get("async", True):
+                    job = JOB_MANAGER.submit("validate_global", safe_body)
                     return self._send_json(job, status=202)
                 result = run_global_validation(
-                    data_dir=body.get("data_dir", str(ROOT_DIR / "data")),
-                    min_sidewall=float(body.get("min_sidewall", 0.20)),
+                    data_dir=safe_body["data_dir"],
+                    min_sidewall=float(safe_body.get("min_sidewall", 0.20)),
                 )
                 return self._send_json(result)
 
             if path == "/api/propagate/footprint":
                 if not body.get("footprintId"):
                     return self._send_json({"error": "Missing footprintId"}, status=400)
-                if body.get("async"):
-                    job = JOB_MANAGER.submit("propagate_footprint", body)
+                safe_body = self._sanitize_job_payload("propagate_footprint", body)
+                if safe_body.get("async"):
+                    job = JOB_MANAGER.submit("propagate_footprint", safe_body)
                     return self._send_json(job, status=202)
                 result = propagate_footprint_local(
-                    data_dir=body.get("data_dir", str(ROOT_DIR / "data")),
-                    footprint_id=body["footprintId"],
-                    source_model_id=body.get("sourceModelId"),
+                    data_dir=safe_body["data_dir"],
+                    footprint_id=safe_body["footprintId"],
+                    source_model_id=safe_body.get("sourceModelId"),
                 )
                 return self._send_json(result)
 
@@ -424,6 +441,8 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 if not api_key:
                     return self._send_json({"ok": False, "error": "GEMINI_API_KEY not configured on local server"}, status=503)
                 model = str(body.get("model") or "gemini-2.5-flash").strip()
+                if not self.MODEL_SLUG_RE.match(model):
+                    return self._send_json({"ok": False, "error": "Invalid model name"}, status=400)
                 prompt = str(body.get("prompt") or "").strip()
                 if not prompt:
                     return self._send_json({"ok": False, "error": "Missing prompt"}, status=400)
@@ -460,6 +479,8 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 if not api_key:
                     return self._send_json({"ok": False, "error": "GEMINI_API_KEY not configured on Cloud Run"}, status=503)
                 model = str(body.get("model") or "gemini-2.5-flash").strip()
+                if not self.MODEL_SLUG_RE.match(model):
+                    return self._send_json({"ok": False, "error": "Invalid model name"}, status=400)
                 prompt = str(body.get("prompt") or "").strip()
                 contents = body.get("contents")
                 if not contents and not prompt:
@@ -552,7 +573,11 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 job_type = body.get("type")
                 if not job_type:
                     return self._send_json({"error": "Missing job type"}, status=400)
-                job = JOB_MANAGER.submit(job_type, body.get("payload", {}))
+                try:
+                    safe_payload = self._sanitize_job_payload(job_type, body.get("payload", {}))
+                except ValueError as ve:
+                    return self._send_json({"error": str(ve)}, status=400)
+                job = JOB_MANAGER.submit(job_type, safe_payload)
                 return self._send_json(job, status=202)
 
             return self._send_json({"error": f"Unknown endpoint: {path}"}, status=404)

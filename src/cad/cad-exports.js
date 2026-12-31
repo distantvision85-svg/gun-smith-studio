@@ -1,4 +1,4 @@
-import { downloadBlob } from './exporters.js?v=144';
+import { downloadBlob } from './exporters.js?v=145';
 // Gun-Smith Studio v88 — STL, 2D/CNC DXF, and Parametric JSON CAD Exporters
 export function createCadExporters({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, SKIN_CATALOG,
@@ -11,7 +11,11 @@ export function createCadExporters({
 
     function getStlExportUnitInfo() {
       const sel = document.getElementById('exp-stl-units');
-      const unit = sel ? sel.value : 'mm';
+      let unit = sel ? sel.value : null;
+      if (!unit) {
+        if (state.cadUnits === 'mm' || state.cadUnits === 'in') unit = state.cadUnits;
+        else unit = state.metricUnits ? 'mm' : 'in';
+      }
       return { unit, scale: unit === 'mm' ? 25.4 : 1.0 };
     }
 
@@ -101,9 +105,10 @@ export function createCadExporters({
       const { xButt, xForend } = getStockBounds();
       const curves = getUnifiedStockControlCurves();
       const rifle = RIFLE_PROFILES[state.rifleId];
+      const { unit, scale } = getStlExportUnitInfo();
       const lines = ['0', 'SECTION', '2', 'ENTITIES'];
       const addLine = (layer, x1, y1, x2, y2) => {
-        lines.push('0', 'LINE', '8', layer, '10', x1.toFixed(4), '20', y1.toFixed(4), '11', x2.toFixed(4), '21', y2.toFixed(4));
+        lines.push('0', 'LINE', '8', layer, '10', (x1 * scale).toFixed(4), '20', (y1 * scale).toFixed(4), '11', (x2 * scale).toFixed(4), '21', (y2 * scale).toFixed(4));
       };
       // 1. Side Elevation Outer Stock & Inner Inlet Cutaway
       let prevTop = null, prevBot = null;
@@ -137,8 +142,8 @@ export function createCadExporters({
         }
       }
       lines.push('0', 'ENDSEC', '0', 'EOF');
-      downloadBlob(new Blob([lines.join('\n')], { type: 'application/dxf' }), `${state.rifleId}_${state.presetId}_blueprints.dxf`);
-      showToast('Exported 2D CAD Blueprints (.DXF)');
+      downloadBlob(new Blob([lines.join('\n')], { type: 'application/dxf' }), `${state.rifleId}_${state.presetId}_blueprints_${unit}.dxf`);
+      showToast(`Exported 2D CAD Blueprints (.DXF in ${unit.toUpperCase()})`);
     }
 
     function exportCurrentCAD() {
@@ -189,27 +194,20 @@ export function createCadExporters({
         epistemic_audit,
         stations
       };
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `${state.rifleId}_${state.presetId}_stock_cad.json`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      URL.revokeObjectURL(url);
+      downloadBlob(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), `${state.rifleId}_${state.presetId}_stock_cad.json`);
       showToast('Exported Parametric CAD JSON');
     }
 
     function generateTwoSidedCncDxf(side) {
       const rifle = RIFLE_PROFILES[state.rifleId];
       const { xButt, xForend } = getStockBounds();
+      const { unit, scale } = getStlExportUnitInfo();
       const lines = ['0', 'SECTION', '2', 'ENTITIES'];
       const addLine = (layer, x1, y1, x2, y2) => {
-        lines.push('0', 'LINE', '8', layer, '10', x1.toFixed(4), '20', y1.toFixed(4), '11', x2.toFixed(4), '21', y2.toFixed(4));
+        lines.push('0', 'LINE', '8', layer, '10', (x1 * scale).toFixed(4), '20', (y1 * scale).toFixed(4), '11', (x2 * scale).toFixed(4), '21', (y2 * scale).toFixed(4));
       };
       const addCircle = (layer, cx, cy, r) => {
-        lines.push('0', 'CIRCLE', '8', layer, '10', cx.toFixed(4), '20', cy.toFixed(4), '40', r.toFixed(4));
+        lines.push('0', 'CIRCLE', '8', layer, '10', (cx * scale).toFixed(4), '20', (cy * scale).toFixed(4), '40', (r * scale).toFixed(4));
       };
       const addRect = (layer, x1, y1, x2, y2) => {
         addLine(layer, x1, y1, x2, y1); addLine(layer, x2, y1, x2, y2);
@@ -252,8 +250,8 @@ export function createCadExporters({
       }
 
       lines.push('0', 'ENDSEC', '0', 'EOF');
-      downloadBlob(new Blob([lines.join('\n')], { type: 'application/dxf' }), `${rifle.id}_${state.presetId}_CNC_${side.toUpperCase()}_OP.dxf`);
-      showToast(`Exported 2-Sided CNC ${side.toUpperCase()}-OP (.DXF) with flip dowels`);
+      downloadBlob(new Blob([lines.join('\n')], { type: 'application/dxf' }), `${rifle.id}_${state.presetId}_CNC_${side.toUpperCase()}_OP_${unit}.dxf`);
+      showToast(`Exported 2-Sided CNC ${side.toUpperCase()}-OP (.DXF in ${unit.toUpperCase()}) with flip dowels`);
     }
 
     const btnTopDxf = document.getElementById('btn-exp-dxf-top');
@@ -324,7 +322,7 @@ export function createCadExporters({
       if (!getRifleGroup()) return;
       const { unit } = getStlExportUnitInfo();
       const allMeshes = [];
-      getRifleGroup().traverse(obj => { if (obj.isMesh && obj.geometry && isObjectVisibleInTree(obj)) allMeshes.push(obj); });
+      getRifleGroup().traverse(obj => { if (obj.isMesh && obj.geometry && isObjectVisibleInTree(obj) && !isHelperOrOverlayObject(obj)) allMeshes.push(obj); });
       if (!allMeshes.length) { showToast('No 3D meshes available to export'); return; }
       downloadBlob(meshesToBinarySTL(allMeshes), `${state.rifleId}_${state.presetId}_complete_assembly_${unit}.stl`);
       showToast(`Exported Complete 3D Assembly (.STL in ${unit.toUpperCase()})`);

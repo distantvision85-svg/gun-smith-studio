@@ -1,18 +1,18 @@
 // Gun-Smith Studio v88 — Modular ES Orchestrator
-// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=144, vl63-assembly.js,
+// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=145, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
-import { createStudioStore } from './state/store.js?v=144';
-import './backend/stock-designer-client.js?v=144';
-import './ui/ai-stock-designer-panel.js?v=144';
-import './scene/bordered-checkering.js?v=144';
-import './geometry/stock-hardware-accents.js?v=144';
-import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=144';
-import { clamp, smoothstep, lerp } from './geometry/math.js?v=144';
-import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=144';
-import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js?v=144';
-import { filterIdsByTags, searchCatalog } from './data/search.js?v=144';
-import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=144';
-import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js?v=144';
+import { createStudioStore } from './state/store.js?v=145';
+import './backend/stock-designer-client.js?v=145';
+import './ui/ai-stock-designer-panel.js?v=145';
+import './scene/bordered-checkering.js?v=145';
+import './geometry/stock-hardware-accents.js?v=145';
+import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=145';
+import { clamp, smoothstep, lerp } from './geometry/math.js?v=145';
+import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=145';
+import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js?v=145';
+import { filterIdsByTags, searchCatalog } from './data/search.js?v=145';
+import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=145';
+import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js?v=145';
 import {
   superellipseUnit,
   evaluateCrossSectionProfile,
@@ -20,26 +20,26 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=144';
-import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=144';
-import { buildRifleAccessories } from './geometry/accessories.js?v=144';
-import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=144';
-import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=144';
-import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=144';
-import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=144';
-import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=144';
-import { createPBRMaterialBank } from './scene/pbr-materials.js?v=144';
-import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=144';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=144';
-import { createBlueprints2D } from './views/blueprints-2d.js?v=144';
-import { createCadExporters } from './cad/cad-exports.js?v=144';
-import { bindStudioUI } from './ui/ui-bindings.js?v=144';
-import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=144';
-import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=144';
-import { initPhotoWorkbench } from './ui/photo-workbench.js?v=144';
-import { initPartInspector } from './ui/part-inspector.js?v=144';
-import { initBlueprintTracer } from './ui/blueprint-tracer.js?v=144';
-import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=144';
+} from './geometry/stock-architectures.js?v=145';
+import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=145';
+import { buildRifleAccessories } from './geometry/accessories.js?v=145';
+import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=145';
+import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=145';
+import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=145';
+import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=145';
+import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=145';
+import { createPBRMaterialBank } from './scene/pbr-materials.js?v=145';
+import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=145';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=145';
+import { createBlueprints2D } from './views/blueprints-2d.js?v=145';
+import { createCadExporters } from './cad/cad-exports.js?v=145';
+import { bindStudioUI } from './ui/ui-bindings.js?v=145';
+import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=145';
+import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=145';
+import { initPhotoWorkbench } from './ui/photo-workbench.js?v=145';
+import { initPartInspector } from './ui/part-inspector.js?v=145';
+import { initBlueprintTracer } from './ui/blueprint-tracer.js?v=145';
+import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=145';
 const _photoSilhouettesPromise = loadPhotoSilhouettes();
 
 EXTRA_SLIDER_DEFS_V78.forEach(d => {
@@ -442,7 +442,7 @@ function bootGunSmithStudio() {
             const prev = rifleGroup.getObjectByName('ai_compiled_stock');
             if (prev) {
               rifleGroup.remove(prev);
-              disposeObject3D(prev);
+              disposeObject3DRecursive(prev);
             }
             ['export_stock_hull', 'export_stock_hull_1'].forEach((n) => { const m = rifleGroup.getObjectByName(n); if (m) m.visible = false; });
             const g = gltf.scene; g.name = 'ai_compiled_stock'; g.scale.setScalar(1 / 25.4);
@@ -1727,10 +1727,11 @@ function bootGunSmithStudio() {
       const cats = ['Straight-Pull', 'Lever-Action', 'Modern Centerfire Bolt', 'Military Bolt & Rimfire', 'Semi-Auto & MSR', 'Shotgun', 'Single-Shot & Historical', 'Handgun & Revolver'];
       const extraCats = [...new Set(Object.values(RIFLE_PROFILES).map(r => r.category).filter(c => !cats.includes(c)))];
       const allCats = [...cats, ...extraCats];
+      const escH = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
       sel.innerHTML = allCats.map(cat => {
         const list = Object.values(RIFLE_PROFILES).filter(r => r.category === cat);
         if (!list.length) return '';
-        return `<optgroup label="${cat}">${list.map(r => `<option value="${r.id}">${r.name} (${r.caliber})</option>`).join('')}</optgroup>`;
+        return `<optgroup label="${escH(cat)}">${list.map(r => `<option value="${escH(r.id)}">${escH(r.name)} (${escH(r.caliber)})</option>`).join('')}</optgroup>`;
       }).join('');
       sel.value = state.rifleId;
       const dashSel = document.getElementById('dash-rifle-select');
@@ -1898,6 +1899,7 @@ function bootGunSmithStudio() {
         }
         return true;
       });
+      const escSpec = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
       document.getElementById('specs-content').innerHTML = filteredRifles.map(r => {
         const verCnt = (r.specsTable || []).filter(row => row[2] === 'Verified').length;
         const extCnt = (r.specsTable || []).filter(row => row[2] === 'Extrapolated').length;
@@ -1907,14 +1909,14 @@ function bootGunSmithStudio() {
           <div class="flex items-start justify-between gap-2 border-b border-slate-800 pb-3">
             <div>
               <div class="flex flex-wrap items-center gap-1.5">
-                <h3 class="text-base font-semibold text-white">${r.name}</h3>
-                <span class="text-[10px] font-mono px-1.5 py-0.5 rounded border ${r.canadianClass === 'Prohibited' ? 'bg-rose-500/15 text-rose-300 border-rose-500/40' : r.canadianClass === 'Restricted' ? 'bg-blue-500/15 text-blue-300 border-blue-500/40' : 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'}">${r.canadianClass || 'Non-Restricted'}</span>
+                <h3 class="text-base font-semibold text-white">${escSpec(r.name)}</h3>
+                <span class="text-[10px] font-mono px-1.5 py-0.5 rounded border ${r.canadianClass === 'Prohibited' ? 'bg-rose-500/15 text-rose-300 border-rose-500/40' : r.canadianClass === 'Restricted' ? 'bg-blue-500/15 text-blue-300 border-blue-500/40' : 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'}">${escSpec(r.canadianClass || 'Non-Restricted')}</span>
                 <span class="text-[10px] font-mono px-1.5 py-0.5 rounded border bg-emerald-500/10 text-emerald-300 border-emerald-500/30">${verCnt} Verified</span>
                 <span class="text-[10px] font-mono px-1.5 py-0.5 rounded border bg-sky-500/10 text-sky-300 border-sky-500/30">Fidelity: ${Math.round((verCnt / Math.max(1, (r.specsTable || []).length)) * 100)}% • ${(r.extrapolatedParts || []).length} Parts • ${Object.keys((window.PART_CONTOURS && window.PART_CONTOURS.components) || {}).filter(k => k.startsWith(r.id + ':')).length} Contours</span>
                 ${extCnt > 0 ? `<span class="text-[10px] font-mono px-1.5 py-0.5 rounded border bg-blue-500/10 text-blue-300 border-blue-500/30">${extCnt} Extrapolated</span>` : ''}
                 ${unvCnt > 0 ? `<span class="text-[10px] font-mono px-1.5 py-0.5 rounded border bg-rose-500/10 text-rose-300 border-rose-500/30">${unvCnt} Unverified (Bench Req.)</span>` : ''}
               </div>
-              <p class="text-xs text-slate-400 mt-0.5">${r.subtitle} • ${r.actionType}</p>
+              <p class="text-xs text-slate-400 mt-0.5">${escSpec(r.subtitle)} • ${escSpec(r.actionType)}</p>
             </div>
             <div class="flex flex-wrap items-center gap-1.5 shrink-0">
               <label class="px-2 py-1 text-xs rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 cursor-pointer" title="Import factory Parts List CSV/JSON for this firearm">
@@ -3567,10 +3569,11 @@ function bootGunSmithStudio() {
       const btnBackup = document.getElementById('btn-backup-user-lib');
       if (btnBackup) {
         btnBackup.addEventListener('click', () => {
+          const safeJson = (k, fb) => { try { return JSON.parse(localStorage.getItem(k) || ''); } catch { return fb; } };
           const payload = {
             exportedAt: new Date().toISOString(),
-            customModels: JSON.parse(localStorage.getItem('gun_smith_studio_custom_models_v1') || '[]'),
-            tracedContours: JSON.parse(localStorage.getItem(TRACED_KEY) || '{}'),
+            customModels: safeJson('gun_smith_studio_custom_models_v1', []),
+            tracedContours: safeJson(TRACED_KEY, {}),
           };
           downloadBlob(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), 'gun_smith_user_library_backup.json');
           showToast(`Backed up ${payload.customModels.length} custom model(s) & ${Object.keys(payload.tracedContours).length} contour(s)`);
@@ -3640,6 +3643,8 @@ function bootGunSmithStudio() {
                     const uMesh = new THREE.Mesh(ug);
                     downloadBlob(meshesToBinarySTL([uMesh]), `${state.rifleId}_${state.presetId}_watertight_chassis.stl`);
                     ug.dispose();
+                    if (uMesh.material && typeof uMesh.material.dispose === 'function') uMesh.material.dispose();
+                    document.getElementById('export-modal')?.classList.add('hidden');
                     showToast(`Exported manifold chassis STL (watertight: ${data.watertight})`);
                     return;
                   }
@@ -3687,19 +3692,37 @@ function bootGunSmithStudio() {
             for (let ir = 0; ir < numRing; ir++) {
               const a = iu * stride + ir, b = (iu + 1) * stride + ir;
               const c = (iu + 1) * stride + (ir + 1), d = iu * stride + (ir + 1);
-              indices.push(a, b, d, b, c, d);
+              indices.push(a, d, b, b, d, c);
             }
+          }
+          // Seal butt (iu = 0) and forend tip (iu = numU) end caps for a closed watertight manifold
+          let bx = 0, by = 0, bz = 0, fx = 0, fy = 0, fz = 0;
+          const tipBase = numU * stride;
+          for (let ir = 0; ir < numRing; ir++) {
+            bx += positions[ir * 3]; by += positions[ir * 3 + 1]; bz += positions[ir * 3 + 2];
+            const ti = (tipBase + ir) * 3;
+            fx += positions[ti]; fy += positions[ti + 1]; fz += positions[ti + 2];
+          }
+          const buttCenterIdx = positions.length / 3;
+          positions.push(bx / numRing, by / numRing, bz / numRing);
+          const tipCenterIdx = positions.length / 3;
+          positions.push(fx / numRing, fy / numRing, fz / numRing);
+          for (let ir = 0; ir < numRing; ir++) {
+            indices.push(buttCenterIdx, ir + 1, ir);
+            indices.push(tipCenterIdx, tipBase + ir, tipBase + ir + 1);
           }
           const geom = new THREE.BufferGeometry();
           geom.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
           geom.setIndex(indices);
           geom.computeVertexNormals();
-          const carvedMesh = new THREE.Mesh(geom, new THREE.MeshBasicMaterial());
-          const unit = (document.getElementById('exp-stl-units')?.value || 'mm');
+          const carvedMat = new THREE.MeshBasicMaterial();
+          const carvedMesh = new THREE.Mesh(geom, carvedMat);
+          const { unit } = getStlExportUnitInfo();
           downloadBlob(meshesToBinarySTL([carvedMesh]), `${rifle.id}_${state.presetId}_watertight_inletted_${unit}.stl`);
           geom.dispose();
-          document.getElementById('export-modal').classList.add('hidden');
-          showToast('Exported 3D Watertight Inletted Stock (.STL)');
+          carvedMat.dispose();
+          document.getElementById('export-modal')?.classList.add('hidden');
+          showToast(`Exported 3D Watertight Inletted Stock (.STL in ${unit.toUpperCase()})`);
         });
       const btnExpStep = document.getElementById('btn-exp-step');
       if (btnExpStep) {

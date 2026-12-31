@@ -1,4 +1,4 @@
-import { getPhotoProfile, samplePhotoStation } from './photo-silhouette-loader.js?v=144';
+import { getPhotoProfile, samplePhotoStation } from './photo-silhouette-loader.js?v=145';
 // Gun-Smith Studio v120 — Independent Per-Category Photo-Calibrated Stock Profile Builders
 const lerp = (a, b, t) => a + (b - a) * t;
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));

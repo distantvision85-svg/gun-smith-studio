@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — Sidebar, Viewport, GLB Auto-Loader (275 Footprints), Dashboard & Settings UI Bindings
-import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=144';
+import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=145';
 
 export function bindStudioUI(ctx) {
   const {
@@ -705,8 +705,15 @@ export function bindStudioUI(ctx) {
           dashSel.value = state.rifleId;
         }
 
-        // Default initial view: 4-Quadrant Dashboard
-        showDashboard();
+        // Respect user-saved Default Startup View when set; otherwise show 4-Quadrant Dashboard
+        let savedStartup = '';
+        try { savedStartup = localStorage.getItem('gss_startup_pane') || ''; } catch (_) {}
+        const validWorkspacePanes = ['studio3d', 'assembly', 'quad', 'blueprints', 'tracer', 'specs'];
+        if (validWorkspacePanes.includes(savedStartup)) {
+          enterWorkspace(savedStartup, { showSidebar: savedStartup === 'studio3d' || savedStartup === 'assembly' });
+        } else {
+          showDashboard();
+        }
       }
 
 
@@ -752,11 +759,21 @@ export function bindStudioUI(ctx) {
       document.getElementById('set-show-axes').addEventListener('change', e => {
         state.showAxes = e.target.checked;
         if (window.studioAxes) window.studioAxes.visible = e.target.checked;
+        sceneMgr.requestRender();
         try { localStorage.setItem('gss_show_axes', e.target.checked ? '1' : '0'); } catch (err) {}
       });
       document.getElementById('set-bp-theme').addEventListener('change', e => applyBpTheme(e.target.value));
+      const syncExportUnitDropdown = () => {
+        const expSel = document.getElementById('exp-stl-units');
+        if (!expSel) return;
+        const resolved = (state.cadUnits === 'mm' || state.cadUnits === 'in')
+          ? state.cadUnits
+          : (state.metricUnits ? 'mm' : 'in');
+        expSel.value = resolved;
+      };
       document.getElementById('set-cad-units').addEventListener('change', e => {
         state.cadUnits = e.target.value;
+        syncExportUnitDropdown();
         try { localStorage.setItem('gss_cad_units', e.target.value); } catch (err) {}
         showToast(`CAD export units set to ${e.target.value.toUpperCase()}`);
       });
@@ -864,6 +881,7 @@ export function bindStudioUI(ctx) {
         if (localStorage.getItem('gss_show_axes') === '1') { state.showAxes = true; if (window.studioAxes) window.studioAxes.visible = true; }
         const savedBp = localStorage.getItem('gss_bp_theme'); if (savedBp) applyBpTheme(savedBp);
         const savedCadU = localStorage.getItem('gss_cad_units'); if (savedCadU) state.cadUnits = savedCadU;
+        syncExportUnitDropdown();
         if (localStorage.getItem('gss_part_tooltips') === '0') state.showPartTooltips = false;
         const savedDbCat = localStorage.getItem('gss_db_cat'); if (savedDbCat && typeof setActiveDbCategory === 'function') setActiveDbCategory(savedDbCat);
         const savedScraper = localStorage.getItem('gss_scraper_url');
@@ -871,7 +889,7 @@ export function bindStudioUI(ctx) {
       } catch (e) {}
       renderAssemblyPartsList();
       const exportModal = document.getElementById('export-modal');
-      document.getElementById('btn-export-json').addEventListener('click', () => exportModal.classList.remove('hidden'));
+      document.getElementById('btn-export-json').addEventListener('click', () => { syncExportUnitDropdown(); exportModal.classList.remove('hidden'); });
       document.getElementById('btn-export-close').addEventListener('click', () => exportModal.classList.add('hidden'));
       exportModal.addEventListener('click', e => { if (e.target === exportModal) exportModal.classList.add('hidden'); });
       document.getElementById('btn-exp-stock-stl').addEventListener('click', () => { exportStockSTL(); exportModal.classList.add('hidden'); });
