@@ -412,8 +412,15 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       }
     }
 
+    if (typeof document !== 'undefined') {
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) needsRender = true;
+      });
+    }
+
     function animateLoop() {
       requestAnimationFrame(animateLoop);
+      if (typeof document !== 'undefined' && document.hidden) return;
       if (state.autoRotate && !isDragging && !isPanning) {
         targetSpherical.theta += 0.005;
       }

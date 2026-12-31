@@ -300,10 +300,12 @@ export function bindStudioUI(ctx) {
   </g>
 </svg>`;
         const blob = new Blob([svg], { type: 'image/svg+xml' });
+        const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
+        a.href = url;
         a.download = `${state.rifleId}_inlet_blueprint.svg`;
         a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
         showToast('Exported 1:1 Inlet Blueprint (.SVG)');
       });
 
@@ -330,10 +332,12 @@ export function bindStudioUI(ctx) {
         if (w) { w.document.write(docHtml); w.document.close(); }
         else {
           const blob = new Blob([docHtml], { type: 'text/html' });
+          const url = URL.createObjectURL(blob);
           const a = document.createElement('a');
-          a.href = URL.createObjectURL(blob);
+          a.href = url;
           a.download = `${state.rifleId}_bedding_sheet.html`;
           a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
         }
         showToast('Generated Bedding & Torque Sheet');
       });

@@ -1,5 +1,5 @@
 // Gun-Smith Studio Offline PWA Service Worker
-const CACHE_NAME = 'gss-cache-v140';
+const CACHE_NAME = 'gss-cache-v141';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -9,9 +9,15 @@ const CORE_ASSETS = [
   './assets/icon-512.png',
   './css/tailwind.min.css',
   './css/studio.css',
+  './src/app.js',
   './data/index.json',
   './data/stock_silhouettes.json',
   './data/footprints.json'
+];
+const CACHEABLE_CDN_ORIGINS = [
+  'https://cdn.jsdelivr.net',
+  'https://fonts.googleapis.com',
+  'https://fonts.gstatic.com'
 ];
 
 self.addEventListener('install', (e) => {
@@ -29,15 +35,18 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || !req.url.startsWith(self.location.origin)) return;
-  if (req.url.includes('/api/')) return;
+  if (req.method !== 'GET') return;
+  const isSameOrigin = req.url.startsWith(self.location.origin);
+  const isAllowedCdn = !isSameOrigin && CACHEABLE_CDN_ORIGINS.some((o) => req.url.startsWith(o));
+  if (!isSameOrigin && !isAllowedCdn) return;
+  if (isSameOrigin && req.url.includes('/api/')) return;
   e.respondWith(
     fetch(req).then((res) => {
-      if (res && res.ok) {
+      if (res && (res.ok || res.type === 'opaque')) {
         const copy = res.clone();
         caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
       }
       return res;
-    }).catch(() => caches.match(req).then((m) => m || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error())))
+    }).catch(() => caches.match(req, { ignoreSearch: isSameOrigin }).then((m) => m || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error())))
   );
 });

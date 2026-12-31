@@ -10,10 +10,15 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
       tex.wrapT = THREE.RepeatWrapping;
       const _rend = typeof getRenderer === "function" ? getRenderer() : null;
       tex.anisotropy = _rend ? Math.min(16, _rend.capabilities.getMaxAnisotropy()) : 8;
-      tex.encoding = isColor ? THREE.sRGBEncoding : THREE.LinearEncoding;
+      if ('colorSpace' in tex && THREE.SRGBColorSpace) {
+        tex.colorSpace = isColor ? THREE.SRGBColorSpace : (THREE.NoColorSpace || '');
+      } else if (THREE.sRGBEncoding !== undefined) {
+        tex.encoding = isColor ? THREE.sRGBEncoding : THREE.LinearEncoding;
+      }
       tex.generateMipmaps = true;
       tex.minFilter = THREE.LinearMipmapLinearFilter;
       tex.magFilter = THREE.LinearFilter;
+      tex.userData = Object.assign({}, tex.userData, { sharedCached: true });
       tex.needsUpdate = true;
       return tex;
     }

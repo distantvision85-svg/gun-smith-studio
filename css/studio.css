@@ -252,3 +252,30 @@ body.ui-high-contrast header {
   border-color: rgba(96, 165, 250, 0.75);
   color: #bfdbfe;
 }
+
+/* Print layout reset for 1:1 blueprints and workshop spec sheets */
+@media print {
+  header,
+  nav,
+  aside,
+  #left-sidebar,
+  #view-controls-drawer,
+  #btn-view-drawer-toggle,
+  .no-print,
+  button {
+    display: none !important;
+  }
+  html,
+  body,
+  main {
+    background: #ffffff !important;
+    color: #111827 !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  canvas,
+  svg {
+    max-width: 100% !important;
+    page-break-inside: avoid;
+  }
+}
