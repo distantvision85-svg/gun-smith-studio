@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — Sidebar, Viewport, GLB Auto-Loader (275 Footprints), Dashboard & Settings UI Bindings
-import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=140';
+import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=144';
 
 export function bindStudioUI(ctx) {
   const {

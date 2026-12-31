@@ -1,4 +1,4 @@
-import { resolveStockDimensions } from '../config/stock-schemas.js';
+import { resolveStockDimensions } from '../config/stock-schemas.js?v=144';
 
 const API_BASE = location.hostname.endsWith('github.io')
   ? 'https://apps-backend-659234514529.us-west1.run.app'

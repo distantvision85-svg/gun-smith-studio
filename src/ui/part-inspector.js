@@ -24,7 +24,8 @@ export function initPartInspector({ THREE, getCamera, getRifleGroup, requestRend
     pt.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
     pt.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
     rc.setFromCamera(pt, cam);
-    const hit = rc.intersectObjects(grp.children, true).find(h => h.object?.visible && (h.object.userData?.partInfo || h.object.parent?.userData?.partInfo));
+    const isVisibleInTree = (o) => { let c = o; while (c) { if (c.visible === false) return false; c = c.parent; } return true; };
+    const hit = rc.intersectObjects(grp.children, true).find(h => isVisibleInTree(h.object) && (h.object.userData?.partInfo || h.object.parent?.userData?.partInfo));
     if (!hit) return;
     activeObj = hit.object.userData?.partInfo ? hit.object : hit.object.parent;
     const info = activeObj.userData.partInfo;

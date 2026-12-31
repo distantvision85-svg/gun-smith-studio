@@ -1,4 +1,4 @@
-import { buildBilletChassisGroupImpl } from './chassis-builder.js?v=140';
+import { buildBilletChassisGroupImpl } from './chassis-builder.js?v=144';
 /**
  * Gun-Smith Studio v73 — Sculpted 4-Architecture Stock Geometry Engine
  *   1. 'superellipse_precision' -> Flat-cheeked receiver + tapered sporter / MDT CRBN / Walnut tactical
