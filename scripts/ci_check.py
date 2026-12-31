@@ -100,6 +100,13 @@ if not asm_stl_m or "isHelperOrOverlayObject" not in asm_stl_m.group(0):
 # =========================================================================
 try:
     pkg_version = str(json.loads((ROOT / "package.json").read_text(encoding="utf-8"))["version"])
+    # Stub optional vision dependency if running on a stdlib-only CI runner without numpy/PIL
+    if importlib.util.find_spec("numpy") is None or importlib.util.find_spec("PIL") is None:
+        import types
+        stub_seg = types.ModuleType("photo_segmentation")
+        stub_seg.get_segmentation_capabilities = lambda: {"stubbed": True}
+        stub_seg.trace_photo_contour = lambda *a, **kw: {}
+        sys.modules.setdefault("photo_segmentation", stub_seg)
     spec = importlib.util.spec_from_file_location("gss_server_ci", ROOT / "server.py")
     srv = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(srv)
