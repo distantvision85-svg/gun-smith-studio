@@ -1,5 +1,5 @@
 // Gun-Smith Studio Offline PWA Service Worker
-const CACHE_NAME = 'gss-cache-v141';
+const CACHE_NAME = 'gss-cache-v142';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -14,15 +14,26 @@ const CORE_ASSETS = [
   './data/stock_silhouettes.json',
   './data/footprints.json'
 ];
+const CDN_PRECACHE_ASSETS = [
+  'https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js',
+  'https://cdn.jsdelivr.net/npm/three@0.168.0/examples/jsm/loaders/GLTFLoader.js',
+  'https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js'
+];
 const CACHEABLE_CDN_ORIGINS = [
   'https://cdn.jsdelivr.net',
+  'https://unpkg.com',
   'https://fonts.googleapis.com',
   'https://fonts.gstatic.com'
 ];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
-    caches.open(CACHE_NAME).then((c) => c.addAll(CORE_ASSETS).catch(() => {})).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME).then((c) =>
+      Promise.allSettled([
+        c.addAll(CORE_ASSETS),
+        ...CDN_PRECACHE_ASSETS.map((u) => fetch(u, { mode: 'cors' }).then((r) => (r.ok ? c.put(u, r) : null)))
+      ])
+    ).then(() => self.skipWaiting())
   );
 });
 

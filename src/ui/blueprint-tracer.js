@@ -3,6 +3,20 @@ export function initBlueprintTracer({ state, showToast, switchPane, getRifleGrou
       const canvas = document.getElementById('tracer-canvas');
       if (!canvas) return;
       const ctx = canvas.getContext('2d');
+      canvas.style.touchAction = 'none';
+      const baseW = canvas.width || 900;
+      const baseH = canvas.height || 440;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const syncDpr = () => {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const targetW = Math.round(baseW * dpr);
+        const targetH = Math.round(baseH * dpr);
+        if (canvas.width !== targetW || canvas.height !== targetH) {
+          canvas.width = targetW;
+          canvas.height = targetH;
+        }
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      };
       let img = null, mode = 'datum', datumPts = [], originPt = { x: 260, y: 210 }, tracePts = [];
 
       const getScale = () => {
@@ -19,16 +33,17 @@ export function initBlueprintTracer({ state, showToast, switchPane, getRifleGrou
 
       window.__loadTracerUrl=(u)=>{const im=new Image();im.crossOrigin='anonymous';im.onload=()=>{img=im;datumPts=[];tracePts=[];draw();};im.src=u;const t=document.querySelector('[data-pane=tracer]');if(t)t.click();};
       const draw = () => {
+        syncDpr();
         ctx.fillStyle = '#0d1117';
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillRect(0, 0, baseW, baseH);
         if (img) {
-          const ratio = Math.min(canvas.width / img.width, canvas.height / img.height);
+          const ratio = Math.min(baseW / img.width, baseH / img.height);
           const dw = img.width * ratio, dh = img.height * ratio;
-          ctx.drawImage(img, (canvas.width - dw) * 0.5, (canvas.height - dh) * 0.5, dw, dh);
+          ctx.drawImage(img, (baseW - dw) * 0.5, (baseH - dh) * 0.5, dw, dh);
         } else {
           ctx.strokeStyle = '#1e293b';
-          for (let x = 0; x < canvas.width; x += 32) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, canvas.height); ctx.stroke(); }
-          for (let y = 0; y < canvas.height; y += 32) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(canvas.width, y); ctx.stroke(); }
+          for (let x = 0; x < baseW; x += 32) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, baseH); ctx.stroke(); }
+          for (let y = 0; y < baseH; y += 32) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(baseW, y); ctx.stroke(); }
         }
         // Origin crosshair
         ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 1.5;
@@ -89,11 +104,13 @@ export function initBlueprintTracer({ state, showToast, switchPane, getRifleGrou
         r.readAsDataURL(f);
       });
 
-      canvas.addEventListener('click', e => {
+      canvas.addEventListener('pointerdown', e => {
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
         const rect = canvas.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
         const pt = {
-          x: (e.clientX - rect.left) * (canvas.width / rect.width),
-          y: (e.clientY - rect.top) * (canvas.height / rect.height)
+          x: (e.clientX - rect.left) * (baseW / rect.width),
+          y: (e.clientY - rect.top) * (baseH / rect.height)
         };
         if (mode === 'datum') {
           if (datumPts.length >= 2) datumPts = [];

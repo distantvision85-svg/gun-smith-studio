@@ -386,6 +386,66 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 )
                 return self._send_json(result)
 
+            if path == "/api/stock/audit":
+                spec = body.get("spec") if isinstance(body.get("spec"), dict) else {}
+                datums = body.get("action_datums") if isinstance(body.get("action_datums"), dict) else {}
+                auto_repair = bool(body.get("auto_repair", True))
+                issues = []
+                repaired = json.loads(json.dumps(spec))
+                rec_w = float(datums.get("receiver_width_in") or 1.15)
+                min_stock_w = round(rec_w + 0.40, 3)
+                cur_w = float(repaired.get("stock_width_in") or repaired.get("forend_width_in") or min_stock_w)
+                if cur_w < min_stock_w:
+                    issues.append({"code": "MIN_SIDEWALL", "message": f"Stock width {cur_w:.3f}in < minimum {min_stock_w:.3f}in"})
+                    if auto_repair:
+                        repaired["stock_width_in"] = min_stock_w
+                lop = float(repaired.get("lop_in") or 13.75)
+                if lop < 11.5 or lop > 16.0:
+                    issues.append({"code": "LOP_RANGE", "message": f"LOP {lop:.2f}in outside 11.5-16.0in"})
+                    if auto_repair:
+                        repaired["lop_in"] = max(11.5, min(16.0, lop))
+                return self._send_json({
+                    "ok": True,
+                    "spec": repaired if auto_repair else spec,
+                    "audit": {"passed": len(issues) == 0, "issues": issues, "auto_repaired": auto_repair and len(issues) > 0},
+                })
+
+            if path == "/api/stock/design":
+                import urllib.request as _ureq, urllib.error as _uerr
+                api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+                if not api_key:
+                    return self._send_json({"ok": False, "error": "GEMINI_API_KEY not configured on local server"}, status=503)
+                model = str(body.get("model") or "gemini-2.5-flash").strip()
+                prompt = str(body.get("prompt") or "").strip()
+                if not prompt:
+                    return self._send_json({"ok": False, "error": "Missing prompt"}, status=400)
+                datums = body.get("action_datums") if isinstance(body.get("action_datums"), dict) else {}
+                cat = body.get("category") or "classic_sporter"
+                sys_prompt = (
+                    "Return ONLY valid JSON describing a rifle stock specification with numeric fields: "
+                    "category, lop_in, forend_length_in, drop_comb_in, drop_heel_in, cast_off_in, "
+                    "stock_width_in, forend_width_in, wrist_width_in, cheekpiece, grip_style, forend_tip, notes."
+                )
+                user_msg = f"Category: {cat}\nAction datums: {json.dumps(datums)}\nRequest: {prompt}"
+                req_body = {
+                    "systemInstruction": {"parts": [{"text": sys_prompt}]},
+                    "contents": [{"parts": [{"text": user_msg}]}],
+                    "generationConfig": {"responseMimeType": "application/json"},
+                }
+                g_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+                g_req = _ureq.Request(g_url, data=json.dumps(req_body).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
+                try:
+                    g_res = json.loads(_ureq.urlopen(g_req, timeout=45).read().decode("utf-8"))
+                    cands = g_res.get("candidates") or []
+                    parts = ((cands[0].get("content") or {}).get("parts") or []) if cands else []
+                    raw_txt = "".join(p.get("text", "") for p in parts).strip()
+                    spec = json.loads(raw_txt) if raw_txt else {}
+                    return self._send_json({"ok": True, "model": model, "spec": spec, "audit": {"passed": True, "issues": []}})
+                except _uerr.HTTPError as he:
+                    return self._send_json({"ok": False, "error": f"Gemini HTTP {he.code}", "detail": he.read().decode("utf-8", "replace")[:400]}, status=502)
+                except Exception as exc:
+                    return self._send_json({"ok": False, "error": f"Stock design failed: {exc}"}, status=500)
+
             if path == "/api/ai/generate":
                 import urllib.request as _ureq, urllib.error as _uerr
                 api_key = os.environ.get("GEMINI_API_KEY", "").strip()

@@ -53,9 +53,7 @@ export function bindStudioUI(ctx) {
       let initPane = 'assembly'; try { initPane = localStorage.getItem('gss_startup_pane') || 'assembly'; } catch (e) {}
       try { switchPane(initPane); } catch (err) { console.error('switchPane init warning:', err); }
 
-      // View / Mode dropdown + Sidebar focus toggle
-      const vmSelect = document.getElementById('view-mode-select');
-      if (vmSelect) vmSelect.addEventListener('change', e => switchPane(e.target.value));
+      // Sidebar focus toggle
       const sbToggleBtn = document.getElementById('btn-toggle-sidebar');
       if (sbToggleBtn) {
         sbToggleBtn.addEventListener('click', () => {
@@ -179,15 +177,40 @@ export function bindStudioUI(ctx) {
         }
       }
 
+      let _autoGlbReqSeq = 0;
+      const disposeGlbAction = (grp) => {
+        if (!grp) return;
+        grp.traverse((o) => {
+          if (o.geometry) o.geometry.dispose();
+          if (o.material) {
+            const mats = Array.isArray(o.material) ? o.material : [o.material];
+            mats.forEach((m) => {
+              if (!m) return;
+              ['map', 'normalMap', 'roughnessMap', 'metalnessMap', 'aoMap', 'bumpMap', 'emissiveMap'].forEach((k) => {
+                if (m[k] && !m[k].userData?.sharedCached) m[k].dispose();
+              });
+              m.dispose();
+            });
+          }
+        });
+      };
+      const clearAutoGlbAction = () => {
+        if (window.__gssCustomGlbAction) {
+          disposeGlbAction(window.__gssCustomGlbAction);
+          window.__gssCustomGlbAction = null;
+        }
+        window.__gssAutoGlbActive = false;
+      };
+
       window.tryAutoLoadGlb = function(rifleId) {
+        const reqSeq = ++_autoGlbReqSeq;
         const chk = document.getElementById('chk-auto-glb');
         if (!chk || !chk.checked) return;
         if (!window.THREE || !THREE.GLTFLoader) return;
         const r = RIFLE_PROFILES[rifleId];
         if (PROCEDURAL_PRIORITY_IDS.has(rifleId)) {
           if (window.__gssAutoGlbActive) {
-            window.__gssCustomGlbAction = null;
-            window.__gssAutoGlbActive = false;
+            clearAutoGlbAction();
             if (glbStatus) glbStatus.textContent = 'Procedural (Photo-Calibrated)';
             rebuildRifle3D();
           }
@@ -202,8 +225,7 @@ export function bindStudioUI(ctx) {
         const url = resolveGlbUrl(r);
         if (!url) {
           if (window.__gssAutoGlbActive) {
-            window.__gssCustomGlbAction = null;
-            window.__gssAutoGlbActive = false;
+            clearAutoGlbAction();
             if (glbStatus) glbStatus.textContent = 'Procedural';
             rebuildRifle3D();
           }
@@ -213,6 +235,11 @@ export function bindStudioUI(ctx) {
         loader.load(url, gltf => {
           const root = gltf.scene || (gltf.scenes && gltf.scenes[0]);
           if (!root) return;
+          if (reqSeq !== _autoGlbReqSeq || state.rifleId !== rifleId) {
+            disposeGlbAction(root);
+            return;
+          }
+          clearAutoGlbAction();
           const wrap = new THREE.Group();
           wrap.add(root);
           window.__gssCustomGlbAction = wrap;
@@ -220,12 +247,16 @@ export function bindStudioUI(ctx) {
           if (glbStatus) glbStatus.textContent = url.split('/').pop();
           if (glbClearBtn) glbClearBtn.classList.remove('hidden');
           rebuildRifle3D();
-        }, undefined, () => {});
+        }, undefined, (err) => {
+          if (reqSeq !== _autoGlbReqSeq || state.rifleId !== rifleId) return;
+          console.warn('Auto GLB load failed:', url, err);
+          if (glbStatus) glbStatus.textContent = 'Procedural (GLB unavailable)';
+        });
       };
       document.getElementById('chk-auto-glb')?.addEventListener('change', e => {
         state.autoGlb = e.target.checked;
         if (!state.autoGlb && window.__gssAutoGlbActive) {
-          window.__gssCustomGlbAction = null;
+          clearAutoGlbAction();
           window.__gssAutoGlbActive = false;
           if (glbStatus) glbStatus.textContent = 'Procedural';
           rebuildRifle3D();
@@ -519,22 +550,12 @@ export function bindStudioUI(ctx) {
         document.getElementById('set-unit-mm').className = state.metricUnits
           ? 'set-unit-btn px-2.5 py-0.5 rounded text-[11px] font-mono bg-blue-500/25 text-blue-200 border border-blue-500/60'
           : 'set-unit-btn px-2.5 py-0.5 rounded text-[11px] font-mono text-slate-300 border border-transparent';
-        { const _el = document.getElementById('set-lighting'); if (_el) _el.value = state.lighting; }
-        { const _el = document.getElementById('set-autorotate'); if (_el) _el.checked = state.autoRotate; }
         document.getElementById('set-show-grid').checked = sceneMgr.getStudioGrid() ? sceneMgr.getStudioGrid().visible : true;
         document.getElementById('set-show-axes').checked = state.showAxes;
         document.getElementById('set-show-toasts').checked = state.showToasts;
         document.getElementById('set-part-tooltips').checked = state.showPartTooltips;
         document.getElementById('set-explode-pct').value = state.explodePct;
         document.getElementById('set-explode-val').textContent = `${state.explodePct}%`;
-        { const _el = document.getElementById('set-chk-checkering'); if (_el) _el.checked = state.showCheckering; }
-        { const _el = document.getElementById('set-chk-action'); if (_el) _el.checked = state.showAction; }
-        { const _el = document.getElementById('set-chk-scope'); if (_el) _el.checked = state.showScope; }
-        { const _el = document.getElementById('set-chk-xray'); if (_el) _el.checked = state.xrayMode; }
-        { const _el = document.getElementById('set-chk-picrail'); if (_el) _el.checked = state.showPicRail; }
-        { const _el = document.getElementById('set-chk-bipod'); if (_el) _el.checked = state.showBipod; }
-        { const _el = document.getElementById('set-chk-arca'); if (_el) _el.checked = state.showMlokArca; }
-        { const _el = document.getElementById('set-chk-brake'); if (_el) _el.checked = state.showMuzzleBrake; }
         try {
           const mapSel = [
             ['gss_startup_pane', 'set-startup-pane'],
@@ -722,11 +743,6 @@ export function bindStudioUI(ctx) {
         state.showToasts = e.target.checked;
         try { localStorage.setItem('gss_show_toasts', e.target.checked ? '1' : '0'); } catch (err) {}
       });
-      document.getElementById('set-lighting')?.addEventListener('change', e => {
-        state.lighting = e.target.value;
-        document.getElementById('lighting-select').value = e.target.value;
-        applyLightingPreset();
-      });
       document.getElementById('set-viewport-bg').addEventListener('change', e => applyViewportBg(e.target.value));
       document.getElementById('set-camera-fov').addEventListener('input', e => applyCameraFov(e.target.value));
       document.getElementById('set-show-grid').addEventListener('change', e => {
@@ -737,10 +753,6 @@ export function bindStudioUI(ctx) {
         state.showAxes = e.target.checked;
         if (window.studioAxes) window.studioAxes.visible = e.target.checked;
         try { localStorage.setItem('gss_show_axes', e.target.checked ? '1' : '0'); } catch (err) {}
-      });
-      document.getElementById('set-autorotate')?.addEventListener('change', e => {
-        state.autoRotate = e.target.checked;
-        syncUIAndScene();
       });
       document.getElementById('set-bp-theme').addEventListener('change', e => applyBpTheme(e.target.value));
       document.getElementById('set-cad-units').addEventListener('change', e => {
@@ -765,22 +777,6 @@ export function bindStudioUI(ctx) {
         if (typeof setActiveDbCategory === 'function') setActiveDbCategory(e.target.value);
         try { localStorage.setItem('gss_db_cat', e.target.value); } catch (err) {}
         if (typeof renderSpecsPane === 'function') renderSpecsPane();
-      });
-      [
-        ['set-chk-checkering', 'chk-checkering'],
-        ['set-chk-action', 'chk-action'],
-        ['set-chk-scope', 'chk-scope'],
-        ['set-chk-xray', 'chk-xray'],
-        ['set-chk-picrail', 'chk-picrail'],
-        ['set-chk-bipod', 'chk-bipod'],
-        ['set-chk-arca', 'chk-arca'],
-        ['set-chk-brake', 'chk-brake']
-      ].forEach(([setId, mainId]) => {
-        const setEl = document.getElementById(setId);
-        if (setEl) setEl.addEventListener('change', e => {
-          const mainEl = document.getElementById(mainId);
-          if (mainEl) { mainEl.checked = e.target.checked; mainEl.dispatchEvent(new Event('change')); }
-        });
       });
       document.getElementById('btn-sec-collapse-all').addEventListener('click', () => {
         document.querySelectorAll('#control-sidebar details.sidebar-sec').forEach(d => { d.open = false; });

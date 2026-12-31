@@ -1,4 +1,4 @@
-import { downloadBlob } from './exporters.js?v=140';
+import { downloadBlob } from './exporters.js?v=142';
 // Gun-Smith Studio v88 — STL, 2D/CNC DXF, and Parametric JSON CAD Exporters
 export function createCadExporters({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, SKIN_CATALOG,
@@ -54,11 +54,20 @@ export function createCadExporters({
       return new Blob([buf], { type: 'application/octet-stream' });
     }
 
+    function isObjectVisibleInTree(obj) {
+      let cur = obj;
+      while (cur) {
+        if (cur.visible === false) return false;
+        cur = cur.parent;
+      }
+      return true;
+    }
+
     function exportStockSTL() {
       if (!getRifleGroup()) return;
       const stockMeshes = [];
       getRifleGroup().traverse(obj => {
-        if (obj.isMesh && (obj.name === 'export_stock_hull' || (!obj.userData.partInfo && obj.geometry))) {
+        if (obj.isMesh && isObjectVisibleInTree(obj) && (obj.name === 'export_stock_hull' || (!obj.userData.partInfo && obj.geometry))) {
           stockMeshes.push(obj);
         }
       });
@@ -71,7 +80,7 @@ export function createCadExporters({
       if (!getRifleGroup()) return;
       const actionMeshes = [];
       getRifleGroup().traverse(obj => {
-        if (obj.isMesh && obj.userData && obj.userData.partInfo) actionMeshes.push(obj);
+        if (obj.isMesh && isObjectVisibleInTree(obj) && obj.userData && obj.userData.partInfo) actionMeshes.push(obj);
       });
       if (!actionMeshes.length) { showToast('Enable Barreled Action or Parts Assembly to export'); return; }
       downloadBlob(meshesToBinarySTL(actionMeshes), `${state.rifleId}_action_components.stl`);
@@ -303,7 +312,7 @@ export function createCadExporters({
       if (!getRifleGroup()) return;
       const { unit } = getStlExportUnitInfo();
       const allMeshes = [];
-      getRifleGroup().traverse(obj => { if (obj.isMesh && obj.geometry) allMeshes.push(obj); });
+      getRifleGroup().traverse(obj => { if (obj.isMesh && obj.geometry && isObjectVisibleInTree(obj)) allMeshes.push(obj); });
       if (!allMeshes.length) { showToast('No 3D meshes available to export'); return; }
       downloadBlob(meshesToBinarySTL(allMeshes), `${state.rifleId}_${state.presetId}_complete_assembly_${unit}.stl`);
       showToast(`Exported Complete 3D Assembly (.STL in ${unit.toUpperCase()})`);

@@ -435,16 +435,28 @@ function bootGunSmithStudio() {
 
       const curves = getUnifiedStockControlCurves();
       window.gssLoadAICompiledGlb = (b64) => {
-        const bin = atob(b64), u8 = new Uint8Array(bin.length);
-        for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
-        new THREE.GLTFLoader().parse(u8.buffer, '', (gltf) => {
-          const prev = rifleGroup.getObjectByName('ai_compiled_stock');
-          if (prev) rifleGroup.remove(prev);
-          ['export_stock_hull', 'export_stock_hull_1'].forEach((n) => { const m = rifleGroup.getObjectByName(n); if (m) m.visible = false; });
-          const g = gltf.scene; g.name = 'ai_compiled_stock'; g.scale.setScalar(1 / 25.4);
-          g.traverse((o) => { if (o.isMesh) { o.material = stockMat; o.castShadow = true; o.receiveShadow = true; } });
-          rifleGroup.add(g);
-        });
+        try {
+          const bin = atob(b64), u8 = new Uint8Array(bin.length);
+          for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+          new THREE.GLTFLoader().parse(u8.buffer, '', (gltf) => {
+            const prev = rifleGroup.getObjectByName('ai_compiled_stock');
+            if (prev) {
+              rifleGroup.remove(prev);
+              disposeObject3D(prev);
+            }
+            ['export_stock_hull', 'export_stock_hull_1'].forEach((n) => { const m = rifleGroup.getObjectByName(n); if (m) m.visible = false; });
+            const g = gltf.scene; g.name = 'ai_compiled_stock'; g.scale.setScalar(1 / 25.4);
+            g.traverse((o) => { if (o.isMesh) { o.material = stockMat; o.castShadow = true; o.receiveShadow = true; } });
+            rifleGroup.add(g);
+            requestRender();
+          }, (err) => {
+            console.error('AI-compiled GLB parse failed:', err);
+            showToast('Failed to parse AI-compiled GLB');
+          });
+        } catch (err) {
+          console.error('AI-compiled GLB decode failed:', err);
+          showToast('Invalid AI-compiled GLB payload');
+        }
       };
       const hasForendCap = !preset.chassis && p.forendTip !== 'rounded';
       const uCapStart = hasForendCap ? 0.945 : 1.0;
@@ -2344,8 +2356,6 @@ function bootGunSmithStudio() {
       document.querySelectorAll('.pane-view').forEach(sec => sec.classList.add('hidden'));
       document.getElementById(`pane-${paneId}`).classList.remove('hidden');
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.pane === paneId));
-      const vmSel = document.getElementById('view-mode-select');
-      if (vmSel && vmSel.value !== paneId) vmSel.value = paneId;
       if (paneId === 'assembly') {
         renderAssemblyPartsList();
         sceneMgr.getTargetFocus().set(-3.2, -0.8, 0);
@@ -3699,10 +3709,11 @@ function bootGunSmithStudio() {
           showToast('Compiling precision B-Rep .STEP via Cloud Run build123d...');
           try {
             const _apiBase = location.hostname.endsWith('github.io') ? 'https://apps-backend-659234514529.us-west1.run.app' : '';
+            const _tok = (localStorage.getItem('gss_api_token') || '').trim();
+            const _authHeaders = _tok ? { Authorization: /^(Bearer|Basic)\s/i.test(_tok) ? _tok : `Bearer ${_tok}` } : {};
             const resp = await fetch(`${_apiBase}/api/cad/compile`, {
-              credentials: 'include',
               method: 'POST',
-              headers: Object.assign({ 'Content-Type': 'application/json' }, (localStorage.getItem('gss_api_token') ? { Authorization: 'Bearer ' + localStorage.getItem('gss_api_token') } : {})),
+              headers: Object.assign({ 'Content-Type': 'application/json' }, _authHeaders),
               body: JSON.stringify({
                 formats: ['step'],
                 recipe: (() => {
@@ -3743,9 +3754,19 @@ function bootGunSmithStudio() {
                 })()
               })
             });
-            const data = await resp.json();
+            const data = await resp.json().catch(() => ({ error: `HTTP ${resp.status}` }));
+            if (!resp.ok) {
+              throw new Error(data.error || data.notice || `STEP compile failed (HTTP ${resp.status})`);
+            }
             if (data.files && data.files.step) {
-              const stepResp = await fetch('/' + data.files.step.replace(/^\/+/, ''));
+              const stepPath = String(data.files.step);
+              const stepUrl = /^https?:\/\//i.test(stepPath)
+                ? stepPath
+                : `${_apiBase}/${stepPath.replace(/^\/+/, '')}`;
+              const stepResp = await fetch(stepUrl, { headers: _authHeaders });
+              if (!stepResp.ok) {
+                throw new Error(`STEP download failed (HTTP ${stepResp.status})`);
+              }
               const blob = await stepResp.blob();
               downloadBlob(blob, `${rifle.id}_${state.presetId}_precision.step`);
               document.getElementById('export-modal').classList.add('hidden');
@@ -3815,7 +3836,7 @@ function bootGunSmithStudio() {
     else initAccControls();
     initPartInspector({ THREE, getCamera: () => sceneMgr.getCamera(), getRifleGroup: () => sceneMgr.getRifleGroup(), requestRender });
     _photoSilhouettesPromise.then(() => { if (typeof scheduleRebuildRifle3D === 'function') scheduleRebuildRifle3D(); });
-  initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', getPresetId: () => state.presetId || 'classic_sporter', getActiveProfile: () => getPhotoProfile(state.presetId || 'classic_sporter'), onApplyProfile: (prof) => { const pid = state.presetId || 'classic_sporter'; setPhotoProfile(pid, prof); if (state.params) state.params.photoBlend = 100; const sl = document.getElementById('sl-photoBlend'); if (sl) { sl.value = '100'; sl.dispatchEvent(new Event('input', { bubbles: true })); } if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
+  initPhotoWorkbench({ getRifleId: () => state.rifleId || 'rem700sa', getPresetId: () => state.presetId || 'classic_sporter', getActiveProfile: () => getPhotoProfile(state.presetId || 'classic_sporter'), onApplyProfile: (prof) => { const pid = state.presetId || 'classic_sporter'; setPhotoProfile(pid, prof); if (state.params) state.params.photoBlend = 100; if (typeof rebuildRifle3D === 'function') rebuildRifle3D(); } });
   })();
 }
 
