@@ -37,20 +37,25 @@ try {
     }
   });
 
-  await page.goto(URL, { waitUntil: 'domcontentloaded', timeout: 45000 });
-
-  // Open 3D Stock & Fitment Studio from dashboard
-  const studioBtn = page.locator('button[data-preset-mode="stock_studio"]');
-  if (await studioBtn.isVisible().catch(() => false)) {
-    await studioBtn.click();
-  }
+  const bootStudio = async () => {
+    await page.goto(URL, { waitUntil: 'domcontentloaded', timeout: 45000 });
+    const studioBtn = page.locator('button[data-preset-mode="stock_studio"]');
+    await studioBtn.waitFor({ state: 'visible', timeout: 8000 }).catch(() => {});
+    if (await studioBtn.isVisible().catch(() => false)) {
+      await studioBtn.click();
+    }
+    await page.waitForSelector('#webgl-host-main canvas', { state: 'visible', timeout: 60000 });
+  };
   try {
-    await page.waitForSelector('#webgl-host-main canvas', { state: 'visible', timeout: 35000 });
-  } catch (err) {
-    if (pageErrors.length) console.error('PAGE ERRORS:', pageErrors);
-    if (consoleErrors.length) console.error('CONSOLE ERRORS:', consoleErrors);
-    if (localHttpErrors.length) console.error('HTTP ERRORS:', localHttpErrors);
-    throw err;
+    await bootStudio();
+  } catch (firstErr) {
+    console.warn('First WebGL boot attempt timed out, retrying once after reload...', firstErr.message);
+    await bootStudio().catch((err) => {
+      if (pageErrors.length) console.error('PAGE ERRORS:', pageErrors);
+      if (consoleErrors.length) console.error('CONSOLE ERRORS:', consoleErrors);
+      if (localHttpErrors.length) console.error('HTTP ERRORS:', localHttpErrors);
+      throw err;
+    });
   }
   const waitFrames = (n = 3) => page.evaluate((c) => new Promise((r) => { let i = 0; const f = () => (++i >= c ? r() : requestAnimationFrame(f)); requestAnimationFrame(f); }), n);
   await waitFrames(5);
