@@ -32,6 +32,17 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT_DIR = Path(__file__).resolve().parent
+
+
+def _read_app_version() -> str:
+    try:
+        pkg = json.loads((ROOT_DIR / "package.json").read_text(encoding="utf-8"))
+        return str(pkg.get("version") or "5.2.9")
+    except Exception:
+        return "5.2.9"
+
+
+APP_VERSION = _read_app_version()
 SCRIPTS_DIR = ROOT_DIR / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
@@ -283,7 +294,7 @@ class StudioHandler(SimpleHTTPRequestHandler):
         if path == "/api/health":
             return self._send_json({
                 "status": "ok",
-                "version": "70.0",
+                "version": APP_VERSION,
                 "workers": JOB_MANAGER.max_workers if JOB_MANAGER else 0,
                 "cad": get_cad_capabilities(),
                 "segmentation": get_segmentation_capabilities(),

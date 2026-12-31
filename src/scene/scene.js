@@ -47,7 +47,13 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
     let lastPinchDist = 0;
     let rebuildQueued = false;
     let needsRender = true;
-    const requestRender = () => { needsRender = true; };
+    let rafId = null;
+    function ensureLoop() {
+      if (rafId === null) {
+        rafId = requestAnimationFrame(animateLoop);
+      }
+    }
+    const requestRender = () => { needsRender = true; ensureLoop(); };
 
     function buildStudioEnvMap(rend) {
       const pmrem = new THREE.PMREMGenerator(rend);
@@ -135,7 +141,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       renderer.domElement.style.touchAction = 'none';
       renderer.domElement.style.cursor = 'grab';
       renderer.domElement.addEventListener('webglcontextlost', (e) => { e.preventDefault(); }, false);
-      renderer.domElement.addEventListener('webglcontextrestored', () => { needsRender = true; }, false);
+      renderer.domElement.addEventListener('webglcontextrestored', () => { requestRender(); }, false);
       host.appendChild(renderer.domElement);
 
       studioEnvTex = buildStudioEnvMap(renderer);
@@ -224,11 +230,11 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       updateCameraFromSpherical();
       attachOrbitControls(renderer.domElement);
       if (typeof onInitialBuild === "function") onInitialBuild();
-      animateLoop();
+      requestRender();
     }
 
     function applyLightingPreset() {
-      needsRender = true;
+      requestRender();
       if (state.lighting === 'workshop') {
         scene.background = new THREE.Color(0x1e2633);
         hemiLight.intensity = 1.85;
@@ -305,6 +311,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
       });
 
       el.addEventListener('pointerdown', e => {
+        ensureLoop();
         el.setPointerCapture(e.pointerId);
         activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
         if (activePointers.size === 1) {
@@ -340,6 +347,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
           panCameraInViewPlane(mid.x - lastMouse.x, mid.y - lastMouse.y);
           lastPinchDist = dist;
           lastMouse = mid;
+          requestRender();
           return;
         }
 
@@ -353,6 +361,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
         } else if (isPanning) {
           panCameraInViewPlane(dx, dy);
         }
+        requestRender();
       });
 
       const endPtr = e => {
@@ -371,11 +380,12 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
         e.preventDefault();
         const step = Math.sign(e.deltaY) * Math.min(4.5, Math.abs(e.deltaY) * 0.025);
         targetSpherical.radius = Math.max(9, Math.min(62, targetSpherical.radius + step));
+        requestRender();
       }, { passive: false });
     }
 
     function setCameraPreset(preset) {
-      needsRender = true;
+      requestRender();
       targetFocus.set(-1.5, -1.2, 0);
       if (preset === 'iso') { targetSpherical = { theta: 0.44, phi: 1.30, radius: 54 }; }
       else if (preset === 'left') { targetSpherical = { theta: Math.PI, phi: Math.PI / 2, radius: 56 }; }
@@ -408,23 +418,23 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
         renderer.setSize(w, h);
-        needsRender = true;
+        requestRender();
       }
     }
 
     if (typeof document !== 'undefined') {
       document.addEventListener('visibilitychange', () => {
-        if (!document.hidden) needsRender = true;
+        if (!document.hidden) requestRender();
       });
     }
 
     function animateLoop() {
-      requestAnimationFrame(animateLoop);
+      rafId = null;
       if (typeof document !== 'undefined' && document.hidden) return;
       if (state.autoRotate && !isDragging && !isPanning) {
         targetSpherical.theta += 0.005;
       }
-      // Smooth exponential damping + On-Demand Rendering (v88: sleeps when camera is idle)
+      // Smooth exponential damping + True Idle-Sleep Rendering (v5.2.9: halts rAF when settled)
       const damp = 0.14;
       const dTheta = targetSpherical.theta - currentSpherical.theta;
       const dPhi = targetSpherical.phi - currentSpherical.phi;
@@ -443,8 +453,8 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
           renderer.render(scene, camera);
         }
         needsRender = false;
+        if (isMoving) ensureLoop();
       }
-
     }
 
   return {
@@ -466,7 +476,7 @@ export function createSceneManager({ THREE, state, configureTexture, onInitialBu
     getTargetSpherical: () => targetSpherical,
     getTargetFocus: () => targetFocus,
     requestRender,
-    zoomBy: (delta) => { targetSpherical.radius = Math.max(8, Math.min(72, targetSpherical.radius + delta)); needsRender = true; },
-    setZoom: (r) => { targetSpherical.radius = r; needsRender = true; },
+    zoomBy: (delta) => { targetSpherical.radius = Math.max(8, Math.min(72, targetSpherical.radius + delta)); requestRender(); },
+    setZoom: (r) => { targetSpherical.radius = r; requestRender(); },
   };
 }

@@ -1,15 +1,22 @@
-// Gun-Smith Studio v52 — Reactive State Store & Undo/Redo History Stack
+// Gun-Smith Studio v5.2.9 — Reactive State Store & Undo/Redo History Stack
 export function createStudioStore(initialState = {}, storageKey = 'gun_smith_studio_v52_state') {
   const undoStack = [];
   const redoStack = [];
   const listeners = new Set();
   const MAX_HISTORY = 50;
 
+  const persist = () => {
+    if (!storageKey || typeof localStorage === 'undefined') return;
+    try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
+  };
+
   let saved = {};
-  try {
-    const raw = localStorage.getItem(storageKey);
-    if (raw) saved = JSON.parse(raw);
-  } catch (_) {}
+  if (storageKey && typeof localStorage !== 'undefined') {
+    try {
+      const raw = localStorage.getItem(storageKey);
+      if (raw) saved = JSON.parse(raw);
+    } catch (_) {}
+  }
 
   const state = { ...initialState, ...saved };
 
@@ -30,12 +37,16 @@ export function createStudioStore(initialState = {}, storageKey = 'gun_smith_stu
       return () => listeners.delete(fn);
     },
     commit(patch) {
-      undoStack.push(snapshot());
+      const prevSnap = snapshot();
+      const nextCandidate = { ...state, ...patch };
+      if (JSON.stringify(nextCandidate) === prevSnap) return false;
+      undoStack.push(prevSnap);
       if (undoStack.length > MAX_HISTORY) undoStack.shift();
       redoStack.length = 0;
       Object.assign(state, patch);
-      try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
+      persist();
       notify();
+      return true;
     },
     undo() {
       if (!undoStack.length) return false;
@@ -45,7 +56,7 @@ export function createStudioStore(initialState = {}, storageKey = 'gun_smith_stu
         if (!(k in prev)) delete state[k];
       }
       Object.assign(state, prev);
-      try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
+      persist();
       notify();
       return true;
     },
@@ -57,7 +68,7 @@ export function createStudioStore(initialState = {}, storageKey = 'gun_smith_stu
         if (!(k in next)) delete state[k];
       }
       Object.assign(state, next);
-      try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
+      persist();
       notify();
       return true;
     },

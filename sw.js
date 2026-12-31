@@ -1,5 +1,5 @@
-// Gun-Smith Studio Offline PWA Service Worker
-const CACHE_NAME = 'gss-cache-v145';
+// Gun-Smith Studio Offline PWA Service Worker (v5.2.9 Tiered Cache)
+const CACHE_NAME = 'gss-cache-v146';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -9,7 +9,7 @@ const CORE_ASSETS = [
   './assets/icon-512.png',
   './css/tailwind.min.css',
   './css/studio.css',
-  './src/app.js',
+  './src/app.js?v=146',
   './data/index.json',
   './data/stock_silhouettes.json',
   './data/footprints.json'
@@ -44,20 +44,49 @@ self.addEventListener('activate', (e) => {
   );
 });
 
+function putIfCacheable(req, res) {
+  if (res && (res.ok || res.type === 'opaque')) {
+    const copy = res.clone();
+    caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+  }
+  return res;
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
-  const isSameOrigin = req.url.startsWith(self.location.origin);
+  const url = new URL(req.url);
+  const isSameOrigin = url.origin === self.location.origin;
   const isAllowedCdn = !isSameOrigin && CACHEABLE_CDN_ORIGINS.some((o) => req.url.startsWith(o));
   if (!isSameOrigin && !isAllowedCdn) return;
-  if (isSameOrigin && req.url.includes('/api/')) return;
+  if (isSameOrigin && url.pathname.includes('/api/')) return;
+
+  // Tier 1: Cache-First for pinned CDN libraries & ?v= versioned same-origin ES modules
+  if (isAllowedCdn || (isSameOrigin && url.searchParams.has('v'))) {
+    e.respondWith(
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => putIfCacheable(req, res));
+      })
+    );
+    return;
+  }
+
+  // Tier 2: Stale-While-Revalidate for static data, GLB/icon assets, and stylesheets
+  if (isSameOrigin && /\/(data|assets|css)\//.test(url.pathname)) {
+    e.respondWith(
+      caches.match(req).then((cached) => {
+        const netPromise = fetch(req).then((res) => putIfCacheable(req, res)).catch(() => cached || Response.error());
+        return cached || netPromise;
+      })
+    );
+    return;
+  }
+
+  // Tier 3: Network-First for HTML navigations and unversioned same-origin documents
   e.respondWith(
-    fetch(req).then((res) => {
-      if (res && (res.ok || res.type === 'opaque')) {
-        const copy = res.clone();
-        caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
-      }
-      return res;
-    }).catch(() => caches.match(req, { ignoreSearch: isSameOrigin }).then((m) => m || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error())))
+    fetch(req)
+      .then((res) => putIfCacheable(req, res))
+      .catch(() => caches.match(req, { ignoreSearch: isSameOrigin }).then((m) => m || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error())))
   );
 });

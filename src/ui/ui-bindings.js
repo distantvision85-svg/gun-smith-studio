@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — Sidebar, Viewport, GLB Auto-Loader (275 Footprints), Dashboard & Settings UI Bindings
-import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=145';
+import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=146';
 
 export function bindStudioUI(ctx) {
   const {
@@ -421,6 +421,7 @@ export function bindStudioUI(ctx) {
       });
       document.getElementById('btn-autorotate').addEventListener('click', e => {
         state.autoRotate = !state.autoRotate;
+        if (state.autoRotate) sceneMgr.requestRender();
         e.currentTarget.className = state.autoRotate
           ? 'px-2 py-1 text-[11px] rounded bg-blue-500/25 border border-blue-500/60 text-blue-200 flex items-center gap-1 font-medium'
           : 'px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 flex items-center gap-1';

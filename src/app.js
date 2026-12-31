@@ -1,18 +1,18 @@
 // Gun-Smith Studio v88 — Modular ES Orchestrator
-// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=145, vl63-assembly.js,
+// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=146, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
-import { createStudioStore } from './state/store.js?v=145';
-import './backend/stock-designer-client.js?v=145';
-import './ui/ai-stock-designer-panel.js?v=145';
-import './scene/bordered-checkering.js?v=145';
-import './geometry/stock-hardware-accents.js?v=145';
-import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=145';
-import { clamp, smoothstep, lerp } from './geometry/math.js?v=145';
-import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=145';
-import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js?v=145';
-import { filterIdsByTags, searchCatalog } from './data/search.js?v=145';
-import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=145';
-import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js?v=145';
+import { createStudioStore } from './state/store.js?v=146';
+import './backend/stock-designer-client.js?v=146';
+import './ui/ai-stock-designer-panel.js?v=146';
+import './scene/bordered-checkering.js?v=146';
+import './geometry/stock-hardware-accents.js?v=146';
+import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=146';
+import { clamp, smoothstep, lerp } from './geometry/math.js?v=146';
+import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=146';
+import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js?v=146';
+import { filterIdsByTags, searchCatalog } from './data/search.js?v=146';
+import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=146';
+import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js?v=146';
 import {
   superellipseUnit,
   evaluateCrossSectionProfile,
@@ -20,26 +20,26 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=145';
-import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=145';
-import { buildRifleAccessories } from './geometry/accessories.js?v=145';
-import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=145';
-import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=145';
-import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=145';
-import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=145';
-import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=145';
-import { createPBRMaterialBank } from './scene/pbr-materials.js?v=145';
-import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=145';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=145';
-import { createBlueprints2D } from './views/blueprints-2d.js?v=145';
-import { createCadExporters } from './cad/cad-exports.js?v=145';
-import { bindStudioUI } from './ui/ui-bindings.js?v=145';
-import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=145';
-import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=145';
-import { initPhotoWorkbench } from './ui/photo-workbench.js?v=145';
-import { initPartInspector } from './ui/part-inspector.js?v=145';
-import { initBlueprintTracer } from './ui/blueprint-tracer.js?v=145';
-import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=145';
+} from './geometry/stock-architectures.js?v=146';
+import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=146';
+import { buildRifleAccessories } from './geometry/accessories.js?v=146';
+import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=146';
+import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=146';
+import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=146';
+import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=146';
+import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=146';
+import { createPBRMaterialBank } from './scene/pbr-materials.js?v=146';
+import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=146';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=146';
+import { createBlueprints2D } from './views/blueprints-2d.js?v=146';
+import { createCadExporters } from './cad/cad-exports.js?v=146';
+import { bindStudioUI } from './ui/ui-bindings.js?v=146';
+import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=146';
+import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=146';
+import { initPhotoWorkbench } from './ui/photo-workbench.js?v=146';
+import { initPartInspector } from './ui/part-inspector.js?v=146';
+import { initBlueprintTracer } from './ui/blueprint-tracer.js?v=146';
+import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=146';
 const _photoSilhouettesPromise = loadPhotoSilhouettes();
 
 EXTRA_SLIDER_DEFS_V78.forEach(d => {
@@ -2897,40 +2897,42 @@ function bootGunSmithStudio() {
     // V52: UNDO/REDO STACK, SIDEWALL HEATMAP, PER-PART 3D INSPECTOR & .SCAD CSG
     // =========================================================================
     (function initV52EngineeringSuite() {
-      const undoStack = [];
-      const redoStack = [];
-      let lastSnap = JSON.stringify({ presetId: state.presetId, params: state.params });
+      const captureHistorySnap = () => ({
+        presetId: state.presetId,
+        skinId: state.skinId,
+        params: { ...state.params },
+        steelOffset: state.steelOffset ? { ...state.steelOffset } : null,
+      });
+      const historyStore = createStudioStore(captureHistorySnap(), null);
 
       const pushHistory = () => {
-        const cur = JSON.stringify({ presetId: state.presetId, params: state.params });
-        if (cur === lastSnap) return;
-        undoStack.push(lastSnap);
-        if (undoStack.length > 40) undoStack.shift();
-        redoStack.length = 0;
-        lastSnap = cur;
+        historyStore.commit(captureHistorySnap());
       };
 
-      const applySnap = snapStr => {
-        const snap = JSON.parse(snapStr);
+      const applyHistoryState = () => {
+        const snap = historyStore.state;
         state.presetId = snap.presetId;
+        if (snap.skinId !== undefined) state.skinId = snap.skinId;
         state.params = { ...snap.params };
-        lastSnap = snapStr;
+        if (snap.steelOffset !== undefined) {
+          state.steelOffset = snap.steelOffset ? { ...snap.steelOffset } : null;
+        }
         const ps = document.getElementById('preset-select');
         if (ps) ps.value = state.presetId;
+        const ss = document.getElementById('skin-select');
+        if (ss && state.skinId !== undefined) ss.value = state.skinId;
         renderSliders();
         syncUIAndScene();
       };
 
       const doUndo = () => {
-        if (!undoStack.length) { showToast('Nothing to undo'); return; }
-        redoStack.push(lastSnap);
-        applySnap(undoStack.pop());
+        if (!historyStore.undo()) { showToast('Nothing to undo'); return; }
+        applyHistoryState();
         showToast('Undo applied');
       };
       const doRedo = () => {
-        if (!redoStack.length) { showToast('Nothing to redo'); return; }
-        undoStack.push(lastSnap);
-        applySnap(redoStack.pop());
+        if (!historyStore.redo()) { showToast('Nothing to redo'); return; }
+        applyHistoryState();
         showToast('Redo applied');
       };
 
@@ -2939,7 +2941,7 @@ function bootGunSmithStudio() {
       if (btnUndo) btnUndo.addEventListener('click', doUndo);
       if (btnRedo) btnRedo.addEventListener('click', doRedo);
       document.addEventListener('change', e => {
-        if (e.target && (e.target.closest('#sliders-container') || e.target.id === 'preset-select')) pushHistory();
+        if (e.target && (e.target.closest('#sliders-container') || e.target.id === 'preset-select' || e.target.id === 'skin-select')) pushHistory();
       });
       document.addEventListener('keydown', e => {
         if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !e.shiftKey) { e.preventDefault(); doUndo(); }

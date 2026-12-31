@@ -1,4 +1,4 @@
-import { downloadBlob } from './exporters.js?v=145';
+import { downloadBlob } from './exporters.js?v=146';
 // Gun-Smith Studio v88 — STL, 2D/CNC DXF, and Parametric JSON CAD Exporters
 export function createCadExporters({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, SKIN_CATALOG,
