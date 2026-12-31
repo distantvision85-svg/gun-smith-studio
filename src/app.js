@@ -1,18 +1,18 @@
 // Gun-Smith Studio v88 — Modular ES Orchestrator
-// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=140, vl63-assembly.js,
+// Architecture: scene.js, pbr-materials.js, stock-loft.js, m95m-assembly.js?v=143, vl63-assembly.js,
 //               assembly-engine.js, blueprints-2d.js, cad-exports.js, ui-bindings.js, glb-map.js (275 footprints)
-import { createStudioStore } from './state/store.js?v=140';
-import './backend/stock-designer-client.js?v=140';
-import './ui/ai-stock-designer-panel.js?v=140';
-import './scene/bordered-checkering.js?v=140';
-import './geometry/stock-hardware-accents.js?v=140';
-import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=140';
-import { clamp, smoothstep, lerp } from './geometry/math.js?v=140';
-import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=140';
-import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js?v=140';
-import { filterIdsByTags, searchCatalog } from './data/search.js?v=140';
-import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=140';
-import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js?v=140';
+import { createStudioStore } from './state/store.js?v=143';
+import './backend/stock-designer-client.js?v=143';
+import './ui/ai-stock-designer-panel.js?v=143';
+import './scene/bordered-checkering.js?v=143';
+import './geometry/stock-hardware-accents.js?v=143';
+import { evaluateDualInletAtX as evaluateDualInletAtXModule, classifySidewallThickness } from './geometry/dual-inlet.js?v=143';
+import { clamp, smoothstep, lerp } from './geometry/math.js?v=143';
+import { downloadBlob as downloadBlobModule, generateOpenSCADCSG } from './cad/exporters.js?v=143';
+import { loadCatalogIndex, loadFootprints, loadTagIndex, loadFirearmModel, loadPartContours } from './data/loader.js?v=143';
+import { filterIdsByTags, searchCatalog } from './data/search.js?v=143';
+import { RIFLE_PROFILES, SCHEMATICS_CATALOG, CAD_3D_PRINT_SOURCES, STOCK_PRESETS, SKIN_CATALOG, SLIDER_DEFS, EXTRA_SLIDER_DEFS_V78, DEFAULT_EXTRA_PARAMS_V78 } from './config/presets.js?v=143';
+import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from './config/glb-map.js?v=143';
 import {
   superellipseUnit,
   evaluateCrossSectionProfile,
@@ -20,26 +20,26 @@ import {
   buildAdjustableCompositeGroup,
   buildBilletChassisGroup,
   getAccessoryDatums
-} from './geometry/stock-architectures.js?v=140';
-import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=140';
-import { buildRifleAccessories } from './geometry/accessories.js?v=140';
-import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=140';
-import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=140';
-import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=140';
-import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=140';
-import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=140';
-import { createPBRMaterialBank } from './scene/pbr-materials.js?v=140';
-import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=140';
-import { createStockLoftEngine } from './geometry/stock-loft.js?v=140';
-import { createBlueprints2D } from './views/blueprints-2d.js?v=140';
-import { createCadExporters } from './cad/cad-exports.js?v=140';
-import { bindStudioUI } from './ui/ui-bindings.js?v=140';
-import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=140';
-import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=140';
-import { initPhotoWorkbench } from './ui/photo-workbench.js?v=140';
-import { initPartInspector } from './ui/part-inspector.js?v=140';
-import { initBlueprintTracer } from './ui/blueprint-tracer.js?v=140';
-import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=140';
+} from './geometry/stock-architectures.js?v=143';
+import { applyLiveBooleanInletting } from './geometry/live-inlet-cutter.js?v=143';
+import { buildRifleAccessories } from './geometry/accessories.js?v=143';
+import { buildStockHardwareGroup } from './geometry/stock-hardware.js?v=143';
+import { buildVL63Assembly } from './geometry/vl63-assembly.js?v=143';
+import { buildActionForModel, classifyActionArchitecture } from './geometry/action-families.js?v=143';
+import { buildM95MAssembly } from './geometry/m95m-assembly.js?v=143';
+import { buildAssemblyGraphForRifle } from './geometry/assembly-engine.js?v=143';
+import { createPBRMaterialBank } from './scene/pbr-materials.js?v=143';
+import { createSceneManager, disposeObject3DRecursive } from './scene/scene.js?v=143';
+import { createStockLoftEngine } from './geometry/stock-loft.js?v=143';
+import { createBlueprints2D } from './views/blueprints-2d.js?v=143';
+import { createCadExporters } from './cad/cad-exports.js?v=143';
+import { bindStudioUI } from './ui/ui-bindings.js?v=143';
+import { mountSteelAlignmentPanel, loadSteelAlignment } from './ui/steel-alignment-panel.js?v=143';
+import { loadPhotoSilhouettes, getPhotoProfile, setPhotoProfile } from './geometry/photo-silhouette-loader.js?v=143';
+import { initPhotoWorkbench } from './ui/photo-workbench.js?v=143';
+import { initPartInspector } from './ui/part-inspector.js?v=143';
+import { initBlueprintTracer } from './ui/blueprint-tracer.js?v=143';
+import { initSidebarFeatureSwitcher } from './ui/sidebar-feature-switcher.js?v=143';
 const _photoSilhouettesPromise = loadPhotoSilhouettes();
 
 EXTRA_SLIDER_DEFS_V78.forEach(d => {

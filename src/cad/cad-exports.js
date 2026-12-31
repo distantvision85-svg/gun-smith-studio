@@ -1,4 +1,4 @@
-import { downloadBlob } from './exporters.js?v=142';
+import { downloadBlob } from './exporters.js?v=143';
 // Gun-Smith Studio v88 — STL, 2D/CNC DXF, and Parametric JSON CAD Exporters
 export function createCadExporters({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, SKIN_CATALOG,
@@ -27,14 +27,15 @@ export function createCadExporters({
         if (!geom || !geom.attributes || !geom.attributes.position) return;
         const pos = geom.attributes.position;
         const idx = geom.index;
+        const mirrored = mesh.matrixWorld.determinant() < 0;
         const count = idx ? idx.count : pos.count;
         for (let i = 0; i < count; i += 3) {
           const i0 = idx ? idx.getX(i) : i;
           const i1 = idx ? idx.getX(i + 1) : i + 1;
           const i2 = idx ? idx.getX(i + 2) : i + 2;
           vA.fromBufferAttribute(pos, i0).applyMatrix4(mesh.matrixWorld).multiplyScalar(scale);
-          vB.fromBufferAttribute(pos, i1).applyMatrix4(mesh.matrixWorld).multiplyScalar(scale);
-          vC.fromBufferAttribute(pos, i2).applyMatrix4(mesh.matrixWorld).multiplyScalar(scale);
+          vB.fromBufferAttribute(pos, mirrored ? i2 : i1).applyMatrix4(mesh.matrixWorld).multiplyScalar(scale);
+          vC.fromBufferAttribute(pos, mirrored ? i1 : i2).applyMatrix4(mesh.matrixWorld).multiplyScalar(scale);
           cb.subVectors(vC, vB); ab.subVectors(vA, vB); cb.cross(ab).normalize();
           tris.push([cb.x, cb.y, cb.z, vA.x, vA.y, vA.z, vB.x, vB.y, vB.z, vC.x, vC.y, vC.z]);
           triCount++;
@@ -63,11 +64,20 @@ export function createCadExporters({
       return true;
     }
 
+    function isHelperOrOverlayObject(obj) {
+      let cur = obj;
+      while (cur) {
+        if (cur.name === 'inlet_cutter_xray' || cur.userData?.isHelperOverlay || cur.userData?.isXrayOverlay) return true;
+        cur = cur.parent;
+      }
+      return false;
+    }
+
     function exportStockSTL() {
       if (!getRifleGroup()) return;
       const stockMeshes = [];
       getRifleGroup().traverse(obj => {
-        if (obj.isMesh && isObjectVisibleInTree(obj) && (obj.name === 'export_stock_hull' || (!obj.userData.partInfo && obj.geometry))) {
+        if (obj.isMesh && isObjectVisibleInTree(obj) && !isHelperOrOverlayObject(obj) && (obj.name === 'export_stock_hull' || (!obj.userData.partInfo && obj.geometry))) {
           stockMeshes.push(obj);
         }
       });
@@ -122,6 +132,8 @@ export function createCadExporters({
           if (prevInR) addLine('INNER_INLET_TOP', prevInR.x, topOffY + prevInR.z, x, topOffY + s.inlet.halfWidth);
           if (prevInL) addLine('INNER_INLET_TOP', prevInL.x, topOffY - prevInL.z, x, topOffY - s.inlet.halfWidth);
           prevInR = { x, z: s.inlet.halfWidth }; prevInL = { x, z: s.inlet.halfWidth };
+        } else {
+          prevInR = null; prevInL = null;
         }
       }
       lines.push('0', 'ENDSEC', '0', 'EOF');

@@ -80,21 +80,28 @@ export function subtractWithManifold(THREE, stockGeometry, cutterGeometries) {
   };
 
   let solid = toManifold(stockGeometry);
-  for (const cutter of cutterGeometries) {
-    const cutSolid = toManifold(cutter);
-    const next = solid.subtract(cutSolid);
-    solid.delete();
-    cutSolid.delete();
-    solid = next;
-  }
+  try {
+    for (const cutter of cutterGeometries) {
+      let cutSolid = null;
+      try {
+        cutSolid = toManifold(cutter);
+        const next = solid.subtract(cutSolid);
+        solid.delete();
+        solid = next;
+      } finally {
+        if (cutSolid) cutSolid.delete();
+      }
+    }
 
-  const outMesh = solid.getMesh();
-  const outGeom = new THREE.BufferGeometry();
-  outGeom.setAttribute('position', new THREE.BufferAttribute(new Float32Array(outMesh.vertProperties), 3));
-  outGeom.setIndex(new THREE.BufferAttribute(new Uint32Array(outMesh.triVerts), 1));
-  outGeom.computeVertexNormals();
-  solid.delete();
-  return outGeom;
+    const outMesh = solid.getMesh();
+    const outGeom = new THREE.BufferGeometry();
+    outGeom.setAttribute('position', new THREE.BufferAttribute(new Float32Array(outMesh.vertProperties), 3));
+    outGeom.setIndex(new THREE.BufferAttribute(new Uint32Array(outMesh.triVerts), 1));
+    outGeom.computeVertexNormals();
+    return outGeom;
+  } finally {
+    if (solid) solid.delete();
+  }
 }
 
 /**
@@ -137,27 +144,53 @@ export async function submitServerJob(endpoint, payload, onProgress = null) {
     body: JSON.stringify({ type: endpoint, payload }),
   });
   if (!res.ok) throw new Error(`Job submit failed: ${res.status}`);
-  const { job_id } = await res.json();
+  const submitData = await res.json();
+  const jobId = submitData.job_id || submitData.id;
+  if (!jobId) throw new Error('Server did not return a job ID');
+
+  const isDone = (s) => s === 'completed' || s === 'done';
+  const isFailed = (s) => s === 'failed' || s === 'error';
+
+  const pollUntilSettled = async () => {
+    for (let attempt = 0; attempt < 90; attempt++) {
+      const r = await fetch(`${CLOUD_RUN_BASE}/api/jobs/${encodeURIComponent(jobId)}`, {
+        credentials: 'include',
+        headers: getAuthHeaders_(),
+      });
+      if (!r.ok) throw new Error(`Job status HTTP ${r.status}`);
+      const d = await r.json();
+      if (onProgress) onProgress(d);
+      if (isDone(d.status)) return d.result;
+      if (isFailed(d.status)) throw new Error(d.error || 'Server job failed');
+      await new Promise((resDelay) => setTimeout(resDelay, 1000));
+    }
+    throw new Error('Server job timed out');
+  };
 
   return new Promise((resolve, reject) => {
-    const es = new EventSource(`${CLOUD_RUN_BASE}/api/jobs/${job_id}/stream`, { withCredentials: true });
+    const es = new EventSource(`${CLOUD_RUN_BASE}/api/jobs/${encodeURIComponent(jobId)}/stream`, { withCredentials: true });
+    let settled = false;
+    const finish = (fn, val) => {
+      if (settled) return;
+      settled = true;
+      es.close();
+      fn(val);
+    };
     es.onmessage = (evt) => {
       try {
         const msg = JSON.parse(evt.data);
         if (onProgress) onProgress(msg);
-        if (msg.status === 'done') { es.close(); resolve(msg.result); }
-        else if (msg.status === 'error') { es.close(); reject(new Error(msg.error || 'Server job failed')); }
+        if (isDone(msg.status)) finish(resolve, msg.result);
+        else if (isFailed(msg.status)) finish(reject, new Error(msg.error || 'Server job failed'));
       } catch (e) { /* keep streaming */ }
     };
     es.onerror = () => {
+      if (settled) return;
       es.close();
-      fetch(`${CLOUD_RUN_BASE}/api/jobs/${job_id}`, { credentials: 'include', headers: getAuthHeaders_() }).then(r => {
-        if (!r.ok) throw new Error(`Job status HTTP ${r.status}`);
-        return r.json();
-      }).then(d => {
-        if (d.status === 'done') resolve(d.result);
-        else reject(new Error(d.error || 'SSE stream interrupted'));
-      }).catch(reject);
+      pollUntilSettled().then(
+        (resVal) => finish(resolve, resVal),
+        (err) => finish(reject, err)
+      );
     };
   });
 }

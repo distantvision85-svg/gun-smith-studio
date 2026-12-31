@@ -1,5 +1,5 @@
 // Gun-Smith Studio v88 — 2D Orthographic CAD Blueprints (Side, Top, Cross-Section Slicer)
-import { classifyActionArchitecture } from '../geometry/action-families.js?v=140';
+import { classifyActionArchitecture } from '../geometry/action-families.js?v=143';
 export function createBlueprints2D({
   state, RIFLE_PROFILES, STOCK_PRESETS,
   catmullRom2D, lerp,
@@ -96,9 +96,14 @@ export function createBlueprints2D({
         ctx.beginPath();
         ctx.arc(toX(-5.68), toY(0.04), 0.30 * scale, 0, Math.PI * 2);
         ctx.stroke();
-      } else {
+      } else if (rifle.actionFamily === 'lever') {
         ctx.beginPath();
         ctx.ellipse(toX(-6.85), toY(-2.45), 1.55 * scale, 0.52 * scale, -0.22, 0, Math.PI * 2);
+        ctx.stroke();
+      } else {
+        const trigX = rifle.triggerX !== undefined ? rifle.triggerX : -(rifle.receiverLength || 6.5) + 1.1;
+        ctx.beginPath();
+        ctx.ellipse(toX(trigX), toY(-2.05), 0.78 * scale, 0.42 * scale, 0, 0, Math.PI * 2);
         ctx.stroke();
       }
 

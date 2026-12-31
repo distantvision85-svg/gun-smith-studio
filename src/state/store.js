@@ -40,14 +40,24 @@ export function createStudioStore(initialState = {}, storageKey = 'gun_smith_stu
     undo() {
       if (!undoStack.length) return false;
       redoStack.push(snapshot());
-      Object.assign(state, JSON.parse(undoStack.pop()));
+      const prev = JSON.parse(undoStack.pop());
+      for (const k of Object.keys(state)) {
+        if (!(k in prev)) delete state[k];
+      }
+      Object.assign(state, prev);
+      try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
       notify();
       return true;
     },
     redo() {
       if (!redoStack.length) return false;
       undoStack.push(snapshot());
-      Object.assign(state, JSON.parse(redoStack.pop()));
+      const next = JSON.parse(redoStack.pop());
+      for (const k of Object.keys(state)) {
+        if (!(k in next)) delete state[k];
+      }
+      Object.assign(state, next);
+      try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
       notify();
       return true;
     },

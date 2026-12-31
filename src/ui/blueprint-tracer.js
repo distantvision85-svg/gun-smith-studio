@@ -158,6 +158,7 @@ export function initBlueprintTracer({ state, showToast, switchPane, getRifleGrou
           const geom = new window.THREE.ExtrudeGeometry(sh, { depth: entry.thickness_z, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2 });
           geom.translate(0, 0, -entry.thickness_z * 0.5);
           const mesh = new window.THREE.Mesh(geom, new window.THREE.MeshStandardMaterial({ color: 0x38bdf8, metalness: 0.75, roughness: 0.30 }));
+          mesh.userData.isHelperOverlay = true;
           rg.add(mesh);
           if (typeof requestRender === 'function') requestRender();
         }

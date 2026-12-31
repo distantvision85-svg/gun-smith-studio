@@ -1,5 +1,5 @@
 // Gun-Smith Studio Offline PWA Service Worker
-const CACHE_NAME = 'gss-cache-v142';
+const CACHE_NAME = 'gss-cache-v143';
 const CORE_ASSETS = [
   './',
   './index.html',

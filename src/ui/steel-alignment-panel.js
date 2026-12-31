@@ -160,6 +160,7 @@ export function mountSteelAlignmentPanel({
       lastBoth.y = state.y;
       lastBoth.z = state.z;
       lastBoth.pitch = state.pitch;
+      saveSteelAlignment(state);
       syncUI();
     });
   });

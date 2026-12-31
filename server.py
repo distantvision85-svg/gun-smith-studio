@@ -223,21 +223,26 @@ class StudioHandler(SimpleHTTPRequestHandler):
         raw = self.rfile.read(length) if length > 0 else b"{}"
         return json.loads(raw.decode("utf-8") or "{}")
 
+    def _resolve_safe_path(self, raw_path: str, allowed_root: Path) -> Path:
+        candidate = Path(raw_path)
+        resolved = (candidate if candidate.is_absolute() else (ROOT_DIR / candidate)).resolve()
+        allowed = allowed_root.resolve()
+        if resolved != allowed and allowed not in resolved.parents:
+            raise ValueError("Path escapes allowed workspace directory")
+        return resolved
+
     def _check_basic_auth(self) -> bool:
-        """Optional HTTP Basic Auth gate enabled whenever GSS_AUTH_PASS env var is set."""
-        expected_pass = os.environ.get("GSS_AUTH_PASS", "")
-        if not expected_pass:
+        """Optional HTTP Basic / Bearer Auth gate enabled whenever GSS_AUTH_PASS or GSS_API_TOKEN is set."""
+        expected_pass = os.environ.get("GSS_AUTH_PASS", "").strip()
+        expected_token = os.environ.get("GSS_API_TOKEN", "").strip()
+        if not expected_pass and not expected_token:
             return True
         expected_user = os.environ.get("GSS_AUTH_USER", "admin")
         auth = self.headers.get("Authorization", "")
-        api_token = os.environ.get("GSS_API_TOKEN", "")
-        if api_token and auth.startswith("Bearer ") and hmac.compare_digest(auth[7:].strip(), api_token):
-            return True
-        expected_token = os.environ.get("GSS_API_TOKEN", "").strip()
         if expected_token and auth.startswith("Bearer "):
             if hmac.compare_digest(auth[7:].strip(), expected_token):
                 return True
-        if auth.startswith("Basic "):
+        if expected_pass and auth.startswith("Basic "):
             try:
                 decoded = base64.b64decode(auth[6:].strip()).decode("utf-8")
                 user, _, pwd = decoded.partition(":")
@@ -353,12 +358,15 @@ class StudioHandler(SimpleHTTPRequestHandler):
                 return self._send_json(result, 200 if result.get("ok") else 422)
 
             if path == "/api/cad/compile":
+                out_dir = str(self._resolve_safe_path(body.get("output_dir") or str(ROOT_DIR / "data" / "meshes"), ROOT_DIR / "data"))
                 if body.get("async"):
-                    job = JOB_MANAGER.submit("compile_cad", body)
+                    safe_body = dict(body)
+                    safe_body["output_dir"] = out_dir
+                    job = JOB_MANAGER.submit("compile_cad", safe_body)
                     return self._send_json(job, status=202)
                 result = compile_recipe(
                     body.get("recipe", {}),
-                    output_dir=body.get("output_dir", str(ROOT_DIR / "data" / "meshes")),
+                    output_dir=out_dir,
                     formats=body.get("formats", ["step", "glb", "stl"]),
                 )
                 return self._send_json(result)
@@ -564,6 +572,11 @@ class StudioHandler(SimpleHTTPRequestHandler):
                     f.write(base64.b64decode(b64))
                 image_path = temp_path
 
+            if image_path and not temp_path:
+                try:
+                    image_path = str(self._resolve_safe_path(str(image_path), ROOT_DIR))
+                except ValueError as ve:
+                    return self._send_json({"error": str(ve)}, status=400)
             if not image_path or not os.path.exists(image_path):
                 return self._send_json({"error": "Provide a valid image_path or image_base64"}, status=400)
 

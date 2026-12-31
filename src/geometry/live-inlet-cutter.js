@@ -5,7 +5,7 @@
  *   the receiver or oversized bars hanging below the stock) transformed identically to steelGroup.
  */
 
-import { initManifoldEngine, subtractWithManifold, subtractWithCloudManifold } from '../backend/manifold-inlet-bridge.js?v=140';
+import { initManifoldEngine, subtractWithManifold, subtractWithCloudManifold } from '../backend/manifold-inlet-bridge.js?v=143';
 
 function makeSteelMatrix(THREE, steelOffset = {}) {
   const ox = Number(steelOffset.x || 0);
@@ -128,23 +128,32 @@ export async function applyLiveBooleanInletting(THREE, stockCoreMesh, rifle, par
   wasmUrl = './vendor/manifold.wasm'
 } = {}) {
   const cutters = buildInletCutterGeometries(THREE, rifle, params, steelOffset);
+  const cutterCount = cutters.length;
 
-  if (enableBoolean && stockCoreMesh && stockCoreMesh.geometry) {
-    const wasm = await initManifoldEngine(wasmUrl);
-    if (wasm) {
-      const carved = subtractWithManifold(THREE, stockCoreMesh.geometry, cutters);
-      stockCoreMesh.geometry.dispose();
-      stockCoreMesh.geometry = carved;
-      stockCoreMesh.userData.inletMode = 'manifold_boolean';
-    } else {
-      const cloudCarved = await subtractWithCloudManifold(THREE, stockCoreMesh.geometry, cutters);
-      if (cloudCarved) {
-        stockCoreMesh.geometry.dispose();
-        stockCoreMesh.geometry = cloudCarved;
-        stockCoreMesh.userData.inletMode = 'manifold3d_cloudrun';
+  try {
+    if (enableBoolean && stockCoreMesh && stockCoreMesh.geometry) {
+      const wasm = await initManifoldEngine(wasmUrl);
+      if (wasm) {
+        const carved = subtractWithManifold(THREE, stockCoreMesh.geometry, cutters);
+        if (carved && carved !== stockCoreMesh.geometry) {
+          stockCoreMesh.geometry.dispose();
+          stockCoreMesh.geometry = carved;
+        }
+        stockCoreMesh.userData.inletMode = 'manifold_boolean';
       } else {
-        stockCoreMesh.userData.inletMode = 'fallback_preview';
+        const cloudCarved = await subtractWithCloudManifold(THREE, stockCoreMesh.geometry, cutters);
+        if (cloudCarved && cloudCarved !== stockCoreMesh.geometry) {
+          stockCoreMesh.geometry.dispose();
+          stockCoreMesh.geometry = cloudCarved;
+          stockCoreMesh.userData.inletMode = 'manifold3d_cloudrun';
+        } else {
+          stockCoreMesh.userData.inletMode = 'fallback_preview';
+        }
       }
+    }
+  } finally {
+    for (const cGeom of cutters) {
+      if (cGeom && typeof cGeom.dispose === 'function') cGeom.dispose();
     }
   }
 
@@ -152,6 +161,7 @@ export async function applyLiveBooleanInletting(THREE, stockCoreMesh, rifle, par
   const xrayGeoms = buildInletXrayGeometries(THREE, rifle, params, steelOffset);
   const xrayGroup = new THREE.Group();
   xrayGroup.name = 'inlet_cutter_xray';
+  xrayGroup.userData.isXrayOverlay = true;
   const xrayMat = new THREE.MeshBasicMaterial({
     color: 0x38bdf8,
     transparent: true,
@@ -164,7 +174,7 @@ export async function applyLiveBooleanInletting(THREE, stockCoreMesh, rifle, par
 
   return {
     inletMode: stockCoreMesh?.userData?.inletMode || 'fallback_preview',
-    cutterCount: cutters.length,
+    cutterCount,
     xrayGroup
   };
 }
