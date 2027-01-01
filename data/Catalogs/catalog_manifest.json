@@ -1,7 +1,7 @@
 {
   "version": "5.2",
-  "updated": "2026-12-31",
-  "total_firearms": 682,
+  "updated": "2027-01-01",
+  "total_firearms": 656,
   "total_footprints": 274,
   "footprints_file": "../footprints.json",
   "index_file": "../index.json",
@@ -10,7 +10,7 @@
   "shards": [
     {
       "file": "bolt_modern.json",
-      "count": 279
+      "count": 253
     },
     {
       "file": "bolt_military.json",
