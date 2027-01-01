@@ -1,7 +1,7 @@
 {
   "version": "3.0-modular",
   "updated": "2026-12-31",
-  "totalModels": 682,
+  "totalModels": 656,
   "models": [
     {
       "id": "aa_prosport",
@@ -217,8 +217,8 @@
     },
     {
       "id": "anschutz_1710",
-      "displayName": "J.G. Ansch\u00fctz (Germany) Model 1710 D HB Classic / Monte Carlo",
-      "make": "J.G. Ansch\u00fctz (Germany)",
+      "displayName": "J.G. Anschütz (Germany) Model 1710 D HB Classic / Monte Carlo",
+      "make": "J.G. Anschütz (Germany)",
       "model": "Model 1710 D HB Classic / Monte Carlo",
       "category": "Military Bolt & Rimfire",
       "caliber": ".22 LR",
@@ -244,8 +244,8 @@
     },
     {
       "id": "anschutz_1761",
-      "displayName": "J.G. Ansch\u00fctz (Germany) Model 1761 D HB / Thumbhole",
-      "make": "J.G. Ansch\u00fctz (Germany)",
+      "displayName": "J.G. Anschütz (Germany) Model 1761 D HB / Thumbhole",
+      "make": "J.G. Anschütz (Germany)",
       "model": "Model 1761 D HB / Thumbhole",
       "category": "Military Bolt & Rimfire",
       "caliber": ".22 LR / .17 HMR / .22 WMR",
@@ -270,8 +270,8 @@
     },
     {
       "id": "anschutz_1827f",
-      "displayName": "J.G. Ansch\u00fctz (Germany) 1827F Fortner Biathlon Straight-Pull",
-      "make": "J.G. Ansch\u00fctz (Germany)",
+      "displayName": "J.G. Anschütz (Germany) 1827F Fortner Biathlon Straight-Pull",
+      "make": "J.G. Anschütz (Germany)",
       "model": "1827F Fortner Biathlon Straight-Pull",
       "category": "Airgun & Target",
       "caliber": ".22 LR",
@@ -296,8 +296,8 @@
     },
     {
       "id": "anschutz_54",
-      "displayName": "J.G. Ansch\u00fctz (Germany) Model 54 Match (1907 / 1913)",
-      "make": "J.G. Ansch\u00fctz (Germany)",
+      "displayName": "J.G. Anschütz (Germany) Model 54 Match (1907 / 1913)",
+      "make": "J.G. Anschütz (Germany)",
       "model": "Model 54 Match (1907 / 1913)",
       "category": "Military Bolt & Rimfire",
       "caliber": ".22 LR",
@@ -323,8 +323,8 @@
     },
     {
       "id": "anschutz_64",
-      "displayName": "J.G. Ansch\u00fctz (Germany) Model 64 MP-R / Sporter",
-      "make": "J.G. Ansch\u00fctz (Germany)",
+      "displayName": "J.G. Anschütz (Germany) Model 64 MP-R / Sporter",
+      "make": "J.G. Anschütz (Germany)",
       "model": "Model 64 MP-R / Sporter",
       "category": "Airgun & Target",
       "caliber": ".22 LR",
@@ -430,9 +430,9 @@
     },
     {
       "id": "arc_cdg",
-      "displayName": "American Rifle Co. (USA) Coup de Gr\u00e2ce / Nucleus SA (Rem 700 SA)",
+      "displayName": "American Rifle Co. (USA) Coup de Grâce / Nucleus SA (Rem 700 SA)",
       "make": "American Rifle Co. (USA)",
-      "model": "Coup de Gr\u00e2ce / Nucleus SA (Rem 700 SA)",
+      "model": "Coup de Grâce / Nucleus SA (Rem 700 SA)",
       "category": "Modern Centerfire Bolt",
       "caliber": "6.5 CM / 6mm GT / .308",
       "actionFamily": "turn_bolt",
@@ -1459,31 +1459,6 @@
       "file": "models/beretta_a400.json"
     },
     {
-      "id": "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "displayName": "beretta_beretta_brx1_308_win_6_5_cm_300_wm Beretta Beretta BRX1 (.308 Win / 6.5 CM / .300 WM)",
-      "make": "beretta_beretta_brx1_308_win_6_5_cm_300_wm",
-      "model": "Beretta Beretta BRX1 (.308 Win / 6.5 CM / .300 WM)",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".308 Win / 6.5 CM / .300 WM",
-      "actionFamily": "straight_pull",
-      "footprintId": "BERETTA_BRX1",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:BERETTA_BRX1",
-        "parts:none"
-      ],
-      "file": "models/beretta_beretta_brx1_308_win_6_5_cm_300_wm.json"
-    },
-    {
       "id": "beretta_brx1",
       "displayName": "Beretta (Italy) Beretta BRX1",
       "make": "Beretta (Italy)",
@@ -1930,31 +1905,6 @@
         "parts:none"
       ],
       "file": "models/blaser_r8.json"
-    },
-    {
-      "id": "blaser_r8_professional",
-      "displayName": "blaser_r8_professional Blaser R8 Professional",
-      "make": "blaser_r8_professional",
-      "model": "Blaser R8 Professional",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".308 Win / .300 Win Mag",
-      "actionFamily": "straight_pull",
-      "footprintId": "BLASER_R8",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:BLASER_R8",
-        "parts:none"
-      ],
-      "file": "models/blaser_r8_professional.json"
     },
     {
       "id": "blaser_r8_succ",
@@ -3042,9 +2992,9 @@
     },
     {
       "id": "carcano_m91ts",
-      "displayName": "Brescia / Terni (Italy) Carcano M91 TS (Trupp\u00e9 Speciali)",
+      "displayName": "Brescia / Terni (Italy) Carcano M91 TS (Truppé Speciali)",
       "make": "Brescia / Terni (Italy)",
-      "model": "Carcano M91 TS (Trupp\u00e9 Speciali)",
+      "model": "Carcano M91 TS (Truppé Speciali)",
       "category": "Military Bolt & Rimfire",
       "caliber": "6.5x52mm Carcano",
       "actionFamily": "turn_bolt",
@@ -3065,31 +3015,6 @@
         "parts:none"
       ],
       "file": "models/carcano_m91ts.json"
-    },
-    {
-      "id": "carl_gustafs_ag_m_42b",
-      "displayName": "carl_gustafs_ag_m_42b Carl Gustafs AG m/42B",
-      "make": "carl_gustafs_ag_m_42b",
-      "model": "Carl Gustafs AG m/42B",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "6.5x55mm Swedish",
-      "actionFamily": "ag42b",
-      "footprintId": "AG42_HAKIM",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:ag42b",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:AG42_HAKIM",
-        "parts:none"
-      ],
-      "file": "models/carl_gustafs_ag_m_42b.json"
     },
     {
       "id": "cg_summit",
@@ -4165,32 +4090,6 @@
       "file": "models/cz_455.json"
     },
     {
-      "id": "cz_457",
-      "displayName": "cz_457 CZ 457",
-      "make": "cz_457",
-      "model": "CZ 457",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".22 LR",
-      "actionFamily": "rimfire",
-      "footprintId": "CZ_457",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": true,
-      "contourCount": 3,
-      "hasGlb": false,
-      "tags": [
-        "action:rimfire",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "contours:traced",
-        "fidelity:verified_specs",
-        "footprint:CZ_457",
-        "parts:none"
-      ],
-      "file": "models/cz_457.json"
-    },
-    {
       "id": "cz_550_amer",
       "displayName": "CZ (Czech Republic) CZ 550 American / FS Mannlicher",
       "make": "CZ (Czech Republic)",
@@ -4324,8 +4223,8 @@
     },
     {
       "id": "czech_vz24",
-      "displayName": "\u010ceskoslovensk\u00e1 Zbrojovka Brno Czech Vz. 24 Short Mauser",
-      "make": "\u010ceskoslovensk\u00e1 Zbrojovka Brno",
+      "displayName": "Československá Zbrojovka Brno Czech Vz. 24 Short Mauser",
+      "make": "Československá Zbrojovka Brno",
       "model": "Czech Vz. 24 Short Mauser",
       "category": "Military Bolt & Rimfire",
       "caliber": "7.92x57mm Mauser",
@@ -5405,31 +5304,6 @@
       "file": "models/henry_gb.json"
     },
     {
-      "id": "henry_golden_boy",
-      "displayName": "henry_golden_boy Henry Golden Boy",
-      "make": "henry_golden_boy",
-      "model": "Henry Golden Boy",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".22 LR",
-      "actionFamily": "lever",
-      "footprintId": "HENRY_H001",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:lever",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:HENRY_H001",
-        "parts:none"
-      ],
-      "file": "models/henry_golden_boy.json"
-    },
-    {
       "id": "henry_h001",
       "displayName": "Henry Repeating Arms (USA) Classic Lever Action .22 (H001)",
       "make": "Henry Repeating Arms (USA)",
@@ -5749,9 +5623,9 @@
     },
     {
       "id": "hung_35m",
-      "displayName": "F\u00c9G Budapest (Hungary) F\u00c9G 35M Infantry Rifle",
-      "make": "F\u00c9G Budapest (Hungary)",
-      "model": "F\u00c9G 35M Infantry Rifle",
+      "displayName": "FÉG Budapest (Hungary) FÉG 35M Infantry Rifle",
+      "make": "FÉG Budapest (Hungary)",
+      "model": "FÉG 35M Infantry Rifle",
       "category": "Military Bolt & Rimfire",
       "caliber": "8x56mmR Mannlicher",
       "actionFamily": "turn_bolt",
@@ -5775,9 +5649,9 @@
     },
     {
       "id": "hung_43m",
-      "displayName": "F\u00c9G Budapest (Hungary) F\u00c9G 43M / G98/40 (8mm Mauser)",
-      "make": "F\u00c9G Budapest (Hungary)",
-      "model": "F\u00c9G 43M / G98/40 (8mm Mauser)",
+      "displayName": "FÉG Budapest (Hungary) FÉG 43M / G98/40 (8mm Mauser)",
+      "make": "FÉG Budapest (Hungary)",
+      "model": "FÉG 43M / G98/40 (8mm Mauser)",
       "category": "Military Bolt & Rimfire",
       "caliber": "7.92x57mm Mauser",
       "actionFamily": "turn_bolt",
@@ -6408,9 +6282,9 @@
     },
     {
       "id": "krag_1898",
-      "displayName": "Springfield Armory (USA) M1898 Krag-J\u00f8rgensen",
+      "displayName": "Springfield Armory (USA) M1898 Krag-Jørgensen",
       "make": "Springfield Armory (USA)",
-      "model": "M1898 Krag-J\u00f8rgensen",
+      "model": "M1898 Krag-Jørgensen",
       "category": "Military Bolt & Rimfire",
       "caliber": ".30-40 Krag",
       "actionFamily": "turn_bolt",
@@ -6564,31 +6438,6 @@
         "parts:none"
       ],
       "file": "models/lebel_1886.json"
-    },
-    {
-      "id": "lee_enfield_no_4_mk_i",
-      "displayName": "lee_enfield_no_4_mk_i Lee-Enfield No. 4 Mk I",
-      "make": "lee_enfield_no_4_mk_i",
-      "model": "Lee-Enfield No. 4 Mk I",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".303 British",
-      "actionFamily": "turn_bolt",
-      "footprintId": "ENFIELD_NO4",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:turn_bolt",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:ENFIELD_NO4",
-        "parts:none"
-      ],
-      "file": "models/lee_enfield_no_4_mk_i.json"
     },
     {
       "id": "lee_metford",
@@ -6913,9 +6762,9 @@
     },
     {
       "id": "mannlicher_schon",
-      "displayName": "Steyr-Mannlicher (Austria) Mannlicher-Sch\u00f6nauer M1903 / MCA",
+      "displayName": "Steyr-Mannlicher (Austria) Mannlicher-Schönauer M1903 / MCA",
       "make": "Steyr-Mannlicher (Austria)",
-      "model": "Mannlicher-Sch\u00f6nauer M1903 / MCA",
+      "model": "Mannlicher-Schönauer M1903 / MCA",
       "category": "Modern Centerfire Bolt",
       "caliber": "6.5x54mm MS / .30-06 / .243",
       "actionFamily": "turn_bolt",
@@ -7309,56 +7158,6 @@
       "file": "models/marlin_camp9.json"
     },
     {
-      "id": "marlin_model_1895",
-      "displayName": "marlin_model_1895 Marlin Model 1895",
-      "make": "marlin_model_1895",
-      "model": "Marlin Model 1895",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".45-70 Gov't",
-      "actionFamily": "lever",
-      "footprintId": "MARLIN_336",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:lever",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:MARLIN_336",
-        "parts:none"
-      ],
-      "file": "models/marlin_model_1895.json"
-    },
-    {
-      "id": "marlin_model_336",
-      "displayName": "marlin_model_336 Marlin Model 336",
-      "make": "marlin_model_336",
-      "model": "Marlin Model 336",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".30-30 Win",
-      "actionFamily": "lever",
-      "footprintId": "MARLIN_336",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:lever",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:MARLIN_336",
-        "parts:none"
-      ],
-      "file": "models/marlin_model_336.json"
-    },
-    {
       "id": "marlin_xt22",
       "displayName": "Marlin Firearms (USA) XT-22 / Model 925",
       "make": "Marlin Firearms (USA)",
@@ -7440,8 +7239,8 @@
     },
     {
       "id": "mas36",
-      "displayName": "MAS Saint-\u00c9tienne (France) MAS-36",
-      "make": "MAS Saint-\u00c9tienne (France)",
+      "displayName": "MAS Saint-Étienne (France) MAS-36",
+      "make": "MAS Saint-Étienne (France)",
       "model": "MAS-36",
       "category": "Military Bolt & Rimfire",
       "caliber": "7.5x54mm French",
@@ -7466,8 +7265,8 @@
     },
     {
       "id": "mas_4956",
-      "displayName": "MAS Saint-\u00c9tienne (France) MAS-49 / 49-56 Semi-Auto",
-      "make": "MAS Saint-\u00c9tienne (France)",
+      "displayName": "MAS Saint-Étienne (France) MAS-49 / 49-56 Semi-Auto",
+      "make": "MAS Saint-Étienne (France)",
       "model": "MAS-49 / 49-56 Semi-Auto",
       "category": "Semi-Auto & MSR",
       "caliber": "7.5x54mm French",
@@ -7515,31 +7314,6 @@
         "parts:none"
       ],
       "file": "models/mauser_1893.json"
-    },
-    {
-      "id": "mauser_karabiner_98k",
-      "displayName": "mauser_karabiner_98k Mauser Karabiner 98k",
-      "make": "mauser_karabiner_98k",
-      "model": "Mauser Karabiner 98k",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "7.92x57mm Mauser",
-      "actionFamily": "turn_bolt",
-      "footprintId": "MAUSER_98_LR",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:turn_bolt",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:MAUSER_98_LR",
-        "parts:none"
-      ],
-      "file": "models/mauser_karabiner_98k.json"
     },
     {
       "id": "mauser_m03",
@@ -7781,8 +7555,8 @@
     },
     {
       "id": "mex_m1910",
-      "displayName": "F\u00e1brica Nacional (Mexico) Mexican Mauser M1910 / M1936",
-      "make": "F\u00e1brica Nacional (Mexico)",
+      "displayName": "Fábrica Nacional (Mexico) Mexican Mauser M1910 / M1936",
+      "make": "Fábrica Nacional (Mexico)",
       "model": "Mexican Mauser M1910 / M1936",
       "category": "Military Bolt & Rimfire",
       "caliber": "7x57mm Mauser",
@@ -7935,31 +7709,6 @@
         "parts:none"
       ],
       "file": "models/mosin_m91_inf.json"
-    },
-    {
-      "id": "mosin_nagant_m91_30",
-      "displayName": "mosin_nagant_m91_30 Mosin-Nagant M91/30",
-      "make": "mosin_nagant_m91_30",
-      "model": "Mosin-Nagant M91/30",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "7.62x54mmR",
-      "actionFamily": "turn_bolt",
-      "footprintId": "MOSIN_9130",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:turn_bolt",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:MOSIN_9130",
-        "parts:none"
-      ],
-      "file": "models/mosin_nagant_m91_30.json"
     },
     {
       "id": "mossberg500",
@@ -8225,9 +7974,9 @@
     },
     {
       "id": "norwegian_krag",
-      "displayName": "Kongsberg (Norway) Norwegian Krag-J\u00f8rgensen M1894",
+      "displayName": "Kongsberg (Norway) Norwegian Krag-Jørgensen M1894",
       "make": "Kongsberg (Norway)",
-      "model": "Norwegian Krag-J\u00f8rgensen M1894",
+      "model": "Norwegian Krag-Jørgensen M1894",
       "category": "Military Bolt & Rimfire",
       "caliber": "6.5x55mm Swedish",
       "actionFamily": "turn_bolt",
@@ -10065,31 +9814,6 @@
       "file": "models/rem_versamax.json"
     },
     {
-      "id": "remington_model_700_short_action",
-      "displayName": "remington_model_700_short_action Remington Model 700 Short Action",
-      "make": "remington_model_700_short_action",
-      "model": "Remington Model 700 Short Action",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".308 Win / 6.5 Creedmoor",
-      "actionFamily": "turn_bolt",
-      "footprintId": "REM700_SA",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:turn_bolt",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:REM700_SA",
-        "parts:none"
-      ],
-      "file": "models/remington_model_700_short_action.json"
-    },
-    {
       "id": "rizzini_br110",
       "displayName": "B. Rizzini (Italy) BR110 Sporter / Field O/U",
       "make": "B. Rizzini (Italy)",
@@ -10194,31 +9918,6 @@
         "parts:none"
       ],
       "file": "models/ross_mk3.json"
-    },
-    {
-      "id": "ross_mk_iii_model_1910",
-      "displayName": "ross_mk_iii_model_1910 Ross Mk III Model 1910",
-      "make": "ross_mk_iii_model_1910",
-      "model": "Ross Mk III Model 1910",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".303 British",
-      "actionFamily": "straight_pull",
-      "footprintId": "ROSS_MK3",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:ROSS_MK3",
-        "parts:none"
-      ],
-      "file": "models/ross_mk_iii_model_1910.json"
     },
     {
       "id": "rossi_r92",
@@ -10455,56 +10154,6 @@
         "parts:none"
       ],
       "file": "models/ruger_1022_td.json"
-    },
-    {
-      "id": "ruger_10_22_carbine",
-      "displayName": "ruger_10_22_carbine Ruger 10/22 Carbine",
-      "make": "ruger_10_22_carbine",
-      "model": "Ruger 10/22 Carbine",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".22 LR",
-      "actionFamily": "rimfire",
-      "footprintId": "RUGER_1022",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:rimfire",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:RUGER_1022",
-        "parts:none"
-      ],
-      "file": "models/ruger_10_22_carbine.json"
-    },
-    {
-      "id": "ruger_10_22_carbine_22_lr",
-      "displayName": "ruger_10_22_carbine_22_lr ruger_10_22_carbine_22_lr",
-      "make": "ruger_10_22_carbine_22_lr",
-      "model": "ruger_10_22_carbine_22_lr",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".22 LR",
-      "actionFamily": "rimfire",
-      "footprintId": "RUGER_1022",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:rimfire",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:RUGER_1022",
-        "parts:none"
-      ],
-      "file": "models/ruger_10_22_carbine_22_lr.json"
     },
     {
       "id": "ruger_7717",
@@ -11713,9 +11362,9 @@
     },
     {
       "id": "sako_l46",
-      "displayName": "Sako (Finland) Sako L46 Riihim\u00e4ki Micro",
+      "displayName": "Sako (Finland) Sako L46 Riihimäki Micro",
       "make": "Sako (Finland)",
-      "model": "Sako L46 Riihim\u00e4ki Micro",
+      "model": "Sako L46 Riihimäki Micro",
       "category": "Modern Centerfire Bolt",
       "caliber": ".222 Rem / .22 Hornet / .218 Bee",
       "actionFamily": "turn_bolt",
@@ -11975,31 +11624,6 @@
         "parts:none"
       ],
       "file": "models/sako_vl63_finnwolf.json"
-    },
-    {
-      "id": "sako_vl63_finnwolf_243_win",
-      "displayName": "sako_vl63_finnwolf_243_win sako_vl63_finnwolf_243_win",
-      "make": "sako_vl63_finnwolf_243_win",
-      "model": "sako_vl63_finnwolf_243_win",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".243 Win",
-      "actionFamily": "lever",
-      "footprintId": "SAKO_VL63",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:lever",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:SAKO_VL63",
-        "parts:none"
-      ],
-      "file": "models/sako_vl63_finnwolf_243_win.json"
     },
     {
       "id": "sauer_100",
@@ -13156,81 +12780,6 @@
       "file": "models/savage_mk2.json"
     },
     {
-      "id": "savage_model_110",
-      "displayName": "savage_model_110 Savage Model 110",
-      "make": "savage_model_110",
-      "model": "Savage Model 110",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".308 Win / 6.5 Creedmoor",
-      "actionFamily": "turn_bolt",
-      "footprintId": "SAVAGE_110_LA",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:turn_bolt",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:SAVAGE_110_LA",
-        "parts:none"
-      ],
-      "file": "models/savage_model_110.json"
-    },
-    {
-      "id": "schmidt_rubin_k31",
-      "displayName": "schmidt_rubin_k31 Schmidt-Rubin K31",
-      "make": "schmidt_rubin_k31",
-      "model": "Schmidt-Rubin K31",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "7.5x55mm Swiss",
-      "actionFamily": "straight_pull",
-      "footprintId": "SWISS_K31",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:SWISS_K31",
-        "parts:none"
-      ],
-      "file": "models/schmidt_rubin_k31.json"
-    },
-    {
-      "id": "schmidt_rubin_model_1911_k11",
-      "displayName": "schmidt_rubin_model_1911_k11 Schmidt-Rubin Model 1911 K11",
-      "make": "schmidt_rubin_model_1911_k11",
-      "model": "Schmidt-Rubin Model 1911 K11",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "7.5x55mm Swiss",
-      "actionFamily": "straight_pull",
-      "footprintId": "SWISS_1911",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:SWISS_1911",
-        "parts:none"
-      ],
-      "file": "models/schmidt_rubin_model_1911_k11.json"
-    },
-    {
       "id": "schultz_larsen",
       "displayName": "Schultz & Larsen (Denmark) Classic DL / Victory Switch-Barrel",
       "make": "Schultz & Larsen (Denmark)",
@@ -13787,81 +13336,6 @@
         "parts:none"
       ],
       "file": "models/steyr_m95_orig.json"
-    },
-    {
-      "id": "steyr_m95m",
-      "displayName": "steyr_m95m Steyr M95M",
-      "make": "steyr_m95m",
-      "model": "Steyr M95M",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "7.92x57mm Mauser",
-      "actionFamily": "straight_pull",
-      "footprintId": "STEYR_M95",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:STEYR_M95",
-        "parts:none"
-      ],
-      "file": "models/steyr_m95m.json"
-    },
-    {
-      "id": "steyr_mannlicher_m95m",
-      "displayName": "steyr_mannlicher_m95m Steyr-Mannlicher M95M",
-      "make": "steyr_mannlicher_m95m",
-      "model": "Steyr-Mannlicher M95M",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "7.92x57mm Mauser",
-      "actionFamily": "straight_pull",
-      "footprintId": "STEYR_M95",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:STEYR_M95",
-        "parts:none"
-      ],
-      "file": "models/steyr_mannlicher_m95m.json"
-    },
-    {
-      "id": "steyr_mannlicher_m95m_7_92x57mm",
-      "displayName": "steyr_mannlicher_m95m_7_92x57mm steyr_mannlicher_m95m_7_92x57mm",
-      "make": "steyr_mannlicher_m95m_7_92x57mm",
-      "model": "steyr_mannlicher_m95m_7_92x57mm",
-      "category": "Modern Centerfire Bolt",
-      "caliber": "7.92x57mm Mauser",
-      "actionFamily": "straight_pull",
-      "footprintId": "STEYR_M95",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:straight_pull",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:STEYR_M95",
-        "parts:none"
-      ],
-      "file": "models/steyr_mannlicher_m95m_7_92x57mm.json"
     },
     {
       "id": "steyr_monobloc",
@@ -14970,31 +14444,6 @@
       "file": "models/tikka_t3x_ace.json"
     },
     {
-      "id": "tikka_t3x_lite",
-      "displayName": "tikka_t3x_lite Tikka T3x Lite",
-      "make": "tikka_t3x_lite",
-      "model": "Tikka T3x Lite",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".308 Win / 6.5 Creedmoor",
-      "actionFamily": "turn_bolt",
-      "footprintId": "TIKKA_T3X",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:turn_bolt",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:TIKKA_T3X",
-        "parts:none"
-      ],
-      "file": "models/tikka_t3x_lite.json"
-    },
-    {
       "id": "tikka_taca1",
       "displayName": "Tikka / Sako (Finland) T3x TAC A1 Folding Chassis",
       "make": "Tikka / Sako (Finland)",
@@ -15627,8 +15076,8 @@
     },
     {
       "id": "wby_mk22",
-      "displayName": "Weatherby / Ansch\u00fctz (Germany) Mark XXII Bolt / Semi-Auto .22",
-      "make": "Weatherby / Ansch\u00fctz (Germany)",
+      "displayName": "Weatherby / Anschütz (Germany) Mark XXII Bolt / Semi-Auto .22",
+      "make": "Weatherby / Anschütz (Germany)",
       "model": "Mark XXII Bolt / Semi-Auto .22",
       "category": "Military Bolt & Rimfire",
       "caliber": ".22 LR",
@@ -17441,106 +16890,6 @@
         "parts:none"
       ],
       "file": "models/win_xpr_hunter.json"
-    },
-    {
-      "id": "winchester_model_1873",
-      "displayName": "winchester_model_1873 Winchester Model 1873",
-      "make": "winchester_model_1873",
-      "model": "Winchester Model 1873",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".44-40 Win / .357 Mag",
-      "actionFamily": "lever",
-      "footprintId": "WIN_1873",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:lever",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:WIN_1873",
-        "parts:none"
-      ],
-      "file": "models/winchester_model_1873.json"
-    },
-    {
-      "id": "winchester_model_1894",
-      "displayName": "winchester_model_1894 Winchester Model 1894",
-      "make": "winchester_model_1894",
-      "model": "Winchester Model 1894",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".30-30 Win",
-      "actionFamily": "lever",
-      "footprintId": "WIN_94",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:lever",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:WIN_94",
-        "parts:none"
-      ],
-      "file": "models/winchester_model_1894.json"
-    },
-    {
-      "id": "winchester_model_70",
-      "displayName": "winchester_model_70 Winchester Model 70",
-      "make": "winchester_model_70",
-      "model": "Winchester Model 70",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".30-06 Springfield / .308 Win",
-      "actionFamily": "turn_bolt",
-      "footprintId": "WIN70_LA",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:turn_bolt",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:WIN70_LA",
-        "parts:none"
-      ],
-      "file": "models/winchester_model_70.json"
-    },
-    {
-      "id": "winchester_model_94_carbine",
-      "displayName": "winchester_model_94_carbine Winchester Model 94 Carbine",
-      "make": "winchester_model_94_carbine",
-      "model": "Winchester Model 94 Carbine",
-      "category": "Modern Centerfire Bolt",
-      "caliber": ".30-30 Win",
-      "actionFamily": "lever",
-      "footprintId": "WIN_94",
-      "fidelity_status": "verified_specs",
-      "canadianClass": "Non-Restricted",
-      "hasParts": false,
-      "hasContours": false,
-      "contourCount": 0,
-      "hasGlb": false,
-      "tags": [
-        "action:lever",
-        "category:modern_centerfire_bolt",
-        "class:non_restricted",
-        "fidelity:verified_specs",
-        "footprint:WIN_94",
-        "parts:none"
-      ],
-      "file": "models/winchester_model_94_carbine.json"
     },
     {
       "id": "xbolt_hc_speed",

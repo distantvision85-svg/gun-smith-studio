@@ -21,7 +21,12 @@ for req in (idx_p, fp_p):
         errors.append(f"Missing required file: {req}")
     else:
         try:
-            json.loads(req.read_text(encoding="utf-8"))
+            parsed_req = json.loads(req.read_text(encoding="utf-8"))
+            if req == idx_p and isinstance(parsed_req, dict):
+                for entry in parsed_req.get("models", []):
+                    rel_f = entry.get("file")
+                    if rel_f and not (ROOT / "data" / rel_f).exists():
+                        errors.append(f"data/index.json: missing model file '{rel_f}' for id '{entry.get('id')}'")
         except Exception as e:
             errors.append(f"Invalid JSON in {req}: {e}")
 

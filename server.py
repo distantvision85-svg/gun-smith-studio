@@ -37,9 +37,9 @@ ROOT_DIR = Path(__file__).resolve().parent
 def _read_app_version() -> str:
     try:
         pkg = json.loads((ROOT_DIR / "package.json").read_text(encoding="utf-8"))
-        return str(pkg.get("version") or "5.2.13")
+        return str(pkg.get("version") or "5.2.14")
     except Exception:
-        return "5.2.13"
+        return "5.2.14"
 
 
 APP_VERSION = _read_app_version()
