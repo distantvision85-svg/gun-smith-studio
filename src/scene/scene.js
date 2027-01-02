@@ -1,4 +1,22 @@
-// Gun-Smith Studio v88 — Three.js WebGL Scene, Damped Orbit Controls, Studio IBL & Recursive GPU Disposal
+/**
+ * @module scene/scene
+ * Three.js WebGL scene lifecycle, damped spherical orbit controls, procedural
+ * studio IBL, and recursive GPU resource disposal.
+ *
+ * Idle-sleep rendering invariant:
+ * - The `requestAnimationFrame` loop runs only while orbit/focus damping is
+ *   settling, `state.autoRotate` is enabled, or `requestRender()` is triggered.
+ *   Once deltas drop below epsilon, the loop halts (`rafId = null`) for zero
+ *   idle CPU/GPU usage and wakes automatically on pointer, wheel, or state events.
+ */
+
+/**
+ * Recursively removes all children from `root` and disposes their geometries,
+ * materials, and textures while preserving shared bank assets tagged with
+ * `userData.sharedCached = true`.
+ *
+ * @param {object} root - Three.js `Object3D` or `Group` container to clear.
+ */
 export function disposeObject3DRecursive(root) {
   if (!root) return;
   const disposedGeoms = new Set();
@@ -34,6 +52,12 @@ export function disposeObject3DRecursive(root) {
   }
 }
 
+/**
+ * Creates the WebGL scene manager, damped orbit controller, and lighting rig.
+ *
+ * @param {object} deps - Injected dependencies (`THREE`, `state`, `configureTexture`, `onInitialBuild`).
+ * @returns {object} Scene lifecycle, camera preset, lighting, and render-scheduling API.
+ */
 export function createSceneManager({ THREE, state, configureTexture, onInitialBuild }) {
     let renderer, scene, camera, rifleGroup, studioEnvTex;
     let hemiLight, keyLight, fillLight, rimLight, studioGrid;

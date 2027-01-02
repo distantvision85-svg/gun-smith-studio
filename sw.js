@@ -1,4 +1,14 @@
-// Gun-Smith Studio Offline PWA Service Worker (v5.2.9 Tiered Cache)
+/**
+ * @file Gun-Smith Studio Offline PWA Service Worker.
+ *
+ * Three-tier GET caching strategy (same-origin `/api/` is always bypassed):
+ * - Tier 1 (Cache-First): Pinned CDN libraries and `?v=` versioned ES modules.
+ * - Tier 2 (Stale-While-Revalidate): Static `data/`, `assets/`, and `css/` payloads.
+ * - Tier 3 (Network-First): HTML navigations with offline fallback to `./index.html`.
+ *
+ * Note: The deployment workflow rewrites `CACHE_NAME` to `gss-cache-<sha>` so
+ * old caches are purged automatically on activate.
+ */
 const CACHE_NAME = 'gss-cache-v146';
 const CORE_ASSETS = [
   './',
