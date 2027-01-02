@@ -2,6 +2,7 @@
 export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, onTextureReady }) {
   const rebuildRifle3D = () => { if (typeof onTextureReady === 'function') onTextureReady(); };
     const textureCache = {};
+    const proceduralCanvasCache = {};
     const pbrMapCache = {};
     const texLoader = new THREE.TextureLoader();
 
@@ -81,7 +82,8 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
       };
     }
 
-    function createProceduralCanvasTexture(kind) {
+    function createProceduralCanvas(kind) {
+      if (proceduralCanvasCache[kind]) return proceduralCanvasCache[kind];
       const c = document.createElement('canvas');
       c.width = 512; c.height = 512;
       const ctx = c.getContext('2d');
@@ -135,8 +137,30 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
           ctx.fillRect(0, y, 512, 1);
         }
       }
-      const tex = configureTexture(new THREE.CanvasTexture(c), kind !== 'checkering' && kind !== 'brushed_steel');
-      return { tex, canvas: c, dataUrl: c.toDataURL('image/png') };
+      proceduralCanvasCache[kind] = c;
+      return c;
+    }
+
+    function createProceduralCanvasTexture(kind, opts = {}) {
+      const c = createProceduralCanvas(kind);
+      let tex = textureCache[kind];
+      if (!tex) {
+        tex = configureTexture(new THREE.CanvasTexture(c), kind !== 'checkering' && kind !== 'brushed_steel');
+        textureCache[kind] = tex;
+      }
+      let dataUrl = null;
+      if (opts.includeDataUrl !== false) {
+        const swatchSize = Number(opts.swatchSize) || 0;
+        if (swatchSize > 0 && swatchSize < c.width) {
+          const thumb = document.createElement('canvas');
+          thumb.width = swatchSize; thumb.height = swatchSize;
+          thumb.getContext('2d').drawImage(c, 0, 0, swatchSize, swatchSize);
+          dataUrl = thumb.toDataURL('image/png');
+        } else {
+          dataUrl = c.toDataURL('image/png');
+        }
+      }
+      return { tex, canvas: c, dataUrl };
     }
 
     function createPOTWoodFallbackCanvas(baseHex) {
@@ -171,11 +195,13 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
         const imgEl = document.getElementById(skin.imgId);
         const set = { map: null, normalMap: null, roughnessMap: null };
         const applyImg = () => {
+          const prevMaps = [set.map, set.normalMap, set.roughnessMap];
           const potCanvas = resampleImgToPOTCanvas(imgEl, 512);
           set.map = configureTexture(new THREE.CanvasTexture(potCanvas), true);
           const maps = synthesizePBRMaps(potCanvas, 1.85, 0.24, 0.78);
           set.normalMap = maps.normalMap;
           set.roughnessMap = maps.roughnessMap;
+          prevMaps.forEach(t => { if (t && typeof t.dispose === 'function') t.dispose(); });
         };
         if (imgEl && imgEl.complete && imgEl.naturalWidth > 0) {
           applyImg();
@@ -195,7 +221,7 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
         pbrMapCache[skinId] = set;
         return set;
       } else {
-        const res = createProceduralCanvasTexture(skinId);
+        const res = createProceduralCanvasTexture(skinId, { includeDataUrl: false });
         const maps = synthesizePBRMaps(res.canvas, skinId === 'carbon_twill' ? 3.2 : 1.6, 0.22, 0.72);
         const set = { map: res.tex, normalMap: maps.normalMap, roughnessMap: maps.roughnessMap };
         pbrMapCache[skinId] = set;
@@ -205,8 +231,8 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
 
     function getBrushedSteelMaps() {
       if (pbrMapCache._steel) return pbrMapCache._steel;
-      const res = createProceduralCanvasTexture('brushed_steel');
-      const maps = synthesizePBRMaps(res.canvas, 0.85, 0.16, 0.34);
+      const canvas = createProceduralCanvas('brushed_steel');
+      const maps = synthesizePBRMaps(canvas, 0.85, 0.16, 0.34);
       pbrMapCache._steel = maps;
       return maps;
     }
@@ -231,7 +257,7 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
 
     function getCheckeringMaps() {
       if (pbrMapCache._checkering) return pbrMapCache._checkering;
-      const res = createProceduralCanvasTexture('checkering');
+      const res = createProceduralCanvasTexture('checkering', { includeDataUrl: false });
       const maps = synthesizePBRMaps(res.canvas, 4.2, 0.65, 0.96);
       pbrMapCache._checkering = { map: res.tex, ...maps };
       return pbrMapCache._checkering;

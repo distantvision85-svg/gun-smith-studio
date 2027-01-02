@@ -152,6 +152,17 @@ try:
         errors.append("server.py _sanitize_job_payload failed to reject missing image_path")
     except ValueError:
         pass
+
+    # JobManager terminal-state race guard check
+    jm = srv.JobManager(max_workers=1)
+    try:
+        jm._jobs["ci-test"] = {"id": "ci-test", "status": "completed", "progress": 100}
+        jm._subscribers["ci-test"] = []
+        jm._update("ci-test", status="running", progress=15)
+        if jm.get("ci-test").get("status") != "completed":
+            errors.append("server.py JobManager._update overwrote terminal 'completed' status")
+    finally:
+        jm.pool.shutdown(wait=False)
 except Exception as e:
     errors.append(f"server.py security check import/execution error: {e}")
 
