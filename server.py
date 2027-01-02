@@ -37,9 +37,9 @@ ROOT_DIR = Path(__file__).resolve().parent
 def _read_app_version() -> str:
     try:
         pkg = json.loads((ROOT_DIR / "package.json").read_text(encoding="utf-8"))
-        return str(pkg.get("version") or "5.2.14")
+        return str(pkg.get("version") or "5.2.15")
     except Exception:
-        return "5.2.14"
+        return "5.2.15"
 
 
 APP_VERSION = _read_app_version()
@@ -102,18 +102,19 @@ class JobManager:
 
     def submit(self, job_type: str, payload: dict) -> dict:
         job_id = uuid.uuid4().hex[:12]
+        now = time.time()
         record = {
             "id": job_id,
             "type": job_type,
-            "status": "queued",
-            "progress": 0,
-            "created_at": time.time(),
-            "updated_at": time.time(),
+            "status": "running",
+            "progress": 15,
+            "created_at": now,
+            "updated_at": now,
             "result": None,
             "error": None,
         }
         with self._lock:
-            cutoff = time.time() - 1800
+            cutoff = now - 1800
             for old_id in [k for k, v in self._jobs.items() if v.get("updated_at", 0) < cutoff]:
                 self._jobs.pop(old_id, None)
                 self._subscribers.pop(old_id, None)
@@ -121,7 +122,6 @@ class JobManager:
             self._subscribers[job_id] = []
 
         future = self.pool.submit(_execute_job_worker, job_type, payload)
-        self._update(job_id, status="running", progress=15)
 
         def _done(fut):
             try:
@@ -137,6 +137,9 @@ class JobManager:
         with self._lock:
             rec = self._jobs.get(job_id)
             if not rec:
+                return
+            # Never allow non-terminal updates to overwrite a completed or failed job
+            if rec.get("status") in ("completed", "failed"):
                 return
             rec.update(fields)
             rec["updated_at"] = time.time()

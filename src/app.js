@@ -1635,16 +1635,27 @@ function bootGunSmithStudio() {
         </div>
       `).join('');
 
+      let sliderSyncRafId = 0;
       wrap.querySelectorAll('input[type="range"]').forEach(inp => {
         inp.addEventListener('input', e => {
           const key = e.target.dataset.key;
+          const val = parseFloat(e.target.value);
           state.fastPreview = true;
           const _rend = sceneMgr ? sceneMgr.getRenderer() : null;
           if (_rend) _rend.shadowMap.autoUpdate = false;
-          state.params[key] = parseFloat(e.target.value);
-          try { syncUIAndScene(); } catch (err) { console.error('syncUIAndScene:', err); }
+          state.params[key] = val;
+          const def = SLIDER_DEFS.find(d => d.key === key);
+          const lbl = document.getElementById(`val-${key}`);
+          if (lbl && def) lbl.textContent = fmtDim(val, def.unit);
+          if (!sliderSyncRafId) {
+            sliderSyncRafId = requestAnimationFrame(() => {
+              sliderSyncRafId = 0;
+              try { syncUIAndScene(); } catch (err) { console.error('syncUIAndScene:', err); }
+            });
+          }
         });
         inp.addEventListener('change', () => {
+          if (sliderSyncRafId) { cancelAnimationFrame(sliderSyncRafId); sliderSyncRafId = 0; }
           state.fastPreview = false;
           const _rend = sceneMgr ? sceneMgr.getRenderer() : null;
           if (_rend) { _rend.shadowMap.autoUpdate = true; _rend.shadowMap.needsUpdate = true; }
@@ -1657,8 +1668,7 @@ function bootGunSmithStudio() {
       const mapUrl = id => {
         const skin = SKIN_CATALOG[id];
         if (skin.type === 'img') return `url('${document.getElementById(skin.imgId).src}')`;
-        const res = createProceduralCanvasTexture(id);
-        textureCache[id] = res.tex;
+        const res = createProceduralCanvasTexture(id, { includeDataUrl: true, swatchSize: 64 });
         return `url('${res.dataUrl}')`;
       };
       document.querySelectorAll('.skin-swatch').forEach(btn => {
@@ -3404,14 +3414,24 @@ function bootGunSmithStudio() {
           return hay.includes(q);
         });
         if (cnt) cnt.textContent = filtered.length;
-        const cats = [...new Set(filtered.map(r => r.category))];
-        sel.innerHTML = cats.map(cat => {
-          const list = filtered.filter(r => r.category === cat);
-          return `<optgroup label="${cat} (${list.length})">${list.map(r => `<option value="${r.id}">${r.name} (${r.caliber})</option>`).join('')}</optgroup>`;
-        }).join('');
+        const filterSig = filtered.map(r => r.id).join('|');
+        if (filterSig !== lastFilterSig) {
+          lastFilterSig = filterSig;
+          const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+          const cats = [...new Set(filtered.map(r => r.category))];
+          sel.innerHTML = cats.map(cat => {
+            const list = filtered.filter(r => r.category === cat);
+            return `<optgroup label="${esc(cat)} (${list.length})">${list.map(r => `<option value="${esc(r.id)}">${esc(r.name)} (${esc(r.caliber)})</option>`).join('')}</optgroup>`;
+          }).join('');
+        }
         if (filtered.some(r => r.id === state.rifleId)) sel.value = state.rifleId;
       };
-      inp.addEventListener('input', runFilter);
+      let lastFilterSig = '';
+      let filterDebounceTimer = 0;
+      inp.addEventListener('input', () => {
+        clearTimeout(filterDebounceTimer);
+        filterDebounceTimer = setTimeout(runFilter, 120);
+      });
       if (cnt) cnt.textContent = Object.keys(RIFLE_PROFILES).length;
       resolveOemFactoryPreset(state.rifleId);
       updateModelCompatPanel();

@@ -47,7 +47,13 @@ export function bindStudioUI(ctx) {
         e.target.value = '';
       });
       const dbSearchEl = document.getElementById('db-search-input');
-      if (dbSearchEl) dbSearchEl.addEventListener('input', () => renderSpecsPane());
+      if (dbSearchEl) {
+        let dbSearchTimer = 0;
+        dbSearchEl.addEventListener('input', () => {
+          clearTimeout(dbSearchTimer);
+          dbSearchTimer = setTimeout(() => renderSpecsPane(), 120);
+        });
+      }
       try { initThreeJS(); } catch (err) { console.error('WebGL init warning:', err); }
       try { syncUIAndScene(); } catch (err) { console.error('syncUIAndScene init warning:', err); }
       let initPane = 'assembly'; try { initPane = localStorage.getItem('gss_startup_pane') || 'assembly'; } catch (e) {}
@@ -286,13 +292,13 @@ export function bindStudioUI(ctx) {
         state.scopeHeightIn = parseFloat(e.target.value);
         const lbl = document.getElementById('val-scope-height');
         if (lbl) lbl.textContent = state.scopeHeightIn.toFixed(2) + '"';
-        if (state.showErgoOverlay) rebuildRifle3D();
+        if (state.showErgoOverlay) (scheduleRebuildRifle3D || rebuildRifle3D)();
       });
       document.getElementById('rng-eye-relief')?.addEventListener('input', e => {
         state.eyeReliefIn = parseFloat(e.target.value);
         const lbl = document.getElementById('val-eye-relief');
         if (lbl) lbl.textContent = state.eyeReliefIn.toFixed(2) + '"';
-        if (state.showErgoOverlay) rebuildRifle3D();
+        if (state.showErgoOverlay) (scheduleRebuildRifle3D || rebuildRifle3D)();
       });
 
       // Workshop Export: 1:1 Inlet Blueprint (.SVG) & Printable Bedding Sheet
@@ -427,12 +433,18 @@ export function bindStudioUI(ctx) {
           : 'px-2 py-1 text-[11px] rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 flex items-center gap-1';
       });
       // Station Slicer Sliders
+      let bpSliceRafId = 0;
       ['quad-station-slider', 'bp-station-slider'].forEach(id => {
         document.getElementById(id).addEventListener('input', e => {
           state.inspectX = parseFloat(e.target.value);
           document.getElementById('quad-station-readout').textContent = `X = ${fmtDim(state.inspectX)}`;
           document.getElementById('bp-station-readout').textContent = fmtDim(state.inspectX);
-          redrawAllBlueprints();
+          if (!bpSliceRafId) {
+            bpSliceRafId = requestAnimationFrame(() => {
+              bpSliceRafId = 0;
+              redrawAllBlueprints();
+            });
+          }
         });
       });
       // Assembly Mode Button Highlights & Sliders
