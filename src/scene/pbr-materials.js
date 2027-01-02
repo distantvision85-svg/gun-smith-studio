@@ -1,4 +1,24 @@
-// Gun-Smith Studio v88 — Procedural & Photo-Backed PBR Material & Texture Bank
+/**
+ * @module scene/pbr-materials
+ * Procedural and photo-backed PBR texture bank for stock finishes, checkering,
+ * knurling, and brushed steel.
+ *
+ * GPU memory invariants:
+ * - Cached textures are tagged `userData.sharedCached = true` so recursive
+ *   scene disposal (`disposeObject3DRecursive`) skips them across rebuilds.
+ * - Procedural 2D canvases are cached separately from `THREE.CanvasTexture`
+ *   instances so normal/roughness-only maps (`brushed_steel`) never allocate an
+ *   unused albedo GPU texture or run a synchronous 512x512 PNG encode.
+ * - Fallback wood textures created while photo skins are still loading are
+ *   explicitly disposed once the `<img>` `load` callback replaces them.
+ */
+
+/**
+ * Creates a texture/PBR map bank bound to the active Three.js instance and renderer.
+ *
+ * @param {object} deps - Injected dependencies (`THREE`, `SKIN_CATALOG`, `lerp`, `getRenderer`, `onTextureReady`).
+ * @returns {object} Texture cache and PBR map factory methods.
+ */
 export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, onTextureReady }) {
   const rebuildRifle3D = () => { if (typeof onTextureReady === 'function') onTextureReady(); };
     const textureCache = {};
@@ -141,6 +161,15 @@ export function createPBRMaterialBank({ THREE, SKIN_CATALOG, lerp, getRenderer, 
       return c;
     }
 
+    /**
+     * Returns a cached procedural `THREE.CanvasTexture` and its backing canvas.
+     * Pass `{ includeDataUrl: false }` when only GPU maps are needed, or
+     * `{ swatchSize: 64 }` for compact CSS thumbnail data URLs.
+     *
+     * @param {string} kind - Procedural pattern key (`birch_laminate`, `carbon_twill`, `checkering`, `brushed_steel`).
+     * @param {{ includeDataUrl?: boolean, swatchSize?: number }} [opts={}] - Data URL generation options.
+     * @returns {{ tex: any, canvas: HTMLCanvasElement, dataUrl: string|null }}
+     */
     function createProceduralCanvasTexture(kind, opts = {}) {
       const c = createProceduralCanvas(kind);
       let tex = textureCache[kind];

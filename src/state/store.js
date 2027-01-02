@@ -1,4 +1,29 @@
-// Gun-Smith Studio v5.2.9 — Reactive State Store & Undo/Redo History Stack
+/**
+ * @module state/store
+ * Reactive application state container with bounded JSON-snapshot Undo/Redo
+ * history (`MAX_HISTORY = 50`) and best-effort `localStorage` persistence.
+ *
+ * Snapshots are serialized as JSON strings so nested parameter mutations cannot
+ * alias historical entries, and `undo()`/`redo()` mutate the existing `state`
+ * object in place so existing module references remain valid.
+ */
+
+/**
+ * Creates a studio state store initialized from defaults merged with any
+ * persisted state under `storageKey`.
+ *
+ * @param {object} [initialState={}] - Default state properties.
+ * @param {string|null} [storageKey='gun_smith_studio_v52_state'] - `localStorage` key, or falsy to disable persistence.
+ * @returns {{
+ *   state: object,
+ *   subscribe: (fn: (state: object) => void) => () => void,
+ *   commit: (patch: object) => boolean,
+ *   undo: () => boolean,
+ *   redo: () => boolean,
+ *   canUndo: () => boolean,
+ *   canRedo: () => boolean
+ * }} Store handle.
+ */
 export function createStudioStore(initialState = {}, storageKey = 'gun_smith_studio_v52_state') {
   const undoStack = [];
   const redoStack = [];

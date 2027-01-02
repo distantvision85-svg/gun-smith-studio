@@ -1,5 +1,23 @@
 import { downloadBlob } from './exporters.js?v=146';
-// Gun-Smith Studio v88 — STL, 2D/CNC DXF, and Parametric JSON CAD Exporters
+/**
+ * @module cad/cad-exports
+ * Binary STL, 2D/CNC DXF, and parametric JSON CAD exporters.
+ *
+ * Geometry invariants:
+ * - `meshesToBinarySTL()` checks `mesh.matrixWorld.determinant() < 0` and
+ *   flips triangle winding on mirrored transforms so exported normals remain
+ *   outward-facing for slicers and CAM toolpaths.
+ * - `exportCompleteAssemblySTL()` filters through `isHelperOrOverlayObject()`
+ *   so ergonomics overlays, grids, and caliper markers are never written into
+ *   manufacturing STL files.
+ */
+
+/**
+ * Creates the studio CAD export suite bound to the active scene and evaluators.
+ *
+ * @param {object} deps - Scene, state, curve evaluator, and toast dependencies.
+ * @returns {object} Export handlers for STL, DXF, CNC, and JSON formats.
+ */
 export function createCadExporters({
   THREE, state, RIFLE_PROFILES, STOCK_PRESETS, SKIN_CATALOG,
   catmullRom2D,
@@ -318,6 +336,10 @@ export function createCadExporters({
       showToast(`Exported 3D Upper + Lower Inlet Cutters (.STL in ${unit.toUpperCase()})`);
     }
 
+    /**
+     * Exports all currently visible non-helper assembly meshes to a single binary STL.
+     * Excludes ergonomics overlays and studio helpers via `isHelperOrOverlayObject`.
+     */
     function exportCompleteAssemblySTL() {
       if (!getRifleGroup()) return;
       const { unit } = getStlExportUnitInfo();

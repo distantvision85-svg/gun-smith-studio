@@ -1,6 +1,21 @@
-// Gun-Smith Studio v88 — Sidebar, Viewport, GLB Auto-Loader (275 Footprints), Dashboard & Settings UI Bindings
+/**
+ * @module ui/ui-bindings
+ * One-time DOM event wiring for the sidebar, WebGL viewport, GLB auto-loader,
+ * ergonomics overlays, station slicers, and database specs dashboard.
+ *
+ * Responsiveness invariants:
+ * - Continuous slider `input` handlers update numeric text readouts immediately
+ *   while coalescing 3D/2D geometry rebuilds via `requestAnimationFrame`
+ *   (`scheduleRebuildRifle3D` / `bpSliceRafId`).
+ * - Text search inputs debounce DOM re-renders by `120 ms`.
+ */
 import { AUTO_GLB_MAP, PROCEDURAL_PRIORITY_IDS, resolveGlbUrl } from '../config/glb-map.js?v=146';
 
+/**
+ * Idempotently binds all studio UI controls (guarded by `window.__gssBootstrapped`).
+ *
+ * @param {object} ctx - Shared state, scene, renderer, and exporter callbacks from `app.js`.
+ */
 export function bindStudioUI(ctx) {
   const {
     state, RIFLE_PROFILES, STOCK_PRESETS, SKIN_CATALOG,

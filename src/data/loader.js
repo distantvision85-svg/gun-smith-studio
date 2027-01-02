@@ -1,9 +1,28 @@
-// Gun-Smith Studio v5.2.15 — Lazy-Loading Per-Firearm & Footprint Data Loader
+/**
+ * @module data/loader
+ * Lazy-loading catalog, footprint, contour, and per-firearm JSON fetcher.
+ *
+ * Caching invariants:
+ * - Static index payloads (`index.json`, `footprints.json`, `tag_index.json`,
+ *   `part_contours.json`) are memoized by full URL so concurrent callers share
+ *   a single in-flight request; rejected promises are evicted so retries work.
+ * - Individual firearm models are deduplicated while in flight and retained in
+ *   a bounded LRU `Map` (`MAX_MODEL_CACHE`) to prevent unbounded memory growth
+ *   during long browsing sessions.
+ */
 const MAX_MODEL_CACHE = 40;
 const modelCache = new Map();
 const inFlightModels = new Map();
 const jsonMemo = new Map();
 
+/**
+ * Fetches and memoizes a JSON document by URL, evicting failed promises so
+ * subsequent calls can recover from transient network errors.
+ *
+ * @param {string} url - Fully qualified or relative URL to fetch.
+ * @param {string} label - Human-readable asset label used in error messages.
+ * @returns {Promise<any>} Parsed JSON payload.
+ */
 function fetchJsonCached(url, label) {
   if (jsonMemo.has(url)) return jsonMemo.get(url);
   const promise = fetch(url)
@@ -19,18 +38,42 @@ function fetchJsonCached(url, label) {
   return promise;
 }
 
+/**
+ * Loads the catalog index (`index.json`), memoized per `basePath`.
+ * @param {string} [basePath='./data'] - Base directory containing catalog JSON files.
+ * @returns {Promise<object>} Parsed catalog index document.
+ */
 export async function loadCatalogIndex(basePath = './data') {
   return fetchJsonCached(`${basePath}/index.json`, 'catalog index');
 }
 
+/**
+ * Loads shared action footprint definitions (`footprints.json`), memoized per `basePath`.
+ * @param {string} [basePath='./data'] - Base directory containing catalog JSON files.
+ * @returns {Promise<object>} Parsed footprints document.
+ */
 export async function loadFootprints(basePath = './data') {
   return fetchJsonCached(`${basePath}/footprints.json`, 'footprints.json');
 }
 
+/**
+ * Loads the inverted tag lookup index (`tag_index.json`), memoized per `basePath`.
+ * @param {string} [basePath='./data'] - Base directory containing catalog JSON files.
+ * @returns {Promise<object>} Parsed tag index document.
+ */
 export async function loadTagIndex(basePath = './data') {
   return fetchJsonCached(`${basePath}/tag_index.json`, 'tag_index.json');
 }
 
+/**
+ * Loads a single firearm specification JSON and hydrates its sibling drop-in
+ * compatibility list from `footprints.json`. Deduplicates concurrent requests
+ * for the same `(basePath, rifleId)` key and enforces a 40-entry LRU cache.
+ *
+ * @param {string} rifleId - Unique firearm slug matching `data/models/<rifleId>.json`.
+ * @param {string} [basePath='./data'] - Base directory containing catalog JSON files.
+ * @returns {Promise<object>} Hydrated firearm specification object.
+ */
 export async function loadFirearmModel(rifleId, basePath = './data') {
   const cacheKey = `${basePath}::${rifleId}`;
   if (modelCache.has(cacheKey)) {
@@ -73,6 +116,11 @@ export async function loadFirearmModel(rifleId, basePath = './data') {
   return req;
 }
 
+/**
+ * Loads multi-view 2D component contours (`part_contours.json`), memoized per `basePath`.
+ * @param {string} [basePath='./data'] - Base directory containing catalog JSON files.
+ * @returns {Promise<object>} Parsed part contours document.
+ */
 export async function loadPartContours(basePath = './data') {
   return fetchJsonCached(`${basePath}/part_contours.json`, 'part_contours.json');
 }

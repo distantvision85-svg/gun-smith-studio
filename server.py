@@ -37,9 +37,9 @@ ROOT_DIR = Path(__file__).resolve().parent
 def _read_app_version() -> str:
     try:
         pkg = json.loads((ROOT_DIR / "package.json").read_text(encoding="utf-8"))
-        return str(pkg.get("version") or "5.2.15")
+        return str(pkg.get("version") or "5.2.16")
     except Exception:
-        return "5.2.15"
+        return "5.2.16"
 
 
 APP_VERSION = _read_app_version()
@@ -91,7 +91,14 @@ def _execute_job_worker(job_type: str, payload: dict) -> dict:
 
 
 class JobManager:
-    """Thread-safe async job registry backed by ProcessPoolExecutor."""
+    """Thread-safe async job registry backed by a ProcessPoolExecutor.
+
+    Concurrency invariant:
+        Jobs start in the ``running`` state *before* being submitted to the
+        worker pool, and ``_update()`` rejects any transition out of terminal
+        states (``completed`` / ``failed``) so fast-completing workers can
+        never be overwritten back to ``running``.
+    """
 
     def __init__(self, max_workers: int = 4):
         self.max_workers = max(1, max_workers)
@@ -101,6 +108,15 @@ class JobManager:
         self._subscribers = {}
 
     def submit(self, job_type: str, payload: dict) -> dict:
+        """Registers a job, prunes records older than 30 minutes, and dispatches it.
+
+        Args:
+            job_type: Supported worker job identifier (e.g., ``compile_cad``).
+            payload: Sanitized JSON-serializable worker parameters.
+
+        Returns:
+            A snapshot dict of the newly registered job record.
+        """
         job_id = uuid.uuid4().hex[:12]
         now = time.time()
         record = {
@@ -241,6 +257,18 @@ class StudioHandler(SimpleHTTPRequestHandler):
     MODEL_SLUG_RE = re.compile(r"^[A-Za-z0-9._-]{1,80}$")
 
     def _resolve_safe_path(self, raw_path: str, allowed_root: Path) -> Path:
+        """Resolves a user-supplied path and verifies it stays within ``allowed_root``.
+
+        Args:
+            raw_path: Relative or absolute path from an API payload.
+            allowed_root: Workspace directory boundary that the resolved path must reside under.
+
+        Returns:
+            The resolved ``Path`` inside ``allowed_root``.
+
+        Raises:
+            ValueError: If the resolved path escapes ``allowed_root``.
+        """
         candidate = Path(raw_path)
         resolved = (candidate if candidate.is_absolute() else (ROOT_DIR / candidate)).resolve()
         allowed = allowed_root.resolve()
@@ -249,6 +277,18 @@ class StudioHandler(SimpleHTTPRequestHandler):
         return resolved
 
     def _sanitize_job_payload(self, job_type: str, payload: dict) -> dict:
+        """Validates and confines filesystem paths in async job payloads before dispatch.
+
+        Args:
+            job_type: Requested job type.
+            payload: Untrusted JSON dict parsed from the HTTP request body.
+
+        Returns:
+            A shallow copy of ``payload`` with all path fields confined to allowed roots.
+
+        Raises:
+            ValueError: If a required path is missing or escapes its allowed workspace root.
+        """
         safe = dict(payload) if isinstance(payload, dict) else {}
         if job_type == "compile_cad":
             safe["output_dir"] = str(self._resolve_safe_path(safe.get("output_dir") or str(ROOT_DIR / "data" / "meshes"), ROOT_DIR / "data"))
